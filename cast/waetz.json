@@ -1,0 +1,44 @@
+{
+ "format": "ae.cast/0.1",
+ "id": "waetz",
+ "name": "wætz",
+ "role": {
+  "es": "voz raíz · la idea",
+  "en": "root voice · the idea"
+ },
+ "billing": "house star / host",
+ "sheet": "waetz-model-sheet-jade.png (crop: assets/waetz.webp)",
+ "sheet_source": "/workspace/work/sheets/waetz-model-sheet-jade.png",
+ "canon": "jade green shell, cream helmet head, black visor with cyan crescent eyes and smile, brown leather apron/overalls with stitched æ",
+ "voices": {
+  "en": {
+   "character": "waetz",
+   "voice": "F2",
+   "nickname": "nous girl",
+   "language": "en",
+   "model": "tiny-voca (4.5M params, English)",
+   "model_url": "https://huggingface.co/n4ze3m/tiny-voca",
+   "short": "tiny-voca EN",
+   "short_license": "Apache-2.0",
+   "model_license": "Apache-2.0",
+   "runtime": "on-device (onnxruntime-web) via aeee-lab voice.html"
+  },
+  "es-419": {
+   "character": "waetz",
+   "voice": "F2",
+   "language": "es-419",
+   "model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)",
+   "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+   "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
+   "short": "tiny-voca-latam es-419",
+   "short_license": "GPL-3.0 · modelo base Apache-2.0"
+  }
+ },
+ "voice_note": "Built-in synthetic speakers of open models. No person's voice was cloned. Consent records of the upstream training speakers were not re-verified for this release.",
+ "rights": {
+  "what": "wætz character (canon sheet, jade)",
+  "credit": "Yael Méndez / L:// LAB",
+  "license": "pending Yael's decision",
+  "url": null
+ }
+}

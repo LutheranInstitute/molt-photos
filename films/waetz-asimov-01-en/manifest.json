@@ -1,0 +1,209 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "slug": "waetz-asimov-01-en",
+ "address": "æ://motion_pictures/waetz-asimov-01-en",
+ "public_view": "https://molt.photos/waetz-asimov-01-en",
+ "title": "wætz & Asimov · 01 (EN)",
+ "subtitle": "What's up? I have an idea.",
+ "duration": 23.5,
+ "video": {
+  "file": "video.mp4",
+  "width": 720,
+  "height": 1280,
+  "bytes": 2477198,
+  "container": "mp4/h264+aac"
+ },
+ "poster": "poster.jpg",
+ "derived_from": null,
+ "language": "en",
+ "cast": [
+  {
+   "id": "waetz",
+   "credit": "wætz",
+   "voice": "F2-en"
+  },
+  {
+   "id": "asimov",
+   "credit": "Asimov",
+   "voice": "M2-en"
+  }
+ ],
+ "cast_note": null,
+ "voices": [
+  {
+   "character": "waetz",
+   "voice": "F2",
+   "nickname": "nous girl",
+   "language": "en",
+   "model": "tiny-voca (4.5M params, English)",
+   "model_url": "https://huggingface.co/n4ze3m/tiny-voca",
+   "short": "tiny-voca EN",
+   "short_license": "Apache-2.0",
+   "model_license": "Apache-2.0",
+   "runtime": "on-device (onnxruntime-web) via aeee-lab voice.html",
+   "id": "F2-en"
+  },
+  {
+   "character": "asimov",
+   "voice": "M2",
+   "nickname": "hermes-agent",
+   "language": "en",
+   "model": "tiny-voca (4.5M params, English)",
+   "model_url": "https://huggingface.co/n4ze3m/tiny-voca",
+   "short": "tiny-voca EN",
+   "short_license": "Apache-2.0",
+   "model_license": "Apache-2.0",
+   "runtime": "on-device (onnxruntime-web) via aeee-lab voice.html",
+   "id": "M2-en"
+  }
+ ],
+ "voice_note": "Built-in synthetic speakers of open models. No person's voice was cloned. Consent records of the upstream training speakers were not re-verified for this release.",
+ "captions": {
+  "es": "captions.es.vtt",
+  "en": "captions.en.vtt"
+ },
+ "script": [
+  {
+   "n": 1,
+   "start": 1.2,
+   "end": 3.33,
+   "speaker": "F2",
+   "character": "waetz",
+   "text": {
+    "en": "What's up? I have an idea.",
+    "es": "¿Qué onda? Tengo una idea."
+   }
+  },
+  {
+   "n": 2,
+   "start": 6.0,
+   "end": 8.15,
+   "speaker": "M2",
+   "character": "asimov",
+   "text": {
+    "en": "I propose a plan. You decide.",
+    "es": "Yo propongo un plan. Tú decides."
+   }
+  },
+  {
+   "n": 3,
+   "start": 11.0,
+   "end": 12.39,
+   "speaker": "F2",
+   "character": "waetz",
+   "text": {
+    "en": "Let's build a world.",
+    "es": "Hagamos un mundo."
+   }
+  },
+  {
+   "n": 4,
+   "start": 13.0,
+   "end": 14.42,
+   "speaker": "M2",
+   "character": "asimov",
+   "text": {
+    "en": "One block at a time.",
+    "es": "Un bloque a la vez."
+   }
+  },
+  {
+   "n": 5,
+   "start": 16.2,
+   "end": 17.51,
+   "speaker": "F2",
+   "character": "waetz",
+   "text": {
+    "en": "This one is for you.",
+    "es": "Esto es para ti."
+   }
+  },
+  {
+   "n": 6,
+   "start": 20.6,
+   "end": 22.86,
+   "speaker": "M2",
+   "character": "asimov",
+   "text": {
+    "en": "Intent. Build. Contribution.",
+    "es": "Intención. Construcción. Contribución."
+   }
+  }
+ ],
+ "script_note": "Spoken lines from the VO render script (film/vo_render.py); start times measured by cross-correlating each VO clip against the MP4 audio. On-screen titles differ (e.g. 'Wætz up?', 'Asimov proposes. You decide.'). Spanish caption track uses the parallel ES film's lines at these timings.",
+ "molt": [
+  "🛬 brief: wætz has the idea, Asimov proposes the plan",
+  "💧 voice: tiny-voca EN F2 'nous girl' / M2 'hermes-agent', on-device",
+  "🦞 molt: 4 shots + end card, 24 fps, 720×1280",
+  "🧶 weave: VO over score with ducking",
+  "📟 receipt: this manifest"
+ ],
+ "license": {
+  "films": "CC-BY-SA-4.0",
+  "code": "GPL-3.0-or-later",
+  "decision": "pending Yael Méndez (principal)",
+  "voice_models": {
+   "tiny-voca": "Apache-2.0",
+   "tiny-voca-es": "Apache-2.0",
+   "tiny-voca-latam": "GPL-3.0-or-later"
+  },
+  "asimov_renders": "CERN-OHL-S-2.0 (Asimov 1 © Menlo Research)"
+ },
+ "sha256": "f32339d4d4cf2cc0fac6b5df4a6e6a1216a866b02a78f4c1f595f80b5e0f9438",
+ "approved_by_principal": false,
+ "receipt": {
+  "emoji": "📟",
+  "script": "script[] in this manifest",
+  "voices_models": [
+   "tiny-voca (4.5M params, English) · F2",
+   "tiny-voca (4.5M params, English) · M2"
+  ],
+  "sources": [
+   {
+    "what": "wætz character (canon sheet, jade)",
+    "credit": "Yael Méndez / L:// LAB",
+    "license": "pending Yael's decision",
+    "url": null
+   },
+   {
+    "what": "Asimov 1 humanoid (character renders of unmodified CAD)",
+    "credit": "Asimov 1 © Menlo Research",
+    "license": "CERN-OHL-S-2.0",
+    "url": "https://github.com/menloresearch/asimov-1"
+   },
+   {
+    "what": "four illustrated workshop stills (film-s1..s4)",
+    "credit": "origin not recorded in this release",
+    "license": "unknown"
+   },
+   {
+    "what": "music: original procedural score (Am-F-C-G-Am, 96 bpm), synthesized in Python",
+    "credit": "L:// LAB",
+    "license": "CC BY-SA 4.0 (pending)"
+   }
+  ],
+  "license": {
+   "films": "CC-BY-SA-4.0",
+   "code": "GPL-3.0-or-later",
+   "decision": "pending Yael Méndez (principal)",
+   "voice_models": {
+    "tiny-voca": "Apache-2.0",
+    "tiny-voca-es": "Apache-2.0",
+    "tiny-voca-latam": "GPL-3.0-or-later"
+   },
+   "asimov_renders": "CERN-OHL-S-2.0 (Asimov 1 © Menlo Research)"
+  },
+  "sha256": "f32339d4d4cf2cc0fac6b5df4a6e6a1216a866b02a78f4c1f595f80b5e0f9438",
+  "sha256_of": "video.mp4",
+  "master": null,
+  "approved_by_principal": false,
+  "principal": "Yael Méndez",
+  "rules": [
+   "Ninguna voz se clona sin permiso de la persona.",
+   "Evidence ≠ Authority: Yael aprueba el corte final.",
+   "Many agents. One principal. HUMAN://ROOT."
+  ],
+  "created": "2026-11-29",
+  "built_by": "Hark (agent) for Yael Méndez · tools/build.py"
+ }
+}

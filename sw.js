@@ -1,0 +1,22 @@
+// æ://motion_pictures service worker (GPL-3.0-or-later): keeps the sala shell offline.
+// Videos are not precached (large, range requests); a played video is cached whole on its first full fetch.
+const V = 'molt-d9e93825260a';
+const SHELL = ["./", "index.html", "assets/sala.css", "assets/sala.js", "assets/icon.svg", "assets/waetz.webp", "assets/asimov.webp", "fonts/NimbusSansNarrow-Bold.otf", "fonts/JetBrainsMono.ttf", "motion_pictures.json", "cast/waetz.json", "cast/asimov.json", "films/waetz-asimov-01-es/", "films/waetz-asimov-01-es/index.html", "films/waetz-asimov-01-es/poster.jpg", "films/waetz-asimov-01-es/manifest.json", "films/waetz-asimov-01-es/captions.es.vtt", "films/waetz-asimov-01-es/captions.en.vtt", "films/waetz-asimov-01-en/", "films/waetz-asimov-01-en/index.html", "films/waetz-asimov-01-en/poster.jpg", "films/waetz-asimov-01-en/manifest.json", "films/waetz-asimov-01-en/captions.es.vtt", "films/waetz-asimov-01-en/captions.en.vtt", "films/laboratorio-de-voz-es/", "films/laboratorio-de-voz-es/index.html", "films/laboratorio-de-voz-es/poster.jpg", "films/laboratorio-de-voz-es/manifest.json", "films/laboratorio-de-voz-es/captions.es.vtt", "films/laboratorio-de-voz-es/captions.en.vtt"];
+self.addEventListener('install', e => {
+  e.waitUntil(caches.open(V).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
+});
+self.addEventListener('activate', e => {
+  e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('molt-') && k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim()));
+});
+self.addEventListener('fetch', e => {
+  const r = e.request;
+  if (r.method !== 'GET' || new URL(r.url).origin !== location.origin) return;
+  if (r.headers.has('range')) return; // let the browser stream video directly
+  e.respondWith(caches.match(r, { ignoreSearch: true }).then(hit => {
+    const net = fetch(r).then(res => {
+      if (res && res.status === 200 && res.type === 'basic') { const cp = res.clone(); caches.open(V).then(c => c.put(r, cp)); }
+      return res;
+    }).catch(() => hit);
+    return hit || net;
+  }));
+});

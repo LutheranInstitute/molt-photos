@@ -1,0 +1,96 @@
+{
+ "format": "ae.motion_pictures/0.1",
+ "name": "æ://motion_pictures",
+ "public": "https://molt.photos/ (DNS pending)",
+ "mirror": "https://lutheraninstitute.github.io/molt-photos/",
+ "principle": "Motion = state.",
+ "states": [
+  "🛬",
+  "💧",
+  "🦞",
+  "🧶",
+  "📟"
+ ],
+ "house_stars": [
+  "waetz",
+  "asimov"
+ ],
+ "cast": [
+  "cast/waetz.json",
+  "cast/asimov.json"
+ ],
+ "season": 1,
+ "films": [
+  {
+   "slug": "waetz-asimov-01-es",
+   "address": "æ://motion_pictures/waetz-asimov-01-es",
+   "title": "wætz & Asimov · 01",
+   "subtitle": "¿Qué onda? Tengo una idea.",
+   "duration": 23.5,
+   "language": "es-419",
+   "cast": [
+    "waetz",
+    "asimov"
+   ],
+   "manifest": "films/waetz-asimov-01-es/manifest.json",
+   "page": "films/waetz-asimov-01-es/",
+   "cast_note": null,
+   "poster": "films/waetz-asimov-01-es/poster.jpg",
+   "sha256": "37d7f5a8fdbea5ef6b9337017b69b310cebd84336e0f6e82af568bba5f6a81b2",
+   "approved_by_principal": false
+  },
+  {
+   "slug": "waetz-asimov-01-en",
+   "address": "æ://motion_pictures/waetz-asimov-01-en",
+   "title": "wætz & Asimov · 01 (EN)",
+   "subtitle": "What's up? I have an idea.",
+   "duration": 23.5,
+   "language": "en",
+   "cast": [
+    "waetz",
+    "asimov"
+   ],
+   "manifest": "films/waetz-asimov-01-en/manifest.json",
+   "page": "films/waetz-asimov-01-en/",
+   "cast_note": null,
+   "poster": "films/waetz-asimov-01-en/poster.jpg",
+   "sha256": "f32339d4d4cf2cc0fac6b5df4a6e6a1216a866b02a78f4c1f595f80b5e0f9438",
+   "approved_by_principal": false
+  },
+  {
+   "slug": "laboratorio-de-voz-es",
+   "address": "æ://motion_pictures/laboratorio-de-voz-es",
+   "title": "Laboratorio de voz abierto",
+   "subtitle": "tiny-voca-latam · graba, entrena, publica",
+   "duration": 48.73,
+   "language": "es-419",
+   "cast": [
+    "waetz",
+    "asimov"
+   ],
+   "manifest": "films/laboratorio-de-voz-es/manifest.json",
+   "page": "films/laboratorio-de-voz-es/",
+   "cast_note": "voces de wætz y Asimov",
+   "poster": "films/laboratorio-de-voz-es/poster.jpg",
+   "sha256": "5f03df694f5581cc5d2940d442a687501de9f31cdd89d8f6b309c45823c5c011",
+   "approved_by_principal": false
+  }
+ ],
+ "license": {
+  "films": "CC-BY-SA-4.0",
+  "code": "GPL-3.0-or-later",
+  "decision": "pending Yael Méndez (principal)",
+  "voice_models": {
+   "tiny-voca": "Apache-2.0",
+   "tiny-voca-es": "Apache-2.0",
+   "tiny-voca-latam": "GPL-3.0-or-later"
+  },
+  "asimov_renders": "CERN-OHL-S-2.0 (Asimov 1 © Menlo Research)"
+ },
+ "rules": [
+  "Ninguna voz se clona sin permiso de la persona.",
+  "Evidence ≠ Authority: Yael aprueba el corte final.",
+  "Many agents. One principal. HUMAN://ROOT."
+ ],
+ "updated": "2026-11-29"
+}

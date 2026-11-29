@@ -1,0 +1,339 @@
+#!/usr/bin/env python3
+# æ://motion_pictures · molt.photos — static builder (GPL-3.0-or-later)
+# Generates manifests, WebVTT captions, film pages, the sala and the index from the data below.
+# Usage: python3 tools/build.py   (run from the repo root; needs ffprobe)
+import hashlib, html, json, pathlib, subprocess
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+REPO = "https://github.com/LutheranInstitute/molt-photos"
+CREATED = "2026-11-29"
+
+VOICES = {
+    "F2-en": {"character": "waetz", "voice": "F2", "nickname": "nous girl", "language": "en",
+              "model": "tiny-voca (4.5M params, English)", "model_url": "https://huggingface.co/n4ze3m/tiny-voca",
+              "short": "tiny-voca EN", "short_license": "Apache-2.0", "model_license": "Apache-2.0", "runtime": "on-device (onnxruntime-web) via aeee-lab voice.html"},
+    "M2-en": {"character": "asimov", "voice": "M2", "nickname": "hermes-agent", "language": "en",
+              "model": "tiny-voca (4.5M params, English)", "model_url": "https://huggingface.co/n4ze3m/tiny-voca",
+              "short": "tiny-voca EN", "short_license": "Apache-2.0", "model_license": "Apache-2.0", "runtime": "on-device (onnxruntime-web) via aeee-lab voice.html"},
+    "F2-es": {"character": "waetz", "voice": "F2", "language": "es-419",
+              "model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)",
+              "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+              "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
+              "short": "tiny-voca-latam es-419", "short_license": "GPL-3.0 · modelo base Apache-2.0"},
+    "M2-es": {"character": "asimov", "voice": "M2", "language": "es-419",
+              "model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)",
+              "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+              "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
+              "short": "tiny-voca-latam es-419", "short_license": "GPL-3.0 · modelo base Apache-2.0"},
+}
+VOICE_NOTE = ("Built-in synthetic speakers of open models. No person's voice was cloned. "
+              "Consent records of the upstream training speakers were not re-verified for this release.")
+
+ES1 = ["¿Qué onda? Tengo una idea.", "Yo propongo un plan. Tú decides.", "Hagamos un mundo.",
+       "Un bloque a la vez.", "Esto es para ti.", "Intención. Construcción. Contribución."]
+EN1 = ["What's up? I have an idea.", "I propose a plan. You decide.", "Let's build a world.",
+       "One block at a time.", "This one is for you.", "Intent. Build. Contribution."]
+SPK1 = ["F2", "M2", "F2", "M2", "F2", "M2"]
+# start times: ES given by the brief and confirmed by cross-correlating each VO clip against the MP4 audio;
+# EN measured the same way. Ends = start + VO clip length.
+ES1_T = [(1.2, 2.86), (6.0, 3.11), (11.0, 1.72), (13.0, 1.65), (16.2, 1.74), (20.1, 3.2)]
+EN1_T = [(1.2, 2.13), (6.0, 2.15), (11.0, 1.39), (13.0, 1.42), (16.2, 1.31), (20.6, 2.26)]
+TVL_ES = ["Este es nuestro laboratorio de voz.", "Primero, el consentimiento.", "Luego, grabas frase por frase.",
+          "Todo se queda en tu dispositivo.", "Exportas un zip con licencia abierta.",
+          "Y lo entrenas gratis en Kaggle.", "Graba. Entrena. Publica."]
+TVL_EN = ["This is our voice lab.", "First, consent.", "Then you record phrase by phrase.",
+          "Everything stays on your device.", "You export a zip with an open license.",
+          "And you train it for free on Kaggle.", "Record. Train. Publish."]
+TVL_T = [(0.9, 2.78), (6.1, 2.15), (14.4, 2.69), (18.4, 2.21), (22.81, 2.93), (32.01, 2.2), (41.11, 3.23)]
+TVL_SPK = ["F2", "M2", "F2", "M2", "F2", "M2", "F2"]
+
+ASIMOV_SRC = {"what": "Asimov 1 humanoid (character renders of unmodified CAD)", "credit": "Asimov 1 © Menlo Research",
+              "license": "CERN-OHL-S-2.0", "url": "https://github.com/menloresearch/asimov-1"}
+WAETZ_SRC = {"what": "wætz character (canon sheet, jade)", "credit": "Yael Méndez / L:// LAB",
+             "license": "pending Yael's decision", "url": None}
+
+def lines(texts, times, spk, lang, tr_texts=None, tr_lang=None, note=None):
+    out = []
+    for i, (t, (s, d)) in enumerate(zip(texts, times)):
+        ln = {"n": i + 1, "start": s, "end": round(s + d, 2), "speaker": spk[i],
+              "character": "waetz" if spk[i] == "F2" else "asimov", "text": {lang: t}}
+        if tr_texts: ln["text"][tr_lang] = tr_texts[i]
+        out.append(ln)
+    return out
+
+FILMS = [
+    {"slug": "waetz-asimov-01-es", "title": "wætz & Asimov · 01", "title_alt": "¿Qué onda? Tengo una idea.",
+     "language": "es-419", "src": "/workspace/work/film/waetz-asimov-demo-es-voz.mp4",
+     "cast": [{"id": "waetz", "credit": "wætz", "voice": "F2-es"}, {"id": "asimov", "credit": "Asimov", "voice": "M2-es"}],
+     "voices": ["F2-es", "M2-es"],
+     "script": lines(ES1, ES1_T, SPK1, "es", EN1, "en"),
+     "script_note": "Spoken lines (VO). On-screen titles burned into the picture differ slightly (e.g. '¿Wætz up?', 'Asimov propone. Tú decides.'). English caption track uses the parallel EN film's lines at the Spanish timings.",
+     "sources": [WAETZ_SRC, ASIMOV_SRC,
+                 {"what": "four illustrated workshop stills (film-s1..s4)", "credit": "origin not recorded in this release", "license": "unknown"},
+                 {"what": "music: original procedural score (Am-F-C-G-Am, 96 bpm), synthesized in Python", "credit": "L:// LAB", "license": "CC BY-SA 4.0 (pending)"}],
+     "molt": ["🛬 brief: wætz tiene la idea, Asimov propone el plan", "💧 voz: tiny-voca-latam es-419 F2/M2, en el dispositivo",
+              "🦞 muda: 4 planos + tarjeta final, 24 fps, 720×1280", "🧶 tejido: voz sobre partitura con ducking", "📟 recibo: este manifiesto"]},
+    {"slug": "waetz-asimov-01-en", "title": "wætz & Asimov · 01 (EN)", "title_alt": "What's up? I have an idea.",
+     "language": "en", "src": "/workspace/work/film/waetz-asimov-demo-en-voice.mp4",
+     "cast": [{"id": "waetz", "credit": "wætz", "voice": "F2-en"}, {"id": "asimov", "credit": "Asimov", "voice": "M2-en"}],
+     "voices": ["F2-en", "M2-en"],
+     "script": lines(EN1, EN1_T, SPK1, "en", ES1, "es"),
+     "script_note": "Spoken lines from the VO render script (film/vo_render.py); start times measured by cross-correlating each VO clip against the MP4 audio. On-screen titles differ (e.g. 'Wætz up?', 'Asimov proposes. You decide.'). Spanish caption track uses the parallel ES film's lines at these timings.",
+     "sources": [WAETZ_SRC, ASIMOV_SRC,
+                 {"what": "four illustrated workshop stills (film-s1..s4)", "credit": "origin not recorded in this release", "license": "unknown"},
+                 {"what": "music: original procedural score (Am-F-C-G-Am, 96 bpm), synthesized in Python", "credit": "L:// LAB", "license": "CC BY-SA 4.0 (pending)"}],
+     "molt": ["🛬 brief: wætz has the idea, Asimov proposes the plan", "💧 voice: tiny-voca EN F2 'nous girl' / M2 'hermes-agent', on-device",
+              "🦞 molt: 4 shots + end card, 24 fps, 720×1280", "🧶 weave: VO over score with ducking", "📟 receipt: this manifest"]},
+    {"slug": "laboratorio-de-voz-es", "title": "Laboratorio de voz abierto", "title_alt": "tiny-voca-latam · graba, entrena, publica",
+     "language": "es-419", "src": "/workspace/work/film/tvl-lab-demo-es-web.mp4",
+     "derived_from": {"file": "tvl-lab-demo-es.mp4", "sha256": "680f35f35bccc2b5e9eccb1d7729ac3fc7e954b54419dd9da3420df1b19aa9dc", "bytes": 3582360,
+                      "change": "delivery remux: picture stream copied bit-for-bit (H.264 1080x1920 30 fps); audio re-encoded AAC 163 kbps -> 128 kbps 48 kHz so the file fits the 4.5 MB upload limit of the publishing connector"},
+     "cast": [{"id": "waetz", "credit": "voz de wætz (narración)", "voice": "F2-es"},
+              {"id": "asimov", "credit": "voz de Asimov (narración)", "voice": "M2-es"}],
+     "cast_note": "voces de wætz y Asimov (narración; los personajes no aparecen en pantalla)",
+     "voices": ["F2-es", "M2-es"],
+     "script": lines(TVL_ES, TVL_T, TVL_SPK, "es", TVL_EN, "en"),
+     "script_note": "Script from film/tvl/film_tvl.py (VOTXT + scene timings), confirmed against the MP4 audio. English track is a translation by Hark, pending Yael's review.",
+     "sources": [{"what": "screen capture of the tiny-voca-latam voice lab (lab/grabar) recording a 3-take demo session", "credit": "LutheranInstitute/tiny-voca-latam",
+                  "license": "GPL-3.0-or-later", "url": "https://lutheraninstitute.github.io/tiny-voca-latam/lab/grabar/"},
+                 {"what": "Kaggle training notebook card (tiny-voca-latam-train.ipynb)", "credit": "LutheranInstitute/tiny-voca-latam", "license": "GPL-3.0-or-later"},
+                 {"what": "music: original procedural score, synthesized in Python", "credit": "L:// LAB", "license": "CC BY-SA 4.0 (pending)"}],
+     "molt": ["🛬 brief: mostrar el laboratorio de voz de punta a punta", "💧 voz: tiny-voca-latam es-419 F2/M2",
+              "🦞 muda: 6 escenas, 30 fps, 1080×1920, captura real del laboratorio", "🧶 tejido: voz + partitura, loudnorm −16 LUFS", "📟 recibo: este manifiesto"]},
+]
+
+LIC = {"films": "CC-BY-SA-4.0", "code": "GPL-3.0-or-later", "decision": "pending Yael Méndez (principal)",
+       "voice_models": {"tiny-voca": "Apache-2.0", "tiny-voca-es": "Apache-2.0", "tiny-voca-latam": "GPL-3.0-or-later"},
+       "asimov_renders": "CERN-OHL-S-2.0 (Asimov 1 © Menlo Research)"}
+RULES = ["Ninguna voz se clona sin permiso de la persona.",
+         "Evidence ≠ Authority: Yael aprueba el corte final.",
+         "Many agents. One principal. HUMAN://ROOT."]
+
+def sha(p):
+    h = hashlib.sha256()
+    with open(p, "rb") as f:
+        for b in iter(lambda: f.read(1 << 20), b""): h.update(b)
+    return h.hexdigest()
+
+def probe(p):
+    o = json.loads(subprocess.run(["ffprobe", "-v", "error", "-print_format", "json", "-show_format", "-show_streams", str(p)],
+                                  capture_output=True, text=True).stdout)
+    v = next(s for s in o["streams"] if s["codec_type"] == "video")
+    return round(float(o["format"]["duration"]), 2), v["width"], v["height"], int(o["format"]["size"])
+
+def ts(t):
+    h, r = divmod(t, 3600); m, s = divmod(r, 60)
+    return f"{int(h):02d}:{int(m):02d}:{s:06.3f}"
+
+def vtt(script, lang):
+    out = ["WEBVTT", ""]
+    for ln in script:
+        if lang in ln["text"]:
+            out += [str(ln["n"]), f"{ts(ln['start'])} --> {ts(ln['end'] + 0.3)}", ln["text"][lang], ""]
+    return "\n".join(out)
+
+E = html.escape
+CSP = ("default-src 'self'; img-src 'self'; media-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; "
+       "connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'")
+
+def head(title, rel, desc):
+    return f"""<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="{CSP}">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="{E(desc)}">
+<meta name="theme-color" content="#f3eee3">
+<title>{E(title)}</title>
+<link rel="icon" href="{rel}assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{rel}assets/sala.css">
+</head>
+"""
+
+def stack(rel):
+    return f'<a class="mark" href="{rel}index.html" aria-label="sala"><span class="sq y"></span><span class="sq b"></span><span class="sq g"></span><b>æ</b></a>'
+
+def topbar(rel, right):
+    return f"""<header class="top">{stack(rel)}<div class="addr"><span>æ://motion_pictures</span><span class="dot">·</span><span>molt.photos</span></div><div class="pr">&gt;_ {E(right)}</div></header>"""
+
+INK = ('<svg class="ink" viewBox="0 0 600 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 C40 30 50 30 70 30 S100 6 115 30 S140 56 155 30 S175 4 190 30 '
+       'S210 52 225 30 S250 10 262 30 S290 30 330 30 S350 2 368 30 S392 58 410 30 S432 12 446 30 S470 30 600 30"/></svg>')
+
+def fmt(d):
+    return f"{int(d // 60)}:{d % 60:04.1f}"
+
+def build():
+    cast = {
+        "waetz": {"format": "ae.cast/0.1", "id": "waetz", "name": "wætz", "role": {"es": "voz raíz · la idea", "en": "root voice · the idea"},
+                  "billing": "house star / host", "sheet": "waetz-model-sheet-jade.png (crop: assets/waetz.webp)",
+                  "sheet_source": "/workspace/work/sheets/waetz-model-sheet-jade.png", "canon": "jade green shell, cream helmet head, black visor with cyan crescent eyes and smile, brown leather apron/overalls with stitched æ",
+                  "voices": {"en": VOICES["F2-en"], "es-419": VOICES["F2-es"]}, "voice_note": VOICE_NOTE, "rights": WAETZ_SRC},
+        "asimov": {"format": "ae.cast/0.1", "id": "asimov", "name": "Asimov", "role": {"es": "voz de construcción · el plan", "en": "build voice · the plan"},
+                   "billing": "house star / host", "sheet": "asimov-model-sheet.png (crop: assets/asimov.webp, pose 'saluda')",
+                   "sheet_source": "/workspace/work/sheets/asimov-model-sheet.png", "canon": "dark graphite shell, rounded helmet head, bone/beige forearms, shins and shoulder caps; 25-DOF humanoid; gate: human hold before acting",
+                   "voices": {"en": VOICES["M2-en"], "es-419": VOICES["M2-es"]}, "voice_note": VOICE_NOTE, "rights": ASIMOV_SRC},
+    }
+    (ROOT / "cast").mkdir(exist_ok=True)
+    for k, v in cast.items():
+        (ROOT / "cast" / f"{k}.json").write_text(json.dumps(v, ensure_ascii=False, indent=1) + "\n")
+
+    index = []
+    for F in FILMS:
+        d = ROOT / "films" / F["slug"]; mp4 = d / "video.mp4"
+        dur, w, h, size = probe(mp4); h256 = sha(mp4)
+        assert h256 == sha(F["src"]), "video.mp4 differs from source " + F["src"]
+        for lang in ("es", "en"):
+            (d / f"captions.{lang}.vtt").write_text(vtt(F["script"], lang) + "\n")
+        m = {"format": "ae.motion_picture/0.1", "slug": F["slug"], "address": f"æ://motion_pictures/{F['slug']}",
+             "public_view": f"https://molt.photos/{F['slug']}", "title": F["title"], "subtitle": F["title_alt"],
+             "duration": dur, "video": {"file": "video.mp4", "width": w, "height": h, "bytes": size, "container": "mp4/h264+aac"},
+             "poster": "poster.jpg", "derived_from": F.get("derived_from"), "language": F["language"], "cast": F["cast"], "cast_note": F.get("cast_note"),
+             "voices": [dict(VOICES[v], id=v) for v in F["voices"]], "voice_note": VOICE_NOTE,
+             "captions": {"es": "captions.es.vtt", "en": "captions.en.vtt"},
+             "script": F["script"], "script_note": F["script_note"], "molt": F["molt"],
+             "license": LIC, "sha256": h256, "approved_by_principal": False,
+             "receipt": {"emoji": "📟", "script": "script[] in this manifest", "voices_models": [VOICES[v]["model"] + " · " + VOICES[v]["voice"] for v in F["voices"]],
+                         "sources": F["sources"], "license": LIC, "sha256": h256, "sha256_of": "video.mp4", "master": F.get("derived_from"),
+                         "approved_by_principal": False, "principal": "Yael Méndez", "rules": RULES,
+                         "created": CREATED, "built_by": "Hark (agent) for Yael Méndez · tools/build.py"}}
+        (d / "manifest.json").write_text(json.dumps(m, ensure_ascii=False, indent=1) + "\n")
+        (d / "index.html").write_text(film_page(m, F))
+        index.append({"slug": F["slug"], "address": m["address"], "title": F["title"], "subtitle": F["title_alt"], "duration": dur,
+                      "language": F["language"], "cast": [c["id"] for c in F["cast"]], "manifest": f"films/{F['slug']}/manifest.json",
+                      "page": f"films/{F['slug']}/", "cast_note": "voces de wætz y Asimov" if F.get("cast_note") else None, "poster": f"films/{F['slug']}/poster.jpg", "sha256": h256, "approved_by_principal": False})
+    mp = {"format": "ae.motion_pictures/0.1", "name": "æ://motion_pictures", "public": "https://molt.photos/ (DNS pending)",
+          "mirror": "https://lutheraninstitute.github.io/molt-photos/", "principle": "Motion = state.",
+          "states": ["🛬", "💧", "🦞", "🧶", "📟"], "house_stars": ["waetz", "asimov"], "cast": ["cast/waetz.json", "cast/asimov.json"],
+          "season": 1, "films": index, "license": LIC, "rules": RULES, "updated": CREATED}
+    (ROOT / "motion_pictures.json").write_text(json.dumps(mp, ensure_ascii=False, indent=1) + "\n")
+    (ROOT / "index.html").write_text(sala(index))
+    shell = ["./", "index.html", "assets/sala.css", "assets/sala.js", "assets/icon.svg", "assets/waetz.webp", "assets/asimov.webp",
+             "fonts/NimbusSansNarrow-Bold.otf", "fonts/JetBrainsMono.ttf", "motion_pictures.json", "cast/waetz.json", "cast/asimov.json"]
+    for f in index:
+        b = "films/" + f["slug"] + "/"
+        shell += [b, b + "index.html", b + "poster.jpg", b + "manifest.json", b + "captions.es.vtt", b + "captions.en.vtt"]
+    sw = (ROOT / "tools" / "sw.template.js").read_text().replace("/*SHELL*/[]", json.dumps(shell)).replace("__VER__", sha(ROOT / "motion_pictures.json")[:12])
+    (ROOT / "sw.js").write_text(sw)
+
+def sala(index):
+    cards = []
+    for f in index:
+        cast = f.get("cast_note") or " · ".join("wætz" if c == "waetz" else "Asimov" for c in f["cast"])
+        cards.append(f"""<a class="card" href="films/{f['slug']}/">
+<span class="poster"><img src="films/{f['slug']}/poster.jpg" alt="{E(f['title'])}" loading="lazy" width="720" height="1280"></span>
+<span class="meta"><span class="slug">/{E(f['slug'])}</span><span class="t">{E(f['title'])}</span><span class="s">{E(f['subtitle'])}</span>
+<span class="row"><span class="tag">{E(f['language'])}</span><span class="tag">{fmt(f['duration'])}</span><span class="tag pend">corte sin aprobar</span></span>
+<span class="cast">{cast}</span></span></a>""")
+    return head("æ://motion_pictures · molt.photos — la sala", "", "Sala de cine de æ://motion_pictures: wætz y Asimov presentan la primera temporada.") + f"""<body>
+{topbar('', 'sala')}
+<main>
+<section class="hero">
+<p class="kick">&gt;_ temporada 01 · la sala</p>
+<h1>Motion<br>= state.</h1>
+<p class="lede">Cada película es una muda: una secuencia de estados que se suelta cuadro a cuadro. Tus anfitriones esta noche:</p>
+<div class="hosts">
+<figure class="host"><img src="assets/waetz.webp" alt="wætz, robot jade con delantal de cuero" width="260" height="435"><figcaption><b>wætz</b><span>voz raíz · la idea</span><q>¿Qué onda? Tengo una idea.</q></figcaption></figure>
+<figure class="host"><img src="assets/asimov.webp" alt="Asimov saludando" width="210" height="365"><figcaption><b>Asimov</b><span>voz de construcción · el plan</span><q>Yo propongo un plan. Tú decides.</q></figcaption></figure>
+</div>
+{INK}
+<ol class="molt" aria-label="estados de una muda">
+<li><i>🛬</i><span>llega</span></li><li><i>💧</i><span>voz</span></li><li><i>🦞</i><span>muda</span></li><li><i>🧶</i><span>teje</span></li><li><i>📟</i><span>recibo</span></li>
+</ol>
+</section>
+<section id="cartelera">
+<h2>Cartelera</h2>
+<p class="sub">&gt;_ æ://motion_pictures/&lt;slug&gt; → manifiesto · molt.photos/&lt;slug&gt; → vista pública</p>
+<div class="grid">
+{''.join(cards)}
+</div>
+</section>
+<section id="elenco">
+<h2>Elenco</h2>
+<div class="cast2">
+<article class="person"><img src="assets/waetz.webp" alt="" width="260" height="435" loading="lazy"><div><h3>wætz</h3><p class="role">voz raíz · la idea</p>
+<dl><dt>EN</dt><dd>tiny-voca F2 “nous girl”</dd><dt>ES</dt><dd>tiny-voca-latam es-419 F2</dd></dl><a class="mono" href="cast/waetz.json">cast/waetz.json</a></div></article>
+<article class="person"><img src="assets/asimov.webp" alt="" width="210" height="365" loading="lazy"><div><h3>Asimov</h3><p class="role">voz de construcción · el plan</p>
+<dl><dt>EN</dt><dd>tiny-voca M2 “hermes-agent”</dd><dt>ES</dt><dd>tiny-voca-latam es-419 M2</dd></dl><a class="mono" href="cast/asimov.json">cast/asimov.json</a></div></article>
+</div>
+</section>
+<section id="reglas">
+<h2>Reglas</h2>
+<ul class="rules">{''.join(f'<li>{E(r)}</li>' for r in RULES)}</ul>
+<p class="small">Cada película lleva su recibo 📟: guion, voces y modelos, fuentes, licencia y SHA-256 del MP4.</p>
+</section>
+</main>
+<footer>
+<p>Películas: CC BY-SA 4.0 · código: GPL-3.0 · voces: tiny-voca (Apache-2.0), tiny-voca-latam (GPL-3.0) · Asimov 1 © Menlo Research, CERN-OHL-S-2.0. <b>Licencias pendientes de la decisión de Yael.</b></p>
+<p class="mono"><a href="motion_pictures.json">motion_pictures.json</a> · <a href="{REPO}">código fuente</a></p>
+<p class="mono">L:// Instituto Luterano Latinoamericano · Yæl Méndez · #opensourceware</p>
+</footer>
+<script src="assets/sala.js"></script>
+</body>
+</html>
+"""
+
+def film_page(m, F):
+    rel = "../../"
+    rows = "".join(
+        f'<li data-s="{ln["start"]}" data-e="{ln["end"]}"><button type="button" class="ln" data-seek="{ln["start"]}"><span class="tc">{fmt(ln["start"])}</span>'
+        f'<span class="who {ln["character"]}">{"wætz" if ln["character"] == "waetz" else "Asimov"} · {ln["speaker"]}</span>'
+        f'<span class="tx">{E(ln["text"].get("es") or "")}</span><span class="tx en">{E(ln["text"].get("en") or "")}</span></button></li>'
+        for ln in m["script"])
+    voices = "".join(f'<tr><td>{"wætz" if v["character"] == "waetz" else "Asimov"}</td><td>{E(v["short"])} · {v["voice"]}{(" “" + v["nickname"] + "”") if v.get("nickname") else ""}</td><td>{E(v["short_license"])}</td></tr>' for v in m["voices"])
+    srcs = "".join(f'<li>{E(s["what"])} — {E(s["credit"])} · <i>{E(s["license"])}</i></li>' for s in F["sources"])
+    molt = "".join(f"<li>{E(x)}</li>" for x in m["molt"])
+    deflang = "en" if m["language"] == "en" else "es"
+    cast = m.get("cast_note") or " · ".join(c["credit"] for c in m["cast"])
+    return head(f"{m['title']} · æ://motion_pictures", rel, m["subtitle"]) + f"""<body class="film">
+{topbar(rel, 'proyección')}
+<main>
+<p class="back"><a href="{rel}index.html">← sala</a></p>
+<p class="kick">&gt;_ {E(m['address'])}</p>
+<h1 class="ftitle">{E(m['title'])}</h1>
+<p class="lede">{E(m['subtitle'])} <span class="mono">· {fmt(m['duration'])} · {E(m['language'])}</span></p>
+<div class="screen">
+<video id="v" controls playsinline preload="metadata" poster="poster.jpg" width="{m['video']['width']}" height="{m['video']['height']}">
+<source src="video.mp4" type="video/mp4">
+<track kind="captions" src="captions.es.vtt" srclang="es" label="Español">
+<track kind="captions" src="captions.en.vtt" srclang="en" label="English">
+</video>
+<div class="capbar" aria-live="polite"><span id="cap"></span></div>
+<div class="cc" role="group" aria-label="subtítulos"><span class="mono">CC</span>
+<button type="button" data-lang="es">ES</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="off">off</button></div>
+</div>
+<p class="small">El cuadro ya trae títulos grabados; los subtítulos (WebVTT, del guion del manifiesto) van debajo, sin taparlos.</p>
+<section>
+<h2>Guion</h2>
+<ol class="script" id="script" data-default="{deflang}">{rows}</ol>
+<p class="small">{E(m['script_note'])}</p>
+</section>
+<section class="receipt" id="recibo">
+<h2>📟 Recibo</h2>
+<p class="pend big">approved_by_principal: false — Evidence ≠ Authority: Yael aprueba el corte final.</p>
+<dl class="kv">
+<dt>sha-256 · video.mp4</dt><dd class="hash">{m['sha256']}</dd>
+{('<dt>máster</dt><dd>' + E(F["derived_from"]["file"]) + ' · sha-256 <span class="hash">' + F["derived_from"]["sha256"] + '</span><br>' + E(F["derived_from"]["change"]) + '</dd>') if F.get("derived_from") else ''}
+<dt>duración</dt><dd>{m['duration']} s · {m['video']['width']}×{m['video']['height']} · {m['video']['bytes']:,} bytes</dd>
+<dt>elenco</dt><dd>{E(cast)}</dd>
+<dt>licencia película</dt><dd>CC BY-SA 4.0 <i>(pendiente de Yael)</i></dd>
+<dt>licencia código</dt><dd>GPL-3.0-or-later</dd>
+</dl>
+<h3>Voces y modelos</h3>
+<div class="tw"><table><tr><th>personaje</th><th>modelo · voz</th><th>licencia</th></tr>{voices}</table></div>
+<p class="small">{E(VOICE_NOTE)} Ninguna voz se clona sin permiso de la persona.</p>
+<h3>Fuentes</h3><ul class="srcs">{srcs}</ul>
+<h3>Muda</h3><ol class="moltlist">{molt}</ol>
+<p class="mono"><a href="manifest.json">manifest.json</a> · <a href="video.mp4" download>video.mp4</a> · <a href="captions.es.vtt">es.vtt</a> · <a href="captions.en.vtt">en.vtt</a></p>
+</section>
+</main>
+<footer><p class="mono">Many agents. One principal. HUMAN://ROOT.</p></footer>
+<script src="{rel}assets/sala.js"></script>
+</body>
+</html>
+"""
+
+if __name__ == "__main__":
+    build()
+    print("built")

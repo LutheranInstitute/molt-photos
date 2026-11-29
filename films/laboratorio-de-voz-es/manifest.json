@@ -1,0 +1,220 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "slug": "laboratorio-de-voz-es",
+ "address": "æ://motion_pictures/laboratorio-de-voz-es",
+ "public_view": "https://molt.photos/laboratorio-de-voz-es",
+ "title": "Laboratorio de voz abierto",
+ "subtitle": "tiny-voca-latam · graba, entrena, publica",
+ "duration": 48.73,
+ "video": {
+  "file": "video.mp4",
+  "width": 1080,
+  "height": 1920,
+  "bytes": 3379806,
+  "container": "mp4/h264+aac"
+ },
+ "poster": "poster.jpg",
+ "derived_from": {
+  "file": "tvl-lab-demo-es.mp4",
+  "sha256": "680f35f35bccc2b5e9eccb1d7729ac3fc7e954b54419dd9da3420df1b19aa9dc",
+  "bytes": 3582360,
+  "change": "delivery remux: picture stream copied bit-for-bit (H.264 1080x1920 30 fps); audio re-encoded AAC 163 kbps -> 128 kbps 48 kHz so the file fits the 4.5 MB upload limit of the publishing connector"
+ },
+ "language": "es-419",
+ "cast": [
+  {
+   "id": "waetz",
+   "credit": "voz de wætz (narración)",
+   "voice": "F2-es"
+  },
+  {
+   "id": "asimov",
+   "credit": "voz de Asimov (narración)",
+   "voice": "M2-es"
+  }
+ ],
+ "cast_note": "voces de wætz y Asimov (narración; los personajes no aparecen en pantalla)",
+ "voices": [
+  {
+   "character": "waetz",
+   "voice": "F2",
+   "language": "es-419",
+   "model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)",
+   "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+   "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
+   "short": "tiny-voca-latam es-419",
+   "short_license": "GPL-3.0 · modelo base Apache-2.0",
+   "id": "F2-es"
+  },
+  {
+   "character": "asimov",
+   "voice": "M2",
+   "language": "es-419",
+   "model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)",
+   "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+   "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
+   "short": "tiny-voca-latam es-419",
+   "short_license": "GPL-3.0 · modelo base Apache-2.0",
+   "id": "M2-es"
+  }
+ ],
+ "voice_note": "Built-in synthetic speakers of open models. No person's voice was cloned. Consent records of the upstream training speakers were not re-verified for this release.",
+ "captions": {
+  "es": "captions.es.vtt",
+  "en": "captions.en.vtt"
+ },
+ "script": [
+  {
+   "n": 1,
+   "start": 0.9,
+   "end": 3.68,
+   "speaker": "F2",
+   "character": "waetz",
+   "text": {
+    "es": "Este es nuestro laboratorio de voz.",
+    "en": "This is our voice lab."
+   }
+  },
+  {
+   "n": 2,
+   "start": 6.1,
+   "end": 8.25,
+   "speaker": "M2",
+   "character": "asimov",
+   "text": {
+    "es": "Primero, el consentimiento.",
+    "en": "First, consent."
+   }
+  },
+  {
+   "n": 3,
+   "start": 14.4,
+   "end": 17.09,
+   "speaker": "F2",
+   "character": "waetz",
+   "text": {
+    "es": "Luego, grabas frase por frase.",
+    "en": "Then you record phrase by phrase."
+   }
+  },
+  {
+   "n": 4,
+   "start": 18.4,
+   "end": 20.61,
+   "speaker": "M2",
+   "character": "asimov",
+   "text": {
+    "es": "Todo se queda en tu dispositivo.",
+    "en": "Everything stays on your device."
+   }
+  },
+  {
+   "n": 5,
+   "start": 22.81,
+   "end": 25.74,
+   "speaker": "F2",
+   "character": "waetz",
+   "text": {
+    "es": "Exportas un zip con licencia abierta.",
+    "en": "You export a zip with an open license."
+   }
+  },
+  {
+   "n": 6,
+   "start": 32.01,
+   "end": 34.21,
+   "speaker": "M2",
+   "character": "asimov",
+   "text": {
+    "es": "Y lo entrenas gratis en Kaggle.",
+    "en": "And you train it for free on Kaggle."
+   }
+  },
+  {
+   "n": 7,
+   "start": 41.11,
+   "end": 44.34,
+   "speaker": "F2",
+   "character": "waetz",
+   "text": {
+    "es": "Graba. Entrena. Publica.",
+    "en": "Record. Train. Publish."
+   }
+  }
+ ],
+ "script_note": "Script from film/tvl/film_tvl.py (VOTXT + scene timings), confirmed against the MP4 audio. English track is a translation by Hark, pending Yael's review.",
+ "molt": [
+  "🛬 brief: mostrar el laboratorio de voz de punta a punta",
+  "💧 voz: tiny-voca-latam es-419 F2/M2",
+  "🦞 muda: 6 escenas, 30 fps, 1080×1920, captura real del laboratorio",
+  "🧶 tejido: voz + partitura, loudnorm −16 LUFS",
+  "📟 recibo: este manifiesto"
+ ],
+ "license": {
+  "films": "CC-BY-SA-4.0",
+  "code": "GPL-3.0-or-later",
+  "decision": "pending Yael Méndez (principal)",
+  "voice_models": {
+   "tiny-voca": "Apache-2.0",
+   "tiny-voca-es": "Apache-2.0",
+   "tiny-voca-latam": "GPL-3.0-or-later"
+  },
+  "asimov_renders": "CERN-OHL-S-2.0 (Asimov 1 © Menlo Research)"
+ },
+ "sha256": "5f03df694f5581cc5d2940d442a687501de9f31cdd89d8f6b309c45823c5c011",
+ "approved_by_principal": false,
+ "receipt": {
+  "emoji": "📟",
+  "script": "script[] in this manifest",
+  "voices_models": [
+   "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map) · F2",
+   "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map) · M2"
+  ],
+  "sources": [
+   {
+    "what": "screen capture of the tiny-voca-latam voice lab (lab/grabar) recording a 3-take demo session",
+    "credit": "LutheranInstitute/tiny-voca-latam",
+    "license": "GPL-3.0-or-later",
+    "url": "https://lutheraninstitute.github.io/tiny-voca-latam/lab/grabar/"
+   },
+   {
+    "what": "Kaggle training notebook card (tiny-voca-latam-train.ipynb)",
+    "credit": "LutheranInstitute/tiny-voca-latam",
+    "license": "GPL-3.0-or-later"
+   },
+   {
+    "what": "music: original procedural score, synthesized in Python",
+    "credit": "L:// LAB",
+    "license": "CC BY-SA 4.0 (pending)"
+   }
+  ],
+  "license": {
+   "films": "CC-BY-SA-4.0",
+   "code": "GPL-3.0-or-later",
+   "decision": "pending Yael Méndez (principal)",
+   "voice_models": {
+    "tiny-voca": "Apache-2.0",
+    "tiny-voca-es": "Apache-2.0",
+    "tiny-voca-latam": "GPL-3.0-or-later"
+   },
+   "asimov_renders": "CERN-OHL-S-2.0 (Asimov 1 © Menlo Research)"
+  },
+  "sha256": "5f03df694f5581cc5d2940d442a687501de9f31cdd89d8f6b309c45823c5c011",
+  "sha256_of": "video.mp4",
+  "master": {
+   "file": "tvl-lab-demo-es.mp4",
+   "sha256": "680f35f35bccc2b5e9eccb1d7729ac3fc7e954b54419dd9da3420df1b19aa9dc",
+   "bytes": 3582360,
+   "change": "delivery remux: picture stream copied bit-for-bit (H.264 1080x1920 30 fps); audio re-encoded AAC 163 kbps -> 128 kbps 48 kHz so the file fits the 4.5 MB upload limit of the publishing connector"
+  },
+  "approved_by_principal": false,
+  "principal": "Yael Méndez",
+  "rules": [
+   "Ninguna voz se clona sin permiso de la persona.",
+   "Evidence ≠ Authority: Yael aprueba el corte final.",
+   "Many agents. One principal. HUMAN://ROOT."
+  ],
+  "created": "2026-11-29",
+  "built_by": "Hark (agent) for Yael Méndez · tools/build.py"
+ }
+}

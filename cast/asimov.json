@@ -1,0 +1,44 @@
+{
+ "format": "ae.cast/0.1",
+ "id": "asimov",
+ "name": "Asimov",
+ "role": {
+  "es": "voz de construcción · el plan",
+  "en": "build voice · the plan"
+ },
+ "billing": "house star / host",
+ "sheet": "asimov-model-sheet.png (crop: assets/asimov.webp, pose 'saluda')",
+ "sheet_source": "/workspace/work/sheets/asimov-model-sheet.png",
+ "canon": "dark graphite shell, rounded helmet head, bone/beige forearms, shins and shoulder caps; 25-DOF humanoid; gate: human hold before acting",
+ "voices": {
+  "en": {
+   "character": "asimov",
+   "voice": "M2",
+   "nickname": "hermes-agent",
+   "language": "en",
+   "model": "tiny-voca (4.5M params, English)",
+   "model_url": "https://huggingface.co/n4ze3m/tiny-voca",
+   "short": "tiny-voca EN",
+   "short_license": "Apache-2.0",
+   "model_license": "Apache-2.0",
+   "runtime": "on-device (onnxruntime-web) via aeee-lab voice.html"
+  },
+  "es-419": {
+   "character": "asimov",
+   "voice": "M2",
+   "language": "es-419",
+   "model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)",
+   "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+   "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
+   "short": "tiny-voca-latam es-419",
+   "short_license": "GPL-3.0 · modelo base Apache-2.0"
+  }
+ },
+ "voice_note": "Built-in synthetic speakers of open models. No person's voice was cloned. Consent records of the upstream training speakers were not re-verified for this release.",
+ "rights": {
+  "what": "Asimov 1 humanoid (character renders of unmodified CAD)",
+  "credit": "Asimov 1 © Menlo Research",
+  "license": "CERN-OHL-S-2.0",
+  "url": "https://github.com/menloresearch/asimov-1"
+ }
+}
