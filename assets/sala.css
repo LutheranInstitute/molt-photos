@@ -82,7 +82,7 @@ footer .mono{font-size:12px}
 .script li.on .ln{background:var(--y)}
 .receipt .big{font-weight:700;padding:8px 10px;border:var(--line) solid var(--ink)}
 .kv{grid-template-columns:1fr;gap:2px 0}.kv dt{margin-top:8px}
-.hash{font:13px/1.35 "Mono",monospace;word-break:break-all;background:#fff8;border:2px solid var(--ink);padding:6px}
+.hash{display:block;margin:4px 0;font:13px/1.35 "Mono",monospace;word-break:break-all;background:#fff8;border:2px solid var(--ink);padding:6px}
 .tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}th,td{border:2px solid var(--ink);padding:5px 6px;text-align:left;vertical-align:top}th{font:700 11px "Mono",monospace;text-transform:uppercase}
 .srcs,.moltlist{padding-left:20px;font-size:14px}.srcs li,.moltlist li{margin:4px 0}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
