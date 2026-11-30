@@ -22,6 +22,25 @@
  "season": 1,
  "films": [
   {
+   "slug": "clillc-es",
+   "address": "æ://motion_pictures/clillc-es",
+   "title": "#CLI🍊LLC",
+   "subtitle": "One person company: un dueño, muchos agentes, cada afirmación con recibo",
+   "duration": 59.77,
+   "language": "es-419",
+   "cast": [
+    "waetz",
+    "asimov"
+   ],
+   "manifest": "films/clillc-es/manifest.json",
+   "page": "films/clillc-es/",
+   "cast_note": "voces de wætz y Asimov",
+   "poster": "films/clillc-es/poster.jpg",
+   "sha256": "6dbf8709fa3488bc80ec579a12295f1e0ed4f38bed9fe417e66c9a8d775032d0",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0"
+  },
+  {
    "slug": "opensourcesince1517-es",
    "address": "æ://motion_pictures/opensourcesince1517-es",
    "title": "#opensourcesince1517",

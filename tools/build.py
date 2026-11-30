@@ -154,6 +154,60 @@ FILMS.insert(0, {
              "🦞 muda: 5 escenas de línea + æ dude (línea → neón), 30 fps, 1080×1920", "🧶 tejido: voz + coral con ducking + zumbido neón, loudnorm −16 LUFS",
              "📟 recibo: este manifiesto"]})
 
+# ---------- #CLI🍊LLC (es-419) · tools/film_clillc.py ----------
+CLI_DIR = "/workspace/work/film/clillc-es"
+_CLI = json.load(open(CLI_DIR + "/script.json"))
+_CLI_T = {"1": 0.6, "2": 2.713, "3": 7.726, "4": 14.776, "5": 19.076, "6": 23.107, "7": 28.664, "8": 32.151, "9": 37.219,
+          "10": 41.795, "11": 48.431, "12": 55.326}   # = film_clillc.py timeline (VO start, s)
+def _wavdur2(n, spk):
+    import wave
+    w = wave.open(f"{CLI_DIR}/vo/{n:02d}-{spk}.wav"); return round(w.getnframes() / w.getframerate(), 2)
+CLI_SCRIPT = [{"n": l["n"], "start": _CLI_T[str(l["n"])], "end": round(_CLI_T[str(l["n"])] + _wavdur2(l["n"], l["spk"]), 2),
+               "speaker": l["spk"], "character": "waetz" if l["spk"] == "F2" else "asimov",
+               "text": {"es": l["es"], "en": l["en"]}, "tts_input": l["say"]} for l in _CLI]
+CLI_LIC = {"film": "CC-BY-4.0", "film_url": "https://creativecommons.org/licenses/by/4.0/",
+           "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+           "attribution": "#CLI🍊LLC · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+           "code": "GPL-3.0-or-later (tools/build.py, tools/film_clillc.py)",
+           "voice_models": {"tiny-voca-es": "Apache-2.0", "tiny-voca-latam": "GPL-3.0-or-later"},
+           "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute"}
+FILMS.insert(0, {
+    "slug": "clillc-es", "title": "#CLI🍊LLC", "title_alt": "One person company: un dueño, muchos agentes, cada afirmación con recibo",
+    "language": "es-419", "src": CLI_DIR + "/final.mp4", "created": "2026-11-30", "license": CLI_LIC,
+    "license_label": "CC BY 4.0 <i>(elegida por Yael: «más libre»)</i>", "poster_png": "poster.png",
+    "cast": [{"id": "waetz", "credit": "voz de wætz (narración)", "voice": "F2-es"},
+             {"id": "asimov", "credit": "voz de Asimov (narración)", "voice": "M2-es"}],
+    "cast_note": "voces de wætz y Asimov (narración; los personajes no aparecen en pantalla)",
+    "voices": ["F2-es", "M2-es"], "script": CLI_SCRIPT,
+    "script_note": ("Narración alternada wætz (F2) / Asimov (M2), tiny-voca-latam es-419 a velocidad 1.15, renderizada en CPU (tools/render.mjs). "
+                    "tts_input es lo que leyó el sintetizador (respellings fonéticos como «Uán pérson cómpani», «estéit punto yéison», «Nérchurin Lítel Láivs»); text.es es el subtítulo. "
+                    "Las frases salen de cli.llc (traducidas al español por Hark) y de zacapa.ai. La traducción EN es de Hark, pendiente de revisión de Yael. "
+                    "Los números en pantalla (425 superficies, 52 en el atlas, 3 películas, 11 599 240 bytes) se leyeron de estate.json (generado el 2026-11-23); las frecuencias de las cinco voces, de cli.llc. "
+                    "No se afirma nada sobre ingresos ni sobre la constitución legal de la LLC."),
+    "notes": {"cast_conflict": ("cli.llc lista a wætz como M2 (+2.0, test pilot) y a asimov-agent como F2 (−1.5, body), al revés del elenco de esta sala "
+                                "(wætz = F2, Asimov = M2). Esta película mantiene el elenco de la sala; queda pendiente de Yael."),
+              "orange": "El 🍊 de #CLI🍊LLC está dibujado a mano en línea (no se usó fuente de emoji) en el cuadro; en texto se usa el emoji.",
+              "zacapa": "zacapa.ai en vivo desde el 30 nov 2026 (repo LutheranInstitute/zacapa-ai)."},
+    "sources": [
+        {"what": "cli.llc (301 → myaelmendez.github.io): «One person company. One owner, many agents — every claim receipted»; la puerta «cli.llc://æ → >_æ:// resolves all our domains»; la regla de estate.json («Nothing is typed. Nothing is frozen.»); white-label («æ is Yæl's, so nothing defaults to it»; fork the repo and rebuild); cinco voces; cadena mp4:// de diez eslabones («The machine gate measures pixels. The human gate judges rightness.»)",
+         "credit": "Yæl Méndez · MYaelMendez/MYaelMendez.github.io", "license": "cita (leído 2026-11-30)", "url": "https://cli.llc"},
+        {"what": "conteos en pantalla: counts.surfaces 425, atlas_count 52, counts.films 3, counts.bytes 11599240 (generated 2026-11-23, agents/estate_index.py)",
+         "credit": "estate.json", "license": "dato del repositorio", "url": "https://myaelmendez.github.io/estate.json"},
+        {"what": "zacapa.ai: Nurturing Little Lives A.C., asociación civil de Zacapa, Guatemala, dedicada a la educación; inscripción al Diplomado en Transformación Digital, código de clase fpbc3kw",
+         "credit": "zacapa.ai · LutheranInstitute/zacapa-ai", "license": "contenido CC BY 4.0", "url": "https://zacapa.ai/"},
+        {"what": "dominios en pantalla (cli.llc, llm.store, privateclient.ai, wætz.com, æl.net, zacapa.ai): registro del portafolio de dominios de Yael",
+         "credit": "Yael Méndez (portafolio)", "license": "dato del principal"},
+        {"what": "æ dude: dibujo de una sola línea (picasso/ae-logo-picasso-draw.mp4, a 1.8×) y encendido neón (neon/ae-logo-neon-live.mp4, con su zumbido)",
+         "credit": "æ dude · Yael Méndez · Lutheran Institute", "license": "CC BY 4.0", "url": "https://lutheraninstitute.github.io/ae-dude/"},
+        {"what": "música: progresión procedural original en Sol (G-D-Em-C-G-D-C-D, 80 bpm), sintetizada en Python", "credit": "L:// LAB", "license": "CC BY 4.0 (con la película)"},
+        {"what": "dibujo de línea, naranja dibujada, tipografía y animación (Picasso line intelligence), PIL + ffmpeg en CPU", "credit": "Hark para Yael Méndez · tools/film_clillc.py", "license": "CC BY 4.0 (imagen) · GPL-3.0-or-later (código)"},
+        {"what": "tipografías: Nimbus Sans Narrow Bold (URW base35), JetBrains Mono, DejaVu Sans Bold", "credit": "URW++ / JetBrains / DejaVu", "license": "AGPL-3.0 con excepción de fuentes / OFL-1.1 / licencia DejaVu"}],
+    "credits": {"direction": "Yael Méndez (principal; corte sin aprobar)", "narration": ["wætz · tiny-voca-latam es-419 F2", "Asimov · tiny-voca-latam es-419 M2"],
+                "ae_dude": "æ dude · Yael Méndez · Lutheran Institute (CC BY 4.0)", "build": "Hark (agente), $0: CPU, sin GPU ni servicios pagos"},
+    "molt": ["🛬 brief: Cli🍊LLC, la one person company y su finca, solo con hechos de cli.llc y zacapa.ai", "💧 voz: tiny-voca-latam es-419 F2/M2, en CPU",
+             "🦞 muda: 7 escenas de línea + æ dude (línea → neón), 30 fps, 1080×1920", "🧶 tejido: voz + progresión con ducking + zumbido neón, −16 LUFS",
+             "📟 recibo: este manifiesto"]})
+
 LIC = {"films": "CC-BY-SA-4.0", "code": "GPL-3.0-or-later", "decision": "pending Yael Méndez (principal)",
        "voice_models": {"tiny-voca": "Apache-2.0", "tiny-voca-es": "Apache-2.0", "tiny-voca-latam": "GPL-3.0-or-later"},
        "asimov_renders": "CERN-OHL-S-2.0 (Asimov 1 © Menlo Research)"}
@@ -250,6 +304,7 @@ def build():
                          "sources": F["sources"], "license": F.get("license", LIC), "sha256": h256, "sha256_of": "video.mp4", "master": F.get("derived_from"),
                          "approved_by_principal": False, "principal": "Yael Méndez", "rules": RULES,
                          "created": F.get("created", CREATED), "built_by": "Hark (agent) for Yael Méndez · tools/build.py"}}
+        if F.get("notes"): m["notes"] = F["notes"]
         for k in ("poster_png", "credits"):
             if m.get(k) is None: m.pop(k, None)
         (d / "manifest.json").write_text(json.dumps(m, ensure_ascii=False, indent=1) + "\n")
@@ -320,7 +375,7 @@ def sala(index):
 </section>
 </main>
 <footer>
-<p>Películas: CC BY-SA 4.0 (#opensourcesince1517: CC BY 4.0, elegida por Yael) · código: GPL-3.0 · voces: tiny-voca (Apache-2.0), tiny-voca-latam (GPL-3.0) · Asimov 1 © Menlo Research, CERN-OHL-S-2.0. <b>Licencias pendientes de la decisión de Yael.</b></p>
+<p>Películas: CC BY-SA 4.0 (#opensourcesince1517 y #CLI🍊LLC: CC BY 4.0, elegida por Yael) · código: GPL-3.0 · voces: tiny-voca (Apache-2.0), tiny-voca-latam (GPL-3.0) · Asimov 1 © Menlo Research, CERN-OHL-S-2.0. <b>Licencias pendientes de la decisión de Yael.</b></p>
 <p class="mono"><a href="motion_pictures.json">motion_pictures.json</a> · <a href="{REPO}">código fuente</a></p>
 <p class="mono">L:// Instituto Luterano Latinoamericano · Yæl Méndez · #opensourceware</p>
 </footer>
