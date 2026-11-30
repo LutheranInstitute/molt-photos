@@ -269,7 +269,7 @@ def build():
     for f in index:
         b = "films/" + f["slug"] + "/"
         shell += [b, b + "index.html", b + "poster.jpg", b + "manifest.json", b + "captions.es.vtt", b + "captions.en.vtt"]
-    sw = (ROOT / "tools" / "sw.template.js").read_text().replace("/*SHELL*/[]", json.dumps(shell)).replace("__VER__", sha(ROOT / "motion_pictures.json")[:12])
+    sw = (ROOT / "tools" / "sw.template.js").read_text().replace("/*SHELL*/[]", json.dumps(shell)).replace("__VER__", hashlib.sha256("".join(sha(ROOT / x) for x in ("motion_pictures.json", "assets/sala.css", "assets/sala.js", "index.html")).encode()).hexdigest()[:12])
     (ROOT / "sw.js").write_text(sw)
 
 def sala(index):
@@ -278,7 +278,7 @@ def sala(index):
         cast = f.get("cast_note") or " · ".join("wætz" if c == "waetz" else "Asimov" for c in f["cast"])
         cards.append(f"""<a class="card" href="films/{f['slug']}/">
 <span class="poster"><img src="films/{f['slug']}/poster.jpg" alt="{E(f['title'])}" loading="lazy" width="720" height="1280"></span>
-<span class="meta"><span class="slug">/{E(f['slug'])}</span><span class="t">{E(f['title'])}</span><span class="s">{E(f['subtitle'])}</span>
+<span class="meta"><span class="slug">/{E(f['slug'])}</span><span class="t{' long' if (' ' not in f['title'] and len(f['title']) > 14) else ''}">{E(f['title']).replace('opensourcesince', 'opensource<wbr>since')}</span><span class="s">{E(f['subtitle'])}</span>
 <span class="row"><span class="tag">{E(f['language'])}</span><span class="tag">{fmt(f['duration'])}</span><span class="tag pend">corte sin aprobar</span></span>
 <span class="cast">{cast}</span></span></a>""")
     return head("æ://motion_pictures · molt.photos — la sala", "", "Sala de cine de æ://motion_pictures: wætz y Asimov presentan la primera temporada.") + f"""<body>

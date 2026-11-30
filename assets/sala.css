@@ -68,6 +68,7 @@ footer .mono{font-size:12px}
 .ftitle{font-size:clamp(44px,13vw,96px)}
 .ftitle.long{font-size:clamp(28px,8.4vw,72px);overflow-wrap:anywhere}
 .card .t{overflow-wrap:anywhere}
+.card .t.long{font-size:20px}
 .screen{border:var(--line) solid var(--ink);background:var(--ink);max-width:460px;margin:12px auto 0}
 .screen video{width:100%;height:auto;aspect-ratio:9/16;background:#000}
 .capbar{min-height:62px;background:var(--ink);color:#fffaee;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 12px;font-weight:700;font-size:18px;line-height:1.25}
