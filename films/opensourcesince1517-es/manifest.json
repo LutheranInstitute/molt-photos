@@ -1,0 +1,335 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "slug": "opensourcesince1517-es",
+ "address": "æ://motion_pictures/opensourcesince1517-es",
+ "public_view": "https://molt.photos/opensourcesince1517-es",
+ "title": "#opensourcesince1517",
+ "subtitle": "De 95 tesis en una puerta a una licencia que suma libertades",
+ "duration": 59.69,
+ "video": {
+  "file": "video.mp4",
+  "width": 1080,
+  "height": 1920,
+  "bytes": 2976523,
+  "container": "mp4/h264+aac"
+ },
+ "poster": "poster.jpg",
+ "poster_png": "poster.png",
+ "derived_from": null,
+ "language": "es-419",
+ "cast": [
+  {
+   "id": "waetz",
+   "credit": "voz de wætz (narración)",
+   "voice": "F2-es"
+  },
+  {
+   "id": "asimov",
+   "credit": "voz de Asimov (narración)",
+   "voice": "M2-es"
+  }
+ ],
+ "cast_note": "voces de wætz y Asimov (narración; los personajes no aparecen en pantalla)",
+ "voices": [
+  {
+   "character": "waetz",
+   "voice": "F2",
+   "language": "es-419",
+   "model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)",
+   "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+   "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
+   "short": "tiny-voca-latam es-419",
+   "short_license": "GPL-3.0 · modelo base Apache-2.0",
+   "id": "F2-es"
+  },
+  {
+   "character": "asimov",
+   "voice": "M2",
+   "language": "es-419",
+   "model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)",
+   "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+   "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
+   "short": "tiny-voca-latam es-419",
+   "short_license": "GPL-3.0 · modelo base Apache-2.0",
+   "id": "M2-es"
+  }
+ ],
+ "voice_note": "Built-in synthetic speakers of open models. No person's voice was cloned. Consent records of the upstream training speakers were not re-verified for this release.",
+ "captions": {
+  "es": "captions.es.vtt",
+  "en": "captions.en.vtt"
+ },
+ "script": [
+  {
+   "n": 1,
+   "start": 0.6,
+   "end": 3.43,
+   "speaker": "F2",
+   "character": "waetz",
+   "text": {
+    "es": "1517, Wittenberg.",
+    "en": "1517, Wittenberg."
+   },
+   "tts_input": "Mil quinientos diecisiete, Vítenberg."
+  },
+  {
+   "n": 2,
+   "start": 3.727,
+   "end": 7.82,
+   "speaker": "M2",
+   "character": "asimov",
+   "text": {
+    "es": "Según la tradición, Lutero clava 95 tesis en una puerta.",
+    "en": "According to tradition, Luther nails 95 theses to a door."
+   },
+   "tts_input": "Según la tradición, Lutero clava noventa y cinco tesis en una puerta."
+  },
+  {
+   "n": 3,
+   "start": 8.112,
+   "end": 12.55,
+   "speaker": "F2",
+   "character": "waetz",
+   "text": {
+    "es": "En público, para que cualquiera las lea, las copie y las discuta.",
+    "en": "In public, so anyone can read them, copy them and argue with them."
+   },
+   "tts_input": "En público, para que cualquiera las lea, las copie y las discuta."
+  },
+  {
+   "n": 4,
+   "start": 12.849,
+   "end": 15.99,
+   "speaker": "M2",
+   "character": "asimov",
+   "text": {
+    "es": "La imprenta las lleva por toda Alemania en pocas semanas.",
+    "en": "The printing press carries them across Germany within weeks."
+   },
+   "tts_input": "La imprenta las lleva por toda Alemania en pocas semanas."
+  },
+  {
+   "n": 5,
+   "start": 16.685,
+   "end": 21.93,
+   "speaker": "F2",
+   "character": "waetz",
+   "text": {
+    "es": "1998. Christine Peterson propone un nombre: open source.",
+    "en": "1998. Christine Peterson proposes a name: open source."
+   },
+   "tts_input": "Mil novecientos noventa y ocho. Cristín Píterson propone un nombre: óupen sórs."
+  },
+  {
+   "n": 6,
+   "start": 22.633,
+   "end": 25.63,
+   "speaker": "M2",
+   "character": "asimov",
+   "text": {
+    "es": "Hoy, Yael Méndez trabaja en público.",
+    "en": "Today, Yael Méndez works in public."
+   },
+   "tts_input": "Hoy, Iaél Méndez, trabaja en público."
+  },
+  {
+   "n": 7,
+   "start": 25.931,
+   "end": 28.26,
+   "speaker": "F2",
+   "character": "waetz",
+   "text": {
+    "es": "«Mi naturaleza es #opensourceware».",
+    "en": "“My nature is #opensourceware.”"
+   },
+   "tts_input": "Mi naturaleza es óupen sorsuér."
+  },
+  {
+   "n": 8,
+   "start": 28.956,
+   "end": 32.13,
+   "speaker": "M2",
+   "character": "asimov",
+   "text": {
+    "es": "MIT es solo la punta del iceberg.",
+    "en": "MIT is only the tip of the iceberg."
+   },
+   "tts_input": "Eme, i, te, es solo la punta del áisberg."
+  },
+  {
+   "n": 9,
+   "start": 32.424,
+   "end": 37.89,
+   "speaker": "F2",
+   "character": "waetz",
+   "text": {
+    "es": "Vendrá una licencia OPENSOURCEWARE propia: para sumar libertades, nunca quitarlas.",
+    "en": "An OPENSOURCEWARE license of its own is coming: to add freedoms, never take them away."
+   },
+   "tts_input": "Vendrá una licencia óupen sorsuér propia: para sumar libertades, nunca quitarlas."
+  },
+  {
+   "n": 10,
+   "start": 38.596,
+   "end": 41.01,
+   "speaker": "M2",
+   "character": "asimov",
+   "text": {
+    "es": "«Quiero ser el Unicode de #opensourceware».",
+    "en": "“I want to be the Unicode of #opensourceware.”"
+   },
+   "tts_input": "Quiero ser el Yúnicod de óupen sorsuér."
+  },
+  {
+   "n": 11,
+   "start": 41.307,
+   "end": 46.42,
+   "speaker": "F2",
+   "character": "waetz",
+   "text": {
+    "es": "Unicode no es dueño de las letras: les da un número estable, para todos.",
+    "en": "Unicode doesn't own the letters: it gives them a stable number, for everyone."
+   },
+   "tts_input": "Yúnicod no es dueño de las letras: les da un número estable, para todos."
+  },
+  {
+   "n": 12,
+   "start": 46.716,
+   "end": 51.14,
+   "speaker": "M2",
+   "character": "asimov",
+   "text": {
+    "es": "Así, cada obra abierta tendrá su código æ, su manifiesto y su licencia.",
+    "en": "So every open work will get its æ code, its manifest and its license."
+   },
+   "tts_input": "Así, cada obra abierta tendrá su código a e, su manifiesto y su licencia."
+  },
+  {
+   "n": 13,
+   "start": 55.243,
+   "end": 58.44,
+   "speaker": "F2",
+   "character": "waetz",
+   "text": {
+    "es": "Open source, desde 1517.",
+    "en": "Open source, since 1517."
+   },
+   "tts_input": "Óupen sórs, desde mil quinientos diecisiete."
+  }
+ ],
+ "script_note": "Narración alternada wætz (F2) / Asimov (M2), tiny-voca-latam es-419 a velocidad 1.10, renderizada en CPU (tools/render.mjs). tts_input es lo que leyó el sintetizador (respellings fonéticos como «óupen sórs», «Yúnicod»); text.es es el subtítulo. Las frases entre «» son palabras de Yael Méndez. La traducción EN es de Hark, pendiente de revisión de Yael. No se afirma que Yael haya acuñado la palabra «opensourceware» (hay usos previos, p. ej. opensourceware.net en 2002); la fecha del primer post de Yael está pendiente de investigación y no se incluye.",
+ "molt": [
+  "🛬 brief: de 1517 a #opensourceware, con cuidado en los hechos",
+  "💧 voz: tiny-voca-latam es-419 F2/M2, en CPU",
+  "🦞 muda: 5 escenas de línea + æ dude (línea → neón), 30 fps, 1080×1920",
+  "🧶 tejido: voz + coral con ducking + zumbido neón, loudnorm −16 LUFS",
+  "📟 recibo: este manifiesto"
+ ],
+ "license": {
+  "film": "CC-BY-4.0",
+  "film_url": "https://creativecommons.org/licenses/by/4.0/",
+  "decision": "CC BY 4.0 elegida por Yael Méndez (principal): «más libre». Solo esta película; las demás de la sala siguen como están.",
+  "attribution": "#opensourcesince1517 · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+  "code": "GPL-3.0-or-later (tools/build.py, tools/film_1517.py)",
+  "voice_models": {
+   "tiny-voca-es": "Apache-2.0",
+   "tiny-voca-latam": "GPL-3.0-or-later"
+  },
+  "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute"
+ },
+ "credits": {
+  "direction": "Yael Méndez (principal; corte sin aprobar)",
+  "narration": [
+   "wætz · tiny-voca-latam es-419 F2",
+   "Asimov · tiny-voca-latam es-419 M2"
+  ],
+  "ae_dude": "æ dude · Yael Méndez · Lutheran Institute (CC BY 4.0)",
+  "build": "Hark (agente), $0: CPU, sin GPU ni servicios pagos"
+ },
+ "sha256": "a19fd12a84b2661341d99a3b69d84c757ef9900582c1fff63533732b16f98015",
+ "approved_by_principal": false,
+ "receipt": {
+  "emoji": "📟",
+  "script": "script[] in this manifest",
+  "voices_models": [
+   "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map) · F2",
+   "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map) · M2"
+  ],
+  "sources": [
+   {
+    "what": "1517: 95 tesis de Lutero, Wittenberg, 31 oct 1517; la clavada en la puerta de la iglesia del castillo es tradición; la imprenta las difundió por Alemania en pocas semanas",
+    "credit": "Encyclopaedia Britannica, «Ninety-five Theses»",
+    "license": "cita factual",
+    "url": "https://www.britannica.com/event/Ninety-five-Theses"
+   },
+   {
+    "what": "1998: la etiqueta «open source» nace en una sesión de estrategia el 3 feb 1998 en Palo Alto; la propuso Christine Peterson",
+    "credit": "Open Source Initiative, «History of the OSI»",
+    "license": "CC BY 4.0",
+    "url": "https://opensource.org/history"
+   },
+   {
+    "what": "relato de primera mano de Christine Peterson (ubica la reunión clave el 5 feb 1998 en VA Research; la película sigue la fecha de la OSI y lo anota aquí)",
+    "credit": "Christine Peterson, «How I coined the term 'open source'», opensource.com, 2018",
+    "license": "CC BY-SA 4.0",
+    "url": "https://opensource.com/article/18/2/coining-term-open-source-software"
+   },
+   {
+    "what": "Unicode: un carácter codificado no se mueve ni se quita (estabilidad); æ = U+00E6",
+    "credit": "Unicode Consortium, Character Encoding Stability Policies",
+    "license": "cita factual",
+    "url": "https://www.unicode.org/policies/stability_policy.html"
+   },
+   {
+    "what": "æ dude: dibujo de una sola línea (picasso/ae-logo-picasso-draw.mp4, a 1.8×) y encendido neón (neon/ae-logo-neon-live.mp4, con su zumbido)",
+    "credit": "æ dude · Yael Méndez · Lutheran Institute",
+    "license": "CC BY 4.0",
+    "url": "https://lutheraninstitute.github.io/ae-dude/"
+   },
+   {
+    "what": "citas «Mi naturaleza es #opensourceware» y «Quiero ser el Unicode de #opensourceware»",
+    "credit": "Yael Méndez",
+    "license": "CC BY 4.0 (con la película)"
+   },
+   {
+    "what": "música: coral procedural original en Re (D-G-A-D-Bm-G-A-D, 72 bpm), sintetizada en Python",
+    "credit": "L:// LAB",
+    "license": "CC BY 4.0 (con la película)"
+   },
+   {
+    "what": "dibujo de línea, tipografía y animación (Picasso line intelligence), PIL + ffmpeg en CPU",
+    "credit": "Hark para Yael Méndez · tools/film_1517.py",
+    "license": "CC BY 4.0 (imagen) · GPL-3.0-or-later (código)"
+   },
+   {
+    "what": "tipografías: Nimbus Sans Narrow Bold (URW base35), JetBrains Mono, DejaVu Sans Bold",
+    "credit": "URW++ / JetBrains / DejaVu",
+    "license": "AGPL-3.0 con excepción de fuentes / OFL-1.1 / licencia DejaVu"
+   }
+  ],
+  "license": {
+   "film": "CC-BY-4.0",
+   "film_url": "https://creativecommons.org/licenses/by/4.0/",
+   "decision": "CC BY 4.0 elegida por Yael Méndez (principal): «más libre». Solo esta película; las demás de la sala siguen como están.",
+   "attribution": "#opensourcesince1517 · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+   "code": "GPL-3.0-or-later (tools/build.py, tools/film_1517.py)",
+   "voice_models": {
+    "tiny-voca-es": "Apache-2.0",
+    "tiny-voca-latam": "GPL-3.0-or-later"
+   },
+   "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute"
+  },
+  "sha256": "a19fd12a84b2661341d99a3b69d84c757ef9900582c1fff63533732b16f98015",
+  "sha256_of": "video.mp4",
+  "master": null,
+  "approved_by_principal": false,
+  "principal": "Yael Méndez",
+  "rules": [
+   "Ninguna voz se clona sin permiso de la persona.",
+   "Evidence ≠ Authority: Yael aprueba el corte final.",
+   "Many agents. One principal. HUMAN://ROOT."
+  ],
+  "created": "2026-11-30",
+  "built_by": "Hark (agent) for Yael Méndez · tools/build.py"
+ }
+}

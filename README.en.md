@@ -32,6 +32,7 @@ Asimov 1 © Menlo Research, CERN-OHL-S-2.0 (renders of the unmodified CAD).
 
 | slug | title | length | language |
 | --- | --- | --- | --- |
+| [`opensourcesince1517-es`](films/opensourcesince1517-es/) | #opensourcesince1517 (voices of wætz and Asimov) · **CC BY 4.0** | 59.7 s | es-419 (ES/EN captions) |
 | [`waetz-asimov-01-es`](films/waetz-asimov-01-es/) | wætz & Asimov · 01 | 23.5 s | es-419 |
 | [`waetz-asimov-01-en`](films/waetz-asimov-01-en/) | wætz & Asimov · 01 (EN) | 23.5 s | en |
 | [`laboratorio-de-voz-es`](films/laboratorio-de-voz-es/) | Open voice lab (voices of wætz and Asimov) | 48.7 s | es-419 |
@@ -47,6 +48,7 @@ Asimov 1 © Menlo Research, CERN-OHL-S-2.0 (renders of the unmodified CAD).
 ## Licenses (pending Yael's decision)
 
 - Films (video, posters, captions, scripts): **CC BY-SA 4.0** ([LICENSE-FILMS.txt](LICENSE-FILMS.txt)).
+- Exception chosen by Yael ("más libre", freer): **#opensourcesince1517** is under **CC BY 4.0** (<https://creativecommons.org/licenses/by/4.0/>); attribution in its `manifest.json`. It uses the æ dude assets (CC BY 4.0).
 - Code: **GPL-3.0-or-later** ([LICENSE](LICENSE)).
 - Voice models: tiny-voca and tiny-voca-es **Apache-2.0**; tiny-voca-latam **GPL-3.0-or-later**.
 - Fonts: Nimbus Sans Narrow Bold (URW, AGPL-3.0 with font exception), JetBrains Mono (OFL-1.1).

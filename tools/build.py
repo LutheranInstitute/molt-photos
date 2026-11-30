@@ -102,6 +102,58 @@ FILMS = [
               "🦞 muda: 6 escenas, 30 fps, 1080×1920, captura real del laboratorio", "🧶 tejido: voz + partitura, loudnorm −16 LUFS", "📟 recibo: este manifiesto"]},
 ]
 
+
+# ---------- #opensourcesince1517 (es-419) · tools/film_1517.py ----------
+OSW_DIR = "/workspace/work/film/osw1517"
+_OSW = json.load(open(OSW_DIR + "/script.json"))
+_OSW_T = {"1": 0.6, "2": 3.727, "3": 8.112, "4": 12.849, "5": 16.685, "6": 22.633, "7": 25.931, "8": 28.956, "9": 32.424,
+          "10": 38.596, "11": 41.307, "12": 46.716, "13": 55.243}   # = film_1517.py timeline (VO start, s)
+def _wavdur(n, spk):
+    import wave
+    w = wave.open(f"{OSW_DIR}/vo/{n:02d}-{spk}.wav"); return round(w.getnframes() / w.getframerate(), 2)
+OSW_SCRIPT = [{"n": l["n"], "start": _OSW_T[str(l["n"])], "end": round(_OSW_T[str(l["n"])] + _wavdur(l["n"], l["spk"]), 2),
+               "speaker": l["spk"], "character": "waetz" if l["spk"] == "F2" else "asimov",
+               "text": {"es": l["es"], "en": l["en"]}, "tts_input": l["say"]} for l in _OSW]
+OSW_LIC = {"film": "CC-BY-4.0", "film_url": "https://creativecommons.org/licenses/by/4.0/",
+           "decision": "CC BY 4.0 elegida por Yael Méndez (principal): «más libre». Solo esta película; las demás de la sala siguen como están.",
+           "attribution": "#opensourcesince1517 · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+           "code": "GPL-3.0-or-later (tools/build.py, tools/film_1517.py)",
+           "voice_models": {"tiny-voca-es": "Apache-2.0", "tiny-voca-latam": "GPL-3.0-or-later"},
+           "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute"}
+FILMS.insert(0, {
+    "slug": "opensourcesince1517-es", "title": "#opensourcesince1517", "title_alt": "De 95 tesis en una puerta a una licencia que suma libertades",
+    "language": "es-419", "src": OSW_DIR + "/final.mp4", "created": "2026-11-30", "license": OSW_LIC,
+    "license_label": "CC BY 4.0 <i>(elegida por Yael: «más libre»)</i>", "poster_png": "poster.png",
+    "cast": [{"id": "waetz", "credit": "voz de wætz (narración)", "voice": "F2-es"},
+             {"id": "asimov", "credit": "voz de Asimov (narración)", "voice": "M2-es"}],
+    "cast_note": "voces de wætz y Asimov (narración; los personajes no aparecen en pantalla)",
+    "voices": ["F2-es", "M2-es"], "script": OSW_SCRIPT,
+    "script_note": ("Narración alternada wætz (F2) / Asimov (M2), tiny-voca-latam es-419 a velocidad 1.10, renderizada en CPU (tools/render.mjs). "
+                    "tts_input es lo que leyó el sintetizador (respellings fonéticos como «óupen sórs», «Yúnicod»); text.es es el subtítulo. "
+                    "Las frases entre «» son palabras de Yael Méndez. La traducción EN es de Hark, pendiente de revisión de Yael. "
+                    "No se afirma que Yael haya acuñado la palabra «opensourceware» (hay usos previos, p. ej. opensourceware.net en 2002); "
+                    "la fecha del primer post de Yael está pendiente de investigación y no se incluye."),
+    "sources": [
+        {"what": "1517: 95 tesis de Lutero, Wittenberg, 31 oct 1517; la clavada en la puerta de la iglesia del castillo es tradición; la imprenta las difundió por Alemania en pocas semanas",
+         "credit": "Encyclopaedia Britannica, «Ninety-five Theses»", "license": "cita factual", "url": "https://www.britannica.com/event/Ninety-five-Theses"},
+        {"what": "1998: la etiqueta «open source» nace en una sesión de estrategia el 3 feb 1998 en Palo Alto; la propuso Christine Peterson",
+         "credit": "Open Source Initiative, «History of the OSI»", "license": "CC BY 4.0", "url": "https://opensource.org/history"},
+        {"what": "relato de primera mano de Christine Peterson (ubica la reunión clave el 5 feb 1998 en VA Research; la película sigue la fecha de la OSI y lo anota aquí)",
+         "credit": "Christine Peterson, «How I coined the term 'open source'», opensource.com, 2018", "license": "CC BY-SA 4.0", "url": "https://opensource.com/article/18/2/coining-term-open-source-software"},
+        {"what": "Unicode: un carácter codificado no se mueve ni se quita (estabilidad); æ = U+00E6",
+         "credit": "Unicode Consortium, Character Encoding Stability Policies", "license": "cita factual", "url": "https://www.unicode.org/policies/stability_policy.html"},
+        {"what": "æ dude: dibujo de una sola línea (picasso/ae-logo-picasso-draw.mp4, a 1.8×) y encendido neón (neon/ae-logo-neon-live.mp4, con su zumbido)",
+         "credit": "æ dude · Yael Méndez · Lutheran Institute", "license": "CC BY 4.0", "url": "https://lutheraninstitute.github.io/ae-dude/"},
+        {"what": "citas «Mi naturaleza es #opensourceware» y «Quiero ser el Unicode de #opensourceware»", "credit": "Yael Méndez", "license": "CC BY 4.0 (con la película)"},
+        {"what": "música: coral procedural original en Re (D-G-A-D-Bm-G-A-D, 72 bpm), sintetizada en Python", "credit": "L:// LAB", "license": "CC BY 4.0 (con la película)"},
+        {"what": "dibujo de línea, tipografía y animación (Picasso line intelligence), PIL + ffmpeg en CPU", "credit": "Hark para Yael Méndez · tools/film_1517.py", "license": "CC BY 4.0 (imagen) · GPL-3.0-or-later (código)"},
+        {"what": "tipografías: Nimbus Sans Narrow Bold (URW base35), JetBrains Mono, DejaVu Sans Bold", "credit": "URW++ / JetBrains / DejaVu", "license": "AGPL-3.0 con excepción de fuentes / OFL-1.1 / licencia DejaVu"}],
+    "credits": {"direction": "Yael Méndez (principal; corte sin aprobar)", "narration": ["wætz · tiny-voca-latam es-419 F2", "Asimov · tiny-voca-latam es-419 M2"],
+                "ae_dude": "æ dude · Yael Méndez · Lutheran Institute (CC BY 4.0)", "build": "Hark (agente), $0: CPU, sin GPU ni servicios pagos"},
+    "molt": ["🛬 brief: de 1517 a #opensourceware, con cuidado en los hechos", "💧 voz: tiny-voca-latam es-419 F2/M2, en CPU",
+             "🦞 muda: 5 escenas de línea + æ dude (línea → neón), 30 fps, 1080×1920", "🧶 tejido: voz + coral con ducking + zumbido neón, loudnorm −16 LUFS",
+             "📟 recibo: este manifiesto"]})
+
 LIC = {"films": "CC-BY-SA-4.0", "code": "GPL-3.0-or-later", "decision": "pending Yael Méndez (principal)",
        "voice_models": {"tiny-voca": "Apache-2.0", "tiny-voca-es": "Apache-2.0", "tiny-voca-latam": "GPL-3.0-or-later"},
        "asimov_renders": "CERN-OHL-S-2.0 (Asimov 1 © Menlo Research)"}
@@ -189,24 +241,27 @@ def build():
         m = {"format": "ae.motion_picture/0.1", "slug": F["slug"], "address": f"æ://motion_pictures/{F['slug']}",
              "public_view": f"https://molt.photos/{F['slug']}", "title": F["title"], "subtitle": F["title_alt"],
              "duration": dur, "video": {"file": "video.mp4", "width": w, "height": h, "bytes": size, "container": "mp4/h264+aac"},
-             "poster": "poster.jpg", "derived_from": F.get("derived_from"), "language": F["language"], "cast": F["cast"], "cast_note": F.get("cast_note"),
+             "poster": "poster.jpg", "poster_png": F.get("poster_png"), "derived_from": F.get("derived_from"), "language": F["language"], "cast": F["cast"], "cast_note": F.get("cast_note"),
              "voices": [dict(VOICES[v], id=v) for v in F["voices"]], "voice_note": VOICE_NOTE,
              "captions": {"es": "captions.es.vtt", "en": "captions.en.vtt"},
              "script": F["script"], "script_note": F["script_note"], "molt": F["molt"],
-             "license": LIC, "sha256": h256, "approved_by_principal": False,
+             "license": F.get("license", LIC), "credits": F.get("credits"), "sha256": h256, "approved_by_principal": False,
              "receipt": {"emoji": "📟", "script": "script[] in this manifest", "voices_models": [VOICES[v]["model"] + " · " + VOICES[v]["voice"] for v in F["voices"]],
-                         "sources": F["sources"], "license": LIC, "sha256": h256, "sha256_of": "video.mp4", "master": F.get("derived_from"),
+                         "sources": F["sources"], "license": F.get("license", LIC), "sha256": h256, "sha256_of": "video.mp4", "master": F.get("derived_from"),
                          "approved_by_principal": False, "principal": "Yael Méndez", "rules": RULES,
-                         "created": CREATED, "built_by": "Hark (agent) for Yael Méndez · tools/build.py"}}
+                         "created": F.get("created", CREATED), "built_by": "Hark (agent) for Yael Méndez · tools/build.py"}}
+        for k in ("poster_png", "credits"):
+            if m.get(k) is None: m.pop(k, None)
         (d / "manifest.json").write_text(json.dumps(m, ensure_ascii=False, indent=1) + "\n")
         (d / "index.html").write_text(film_page(m, F))
         index.append({"slug": F["slug"], "address": m["address"], "title": F["title"], "subtitle": F["title_alt"], "duration": dur,
                       "language": F["language"], "cast": [c["id"] for c in F["cast"]], "manifest": f"films/{F['slug']}/manifest.json",
-                      "page": f"films/{F['slug']}/", "cast_note": "voces de wætz y Asimov" if F.get("cast_note") else None, "poster": f"films/{F['slug']}/poster.jpg", "sha256": h256, "approved_by_principal": False})
+                      "page": f"films/{F['slug']}/", "cast_note": "voces de wætz y Asimov" if F.get("cast_note") else None, "poster": f"films/{F['slug']}/poster.jpg", "sha256": h256, "approved_by_principal": False,
+                      **({"license": F["license"]["film"]} if F.get("license") else {})})
     mp = {"format": "ae.motion_pictures/0.1", "name": "æ://motion_pictures", "public": "https://molt.photos/ (DNS pending)",
           "mirror": "https://lutheraninstitute.github.io/molt-photos/", "principle": "Motion = state.",
           "states": ["🛬", "💧", "🦞", "🧶", "📟"], "house_stars": ["waetz", "asimov"], "cast": ["cast/waetz.json", "cast/asimov.json"],
-          "season": 1, "films": index, "license": LIC, "rules": RULES, "updated": CREATED}
+          "season": 1, "films": index, "license": LIC, "rules": RULES, "updated": "2026-11-30"}
     (ROOT / "motion_pictures.json").write_text(json.dumps(mp, ensure_ascii=False, indent=1) + "\n")
     (ROOT / "index.html").write_text(sala(index))
     shell = ["./", "index.html", "assets/sala.css", "assets/sala.js", "assets/icon.svg", "assets/waetz.webp", "assets/asimov.webp",
@@ -265,7 +320,7 @@ def sala(index):
 </section>
 </main>
 <footer>
-<p>Películas: CC BY-SA 4.0 · código: GPL-3.0 · voces: tiny-voca (Apache-2.0), tiny-voca-latam (GPL-3.0) · Asimov 1 © Menlo Research, CERN-OHL-S-2.0. <b>Licencias pendientes de la decisión de Yael.</b></p>
+<p>Películas: CC BY-SA 4.0 (#opensourcesince1517: CC BY 4.0, elegida por Yael) · código: GPL-3.0 · voces: tiny-voca (Apache-2.0), tiny-voca-latam (GPL-3.0) · Asimov 1 © Menlo Research, CERN-OHL-S-2.0. <b>Licencias pendientes de la decisión de Yael.</b></p>
 <p class="mono"><a href="motion_pictures.json">motion_pictures.json</a> · <a href="{REPO}">código fuente</a></p>
 <p class="mono">L:// Instituto Luterano Latinoamericano · Yæl Méndez · #opensourceware</p>
 </footer>
@@ -291,7 +346,7 @@ def film_page(m, F):
 <main>
 <p class="back"><a href="{rel}index.html">← sala</a></p>
 <p class="kick">&gt;_ {E(m['address'])}</p>
-<h1 class="ftitle">{E(m['title'])}</h1>
+<h1 class="ftitle{' long' if (' ' not in m['title'] and len(m['title']) > 14) else ''}">{E(m['title'])}</h1>
 <p class="lede">{E(m['subtitle'])} <span class="mono">· {fmt(m['duration'])} · {E(m['language'])}</span></p>
 <div class="screen">
 <video id="v" controls playsinline preload="metadata" poster="poster.jpg" width="{m['video']['width']}" height="{m['video']['height']}">
@@ -317,7 +372,7 @@ def film_page(m, F):
 {('<dt>máster</dt><dd>' + E(F["derived_from"]["file"]) + ' · sha-256 <span class="hash">' + F["derived_from"]["sha256"] + '</span><br>' + E(F["derived_from"]["change"]) + '</dd>') if F.get("derived_from") else ''}
 <dt>duración</dt><dd>{m['duration']} s · {m['video']['width']}×{m['video']['height']} · {m['video']['bytes']:,} bytes</dd>
 <dt>elenco</dt><dd>{E(cast)}</dd>
-<dt>licencia película</dt><dd>CC BY-SA 4.0 <i>(pendiente de Yael)</i></dd>
+<dt>licencia película</dt><dd>{F.get("license_label", "CC BY-SA 4.0 <i>(pendiente de Yael)</i>")}</dd>
 <dt>licencia código</dt><dd>GPL-3.0-or-later</dd>
 </dl>
 <h3>Voces y modelos</h3>
@@ -325,7 +380,7 @@ def film_page(m, F):
 <p class="small">{E(VOICE_NOTE)} Ninguna voz se clona sin permiso de la persona.</p>
 <h3>Fuentes</h3><ul class="srcs">{srcs}</ul>
 <h3>Muda</h3><ol class="moltlist">{molt}</ol>
-<p class="mono"><a href="manifest.json">manifest.json</a> · <a href="video.mp4" download>video.mp4</a> · <a href="captions.es.vtt">es.vtt</a> · <a href="captions.en.vtt">en.vtt</a></p>
+<p class="mono"><a href="manifest.json">manifest.json</a> · <a href="video.mp4" download>video.mp4</a>{(' · <a href="' + F["poster_png"] + '">poster.png</a>') if F.get("poster_png") else ''} · <a href="captions.es.vtt">es.vtt</a> · <a href="captions.en.vtt">en.vtt</a></p>
 </section>
 </main>
 <footer><p class="mono">Many agents. One principal. HUMAN://ROOT.</p></footer>
