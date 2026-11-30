@@ -26,6 +26,8 @@ VOICES = {
               "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
               "short": "tiny-voca-latam es-419", "short_license": "GPL-3.0 · modelo base Apache-2.0"},
 }
+NAMES = {"waetz": "wætz", "asimov": "Asimov", "nous": "nous girl", "hermes": "hermes-agent", "menlo": "menlo-research", "duo": "wætz + Asimov"}
+def nm(c): return NAMES.get(c, c)
 VOICE_NOTE = ("Built-in synthetic speakers of open models. No person's voice was cloned. "
               "Consent records of the upstream training speakers were not re-verified for this release.")
 
@@ -208,6 +210,73 @@ FILMS.insert(0, {
              "🦞 muda: 7 escenas de línea + æ dude (línea → neón), 30 fps, 1080×1920", "🧶 tejido: voz + progresión con ducking + zumbido neón, −16 LUFS",
              "📟 recibo: este manifiesto"]})
 
+# ---------- #ELENCO (es-419) · tools/film_elenco.py ----------
+# Cast as of 2026-11-30 (Yael, matching cli.llc): wætz = M2 +2.0, Asimov = F2 −1.5. Shifts read as semitones (cli.llc does not state the unit).
+_TVL_ES = {"model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)", "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+           "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0", "short": "tiny-voca-latam es-419",
+           "short_license": "GPL-3.0 · modelo base Apache-2.0", "language": "es-419"}
+for _k, _c, _v, _st, _code, _role, _hz in (("nous-es", "nous", "F2", 0.0, "F2", "ROOT VOICE", 2663), ("hermes-es", "hermes", "M2", 0.0, "M2", "BUILD VOICE", 2906),
+                                         ("waetz-es", "waetz", "M2", 2.0, "M2 +2.0", "TEST PILOT", 3491), ("menlo-es", "menlo", "M2", -3.5, "M2 −3.5", "UPSTREAM", 2363),
+                                         ("asimov-es", "asimov", "F2", -1.5, "F2 −1.5", "BODY", 1459)):
+    VOICES[_k] = dict(_TVL_ES, character=_c, voice=_code, base_speaker=_v, pitch_shift_semitones=_st, cli_llc={"code": _code, "role": _role, "spectral_centroid_hz": _hz},
+                      shift_method="ffmpeg rubberband pitch=2^(st/12), formant shifted" if _st else "none")
+EL_DIR = "/workspace/work/film/elenco-es"
+_EL = json.load(open(EL_DIR + "/script.json"))
+_EL_C = json.load(open(EL_DIR + "/centroids.json"))
+_EL_T = {"1": 0.6, "2": 6.809, "3": 13.571, "4": 20.739, "5": 30.242, "6": 37.12, "7": 43.724, "8": 49.984}   # = film_elenco.py timeline (VO start, s)
+def _eldur(n):
+    import wave, glob
+    return round(max(wave.open(f).getnframes() / wave.open(f).getframerate() for f in glob.glob(f"{EL_DIR}/vo/{n:02d}-[!r]*.wav")), 2)
+EL_SCRIPT = [{"n": l["n"], "start": _EL_T[str(l["n"])], "end": round(_EL_T[str(l["n"])] + _eldur(l["n"]), 2),
+              "speaker": {"nous": "F2", "hermes": "M2", "menlo": "M2 −3.5", "waetz": "M2 +2.0", "asimov": "F2 −1.5", "duo": "M2 +2.0 + F2 −1.5"}[l["who"]],
+              "character": l["who"], "text": {"es": l["es"], "en": l["en"]}, "tts_input": l["say"],
+              "measured_centroid_hz": {k.split("-")[1]: v["centroid_hz"] for k, v in _EL_C["per_line"].items() if v["line"] == l["n"]}} for l in _EL]
+EL_LIC = {"film": "CC-BY-4.0", "film_url": "https://creativecommons.org/licenses/by/4.0/",
+          "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+          "attribution": "#ELENCO · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+          "code": "GPL-3.0-or-later (tools/build.py, tools/film_elenco.py)",
+          "voice_models": {"tiny-voca-es": "Apache-2.0", "tiny-voca-latam": "GPL-3.0-or-later"},
+          "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute"}
+FILMS.insert(0, {
+    "slug": "elenco-es", "title": "#ELENCO", "title_alt": "Nuestro cast: cinco voces de dos hablantes ONNX locales, cada una presentándose con su propia voz",
+    "language": "es-419", "src": EL_DIR + "/final.mp4", "created": "2026-11-30", "license": EL_LIC,
+    "license_label": "CC BY 4.0 <i>(elegida por Yael: «más libre»)</i>", "poster_png": "poster.png",
+    "cast": [{"id": "nous", "credit": "nous girl (F2)", "voice": "nous-es"}, {"id": "hermes", "credit": "hermes-agent (M2)", "voice": "hermes-es"},
+             {"id": "menlo", "credit": "menlo-research (M2 −3.5)", "voice": "menlo-es"}, {"id": "waetz", "credit": "wætz (M2 +2.0)", "voice": "waetz-es"},
+             {"id": "asimov", "credit": "asimov-agent (F2 −1.5)", "voice": "asimov-es"}],
+    "cast_note": "cinco voces: nous girl, hermes-agent, menlo-research, wætz y Asimov (wætz = M2 +2.0, Asimov = F2 −1.5)",
+    "index_cast_note": "cinco voces · wætz M2 +2.0 · Asimov F2 −1.5",
+    "voices": ["nous-es", "hermes-es", "menlo-es", "waetz-es", "asimov-es"], "script": EL_SCRIPT,
+    "script_note": ("Cada voz se presenta con su propia voz: tiny-voca-latam es-419 F2/M2 a velocidad 1.15 en CPU (tools/render.mjs), y luego el desplazamiento de tono de cli.llc "
+                    "(leído como semitonos; cli.llc no da la unidad) con ffmpeg rubberband. La línea 7 la dicen wætz y Asimov a la vez. "
+                    "Las líneas en español son traducciones de Hark del inglés de cli.llc (en primera persona donde se presentan); «la autoridad final es humana» resume la línea de nous girl. "
+                    "tts_input es lo que leyó el sintetizador (respellings como «nus gérl», «érmes éiyent», «uéts»); text.es es el subtítulo. La traducción EN es de Hark, pendiente de revisión de Yael. "
+                    "No se agregan rasgos fuera de cli.llc."),
+    "notes": {"centroids": {"cli_llc_hz": {"nous": 2663, "hermes": 2906, "waetz": 3491, "menlo": 2363, "asimov": 1459},
+                            "measured_hz_mean": _EL_C["per_voice_mean_hz"], "method": _EL_C["method"],
+                            "match": False,
+                            "note": ("Los centroides medidos en estas líneas NO coinciden con los de cli.llc (método y textos de cli.llc desconocidos). "
+                                     "En pantalla se muestran ambos valores: «cli.llc» y «medido aquí».")},
+              "cast_change": "Desde esta película: wætz = M2 +2.0 (test pilot), Asimov = F2 −1.5 (body), como en cli.llc (Yael, 2026-11-30). Las películas anteriores a clillc-es usaron el elenco inverso.",
+              "menlo": "menlo-research se refiere a Menlo Research real (upstream del CAD Asimov-1). Se usa solo la redacción de cli.llc; no implica aval de Menlo Research.",
+              "pitch_unit": "cli.llc escribe +2.0 / −3.5 / −1.5 sin unidad; aquí se aplicaron como semitonos."},
+    "sources": [
+        {"what": "cli.llc (301 → myaelmendez.github.io), sección «five voices · derived from two local ONNX speakers, each proven distinct by measured spectral centroid»: nombres, códigos, roles, Hz y descripciones de nous girl, hermes-agent, wætz, menlo-research y asimov-agent",
+         "credit": "Yæl Méndez · MYaelMendez/MYaelMendez.github.io", "license": "cita (leído 2026-11-30)", "url": "https://cli.llc"},
+        {"what": "Menlo Research, upstream del CAD Asimov-1 (mencionado como en cli.llc; sin aval)", "credit": "Menlo Research", "license": "CERN-OHL-S-2.0 (CAD)", "url": "https://github.com/menloresearch/asimov-1"},
+        {"what": "centroides espectrales medidos de cada línea (librosa), centroids.json en el taller", "credit": "Hark · tools/film_elenco.py", "license": "dato medido"},
+        {"what": "æ dude: dibujo de una sola línea (picasso/ae-logo-picasso-draw.mp4, a 1.8×) y encendido neón (neon/ae-logo-neon-live.mp4, con su zumbido)",
+         "credit": "æ dude · Yael Méndez · Lutheran Institute", "license": "CC BY 4.0", "url": "https://lutheraninstitute.github.io/ae-dude/"},
+        {"what": "música: progresión procedural original en Fa (F-C-Dm-Bb-F-C-Bb-C, 76 bpm), sintetizada en Python", "credit": "L:// LAB", "license": "CC BY 4.0 (con la película)"},
+        {"what": "glifos de una sola línea por voz (raíz, arnés, fuente→CAD, pregunta→alto→regla, cuerpo→firma), tipografía y animación (Picasso line intelligence), PIL + ffmpeg en CPU", "credit": "Hark para Yael Méndez · tools/film_elenco.py", "license": "CC BY 4.0 (imagen) · GPL-3.0-or-later (código)"},
+        {"what": "tipografías: Nimbus Sans Narrow Bold (URW base35), JetBrains Mono, DejaVu Sans Bold", "credit": "URW++ / JetBrains / DejaVu", "license": "AGPL-3.0 con excepción de fuentes / OFL-1.1 / licencia DejaVu"}],
+    "credits": {"direction": "Yael Méndez (principal; corte sin aprobar)",
+                "voices": ["nous girl · tiny-voca-latam es-419 F2", "hermes-agent · M2", "menlo-research · M2 −3.5", "wætz · M2 +2.0", "asimov-agent · F2 −1.5"],
+                "ae_dude": "æ dude · Yael Méndez · Lutheran Institute (CC BY 4.0)", "build": "Hark (agente), $0: CPU, sin GPU ni servicios pagos"},
+    "molt": ["🛬 brief: presentar el elenco de cli.llc, cada voz con su propia voz, sin rasgos inventados", "💧 voz: tiny-voca-latam es-419 F2/M2 + desplazamientos de cli.llc, en CPU",
+             "🦞 muda: 4 escenas de línea (un glifo por voz) + æ dude (línea → neón), 30 fps, 1080×1920", "🧶 tejido: voz + progresión con ducking + zumbido neón, −16 LUFS",
+             "📟 recibo: este manifiesto, con los Hz de cli.llc y los medidos"]})
+
 LIC = {"films": "CC-BY-SA-4.0", "code": "GPL-3.0-or-later", "decision": "pending Yael Méndez (principal)",
        "voice_models": {"tiny-voca": "Apache-2.0", "tiny-voca-es": "Apache-2.0", "tiny-voca-latam": "GPL-3.0-or-later"},
        "asimov_renders": "CERN-OHL-S-2.0 (Asimov 1 © Menlo Research)"}
@@ -311,12 +380,12 @@ def build():
         (d / "index.html").write_text(film_page(m, F))
         index.append({"slug": F["slug"], "address": m["address"], "title": F["title"], "subtitle": F["title_alt"], "duration": dur,
                       "language": F["language"], "cast": [c["id"] for c in F["cast"]], "manifest": f"films/{F['slug']}/manifest.json",
-                      "page": f"films/{F['slug']}/", "cast_note": "voces de wætz y Asimov" if F.get("cast_note") else None, "poster": f"films/{F['slug']}/poster.jpg", "sha256": h256, "approved_by_principal": False,
+                      "page": f"films/{F['slug']}/", "cast_note": F.get("index_cast_note") or ("voces de wætz y Asimov" if F.get("cast_note") else None), "poster": f"films/{F['slug']}/poster.jpg", "sha256": h256, "approved_by_principal": False,
                       **({"license": F["license"]["film"]} if F.get("license") else {})})
     mp = {"format": "ae.motion_pictures/0.1", "name": "æ://motion_pictures", "public": "https://molt.photos/ (DNS pending)",
           "mirror": "https://lutheraninstitute.github.io/molt-photos/", "principle": "Motion = state.",
           "states": ["🛬", "💧", "🦞", "🧶", "📟"], "house_stars": ["waetz", "asimov"], "cast": ["cast/waetz.json", "cast/asimov.json"],
-          "season": 1, "films": index, "license": LIC, "rules": RULES, "updated": "2026-11-30"}
+          "season": 1, "films": index, "license": LIC, "rules": RULES, "updated": "2026-11-30", "cast_current": {"waetz": "M2 +2.0 (test pilot)", "asimov": "F2 −1.5 (body)", "since": "elenco-es, 2026-11-30", "source": "cli.llc; Yael"}}
     (ROOT / "motion_pictures.json").write_text(json.dumps(mp, ensure_ascii=False, indent=1) + "\n")
     (ROOT / "index.html").write_text(sala(index))
     shell = ["./", "index.html", "assets/sala.css", "assets/sala.js", "assets/icon.svg", "assets/waetz.webp", "assets/asimov.webp",
@@ -330,7 +399,7 @@ def build():
 def sala(index):
     cards = []
     for f in index:
-        cast = f.get("cast_note") or " · ".join("wætz" if c == "waetz" else "Asimov" for c in f["cast"])
+        cast = f.get("cast_note") or " · ".join(nm(c) for c in f["cast"])
         cards.append(f"""<a class="card" href="films/{f['slug']}/">
 <span class="poster"><img src="films/{f['slug']}/poster.jpg" alt="{E(f['title'])}" loading="lazy" width="720" height="1280"></span>
 <span class="meta"><span class="slug">/{E(f['slug'])}</span><span class="t{' long' if (' ' not in f['title'] and len(f['title']) > 14) else ''}">{E(f['title']).replace('opensourcesince', 'opensource<wbr>since')}</span><span class="s">{E(f['subtitle'])}</span>
@@ -363,9 +432,9 @@ def sala(index):
 <h2>Elenco</h2>
 <div class="cast2">
 <article class="person"><img src="assets/waetz.webp" alt="" width="260" height="435" loading="lazy"><div><h3>wætz</h3><p class="role">voz raíz · la idea</p>
-<dl><dt>EN</dt><dd>tiny-voca F2 “nous girl”</dd><dt>ES</dt><dd>tiny-voca-latam es-419 F2</dd></dl><a class="mono" href="cast/waetz.json">cast/waetz.json</a></div></article>
+<dl><dt>EN</dt><dd>tiny-voca F2 “nous girl”</dd><dt>ES</dt><dd>tiny-voca-latam es-419 F2</dd><dt>desde #ELENCO</dt><dd>M2 +2.0 · test pilot (cli.llc)</dd></dl><a class="mono" href="cast/waetz.json">cast/waetz.json</a></div></article>
 <article class="person"><img src="assets/asimov.webp" alt="" width="210" height="365" loading="lazy"><div><h3>Asimov</h3><p class="role">voz de construcción · el plan</p>
-<dl><dt>EN</dt><dd>tiny-voca M2 “hermes-agent”</dd><dt>ES</dt><dd>tiny-voca-latam es-419 M2</dd></dl><a class="mono" href="cast/asimov.json">cast/asimov.json</a></div></article>
+<dl><dt>EN</dt><dd>tiny-voca M2 “hermes-agent”</dd><dt>ES</dt><dd>tiny-voca-latam es-419 M2</dd><dt>desde #ELENCO</dt><dd>F2 −1.5 · body (cli.llc)</dd></dl><a class="mono" href="cast/asimov.json">cast/asimov.json</a></div></article>
 </div>
 </section>
 <section id="reglas">
@@ -375,7 +444,7 @@ def sala(index):
 </section>
 </main>
 <footer>
-<p>Películas: CC BY-SA 4.0 (#opensourcesince1517 y #CLI🍊LLC: CC BY 4.0, elegida por Yael) · código: GPL-3.0 · voces: tiny-voca (Apache-2.0), tiny-voca-latam (GPL-3.0) · Asimov 1 © Menlo Research, CERN-OHL-S-2.0. <b>Licencias pendientes de la decisión de Yael.</b></p>
+<p>Películas: CC BY-SA 4.0 (#opensourcesince1517, #CLI🍊LLC y #ELENCO: CC BY 4.0, elegida por Yael) · código: GPL-3.0 · voces: tiny-voca (Apache-2.0), tiny-voca-latam (GPL-3.0) · Asimov 1 © Menlo Research, CERN-OHL-S-2.0. <b>Licencias pendientes de la decisión de Yael.</b></p>
 <p class="mono"><a href="motion_pictures.json">motion_pictures.json</a> · <a href="{REPO}">código fuente</a></p>
 <p class="mono">L:// Instituto Luterano Latinoamericano · Yæl Méndez · #opensourceware</p>
 </footer>
@@ -388,10 +457,10 @@ def film_page(m, F):
     rel = "../../"
     rows = "".join(
         f'<li data-s="{ln["start"]}" data-e="{ln["end"]}"><button type="button" class="ln" data-seek="{ln["start"]}"><span class="tc">{fmt(ln["start"])}</span>'
-        f'<span class="who {ln["character"]}">{"wætz" if ln["character"] == "waetz" else "Asimov"} · {ln["speaker"]}</span>'
+        f'<span class="who {ln["character"]}">{E(nm(ln["character"]))} · {E(ln["speaker"])}</span>'
         f'<span class="tx">{E(ln["text"].get("es") or "")}</span><span class="tx en">{E(ln["text"].get("en") or "")}</span></button></li>'
         for ln in m["script"])
-    voices = "".join(f'<tr><td>{"wætz" if v["character"] == "waetz" else "Asimov"}</td><td>{E(v["short"])} · {v["voice"]}{(" “" + v["nickname"] + "”") if v.get("nickname") else ""}</td><td>{E(v["short_license"])}</td></tr>' for v in m["voices"])
+    voices = "".join(f'<tr><td>{E(nm(v["character"]))}</td><td>{E(v["short"])} · {E(v["voice"])}{(" “" + v["nickname"] + "”") if v.get("nickname") else ""}</td><td>{E(v["short_license"])}</td></tr>' for v in m["voices"])
     srcs = "".join(f'<li>{E(s["what"])} — {E(s["credit"])} · <i>{E(s["license"])}</i></li>' for s in F["sources"])
     molt = "".join(f"<li>{E(x)}</li>" for x in m["molt"])
     deflang = "en" if m["language"] == "en" else "es"

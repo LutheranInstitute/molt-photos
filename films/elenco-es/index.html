@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; media-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Nuestro cast: cinco voces de dos hablantes ONNX locales, cada una presentándose con su propia voz">
+<meta name="theme-color" content="#f3eee3">
+<title>#ELENCO · æ://motion_pictures</title>
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/sala.css">
+</head>
+<body class="film">
+<header class="top"><a class="mark" href="../../index.html" aria-label="sala"><span class="sq y"></span><span class="sq b"></span><span class="sq g"></span><b>æ</b></a><div class="addr"><span>æ://motion_pictures</span><span class="dot">·</span><span>molt.photos</span></div><div class="pr">&gt;_ proyección</div></header>
+<main>
+<p class="back"><a href="../../index.html">← sala</a></p>
+<p class="kick">&gt;_ æ://motion_pictures/elenco-es</p>
+<h1 class="ftitle">#ELENCO</h1>
+<p class="lede">Nuestro cast: cinco voces de dos hablantes ONNX locales, cada una presentándose con su propia voz <span class="mono">· 0:54.4 · es-419</span></p>
+<div class="screen">
+<video id="v" controls playsinline preload="metadata" poster="poster.jpg" width="1080" height="1920">
+<source src="video.mp4" type="video/mp4">
+<track kind="captions" src="captions.es.vtt" srclang="es" label="Español">
+<track kind="captions" src="captions.en.vtt" srclang="en" label="English">
+</video>
+<div class="capbar" aria-live="polite"><span id="cap"></span></div>
+<div class="cc" role="group" aria-label="subtítulos"><span class="mono">CC</span>
+<button type="button" data-lang="es">ES</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="off">off</button></div>
+</div>
+<p class="small">El cuadro ya trae títulos grabados; los subtítulos (WebVTT, del guion del manifiesto) van debajo, sin taparlos.</p>
+<section>
+<h2>Guion</h2>
+<ol class="script" id="script" data-default="es"><li data-s="0.6" data-e="6.51"><button type="button" class="ln" data-seek="0.6"><span class="tc">0:00.6</span><span class="who nous">nous girl · F2</span><span class="tx">Nuestro elenco. Soy nous girl, la voz raíz: la autoridad final es humana.</span><span class="tx en">Our cast. I am nous girl, the root voice: final authority is human.</span></button></li><li data-s="6.809" data-e="12.92"><button type="button" class="ln" data-seek="6.809"><span class="tc">0:06.8</span><span class="who nous">nous girl · F2</span><span class="tx">La voz que origina: intención, juicio y autoridad final, arraigadas en el principal humano.</span><span class="tx en">The originating voice: intent, judgment, and final authority, rooted in the human principal.</span></button></li><li data-s="13.571" data-e="20.09"><button type="button" class="ln" data-seek="13.571"><span class="tc">0:13.6</span><span class="who hermes">hermes-agent · M2</span><span class="tx">Soy hermes-agent, la voz que construye. Ejecuto, conecto y publico los arneses, siempre bajo revisión.</span><span class="tx en">I am hermes-agent, the building voice. I execute, wire, and ship the harnesses, always under review.</span></button></li><li data-s="20.739" data-e="29.59"><button type="button" class="ln" data-seek="20.739"><span class="tc">0:20.7</span><span class="who menlo">menlo-research · M2 −3.5</span><span class="tx">Soy la voz menlo-research, la fuente del cuerpo. Aporta el CAD y el contrato de transporte; el guardia va en tu código, por diseño de ellos.</span><span class="tx en">I am the menlo-research voice, the body&#x27;s source. It supplies the CAD and the transport contract; the guard belongs in your code, by their design.</span></button></li><li data-s="30.242" data-e="36.82"><button type="button" class="ln" data-seek="30.242"><span class="tc">0:30.2</span><span class="who waetz">wætz · M2 +2.0</span><span class="tx">Soy wætz, el piloto de pruebas: el gemelo digital humano. Pregunto, me lo niegan, y derivo la regla yo mismo.</span><span class="tx en">I am wætz, the test pilot: the human digital twin. I ask, am refused, and derive the rule myself.</span></button></li><li data-s="37.12" data-e="43.42"><button type="button" class="ln" data-seek="37.12"><span class="tc">0:37.1</span><span class="who asimov">Asimov · F2 −1.5</span><span class="tx">Soy asimov-agent, la voz encarnada: donde algo corre, y lo que no puede hacer sin una firma.</span><span class="tx en">I am asimov-agent, the embodied voice: where a thing runs, and what it may not do without a signature.</span></button></li><li data-s="43.724" data-e="45.87"><button type="button" class="ln" data-seek="43.724"><span class="tc">0:43.7</span><span class="who duo">wætz + Asimov · M2 +2.0 + F2 −1.5</span><span class="tx">Y juntos narramos esta sala.</span><span class="tx en">And together we narrate this hall.</span></button></li><li data-s="49.984" data-e="52.53"><button type="button" class="ln" data-seek="49.984"><span class="tc">0:50.0</span><span class="who nous">nous girl · F2</span><span class="tx">Cinco voces. Un principal.</span><span class="tx en">Five voices. One principal.</span></button></li></ol>
+<p class="small">Cada voz se presenta con su propia voz: tiny-voca-latam es-419 F2/M2 a velocidad 1.15 en CPU (tools/render.mjs), y luego el desplazamiento de tono de cli.llc (leído como semitonos; cli.llc no da la unidad) con ffmpeg rubberband. La línea 7 la dicen wætz y Asimov a la vez. Las líneas en español son traducciones de Hark del inglés de cli.llc (en primera persona donde se presentan); «la autoridad final es humana» resume la línea de nous girl. tts_input es lo que leyó el sintetizador (respellings como «nus gérl», «érmes éiyent», «uéts»); text.es es el subtítulo. La traducción EN es de Hark, pendiente de revisión de Yael. No se agregan rasgos fuera de cli.llc.</p>
+</section>
+<section class="receipt" id="recibo">
+<h2>📟 Recibo</h2>
+<p class="pend big">approved_by_principal: false — Evidence ≠ Authority: Yael aprueba el corte final.</p>
+<dl class="kv">
+<dt>sha-256 · video.mp4</dt><dd class="hash">7e898334d7d89067b58a05bf7e0bf531a7356a3d03936c65fbf581bf84db1535</dd>
+
+<dt>duración</dt><dd>54.43 s · 1080×1920 · 2,696,987 bytes</dd>
+<dt>elenco</dt><dd>cinco voces: nous girl, hermes-agent, menlo-research, wætz y Asimov (wætz = M2 +2.0, Asimov = F2 −1.5)</dd>
+<dt>licencia película</dt><dd>CC BY 4.0 <i>(elegida por Yael: «más libre»)</i></dd>
+<dt>licencia código</dt><dd>GPL-3.0-or-later</dd>
+</dl>
+<h3>Voces y modelos</h3>
+<div class="tw"><table><tr><th>personaje</th><th>modelo · voz</th><th>licencia</th></tr><tr><td>nous girl</td><td>tiny-voca-latam es-419 · F2</td><td>GPL-3.0 · modelo base Apache-2.0</td></tr><tr><td>hermes-agent</td><td>tiny-voca-latam es-419 · M2</td><td>GPL-3.0 · modelo base Apache-2.0</td></tr><tr><td>menlo-research</td><td>tiny-voca-latam es-419 · M2 −3.5</td><td>GPL-3.0 · modelo base Apache-2.0</td></tr><tr><td>wætz</td><td>tiny-voca-latam es-419 · M2 +2.0</td><td>GPL-3.0 · modelo base Apache-2.0</td></tr><tr><td>Asimov</td><td>tiny-voca-latam es-419 · F2 −1.5</td><td>GPL-3.0 · modelo base Apache-2.0</td></tr></table></div>
+<p class="small">Built-in synthetic speakers of open models. No person&#x27;s voice was cloned. Consent records of the upstream training speakers were not re-verified for this release. Ninguna voz se clona sin permiso de la persona.</p>
+<h3>Fuentes</h3><ul class="srcs"><li>cli.llc (301 → myaelmendez.github.io), sección «five voices · derived from two local ONNX speakers, each proven distinct by measured spectral centroid»: nombres, códigos, roles, Hz y descripciones de nous girl, hermes-agent, wætz, menlo-research y asimov-agent — Yæl Méndez · MYaelMendez/MYaelMendez.github.io · <i>cita (leído 2026-11-30)</i></li><li>Menlo Research, upstream del CAD Asimov-1 (mencionado como en cli.llc; sin aval) — Menlo Research · <i>CERN-OHL-S-2.0 (CAD)</i></li><li>centroides espectrales medidos de cada línea (librosa), centroids.json en el taller — Hark · tools/film_elenco.py · <i>dato medido</i></li><li>æ dude: dibujo de una sola línea (picasso/ae-logo-picasso-draw.mp4, a 1.8×) y encendido neón (neon/ae-logo-neon-live.mp4, con su zumbido) — æ dude · Yael Méndez · Lutheran Institute · <i>CC BY 4.0</i></li><li>música: progresión procedural original en Fa (F-C-Dm-Bb-F-C-Bb-C, 76 bpm), sintetizada en Python — L:// LAB · <i>CC BY 4.0 (con la película)</i></li><li>glifos de una sola línea por voz (raíz, arnés, fuente→CAD, pregunta→alto→regla, cuerpo→firma), tipografía y animación (Picasso line intelligence), PIL + ffmpeg en CPU — Hark para Yael Méndez · tools/film_elenco.py · <i>CC BY 4.0 (imagen) · GPL-3.0-or-later (código)</i></li><li>tipografías: Nimbus Sans Narrow Bold (URW base35), JetBrains Mono, DejaVu Sans Bold — URW++ / JetBrains / DejaVu · <i>AGPL-3.0 con excepción de fuentes / OFL-1.1 / licencia DejaVu</i></li></ul>
+<h3>Muda</h3><ol class="moltlist"><li>🛬 brief: presentar el elenco de cli.llc, cada voz con su propia voz, sin rasgos inventados</li><li>💧 voz: tiny-voca-latam es-419 F2/M2 + desplazamientos de cli.llc, en CPU</li><li>🦞 muda: 4 escenas de línea (un glifo por voz) + æ dude (línea → neón), 30 fps, 1080×1920</li><li>🧶 tejido: voz + progresión con ducking + zumbido neón, −16 LUFS</li><li>📟 recibo: este manifiesto, con los Hz de cli.llc y los medidos</li></ol>
+<p class="mono"><a href="manifest.json">manifest.json</a> · <a href="video.mp4" download>video.mp4</a> · <a href="poster.png">poster.png</a> · <a href="captions.es.vtt">es.vtt</a> · <a href="captions.en.vtt">en.vtt</a></p>
+</section>
+</main>
+<footer><p class="mono">Many agents. One principal. HUMAN://ROOT.</p></footer>
+<script src="../../assets/sala.js"></script>
+</body>
+</html>

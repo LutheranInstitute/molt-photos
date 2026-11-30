@@ -1,0 +1,406 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "slug": "elenco-es",
+ "address": "æ://motion_pictures/elenco-es",
+ "public_view": "https://molt.photos/elenco-es",
+ "title": "#ELENCO",
+ "subtitle": "Nuestro cast: cinco voces de dos hablantes ONNX locales, cada una presentándose con su propia voz",
+ "duration": 54.43,
+ "video": {
+  "file": "video.mp4",
+  "width": 1080,
+  "height": 1920,
+  "bytes": 2696987,
+  "container": "mp4/h264+aac"
+ },
+ "poster": "poster.jpg",
+ "poster_png": "poster.png",
+ "derived_from": null,
+ "language": "es-419",
+ "cast": [
+  {
+   "id": "nous",
+   "credit": "nous girl (F2)",
+   "voice": "nous-es"
+  },
+  {
+   "id": "hermes",
+   "credit": "hermes-agent (M2)",
+   "voice": "hermes-es"
+  },
+  {
+   "id": "menlo",
+   "credit": "menlo-research (M2 −3.5)",
+   "voice": "menlo-es"
+  },
+  {
+   "id": "waetz",
+   "credit": "wætz (M2 +2.0)",
+   "voice": "waetz-es"
+  },
+  {
+   "id": "asimov",
+   "credit": "asimov-agent (F2 −1.5)",
+   "voice": "asimov-es"
+  }
+ ],
+ "cast_note": "cinco voces: nous girl, hermes-agent, menlo-research, wætz y Asimov (wætz = M2 +2.0, Asimov = F2 −1.5)",
+ "voices": [
+  {
+   "model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)",
+   "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+   "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
+   "short": "tiny-voca-latam es-419",
+   "short_license": "GPL-3.0 · modelo base Apache-2.0",
+   "language": "es-419",
+   "character": "nous",
+   "voice": "F2",
+   "base_speaker": "F2",
+   "pitch_shift_semitones": 0.0,
+   "cli_llc": {
+    "code": "F2",
+    "role": "ROOT VOICE",
+    "spectral_centroid_hz": 2663
+   },
+   "shift_method": "none",
+   "id": "nous-es"
+  },
+  {
+   "model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)",
+   "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+   "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
+   "short": "tiny-voca-latam es-419",
+   "short_license": "GPL-3.0 · modelo base Apache-2.0",
+   "language": "es-419",
+   "character": "hermes",
+   "voice": "M2",
+   "base_speaker": "M2",
+   "pitch_shift_semitones": 0.0,
+   "cli_llc": {
+    "code": "M2",
+    "role": "BUILD VOICE",
+    "spectral_centroid_hz": 2906
+   },
+   "shift_method": "none",
+   "id": "hermes-es"
+  },
+  {
+   "model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)",
+   "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+   "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
+   "short": "tiny-voca-latam es-419",
+   "short_license": "GPL-3.0 · modelo base Apache-2.0",
+   "language": "es-419",
+   "character": "menlo",
+   "voice": "M2 −3.5",
+   "base_speaker": "M2",
+   "pitch_shift_semitones": -3.5,
+   "cli_llc": {
+    "code": "M2 −3.5",
+    "role": "UPSTREAM",
+    "spectral_centroid_hz": 2363
+   },
+   "shift_method": "ffmpeg rubberband pitch=2^(st/12), formant shifted",
+   "id": "menlo-es"
+  },
+  {
+   "model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)",
+   "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+   "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
+   "short": "tiny-voca-latam es-419",
+   "short_license": "GPL-3.0 · modelo base Apache-2.0",
+   "language": "es-419",
+   "character": "waetz",
+   "voice": "M2 +2.0",
+   "base_speaker": "M2",
+   "pitch_shift_semitones": 2.0,
+   "cli_llc": {
+    "code": "M2 +2.0",
+    "role": "TEST PILOT",
+    "spectral_centroid_hz": 3491
+   },
+   "shift_method": "ffmpeg rubberband pitch=2^(st/12), formant shifted",
+   "id": "waetz-es"
+  },
+  {
+   "model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)",
+   "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+   "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
+   "short": "tiny-voca-latam es-419",
+   "short_license": "GPL-3.0 · modelo base Apache-2.0",
+   "language": "es-419",
+   "character": "asimov",
+   "voice": "F2 −1.5",
+   "base_speaker": "F2",
+   "pitch_shift_semitones": -1.5,
+   "cli_llc": {
+    "code": "F2 −1.5",
+    "role": "BODY",
+    "spectral_centroid_hz": 1459
+   },
+   "shift_method": "ffmpeg rubberband pitch=2^(st/12), formant shifted",
+   "id": "asimov-es"
+  }
+ ],
+ "voice_note": "Built-in synthetic speakers of open models. No person's voice was cloned. Consent records of the upstream training speakers were not re-verified for this release.",
+ "captions": {
+  "es": "captions.es.vtt",
+  "en": "captions.en.vtt"
+ },
+ "script": [
+  {
+   "n": 1,
+   "start": 0.6,
+   "end": 6.51,
+   "speaker": "F2",
+   "character": "nous",
+   "text": {
+    "es": "Nuestro elenco. Soy nous girl, la voz raíz: la autoridad final es humana.",
+    "en": "Our cast. I am nous girl, the root voice: final authority is human."
+   },
+   "tts_input": "Nuestro elenco. Soy nus gérl, la voz raíz: la autoridad final, es humana.",
+   "measured_centroid_hz": {
+    "nous": 2010
+   }
+  },
+  {
+   "n": 2,
+   "start": 6.809,
+   "end": 12.92,
+   "speaker": "F2",
+   "character": "nous",
+   "text": {
+    "es": "La voz que origina: intención, juicio y autoridad final, arraigadas en el principal humano.",
+    "en": "The originating voice: intent, judgment, and final authority, rooted in the human principal."
+   },
+   "tts_input": "La voz que origina: intención, juicio, y autoridad final, arraigadas en el principal humano.",
+   "measured_centroid_hz": {
+    "nous": 1998
+   }
+  },
+  {
+   "n": 3,
+   "start": 13.571,
+   "end": 20.09,
+   "speaker": "M2",
+   "character": "hermes",
+   "text": {
+    "es": "Soy hermes-agent, la voz que construye. Ejecuto, conecto y publico los arneses, siempre bajo revisión.",
+    "en": "I am hermes-agent, the building voice. I execute, wire, and ship the harnesses, always under review."
+   },
+   "tts_input": "Soy érmes éiyent, la voz que construye. Ejecuto, conecto, y publico los arneses, siempre bajo revisión.",
+   "measured_centroid_hz": {
+    "hermes": 2125
+   }
+  },
+  {
+   "n": 4,
+   "start": 20.739,
+   "end": 29.59,
+   "speaker": "M2 −3.5",
+   "character": "menlo",
+   "text": {
+    "es": "Soy la voz menlo-research, la fuente del cuerpo. Aporta el CAD y el contrato de transporte; el guardia va en tu código, por diseño de ellos.",
+    "en": "I am the menlo-research voice, the body's source. It supplies the CAD and the transport contract; the guard belongs in your code, by their design."
+   },
+   "tts_input": "Soy la voz ménlo rísérch, la fuente del cuerpo. Aporta el cad, y el contrato de transporte; el guardia va en tu código, por diseño de ellos.",
+   "measured_centroid_hz": {
+    "menlo": 1404
+   }
+  },
+  {
+   "n": 5,
+   "start": 30.242,
+   "end": 36.82,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Soy wætz, el piloto de pruebas: el gemelo digital humano. Pregunto, me lo niegan, y derivo la regla yo mismo.",
+    "en": "I am wætz, the test pilot: the human digital twin. I ask, am refused, and derive the rule myself."
+   },
+   "tts_input": "Soy uéts, el piloto de pruebas: el gemelo digital humano. Pregunto, me lo niegan, y derivo la regla yo mismo.",
+   "measured_centroid_hz": {
+    "waetz": 1721
+   }
+  },
+  {
+   "n": 6,
+   "start": 37.12,
+   "end": 43.42,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Soy asimov-agent, la voz encarnada: donde algo corre, y lo que no puede hacer sin una firma.",
+    "en": "I am asimov-agent, the embodied voice: where a thing runs, and what it may not do without a signature."
+   },
+   "tts_input": "Soy ásimov éiyent, la voz encarnada: donde algo corre, y lo que no puede hacer sin una firma.",
+   "measured_centroid_hz": {
+    "asimov": 1679
+   }
+  },
+  {
+   "n": 7,
+   "start": 43.724,
+   "end": 45.87,
+   "speaker": "M2 +2.0 + F2 −1.5",
+   "character": "duo",
+   "text": {
+    "es": "Y juntos narramos esta sala.",
+    "en": "And together we narrate this hall."
+   },
+   "tts_input": "Y juntos narramos esta sala.",
+   "measured_centroid_hz": {
+    "waetz": 2655,
+    "asimov": 2118
+   }
+  },
+  {
+   "n": 8,
+   "start": 49.984,
+   "end": 52.53,
+   "speaker": "F2",
+   "character": "nous",
+   "text": {
+    "es": "Cinco voces. Un principal.",
+    "en": "Five voices. One principal."
+   },
+   "tts_input": "Cinco voces. Un principal.",
+   "measured_centroid_hz": {
+    "nous": 2200
+   }
+  }
+ ],
+ "script_note": "Cada voz se presenta con su propia voz: tiny-voca-latam es-419 F2/M2 a velocidad 1.15 en CPU (tools/render.mjs), y luego el desplazamiento de tono de cli.llc (leído como semitonos; cli.llc no da la unidad) con ffmpeg rubberband. La línea 7 la dicen wætz y Asimov a la vez. Las líneas en español son traducciones de Hark del inglés de cli.llc (en primera persona donde se presentan); «la autoridad final es humana» resume la línea de nous girl. tts_input es lo que leyó el sintetizador (respellings como «nus gérl», «érmes éiyent», «uéts»); text.es es el subtítulo. La traducción EN es de Hark, pendiente de revisión de Yael. No se agregan rasgos fuera de cli.llc.",
+ "molt": [
+  "🛬 brief: presentar el elenco de cli.llc, cada voz con su propia voz, sin rasgos inventados",
+  "💧 voz: tiny-voca-latam es-419 F2/M2 + desplazamientos de cli.llc, en CPU",
+  "🦞 muda: 4 escenas de línea (un glifo por voz) + æ dude (línea → neón), 30 fps, 1080×1920",
+  "🧶 tejido: voz + progresión con ducking + zumbido neón, −16 LUFS",
+  "📟 recibo: este manifiesto, con los Hz de cli.llc y los medidos"
+ ],
+ "license": {
+  "film": "CC-BY-4.0",
+  "film_url": "https://creativecommons.org/licenses/by/4.0/",
+  "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+  "attribution": "#ELENCO · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+  "code": "GPL-3.0-or-later (tools/build.py, tools/film_elenco.py)",
+  "voice_models": {
+   "tiny-voca-es": "Apache-2.0",
+   "tiny-voca-latam": "GPL-3.0-or-later"
+  },
+  "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute"
+ },
+ "credits": {
+  "direction": "Yael Méndez (principal; corte sin aprobar)",
+  "voices": [
+   "nous girl · tiny-voca-latam es-419 F2",
+   "hermes-agent · M2",
+   "menlo-research · M2 −3.5",
+   "wætz · M2 +2.0",
+   "asimov-agent · F2 −1.5"
+  ],
+  "ae_dude": "æ dude · Yael Méndez · Lutheran Institute (CC BY 4.0)",
+  "build": "Hark (agente), $0: CPU, sin GPU ni servicios pagos"
+ },
+ "sha256": "7e898334d7d89067b58a05bf7e0bf531a7356a3d03936c65fbf581bf84db1535",
+ "approved_by_principal": false,
+ "receipt": {
+  "emoji": "📟",
+  "script": "script[] in this manifest",
+  "voices_models": [
+   "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map) · F2",
+   "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map) · M2",
+   "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map) · M2 −3.5",
+   "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map) · M2 +2.0",
+   "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map) · F2 −1.5"
+  ],
+  "sources": [
+   {
+    "what": "cli.llc (301 → myaelmendez.github.io), sección «five voices · derived from two local ONNX speakers, each proven distinct by measured spectral centroid»: nombres, códigos, roles, Hz y descripciones de nous girl, hermes-agent, wætz, menlo-research y asimov-agent",
+    "credit": "Yæl Méndez · MYaelMendez/MYaelMendez.github.io",
+    "license": "cita (leído 2026-11-30)",
+    "url": "https://cli.llc"
+   },
+   {
+    "what": "Menlo Research, upstream del CAD Asimov-1 (mencionado como en cli.llc; sin aval)",
+    "credit": "Menlo Research",
+    "license": "CERN-OHL-S-2.0 (CAD)",
+    "url": "https://github.com/menloresearch/asimov-1"
+   },
+   {
+    "what": "centroides espectrales medidos de cada línea (librosa), centroids.json en el taller",
+    "credit": "Hark · tools/film_elenco.py",
+    "license": "dato medido"
+   },
+   {
+    "what": "æ dude: dibujo de una sola línea (picasso/ae-logo-picasso-draw.mp4, a 1.8×) y encendido neón (neon/ae-logo-neon-live.mp4, con su zumbido)",
+    "credit": "æ dude · Yael Méndez · Lutheran Institute",
+    "license": "CC BY 4.0",
+    "url": "https://lutheraninstitute.github.io/ae-dude/"
+   },
+   {
+    "what": "música: progresión procedural original en Fa (F-C-Dm-Bb-F-C-Bb-C, 76 bpm), sintetizada en Python",
+    "credit": "L:// LAB",
+    "license": "CC BY 4.0 (con la película)"
+   },
+   {
+    "what": "glifos de una sola línea por voz (raíz, arnés, fuente→CAD, pregunta→alto→regla, cuerpo→firma), tipografía y animación (Picasso line intelligence), PIL + ffmpeg en CPU",
+    "credit": "Hark para Yael Méndez · tools/film_elenco.py",
+    "license": "CC BY 4.0 (imagen) · GPL-3.0-or-later (código)"
+   },
+   {
+    "what": "tipografías: Nimbus Sans Narrow Bold (URW base35), JetBrains Mono, DejaVu Sans Bold",
+    "credit": "URW++ / JetBrains / DejaVu",
+    "license": "AGPL-3.0 con excepción de fuentes / OFL-1.1 / licencia DejaVu"
+   }
+  ],
+  "license": {
+   "film": "CC-BY-4.0",
+   "film_url": "https://creativecommons.org/licenses/by/4.0/",
+   "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+   "attribution": "#ELENCO · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+   "code": "GPL-3.0-or-later (tools/build.py, tools/film_elenco.py)",
+   "voice_models": {
+    "tiny-voca-es": "Apache-2.0",
+    "tiny-voca-latam": "GPL-3.0-or-later"
+   },
+   "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute"
+  },
+  "sha256": "7e898334d7d89067b58a05bf7e0bf531a7356a3d03936c65fbf581bf84db1535",
+  "sha256_of": "video.mp4",
+  "master": null,
+  "approved_by_principal": false,
+  "principal": "Yael Méndez",
+  "rules": [
+   "Ninguna voz se clona sin permiso de la persona.",
+   "Evidence ≠ Authority: Yael aprueba el corte final.",
+   "Many agents. One principal. HUMAN://ROOT."
+  ],
+  "created": "2026-11-30",
+  "built_by": "Hark (agent) for Yael Méndez · tools/build.py"
+ },
+ "notes": {
+  "centroids": {
+   "cli_llc_hz": {
+    "nous": 2663,
+    "hermes": 2906,
+    "waetz": 3491,
+    "menlo": 2363,
+    "asimov": 1459
+   },
+   "measured_hz_mean": {
+    "nous": 2069,
+    "hermes": 2125,
+    "menlo": 1404,
+    "waetz": 2188,
+    "asimov": 1898
+   },
+   "method": "librosa spectral_centroid, n_fft 2048, hop 512, mean over frames with RMS > 10% of the line's max; native sample rate",
+   "match": false,
+   "note": "Los centroides medidos en estas líneas NO coinciden con los de cli.llc (método y textos de cli.llc desconocidos). En pantalla se muestran ambos valores: «cli.llc» y «medido aquí»."
+  },
+  "cast_change": "Desde esta película: wætz = M2 +2.0 (test pilot), Asimov = F2 −1.5 (body), como en cli.llc (Yael, 2026-11-30). Las películas anteriores a clillc-es usaron el elenco inverso.",
+  "menlo": "menlo-research se refiere a Menlo Research real (upstream del CAD Asimov-1). Se usa solo la redacción de cli.llc; no implica aval de Menlo Research.",
+  "pitch_unit": "cli.llc escribe +2.0 / −3.5 / −1.5 sin unidad; aquí se aplicaron como semitonos."
+ }
+}

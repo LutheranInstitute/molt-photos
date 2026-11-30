@@ -22,6 +22,28 @@
  "season": 1,
  "films": [
   {
+   "slug": "elenco-es",
+   "address": "æ://motion_pictures/elenco-es",
+   "title": "#ELENCO",
+   "subtitle": "Nuestro cast: cinco voces de dos hablantes ONNX locales, cada una presentándose con su propia voz",
+   "duration": 54.43,
+   "language": "es-419",
+   "cast": [
+    "nous",
+    "hermes",
+    "menlo",
+    "waetz",
+    "asimov"
+   ],
+   "manifest": "films/elenco-es/manifest.json",
+   "page": "films/elenco-es/",
+   "cast_note": "cinco voces · wætz M2 +2.0 · Asimov F2 −1.5",
+   "poster": "films/elenco-es/poster.jpg",
+   "sha256": "7e898334d7d89067b58a05bf7e0bf531a7356a3d03936c65fbf581bf84db1535",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0"
+  },
+  {
    "slug": "clillc-es",
    "address": "æ://motion_pictures/clillc-es",
    "title": "#CLI🍊LLC",
@@ -130,5 +152,11 @@
   "Evidence ≠ Authority: Yael aprueba el corte final.",
   "Many agents. One principal. HUMAN://ROOT."
  ],
- "updated": "2026-11-30"
+ "updated": "2026-11-30",
+ "cast_current": {
+  "waetz": "M2 +2.0 (test pilot)",
+  "asimov": "F2 −1.5 (body)",
+  "since": "elenco-es, 2026-11-30",
+  "source": "cli.llc; Yael"
+ }
 }
