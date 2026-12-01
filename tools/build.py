@@ -277,6 +277,78 @@ FILMS.insert(0, {
              "🦞 muda: 4 escenas de línea (un glifo por voz) + æ dude (línea → neón), 30 fps, 1080×1920", "🧶 tejido: voz + progresión con ducking + zumbido neón, −16 LUFS",
              "📟 recibo: este manifiesto, con los Hz de cli.llc y los medidos"]})
 
+# ---------- Opensourceware since 1517 (es-419) · tools/film_oswware.py ----------
+OW_DIR = "/workspace/work/film/osw-since-1517-es"
+_OW = json.load(open(OW_DIR + "/script.json"))
+_OW_T = {"1": 1.3, "2": 6.249, "3": 11.343, "4": 14.209, "5": 16.771, "6": 22.943, "7": 26.884, "8": 32.069, "9": 34.701,
+         "10": 42.502, "11": 44.7, "12": 46.516, "13": 53.845}   # = film_oswware.py timeline (VO start, s)
+def _owdur(n, who):
+    import wave
+    w = wave.open(f"{OW_DIR}/vo/{n:02d}-{who}.wav"); return round(w.getnframes() / w.getframerate(), 2)
+OW_SCRIPT = [{"n": l["n"], "start": _OW_T[str(l["n"])], "end": round(_OW_T[str(l["n"])] + _owdur(l["n"], l["who"]), 2),
+              "speaker": {"waetz": "M2 +2.0", "asimov": "F2 −1.5"}[l["who"]], "character": l["who"],
+              "text": {"es": l["es"], "en": l["en"]}, "tts_input": l["say"]} for l in _OW]
+OW_LIC = {"film": "CC-BY-4.0", "film_url": "https://creativecommons.org/licenses/by/4.0/",
+          "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+          "attribution": "Opensourceware since 1517 · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+          "code": "GPL-3.0-or-later (tools/build.py, tools/film_oswware.py)",
+          "voice_models": {"tiny-voca-es": "Apache-2.0", "tiny-voca-latam": "GPL-3.0-or-later"},
+          "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+          "cad": "FreeCAD 1.0 (LGPL-2.1-or-later) · Agentic-CAD = fork público de FreeCAD de Yael (LGPL-2.1-or-later); el modelo 3D es un prototipo no publicado en el fork"}
+FILMS.insert(0, {
+    "slug": "opensourceware-since-1517-es", "title": "Opensourceware since 1517",
+    "title_alt": "Open source no es solo código: es ware, cosas que cualquiera puede hacer. De 1517 a la línea que se vuelve objeto",
+    "language": "es-419", "src": OW_DIR + "/final.mp4", "created": "2026-12-01", "license": OW_LIC,
+    "license_label": "CC BY 4.0 <i>(elegida por Yael: «más libre»)</i>", "poster_png": "poster.png",
+    "cast": [{"id": "waetz", "credit": "voz de wætz (narración, M2 +2.0)", "voice": "waetz-es"},
+             {"id": "asimov", "credit": "voz de Asimov (narración, F2 −1.5)", "voice": "asimov-es"}],
+    "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5), alternadas; los personajes no aparecen en pantalla",
+    "index_cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5)",
+    "voices": ["waetz-es", "asimov-es"], "script": OW_SCRIPT,
+    "script_note": ("Narración alternada wætz (M2 +2.0) / Asimov (F2 −1.5): tiny-voca-latam es-419 a velocidad 1.15 en CPU (tools/render.mjs), "
+                    "desplazamiento de tono en semitonos con ffmpeg rubberband y recorte del silencio del sintetizador. "
+                    "tts_input es lo que leyó el sintetizador (respellings como «óupen sórs», «óupen sórs wer», «Eyéntic CAD», «Fri CAD», «fórk»); text.es es el subtítulo. "
+                    "Título en pantalla tal como lo escribió Yael. Guion de Hark sobre la idea de Yael; la traducción EN es de Hark, pendiente de revisión de Yael. "
+                    "Distinta de #opensourcesince1517: reutiliza sus hechos y fuentes, no su guion."),
+    "notes": {"door": "Las 95 tesis (31 oct 1517) son un hecho; clavarlas en la puerta se marca «Según la tradición».",
+              "fork": ("«Un fork, antes de la palabra» es metáfora. El Septembertestament (1522) no fue la primera Biblia en alemán: hubo 18 Biblias impresas en alemán desde 1466 (Mentelin). "
+                       "El brief decía «el primer fork»; se suavizó a «un fork»."),
+              "open_source_date": "OSI fecha la sesión en Palo Alto el 3 feb 1998; el relato de Christine Peterson (2018) ubica la reunión clave el 5 feb 1998. En pantalla se muestran ambas.",
+              "opensourceware_word": ("La palabra «opensourceware» ya circulaba: el dominio opensourceware.net fue capturado por la Wayback Machine el 23 may 2002. "
+                                      "No se afirma que Yael la haya acuñado; la película dice que Yael la vive."),
+              "agentic_cad": ("Las imágenes 1D→2D→3D son del prototipo æ dude · Agentic-CAD (30 nov 2026): generado con FreeCAD 1.0 sin cabeza (binarios de Debian), "
+                              "no con una compilación del fork MYaelMendez/Agentic-CAD; el modelo aún no está en el fork. En pantalla: «prototipo Agentic-CAD … motor: FreeCAD 1.0». "
+                              "«Listo para imprimir» = STL estanco de 127 mm de alto; no se ha impreso."),
+              "signature": "El recuadro «FIRMA DEL PRINCIPAL» queda vacío a propósito: approved_by_principal: false."},
+    "sources": [
+        {"what": "1517: 95 tesis de Lutero, Wittenberg, 31 oct 1517, para un debate académico; la clavada en la puerta es tradición; la imprenta las difundió en pocas semanas",
+         "credit": "Encyclopaedia Britannica, «Ninety-five Theses»", "license": "cita factual", "url": "https://www.britannica.com/event/Ninety-five-Theses"},
+        {"what": "1522: Septembertestament, traducción de Lutero del Nuevo Testamento al alemán (apoyada en el griego de Erasmo, 1519); 18 Biblias impresas en alemán entre 1466 y 1522",
+         "credit": "Stiftung Luthergedenkstätten, «Luthers Septembertestament» (2022)", "license": "cita factual", "url": "https://www.luthermuseen.de/news/luthers-septembertestament-0"},
+        {"what": "Mentelin-Bibel (1466), primera Biblia impresa en alemán", "credit": "Library of Congress, «The Mentelin Bible»", "license": "cita factual", "url": "https://www.loc.gov/item/2021667069"},
+        {"what": "1998: la etiqueta «open source» nace en una sesión de estrategia el 3 feb 1998 en Palo Alto; la propuso Christine Peterson",
+         "credit": "Open Source Initiative, «History of the OSI»", "license": "CC BY 4.0", "url": "https://opensource.org/history"},
+        {"what": "relato de primera mano de Christine Peterson (ubica la reunión clave el 5 feb 1998)",
+         "credit": "Christine Peterson, «How I coined the term 'open source'», opensource.com, 2018", "license": "CC BY-SA 4.0", "url": "https://opensource.com/article/18/2/coining-term-open-source-software"},
+        {"what": "uso previo de «opensourceware»: opensourceware.net capturado el 23 may 2002",
+         "credit": "Internet Archive, Wayback Machine (CDX)", "license": "cita factual", "url": "https://web.archive.org/web/20020523075243/http://www.opensourceware.net/"},
+        {"what": "Agentic-CAD: fork público de FreeCAD de Yael (MYaelMendez/Agentic-CAD), LGPL-2.1-or-later",
+         "credit": "Yael Méndez · FreeCAD project", "license": "LGPL-2.1-or-later", "url": "https://github.com/MYaelMendez/Agentic-CAD"},
+        {"what": "imágenes 1D línea → 2D boceto → 3D sólido (ae-dude-agentic-cad-preview.mp4) y hoja TechDraw (ae-dude-drawing-sheet.png) del prototipo æ dude · Agentic-CAD, generados con FreeCAD 1.0 sin cabeza en CPU",
+         "credit": "Hark para Yael Méndez · æ dude © Yael Méndez · Lutheran Institute · motor FreeCAD 1.0", "license": "CC BY 4.0 (imágenes) · FreeCAD LGPL-2.1-or-later", "url": "https://www.freecad.org"},
+        {"what": "principio «Evidence ≠ Authority: supervision informs, the human decides»", "credit": "Yael Méndez", "license": "CC BY 4.0 (con la película)"},
+        {"what": "æ dude: dibujo de una sola línea (picasso/ae-logo-picasso-draw.mp4, a 1.8×) y encendido neón (neon/ae-logo-neon-live.mp4, con su zumbido)",
+         "credit": "æ dude · Yael Méndez · Lutheran Institute", "license": "CC BY 4.0", "url": "https://lutheraninstitute.github.io/ae-dude/"},
+        {"what": "música: progresión procedural original en Mi (E-B-C#m-A-E-B-A-B, 74 bpm), sintetizada en Python", "credit": "L:// LAB", "license": "CC BY 4.0 (con la película)"},
+        {"what": "dibujo de línea (código→libro→taza, puerta, prensa, fork, terminal, navegador, firma), tipografía y animación (Picasso line intelligence), PIL + ffmpeg en CPU", "credit": "Hark para Yael Méndez · tools/film_oswware.py", "license": "CC BY 4.0 (imagen) · GPL-3.0-or-later (código)"},
+        {"what": "tipografías: Nimbus Sans Narrow Bold (URW base35), JetBrains Mono, DejaVu Sans Bold", "credit": "URW++ / JetBrains / DejaVu", "license": "AGPL-3.0 con excepción de fuentes / OFL-1.1 / licencia DejaVu"}],
+    "credits": {"direction": "Yael Méndez (principal; idea y título; corte sin aprobar)", "narration": ["wætz · tiny-voca-latam es-419 M2 +2.0", "Asimov · tiny-voca-latam es-419 F2 −1.5"],
+                "cad": ["FreeCAD 1.0 · LGPL-2.1-or-later (motor del prototipo)", "Agentic-CAD · fork público de FreeCAD de Yael Méndez, LGPL-2.1-or-later · prototipo æ dude (no publicado en el fork)"],
+                "ae_dude": "æ dude · Yael Méndez · Lutheran Institute (CC BY 4.0)", "build": "Hark (agente), $0: CPU, sin GPU ni servicios pagos"},
+    "molt": ["🛬 brief: open source no es solo código, es ware; de 1517 a la línea que se vuelve objeto", "💧 voz: tiny-voca-latam es-419 M2 +2.0 / F2 −1.5, en CPU",
+             "🦞 muda: 5 escenas de línea + metraje del prototipo Agentic-CAD (1D→2D→3D) + æ dude (línea → neón), 30 fps, 1080×1920",
+             "🧶 tejido: voz + progresión con ducking + zumbido neón, −16 LUFS", "📟 recibo: este manifiesto; la firma del principal queda pendiente"]})
+
 LIC = {"films": "CC-BY-SA-4.0", "code": "GPL-3.0-or-later", "decision": "pending Yael Méndez (principal)",
        "voice_models": {"tiny-voca": "Apache-2.0", "tiny-voca-es": "Apache-2.0", "tiny-voca-latam": "GPL-3.0-or-later"},
        "asimov_renders": "CERN-OHL-S-2.0 (Asimov 1 © Menlo Research)"}
@@ -385,7 +457,7 @@ def build():
     mp = {"format": "ae.motion_pictures/0.1", "name": "æ://motion_pictures", "public": "https://molt.photos/ (DNS pending)",
           "mirror": "https://lutheraninstitute.github.io/molt-photos/", "principle": "Motion = state.",
           "states": ["🛬", "💧", "🦞", "🧶", "📟"], "house_stars": ["waetz", "asimov"], "cast": ["cast/waetz.json", "cast/asimov.json"],
-          "season": 1, "films": index, "license": LIC, "rules": RULES, "updated": "2026-11-30", "cast_current": {"waetz": "M2 +2.0 (test pilot)", "asimov": "F2 −1.5 (body)", "since": "elenco-es, 2026-11-30", "source": "cli.llc; Yael"}}
+          "season": 1, "films": index, "license": LIC, "rules": RULES, "updated": "2026-12-01", "cast_current": {"waetz": "M2 +2.0 (test pilot)", "asimov": "F2 −1.5 (body)", "since": "elenco-es, 2026-11-30", "source": "cli.llc; Yael"}}
     (ROOT / "motion_pictures.json").write_text(json.dumps(mp, ensure_ascii=False, indent=1) + "\n")
     (ROOT / "index.html").write_text(sala(index))
     shell = ["./", "index.html", "assets/sala.css", "assets/sala.js", "assets/icon.svg", "assets/waetz.webp", "assets/asimov.webp",
@@ -402,7 +474,7 @@ def sala(index):
         cast = f.get("cast_note") or " · ".join(nm(c) for c in f["cast"])
         cards.append(f"""<a class="card" href="films/{f['slug']}/">
 <span class="poster"><img src="films/{f['slug']}/poster.jpg" alt="{E(f['title'])}" loading="lazy" width="720" height="1280"></span>
-<span class="meta"><span class="slug">/{E(f['slug'])}</span><span class="t{' long' if (' ' not in f['title'] and len(f['title']) > 14) else ''}">{E(f['title']).replace('opensourcesince', 'opensource<wbr>since')}</span><span class="s">{E(f['subtitle'])}</span>
+<span class="meta"><span class="slug">/{E(f['slug'])}</span><span class="t{' long' if ((' ' not in f['title'] and len(f['title']) > 14) or max(len(w) for w in f['title'].split()) > 12) else ''}">{E(f['title']).replace('opensourcesince', 'opensource<wbr>since')}</span><span class="s">{E(f['subtitle'])}</span>
 <span class="row"><span class="tag">{E(f['language'])}</span><span class="tag">{fmt(f['duration'])}</span><span class="tag pend">corte sin aprobar</span></span>
 <span class="cast">{cast}</span></span></a>""")
     return head("æ://motion_pictures · molt.photos — la sala", "", "Sala de cine de æ://motion_pictures: wætz y Asimov presentan la primera temporada.") + f"""<body>
@@ -444,7 +516,7 @@ def sala(index):
 </section>
 </main>
 <footer>
-<p>Películas: CC BY-SA 4.0 (#opensourcesince1517, #CLI🍊LLC y #ELENCO: CC BY 4.0, elegida por Yael) · código: GPL-3.0 · voces: tiny-voca (Apache-2.0), tiny-voca-latam (GPL-3.0) · Asimov 1 © Menlo Research, CERN-OHL-S-2.0. <b>Licencias pendientes de la decisión de Yael.</b></p>
+<p>Películas: CC BY-SA 4.0 (Opensourceware since 1517, #ELENCO, #CLI🍊LLC y #opensourcesince1517: CC BY 4.0, elegida por Yael) · código: GPL-3.0 · voces: tiny-voca (Apache-2.0), tiny-voca-latam (GPL-3.0) · Asimov 1 © Menlo Research, CERN-OHL-S-2.0. <b>Licencias pendientes de la decisión de Yael.</b></p>
 <p class="mono"><a href="motion_pictures.json">motion_pictures.json</a> · <a href="{REPO}">código fuente</a></p>
 <p class="mono">L:// Instituto Luterano Latinoamericano · Yæl Méndez · #opensourceware</p>
 </footer>
@@ -470,7 +542,7 @@ def film_page(m, F):
 <main>
 <p class="back"><a href="{rel}index.html">← sala</a></p>
 <p class="kick">&gt;_ {E(m['address'])}</p>
-<h1 class="ftitle{' long' if (' ' not in m['title'] and len(m['title']) > 14) else ''}">{E(m['title'])}</h1>
+<h1 class="ftitle{' long' if ((' ' not in m['title'] and len(m['title']) > 14) or max(len(w) for w in m['title'].split()) > 12) else ''}">{E(m['title'])}</h1>
 <p class="lede">{E(m['subtitle'])} <span class="mono">· {fmt(m['duration'])} · {E(m['language'])}</span></p>
 <div class="screen">
 <video id="v" controls playsinline preload="metadata" poster="poster.jpg" width="{m['video']['width']}" height="{m['video']['height']}">

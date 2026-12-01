@@ -22,6 +22,25 @@
  "season": 1,
  "films": [
   {
+   "slug": "opensourceware-since-1517-es",
+   "address": "æ://motion_pictures/opensourceware-since-1517-es",
+   "title": "Opensourceware since 1517",
+   "subtitle": "Open source no es solo código: es ware, cosas que cualquiera puede hacer. De 1517 a la línea que se vuelve objeto",
+   "duration": 58.3,
+   "language": "es-419",
+   "cast": [
+    "waetz",
+    "asimov"
+   ],
+   "manifest": "films/opensourceware-since-1517-es/manifest.json",
+   "page": "films/opensourceware-since-1517-es/",
+   "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5)",
+   "poster": "films/opensourceware-since-1517-es/poster.jpg",
+   "sha256": "3c343c5c9ec6c279b19c523a3999501f82e0673a4e8c0396775ded461f69c187",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0"
+  },
+  {
    "slug": "elenco-es",
    "address": "æ://motion_pictures/elenco-es",
    "title": "#ELENCO",
@@ -152,7 +171,7 @@
   "Evidence ≠ Authority: Yael aprueba el corte final.",
   "Many agents. One principal. HUMAN://ROOT."
  ],
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "cast_current": {
   "waetz": "M2 +2.0 (test pilot)",
   "asimov": "F2 −1.5 (body)",

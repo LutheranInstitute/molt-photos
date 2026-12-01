@@ -1,0 +1,389 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "slug": "opensourceware-since-1517-es",
+ "address": "æ://motion_pictures/opensourceware-since-1517-es",
+ "public_view": "https://molt.photos/opensourceware-since-1517-es",
+ "title": "Opensourceware since 1517",
+ "subtitle": "Open source no es solo código: es ware, cosas que cualquiera puede hacer. De 1517 a la línea que se vuelve objeto",
+ "duration": 58.3,
+ "video": {
+  "file": "video.mp4",
+  "width": 1080,
+  "height": 1920,
+  "bytes": 2676003,
+  "container": "mp4/h264+aac"
+ },
+ "poster": "poster.jpg",
+ "poster_png": "poster.png",
+ "derived_from": null,
+ "language": "es-419",
+ "cast": [
+  {
+   "id": "waetz",
+   "credit": "voz de wætz (narración, M2 +2.0)",
+   "voice": "waetz-es"
+  },
+  {
+   "id": "asimov",
+   "credit": "voz de Asimov (narración, F2 −1.5)",
+   "voice": "asimov-es"
+  }
+ ],
+ "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5), alternadas; los personajes no aparecen en pantalla",
+ "voices": [
+  {
+   "model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)",
+   "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+   "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
+   "short": "tiny-voca-latam es-419",
+   "short_license": "GPL-3.0 · modelo base Apache-2.0",
+   "language": "es-419",
+   "character": "waetz",
+   "voice": "M2 +2.0",
+   "base_speaker": "M2",
+   "pitch_shift_semitones": 2.0,
+   "cli_llc": {
+    "code": "M2 +2.0",
+    "role": "TEST PILOT",
+    "spectral_centroid_hz": 3491
+   },
+   "shift_method": "ffmpeg rubberband pitch=2^(st/12), formant shifted",
+   "id": "waetz-es"
+  },
+  {
+   "model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)",
+   "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+   "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
+   "short": "tiny-voca-latam es-419",
+   "short_license": "GPL-3.0 · modelo base Apache-2.0",
+   "language": "es-419",
+   "character": "asimov",
+   "voice": "F2 −1.5",
+   "base_speaker": "F2",
+   "pitch_shift_semitones": -1.5,
+   "cli_llc": {
+    "code": "F2 −1.5",
+    "role": "BODY",
+    "spectral_centroid_hz": 1459
+   },
+   "shift_method": "ffmpeg rubberband pitch=2^(st/12), formant shifted",
+   "id": "asimov-es"
+  }
+ ],
+ "voice_note": "Built-in synthetic speakers of open models. No person's voice was cloned. Consent records of the upstream training speakers were not re-verified for this release.",
+ "captions": {
+  "es": "captions.es.vtt",
+  "en": "captions.en.vtt"
+ },
+ "script": [
+  {
+   "n": 1,
+   "start": 1.3,
+   "end": 5.55,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Open source no es solo código. Es ware: cosas que cualquiera puede hacer.",
+    "en": "Open source isn't only code. It's ware: things anyone can make."
+   },
+   "tts_input": "Óupen sórs no es solo código. Es uér: cosas que cualquiera puede hacer."
+  },
+  {
+   "n": 2,
+   "start": 6.249,
+   "end": 11.04,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "1517: Lutero publica 95 tesis, para debatir.",
+    "en": "1517: Luther publishes 95 theses, for debate."
+   },
+   "tts_input": "Mil quinientos diecisiete: Lutero publica noventa y cinco tesis, para debatir."
+  },
+  {
+   "n": 3,
+   "start": 11.343,
+   "end": 13.51,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Según la tradición, en una puerta.",
+    "en": "According to tradition, on a door."
+   },
+   "tts_input": "Según la tradición, en una puerta."
+  },
+  {
+   "n": 4,
+   "start": 14.209,
+   "end": 16.47,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "La imprenta las copia en pocas semanas.",
+    "en": "The printing press copies them within weeks."
+   },
+   "tts_input": "La imprenta las copia, en pocas semanas."
+  },
+  {
+   "n": 5,
+   "start": 16.771,
+   "end": 22.24,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "1522: el Nuevo Testamento en la lengua del pueblo. Un fork, antes de la palabra.",
+    "en": "1522: the New Testament in the people's language. A fork, before the word."
+   },
+   "tts_input": "Mil quinientos veintidós: el Nuevo Testamento en la lengua del pueblo. Un fórk, antes de la palabra."
+  },
+  {
+   "n": 6,
+   "start": 22.943,
+   "end": 26.58,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "1998: nace el término open source.",
+    "en": "1998: the term open source is born."
+   },
+   "tts_input": "Mil novecientos noventa y ocho: nace el término óupen sórs."
+  },
+  {
+   "n": 7,
+   "start": 26.884,
+   "end": 31.36,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Opensourceware ya circulaba en 2002. Yael no la inventó: la vive.",
+    "en": "Opensourceware was already in use in 2002. Yael didn't invent it: Yael lives it."
+   },
+   "tts_input": "Óupen sórs wer ya circulaba en dos mil dos. Iaél no la inventó: la vive."
+  },
+  {
+   "n": 8,
+   "start": 32.069,
+   "end": 34.4,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Hoy, la línea Picasso se vuelve objeto.",
+    "en": "Today, the Picasso line becomes an object."
+   },
+   "tts_input": "Hoy, la línea Picasso, se vuelve objeto."
+  },
+  {
+   "n": 9,
+   "start": 34.701,
+   "end": 42.2,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Una dimensión, línea. Dos, boceto. Tres, sólido: prototipo Agentic-CAD, sobre FreeCAD.",
+    "en": "One dimension, line. Two, sketch. Three, solid: Agentic-CAD prototype, on FreeCAD."
+   },
+   "tts_input": "Una dimensión, línea. Dos, boceto. Tres, sólido: prototipo Eyéntic CAD, sobre Fri CAD."
+  },
+  {
+   "n": 10,
+   "start": 42.502,
+   "end": 43.55,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Listo para imprimir.",
+    "en": "Ready to print."
+   },
+   "tts_input": "Listo para imprimir."
+  },
+  {
+   "n": 11,
+   "start": 44.7,
+   "end": 46.22,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Evidencia no es autoridad.",
+    "en": "Evidence is not authority."
+   },
+   "tts_input": "Evidencia, no es autoridad."
+  },
+  {
+   "n": 12,
+   "start": 46.516,
+   "end": 49.69,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "El agente dibuja. El humano decide, y firma.",
+    "en": "The agent draws. The human decides, and signs."
+   },
+   "tts_input": "El agente dibuja. El humano decide, y firma."
+  },
+  {
+   "n": 13,
+   "start": 53.845,
+   "end": 56.42,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Opensourceware, desde 1517.",
+    "en": "Opensourceware, since 1517."
+   },
+   "tts_input": "Óupen sórs wer, desde mil quinientos diecisiete."
+  }
+ ],
+ "script_note": "Narración alternada wætz (M2 +2.0) / Asimov (F2 −1.5): tiny-voca-latam es-419 a velocidad 1.15 en CPU (tools/render.mjs), desplazamiento de tono en semitonos con ffmpeg rubberband y recorte del silencio del sintetizador. tts_input es lo que leyó el sintetizador (respellings como «óupen sórs», «óupen sórs wer», «Eyéntic CAD», «Fri CAD», «fórk»); text.es es el subtítulo. Título en pantalla tal como lo escribió Yael. Guion de Hark sobre la idea de Yael; la traducción EN es de Hark, pendiente de revisión de Yael. Distinta de #opensourcesince1517: reutiliza sus hechos y fuentes, no su guion.",
+ "molt": [
+  "🛬 brief: open source no es solo código, es ware; de 1517 a la línea que se vuelve objeto",
+  "💧 voz: tiny-voca-latam es-419 M2 +2.0 / F2 −1.5, en CPU",
+  "🦞 muda: 5 escenas de línea + metraje del prototipo Agentic-CAD (1D→2D→3D) + æ dude (línea → neón), 30 fps, 1080×1920",
+  "🧶 tejido: voz + progresión con ducking + zumbido neón, −16 LUFS",
+  "📟 recibo: este manifiesto; la firma del principal queda pendiente"
+ ],
+ "license": {
+  "film": "CC-BY-4.0",
+  "film_url": "https://creativecommons.org/licenses/by/4.0/",
+  "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+  "attribution": "Opensourceware since 1517 · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+  "code": "GPL-3.0-or-later (tools/build.py, tools/film_oswware.py)",
+  "voice_models": {
+   "tiny-voca-es": "Apache-2.0",
+   "tiny-voca-latam": "GPL-3.0-or-later"
+  },
+  "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+  "cad": "FreeCAD 1.0 (LGPL-2.1-or-later) · Agentic-CAD = fork público de FreeCAD de Yael (LGPL-2.1-or-later); el modelo 3D es un prototipo no publicado en el fork"
+ },
+ "credits": {
+  "direction": "Yael Méndez (principal; idea y título; corte sin aprobar)",
+  "narration": [
+   "wætz · tiny-voca-latam es-419 M2 +2.0",
+   "Asimov · tiny-voca-latam es-419 F2 −1.5"
+  ],
+  "cad": [
+   "FreeCAD 1.0 · LGPL-2.1-or-later (motor del prototipo)",
+   "Agentic-CAD · fork público de FreeCAD de Yael Méndez, LGPL-2.1-or-later · prototipo æ dude (no publicado en el fork)"
+  ],
+  "ae_dude": "æ dude · Yael Méndez · Lutheran Institute (CC BY 4.0)",
+  "build": "Hark (agente), $0: CPU, sin GPU ni servicios pagos"
+ },
+ "sha256": "3c343c5c9ec6c279b19c523a3999501f82e0673a4e8c0396775ded461f69c187",
+ "approved_by_principal": false,
+ "receipt": {
+  "emoji": "📟",
+  "script": "script[] in this manifest",
+  "voices_models": [
+   "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map) · M2 +2.0",
+   "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map) · F2 −1.5"
+  ],
+  "sources": [
+   {
+    "what": "1517: 95 tesis de Lutero, Wittenberg, 31 oct 1517, para un debate académico; la clavada en la puerta es tradición; la imprenta las difundió en pocas semanas",
+    "credit": "Encyclopaedia Britannica, «Ninety-five Theses»",
+    "license": "cita factual",
+    "url": "https://www.britannica.com/event/Ninety-five-Theses"
+   },
+   {
+    "what": "1522: Septembertestament, traducción de Lutero del Nuevo Testamento al alemán (apoyada en el griego de Erasmo, 1519); 18 Biblias impresas en alemán entre 1466 y 1522",
+    "credit": "Stiftung Luthergedenkstätten, «Luthers Septembertestament» (2022)",
+    "license": "cita factual",
+    "url": "https://www.luthermuseen.de/news/luthers-septembertestament-0"
+   },
+   {
+    "what": "Mentelin-Bibel (1466), primera Biblia impresa en alemán",
+    "credit": "Library of Congress, «The Mentelin Bible»",
+    "license": "cita factual",
+    "url": "https://www.loc.gov/item/2021667069"
+   },
+   {
+    "what": "1998: la etiqueta «open source» nace en una sesión de estrategia el 3 feb 1998 en Palo Alto; la propuso Christine Peterson",
+    "credit": "Open Source Initiative, «History of the OSI»",
+    "license": "CC BY 4.0",
+    "url": "https://opensource.org/history"
+   },
+   {
+    "what": "relato de primera mano de Christine Peterson (ubica la reunión clave el 5 feb 1998)",
+    "credit": "Christine Peterson, «How I coined the term 'open source'», opensource.com, 2018",
+    "license": "CC BY-SA 4.0",
+    "url": "https://opensource.com/article/18/2/coining-term-open-source-software"
+   },
+   {
+    "what": "uso previo de «opensourceware»: opensourceware.net capturado el 23 may 2002",
+    "credit": "Internet Archive, Wayback Machine (CDX)",
+    "license": "cita factual",
+    "url": "https://web.archive.org/web/20020523075243/http://www.opensourceware.net/"
+   },
+   {
+    "what": "Agentic-CAD: fork público de FreeCAD de Yael (MYaelMendez/Agentic-CAD), LGPL-2.1-or-later",
+    "credit": "Yael Méndez · FreeCAD project",
+    "license": "LGPL-2.1-or-later",
+    "url": "https://github.com/MYaelMendez/Agentic-CAD"
+   },
+   {
+    "what": "imágenes 1D línea → 2D boceto → 3D sólido (ae-dude-agentic-cad-preview.mp4) y hoja TechDraw (ae-dude-drawing-sheet.png) del prototipo æ dude · Agentic-CAD, generados con FreeCAD 1.0 sin cabeza en CPU",
+    "credit": "Hark para Yael Méndez · æ dude © Yael Méndez · Lutheran Institute · motor FreeCAD 1.0",
+    "license": "CC BY 4.0 (imágenes) · FreeCAD LGPL-2.1-or-later",
+    "url": "https://www.freecad.org"
+   },
+   {
+    "what": "principio «Evidence ≠ Authority: supervision informs, the human decides»",
+    "credit": "Yael Méndez",
+    "license": "CC BY 4.0 (con la película)"
+   },
+   {
+    "what": "æ dude: dibujo de una sola línea (picasso/ae-logo-picasso-draw.mp4, a 1.8×) y encendido neón (neon/ae-logo-neon-live.mp4, con su zumbido)",
+    "credit": "æ dude · Yael Méndez · Lutheran Institute",
+    "license": "CC BY 4.0",
+    "url": "https://lutheraninstitute.github.io/ae-dude/"
+   },
+   {
+    "what": "música: progresión procedural original en Mi (E-B-C#m-A-E-B-A-B, 74 bpm), sintetizada en Python",
+    "credit": "L:// LAB",
+    "license": "CC BY 4.0 (con la película)"
+   },
+   {
+    "what": "dibujo de línea (código→libro→taza, puerta, prensa, fork, terminal, navegador, firma), tipografía y animación (Picasso line intelligence), PIL + ffmpeg en CPU",
+    "credit": "Hark para Yael Méndez · tools/film_oswware.py",
+    "license": "CC BY 4.0 (imagen) · GPL-3.0-or-later (código)"
+   },
+   {
+    "what": "tipografías: Nimbus Sans Narrow Bold (URW base35), JetBrains Mono, DejaVu Sans Bold",
+    "credit": "URW++ / JetBrains / DejaVu",
+    "license": "AGPL-3.0 con excepción de fuentes / OFL-1.1 / licencia DejaVu"
+   }
+  ],
+  "license": {
+   "film": "CC-BY-4.0",
+   "film_url": "https://creativecommons.org/licenses/by/4.0/",
+   "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+   "attribution": "Opensourceware since 1517 · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+   "code": "GPL-3.0-or-later (tools/build.py, tools/film_oswware.py)",
+   "voice_models": {
+    "tiny-voca-es": "Apache-2.0",
+    "tiny-voca-latam": "GPL-3.0-or-later"
+   },
+   "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+   "cad": "FreeCAD 1.0 (LGPL-2.1-or-later) · Agentic-CAD = fork público de FreeCAD de Yael (LGPL-2.1-or-later); el modelo 3D es un prototipo no publicado en el fork"
+  },
+  "sha256": "3c343c5c9ec6c279b19c523a3999501f82e0673a4e8c0396775ded461f69c187",
+  "sha256_of": "video.mp4",
+  "master": null,
+  "approved_by_principal": false,
+  "principal": "Yael Méndez",
+  "rules": [
+   "Ninguna voz se clona sin permiso de la persona.",
+   "Evidence ≠ Authority: Yael aprueba el corte final.",
+   "Many agents. One principal. HUMAN://ROOT."
+  ],
+  "created": "2026-12-01",
+  "built_by": "Hark (agent) for Yael Méndez · tools/build.py"
+ },
+ "notes": {
+  "door": "Las 95 tesis (31 oct 1517) son un hecho; clavarlas en la puerta se marca «Según la tradición».",
+  "fork": "«Un fork, antes de la palabra» es metáfora. El Septembertestament (1522) no fue la primera Biblia en alemán: hubo 18 Biblias impresas en alemán desde 1466 (Mentelin). El brief decía «el primer fork»; se suavizó a «un fork».",
+  "open_source_date": "OSI fecha la sesión en Palo Alto el 3 feb 1998; el relato de Christine Peterson (2018) ubica la reunión clave el 5 feb 1998. En pantalla se muestran ambas.",
+  "opensourceware_word": "La palabra «opensourceware» ya circulaba: el dominio opensourceware.net fue capturado por la Wayback Machine el 23 may 2002. No se afirma que Yael la haya acuñado; la película dice que Yael la vive.",
+  "agentic_cad": "Las imágenes 1D→2D→3D son del prototipo æ dude · Agentic-CAD (30 nov 2026): generado con FreeCAD 1.0 sin cabeza (binarios de Debian), no con una compilación del fork MYaelMendez/Agentic-CAD; el modelo aún no está en el fork. En pantalla: «prototipo Agentic-CAD … motor: FreeCAD 1.0». «Listo para imprimir» = STL estanco de 127 mm de alto; no se ha impreso.",
+  "signature": "El recuadro «FIRMA DEL PRINCIPAL» queda vacío a propósito: approved_by_principal: false."
+ }
+}
