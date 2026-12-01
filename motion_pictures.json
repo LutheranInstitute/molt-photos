@@ -22,6 +22,25 @@
  "season": 1,
  "films": [
   {
+   "slug": "ola-abierta-emprende-es",
+   "address": "æ://motion_pictures/ola-abierta-emprende-es",
+   "title": "Ola abierta: emprende",
+   "subtitle": "#elearnlatam → #emprendelatam: la ola abierta en números, según Hugging Face (otoño 2026), y lo que una persona puede construir con ella",
+   "duration": 60.46,
+   "language": "es-419",
+   "cast": [
+    "waetz",
+    "asimov"
+   ],
+   "manifest": "films/ola-abierta-emprende-es/manifest.json",
+   "page": "films/ola-abierta-emprende-es/",
+   "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5)",
+   "poster": "films/ola-abierta-emprende-es/poster.jpg",
+   "sha256": "7c6dd0709fd954b1e5dd84938a63d2f33885bd94fe8c88771715b5807a85abfa",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0"
+  },
+  {
    "slug": "origin-flight-es",
    "address": "æ://motion_pictures/origin-flight-es",
    "title": "ORIGIN · æ://🛩️",

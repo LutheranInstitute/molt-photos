@@ -498,6 +498,70 @@ FILMS.insert(0, {
              "🦞 muda: 3 tarjetas de línea + 3 tomas reales del juego (despegue, racha, cae la noche) + æ dude (línea → neón), 30 fps, 1080×1920",
              "🧶 tejido: voz + progresión con ducking + zumbido neón, −16 LUFS", "📟 recibo: este manifiesto; la firma del principal queda pendiente"]})
 
+# ---------- Ola abierta: emprende (es-419) · tools/film_ola.py · #elearnlatam → #emprendelatam ----------
+OL_DIR = "/workspace/work/film/ola-abierta-emprende-es"
+_OL = json.load(open(OL_DIR + "/script.json"))
+_OL_T = {"1": 1.0, "2": 4.116, "3": 6.699, "4": 10.787, "5": 13.741, "6": 21.219, "7": 25.26, "8": 28.524, "9": 32.501,
+         "10": 39.103, "11": 43.619, "12": 48.859, "13": 56.706}   # = film_ola.py timeline (VO start, s)
+def _oldur(n, who):
+    import wave
+    w = wave.open(f"{OL_DIR}/vo/{n:02d}-{who}.wav"); return round(w.getnframes() / w.getframerate(), 2)
+OL_SCRIPT = [{"n": l["n"], "start": _OL_T[str(l["n"])], "end": round(_OL_T[str(l["n"])] + _oldur(l["n"], l["who"]), 2),
+              "speaker": {"waetz": "M2 +2.0", "asimov": "F2 −1.5"}[l["who"]], "character": l["who"],
+              "text": {"es": l["es"], "en": l["en"]}, "tts_input": l["say"]} for l in _OL]
+HF_URL = "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+HF_CREDIT = "Ian Reynolds, Avijit Ghosh, Brigitte Tousignant, Adina Yakefu, Irene Solaiman · Hugging Face Blog, «State of Open Source on Hugging Face: Fall 2026», 30 nov 2026"
+OL_LIC = {"film": "CC-BY-4.0", "film_url": "https://creativecommons.org/licenses/by/4.0/",
+          "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+          "attribution": "Ola abierta: emprende · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+          "code": "GPL-3.0-or-later (tools/build.py, tools/film_ola.py)",
+          "voice_models": {"tiny-voca-es": "Apache-2.0", "tiny-voca-latam": "GPL-3.0-or-later"},
+          "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+          "facts": "Cifras citadas (hechos) del informe de Hugging Face, con atribución; la película no reproduce sus gráficas."}
+FILMS.insert(0, {
+    "slug": "ola-abierta-emprende-es", "title": "Ola abierta: emprende",
+    "title_alt": "#elearnlatam → #emprendelatam: la ola abierta en números, según Hugging Face (otoño 2026), y lo que una persona puede construir con ella",
+    "language": "es-419", "src": OL_DIR + "/final.mp4", "created": "2026-12-01", "license": OL_LIC,
+    "license_label": "CC BY 4.0 <i>(elegida por Yael: «más libre»)</i>", "poster_png": "poster.png",
+    "cast": [{"id": "waetz", "credit": "voz de wætz (narración, M2 +2.0)", "voice": "waetz-es"},
+             {"id": "asimov", "credit": "voz de Asimov (narración, F2 −1.5)", "voice": "asimov-es"}],
+    "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5), alternadas; los personajes no aparecen en pantalla",
+    "index_cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5)",
+    "voices": ["waetz-es", "asimov-es"], "script": OL_SCRIPT,
+    "script_note": ("Narración alternada wætz (M2 +2.0) / Asimov (F2 −1.5): tiny-voca-latam es-419 a velocidad 1.15 en CPU (tools/render.mjs), "
+                    "desplazamiento de tono en semitonos con ffmpeg rubberband y recorte del silencio del sintetizador. "
+                    "tts_input es lo que leyó el sintetizador (respellings como «Jáguin Feis», «ge ele eme», «el Jab», «déita sets», «eme, ce, pe», «espéis», «Jérmes», «Ínkling», «I lérn látam»); text.es es el subtítulo. "
+                    "Brief de Yael: que motive a usar #opensourceware (#elearnlatam) para #startabusiness (#emprendelatam). Guion de Hark; la traducción EN es de Hark, pendiente de revisión de Yael. "
+                    "Cada cifra es una afirmación de los autores del informe de Hugging Face (dicho «según Hugging Face»)."),
+    "notes": {"facts_used": ("Seis cifras del informe: (1) los modelos abiertos van ~2 a 5 meses detrás de los propietarios con puntajes comparables (AI World Composite Leaderboard, según el benchmark) "
+                             "a ~una décima parte del costo (precios por token); (2) DeepSWE (sept. 2026): GLM-5.3 $3.99 por tarea vs $13.41 de un modelo cerrado líder, ~70 % menos, 69 % vs 70 % de tareas resueltas; "
+                             "(3) el Hub: más de 3 millones de modelos públicos, 1 millón de datasets, 1.5 millones de Spaces; (4) 81 % de los datasets los suben usuarios individuales (19 % organizaciones); "
+                             "(5) agentes, herramientas e infraestructura MCP: ~20 % de los Spaces nuevos clasificables en ene–sep 2026, frente a 3 % en 2024; (6) ~44 % de los Spaces muestran modelos de menos de mil millones de parámetros."),
+              "closed_model": "El modelo propietario de DeepSWE no se nombra en la película («un modelo cerrado líder»); el informe lo nombra.",
+              "tenth": "«Una décima parte del costo» es la frase del informe («roughly a tenth of the cost»), basada en precios por token; no es una promesa de costo para un negocio.",
+              "seventy": "$3.99 vs $13.41 = 70.2 % menos; el informe dice «roughly 70% less». La voz dice «setenta por ciento menos»; la pantalla «≈ −70 %».",
+              "lab": ("Escena 6 («nuestro agente»): Hermes = fork LutheranInstitute/hermes-agent (bucle) y Asimov = cuerpo vía LutheranInstitute/asimov-walker existen; "
+                      "Inkling-2-Mini como cerebro local es una propuesta, aún no integrada: en pantalla «EN CAMINO». "
+                      "El informe menciona Hermes entre los arneses abiertos con más estrellas en GitHub e Inkling-2-Mini (Thinking Machines) como el debut occidental más rápido del Hub; no menciona al Instituto."),
+              "startabusiness": ("«Una persona puede» es el llamado de la película, no una cifra del informe. La película no promete ingresos ni costo cero para un negocio; "
+                                 "solo cita el costo de los modelos según Hugging Face. Sin productos pagos, enlaces de afiliado ni ventas."),
+              "hashtags": "#elearnlatam y #emprendelatam son las versiones en español de #opensourceware y #startabusiness (brief de Yael)."},
+    "sources": [
+        {"what": "todas las cifras de la película (ver notes.facts_used)", "credit": HF_CREDIT, "license": "cita factual con atribución", "url": HF_URL},
+        {"what": "Hermes: fork LutheranInstitute/hermes-agent (de NousResearch/hermes-agent) y puente asimov-walker", "credit": "Nous Research · Lutheran Institute", "license": "licencias de cada repositorio (ver upstream)", "url": "https://github.com/LutheranInstitute/hermes-agent"},
+        {"what": "Asimov (cuerpo; nombre del personaje Asimov)", "credit": "Asimov 1 © Menlo Research", "license": "CERN-OHL-S-2.0", "url": "https://github.com/menloresearch/asimov-1"},
+        {"what": "æ dude: dibujo de una sola línea (picasso/ae-logo-picasso-draw.mp4, a 1.8×) y encendido neón (neon/ae-logo-neon-live.mp4, con su zumbido)",
+         "credit": "æ dude · Yael Méndez · Lutheran Institute", "license": "CC BY 4.0", "url": "https://lutheraninstitute.github.io/ae-dude/"},
+        {"what": "música: progresión procedural original en Sol (G-D-Em-C-G-D-C-D, 80 bpm), sintetizada en Python", "credit": "L:// LAB", "license": "CC BY 4.0 (con la película)"},
+        {"what": "etiqueta de precio, línea de tiempo, barras, cuadrícula de 100 puntos, chip < 1B, nodos del agente y ola (Picasso line intelligence), PIL + ffmpeg en CPU", "credit": "Hark para Yael Méndez · tools/film_ola.py", "license": "CC BY 4.0 (imagen) · GPL-3.0-or-later (código)"},
+        {"what": "tipografías: Nimbus Sans Narrow Bold (URW base35), JetBrains Mono, DejaVu Sans Bold", "credit": "URW++ / JetBrains / DejaVu", "license": "AGPL-3.0 con excepción de fuentes / OFL-1.1 / licencia DejaVu"}],
+    "credits": {"direction": "Yael Méndez (principal; brief; corte sin aprobar)", "narration": ["wætz · tiny-voca-latam es-419 M2 +2.0", "Asimov · tiny-voca-latam es-419 F2 −1.5"],
+                "facts": "Fuente: Hugging Face, State of Open Source, otoño 2026 (" + HF_CREDIT + ")",
+                "ae_dude": "æ dude © Yael Méndez · Lutheran Institute (CC BY 4.0)", "build": "Hark (agente), $0: CPU, sin GPU ni servicios pagos"},
+    "molt": ["🛬 brief: que motive a usar #opensourceware (#elearnlatam) para #startabusiness (#emprendelatam)", "💧 voz: tiny-voca-latam es-419 M2 +2.0 / F2 −1.5, en CPU",
+             "🦞 muda: 7 escenas de línea (¿cuánto cuesta? → brecha y costo → DeepSWE → el Hub → agentes y modelos pequeños → nuestro agente → aprende/emprende abierto) + æ dude (línea → neón), 30 fps, 1080×1920",
+             "🧶 tejido: voz + progresión con ducking + zumbido neón, −16 LUFS", "📟 recibo: este manifiesto; la firma del principal queda pendiente"]})
+
 LIC = {"films": "CC-BY-SA-4.0", "code": "GPL-3.0-or-later", "decision": "pending Yael Méndez (principal)",
        "voice_models": {"tiny-voca": "Apache-2.0", "tiny-voca-es": "Apache-2.0", "tiny-voca-latam": "GPL-3.0-or-later"},
        "asimov_renders": "CERN-OHL-S-2.0 (Asimov 1 © Menlo Research)"}
@@ -665,7 +729,7 @@ def sala(index):
 </section>
 </main>
 <footer>
-<p>Películas: CC BY-SA 4.0 (ORIGIN, ¿Aguanta æ dude?, Opensourceware since 1517, #ELENCO, #CLI🍊LLC y #opensourcesince1517: CC BY 4.0, elegida por Yael) · código: GPL-3.0 · voces: tiny-voca (Apache-2.0), tiny-voca-latam (GPL-3.0) · Asimov 1 © Menlo Research, CERN-OHL-S-2.0. <b>Licencias pendientes de la decisión de Yael.</b></p>
+<p>Películas: CC BY-SA 4.0 (Ola abierta: emprende, ORIGIN, ¿Aguanta æ dude?, Opensourceware since 1517, #ELENCO, #CLI🍊LLC y #opensourcesince1517: CC BY 4.0, elegida por Yael) · código: GPL-3.0 · voces: tiny-voca (Apache-2.0), tiny-voca-latam (GPL-3.0) · Asimov 1 © Menlo Research, CERN-OHL-S-2.0. <b>Licencias pendientes de la decisión de Yael.</b></p>
 <p class="mono"><a href="motion_pictures.json">motion_pictures.json</a> · <a href="{REPO}">código fuente</a></p>
 <p class="mono">L:// Instituto Luterano Latinoamericano · Yæl Méndez · #opensourceware</p>
 </footer>

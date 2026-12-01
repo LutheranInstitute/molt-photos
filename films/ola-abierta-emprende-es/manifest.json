@@ -1,0 +1,352 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "slug": "ola-abierta-emprende-es",
+ "address": "æ://motion_pictures/ola-abierta-emprende-es",
+ "public_view": "https://molt.photos/ola-abierta-emprende-es",
+ "title": "Ola abierta: emprende",
+ "subtitle": "#elearnlatam → #emprendelatam: la ola abierta en números, según Hugging Face (otoño 2026), y lo que una persona puede construir con ella",
+ "duration": 60.46,
+ "video": {
+  "file": "video.mp4",
+  "width": 1080,
+  "height": 1920,
+  "bytes": 2151700,
+  "container": "mp4/h264+aac"
+ },
+ "poster": "poster.jpg",
+ "poster_png": "poster.png",
+ "derived_from": null,
+ "language": "es-419",
+ "cast": [
+  {
+   "id": "waetz",
+   "credit": "voz de wætz (narración, M2 +2.0)",
+   "voice": "waetz-es"
+  },
+  {
+   "id": "asimov",
+   "credit": "voz de Asimov (narración, F2 −1.5)",
+   "voice": "asimov-es"
+  }
+ ],
+ "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5), alternadas; los personajes no aparecen en pantalla",
+ "voices": [
+  {
+   "model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)",
+   "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+   "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
+   "short": "tiny-voca-latam es-419",
+   "short_license": "GPL-3.0 · modelo base Apache-2.0",
+   "language": "es-419",
+   "character": "waetz",
+   "voice": "M2 +2.0",
+   "base_speaker": "M2",
+   "pitch_shift_semitones": 2.0,
+   "cli_llc": {
+    "code": "M2 +2.0",
+    "role": "TEST PILOT",
+    "spectral_centroid_hz": 3491
+   },
+   "shift_method": "ffmpeg rubberband pitch=2^(st/12), formant shifted",
+   "id": "waetz-es"
+  },
+  {
+   "model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)",
+   "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+   "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
+   "short": "tiny-voca-latam es-419",
+   "short_license": "GPL-3.0 · modelo base Apache-2.0",
+   "language": "es-419",
+   "character": "asimov",
+   "voice": "F2 −1.5",
+   "base_speaker": "F2",
+   "pitch_shift_semitones": -1.5,
+   "cli_llc": {
+    "code": "F2 −1.5",
+    "role": "BODY",
+    "spectral_centroid_hz": 1459
+   },
+   "shift_method": "ffmpeg rubberband pitch=2^(st/12), formant shifted",
+   "id": "asimov-es"
+  }
+ ],
+ "voice_note": "Built-in synthetic speakers of open models. No person's voice was cloned. Consent records of the upstream training speakers were not re-verified for this release.",
+ "captions": {
+  "es": "captions.es.vtt",
+  "en": "captions.en.vtt"
+ },
+ "script": [
+  {
+   "n": 1,
+   "start": 1.0,
+   "end": 3.84,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "¿Cuánto cuesta emprender con inteligencia artificial?",
+    "en": "How much does it cost to start a business with artificial intelligence?"
+   },
+   "tts_input": "¿Cuánto cuesta, emprender con inteligencia artificial?"
+  },
+  {
+   "n": 2,
+   "start": 4.116,
+   "end": 6.13,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Según Hugging Face, cada vez menos.",
+    "en": "According to Hugging Face, less and less."
+   },
+   "tts_input": "Según Jáguin Feis, cada vez menos."
+  },
+  {
+   "n": 3,
+   "start": 6.699,
+   "end": 10.51,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Los modelos abiertos van de dos a cinco meses detrás de los cerrados…",
+    "en": "Open models trail closed ones by two to five months…"
+   },
+   "tts_input": "Los modelos abiertos van de dos a cinco meses, detrás de los cerrados,"
+  },
+  {
+   "n": 4,
+   "start": 10.787,
+   "end": 13.17,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "…a más o menos una décima parte del costo.",
+    "en": "…at roughly a tenth of the cost."
+   },
+   "tts_input": "a más o menos, una décima parte del costo."
+  },
+  {
+   "n": 5,
+   "start": 13.741,
+   "end": 20.94,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "GLM-5.3: 3.99 dólares por tarea. Un modelo cerrado líder: 13.41.",
+    "en": "GLM-5.3: $3.99 per task. A leading closed model: $13.41."
+   },
+   "tts_input": "ge ele eme cinco punto tres: tres noventa y nueve dólares por tarea. Un modelo cerrado líder: trece cuarenta y uno."
+  },
+  {
+   "n": 6,
+   "start": 21.219,
+   "end": 24.69,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "70 % menos, por un punto menos de tareas resueltas.",
+    "en": "70% less, for one point fewer tasks solved."
+   },
+   "tts_input": "Setenta por ciento menos, por un punto menos de tareas resueltas."
+  },
+  {
+   "n": 7,
+   "start": 25.26,
+   "end": 28.24,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "El Hub ya tiene más de tres millones de modelos públicos.",
+    "en": "The Hub now has over three million public models."
+   },
+   "tts_input": "El Jab, ya tiene más de tres millones de modelos públicos."
+  },
+  {
+   "n": 8,
+   "start": 28.524,
+   "end": 31.93,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "El 81 % de los datasets los suben personas.",
+    "en": "81% of datasets are uploaded by individuals."
+   },
+   "tts_input": "El ochenta y uno por ciento de los déita sets, los suben personas."
+  },
+  {
+   "n": 9,
+   "start": 32.501,
+   "end": 38.82,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Agentes y MCP: uno de cada cinco Spaces nuevos. En 2024, tres de cada cien.",
+    "en": "Agents and MCP: one in five new Spaces. In 2024, three in a hundred."
+   },
+   "tts_input": "Agentes, y eme, ce, pe: uno de cada cinco espéis nuevos. En dos mil veinticuatro, tres de cada cien."
+  },
+  {
+   "n": 10,
+   "start": 39.103,
+   "end": 43.05,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "El 44 % muestra modelos de menos de mil millones de parámetros.",
+    "en": "44% showcase models with fewer than one billion parameters."
+   },
+   "tts_input": "El cuarenta y cuatro por ciento, muestra modelos de menos de mil millones de parámetros."
+  },
+  {
+   "n": 11,
+   "start": 43.619,
+   "end": 48.01,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "En el Instituto Luterano: Hermes, Asimov y, en camino, Inkling.",
+    "en": "At the Lutheran Institute: Hermes, Asimov and, on the way, Inkling."
+   },
+   "tts_input": "En el Instituto Luterano: Jérmes, Ásimov, y en camino, Ínkling."
+  },
+  {
+   "n": 12,
+   "start": 48.859,
+   "end": 52.4,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Una persona puede. Aprende abierto. Emprende abierto.",
+    "en": "One person can. Learn open. Start open."
+   },
+   "tts_input": "Una persona puede. Aprende abierto. Emprende abierto."
+  },
+  {
+   "n": 13,
+   "start": 56.706,
+   "end": 58.8,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "#elearnlatam. #emprendelatam.",
+    "en": "#elearnlatam. #emprendelatam."
+   },
+   "tts_input": "I lérn látam. Emprende látam."
+  }
+ ],
+ "script_note": "Narración alternada wætz (M2 +2.0) / Asimov (F2 −1.5): tiny-voca-latam es-419 a velocidad 1.15 en CPU (tools/render.mjs), desplazamiento de tono en semitonos con ffmpeg rubberband y recorte del silencio del sintetizador. tts_input es lo que leyó el sintetizador (respellings como «Jáguin Feis», «ge ele eme», «el Jab», «déita sets», «eme, ce, pe», «espéis», «Jérmes», «Ínkling», «I lérn látam»); text.es es el subtítulo. Brief de Yael: que motive a usar #opensourceware (#elearnlatam) para #startabusiness (#emprendelatam). Guion de Hark; la traducción EN es de Hark, pendiente de revisión de Yael. Cada cifra es una afirmación de los autores del informe de Hugging Face (dicho «según Hugging Face»).",
+ "molt": [
+  "🛬 brief: que motive a usar #opensourceware (#elearnlatam) para #startabusiness (#emprendelatam)",
+  "💧 voz: tiny-voca-latam es-419 M2 +2.0 / F2 −1.5, en CPU",
+  "🦞 muda: 7 escenas de línea (¿cuánto cuesta? → brecha y costo → DeepSWE → el Hub → agentes y modelos pequeños → nuestro agente → aprende/emprende abierto) + æ dude (línea → neón), 30 fps, 1080×1920",
+  "🧶 tejido: voz + progresión con ducking + zumbido neón, −16 LUFS",
+  "📟 recibo: este manifiesto; la firma del principal queda pendiente"
+ ],
+ "license": {
+  "film": "CC-BY-4.0",
+  "film_url": "https://creativecommons.org/licenses/by/4.0/",
+  "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+  "attribution": "Ola abierta: emprende · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+  "code": "GPL-3.0-or-later (tools/build.py, tools/film_ola.py)",
+  "voice_models": {
+   "tiny-voca-es": "Apache-2.0",
+   "tiny-voca-latam": "GPL-3.0-or-later"
+  },
+  "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+  "facts": "Cifras citadas (hechos) del informe de Hugging Face, con atribución; la película no reproduce sus gráficas."
+ },
+ "credits": {
+  "direction": "Yael Méndez (principal; brief; corte sin aprobar)",
+  "narration": [
+   "wætz · tiny-voca-latam es-419 M2 +2.0",
+   "Asimov · tiny-voca-latam es-419 F2 −1.5"
+  ],
+  "facts": "Fuente: Hugging Face, State of Open Source, otoño 2026 (Ian Reynolds, Avijit Ghosh, Brigitte Tousignant, Adina Yakefu, Irene Solaiman · Hugging Face Blog, «State of Open Source on Hugging Face: Fall 2026», 30 nov 2026)",
+  "ae_dude": "æ dude © Yael Méndez · Lutheran Institute (CC BY 4.0)",
+  "build": "Hark (agente), $0: CPU, sin GPU ni servicios pagos"
+ },
+ "sha256": "7c6dd0709fd954b1e5dd84938a63d2f33885bd94fe8c88771715b5807a85abfa",
+ "approved_by_principal": false,
+ "receipt": {
+  "emoji": "📟",
+  "script": "script[] in this manifest",
+  "voices_models": [
+   "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map) · M2 +2.0",
+   "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map) · F2 −1.5"
+  ],
+  "sources": [
+   {
+    "what": "todas las cifras de la película (ver notes.facts_used)",
+    "credit": "Ian Reynolds, Avijit Ghosh, Brigitte Tousignant, Adina Yakefu, Irene Solaiman · Hugging Face Blog, «State of Open Source on Hugging Face: Fall 2026», 30 nov 2026",
+    "license": "cita factual con atribución",
+    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+   },
+   {
+    "what": "Hermes: fork LutheranInstitute/hermes-agent (de NousResearch/hermes-agent) y puente asimov-walker",
+    "credit": "Nous Research · Lutheran Institute",
+    "license": "licencias de cada repositorio (ver upstream)",
+    "url": "https://github.com/LutheranInstitute/hermes-agent"
+   },
+   {
+    "what": "Asimov (cuerpo; nombre del personaje Asimov)",
+    "credit": "Asimov 1 © Menlo Research",
+    "license": "CERN-OHL-S-2.0",
+    "url": "https://github.com/menloresearch/asimov-1"
+   },
+   {
+    "what": "æ dude: dibujo de una sola línea (picasso/ae-logo-picasso-draw.mp4, a 1.8×) y encendido neón (neon/ae-logo-neon-live.mp4, con su zumbido)",
+    "credit": "æ dude · Yael Méndez · Lutheran Institute",
+    "license": "CC BY 4.0",
+    "url": "https://lutheraninstitute.github.io/ae-dude/"
+   },
+   {
+    "what": "música: progresión procedural original en Sol (G-D-Em-C-G-D-C-D, 80 bpm), sintetizada en Python",
+    "credit": "L:// LAB",
+    "license": "CC BY 4.0 (con la película)"
+   },
+   {
+    "what": "etiqueta de precio, línea de tiempo, barras, cuadrícula de 100 puntos, chip < 1B, nodos del agente y ola (Picasso line intelligence), PIL + ffmpeg en CPU",
+    "credit": "Hark para Yael Méndez · tools/film_ola.py",
+    "license": "CC BY 4.0 (imagen) · GPL-3.0-or-later (código)"
+   },
+   {
+    "what": "tipografías: Nimbus Sans Narrow Bold (URW base35), JetBrains Mono, DejaVu Sans Bold",
+    "credit": "URW++ / JetBrains / DejaVu",
+    "license": "AGPL-3.0 con excepción de fuentes / OFL-1.1 / licencia DejaVu"
+   }
+  ],
+  "license": {
+   "film": "CC-BY-4.0",
+   "film_url": "https://creativecommons.org/licenses/by/4.0/",
+   "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+   "attribution": "Ola abierta: emprende · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+   "code": "GPL-3.0-or-later (tools/build.py, tools/film_ola.py)",
+   "voice_models": {
+    "tiny-voca-es": "Apache-2.0",
+    "tiny-voca-latam": "GPL-3.0-or-later"
+   },
+   "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+   "facts": "Cifras citadas (hechos) del informe de Hugging Face, con atribución; la película no reproduce sus gráficas."
+  },
+  "sha256": "7c6dd0709fd954b1e5dd84938a63d2f33885bd94fe8c88771715b5807a85abfa",
+  "sha256_of": "video.mp4",
+  "master": null,
+  "approved_by_principal": false,
+  "principal": "Yael Méndez",
+  "rules": [
+   "Ninguna voz se clona sin permiso de la persona.",
+   "Evidence ≠ Authority: Yael aprueba el corte final.",
+   "Many agents. One principal. HUMAN://ROOT."
+  ],
+  "created": "2026-12-01",
+  "built_by": "Hark (agent) for Yael Méndez · tools/build.py"
+ },
+ "notes": {
+  "facts_used": "Seis cifras del informe: (1) los modelos abiertos van ~2 a 5 meses detrás de los propietarios con puntajes comparables (AI World Composite Leaderboard, según el benchmark) a ~una décima parte del costo (precios por token); (2) DeepSWE (sept. 2026): GLM-5.3 $3.99 por tarea vs $13.41 de un modelo cerrado líder, ~70 % menos, 69 % vs 70 % de tareas resueltas; (3) el Hub: más de 3 millones de modelos públicos, 1 millón de datasets, 1.5 millones de Spaces; (4) 81 % de los datasets los suben usuarios individuales (19 % organizaciones); (5) agentes, herramientas e infraestructura MCP: ~20 % de los Spaces nuevos clasificables en ene–sep 2026, frente a 3 % en 2024; (6) ~44 % de los Spaces muestran modelos de menos de mil millones de parámetros.",
+  "closed_model": "El modelo propietario de DeepSWE no se nombra en la película («un modelo cerrado líder»); el informe lo nombra.",
+  "tenth": "«Una décima parte del costo» es la frase del informe («roughly a tenth of the cost»), basada en precios por token; no es una promesa de costo para un negocio.",
+  "seventy": "$3.99 vs $13.41 = 70.2 % menos; el informe dice «roughly 70% less». La voz dice «setenta por ciento menos»; la pantalla «≈ −70 %».",
+  "lab": "Escena 6 («nuestro agente»): Hermes = fork LutheranInstitute/hermes-agent (bucle) y Asimov = cuerpo vía LutheranInstitute/asimov-walker existen; Inkling-2-Mini como cerebro local es una propuesta, aún no integrada: en pantalla «EN CAMINO». El informe menciona Hermes entre los arneses abiertos con más estrellas en GitHub e Inkling-2-Mini (Thinking Machines) como el debut occidental más rápido del Hub; no menciona al Instituto.",
+  "startabusiness": "«Una persona puede» es el llamado de la película, no una cifra del informe. La película no promete ingresos ni costo cero para un negocio; solo cita el costo de los modelos según Hugging Face. Sin productos pagos, enlaces de afiliado ni ventas.",
+  "hashtags": "#elearnlatam y #emprendelatam son las versiones en español de #opensourceware y #startabusiness (brief de Yael)."
+ }
+}
