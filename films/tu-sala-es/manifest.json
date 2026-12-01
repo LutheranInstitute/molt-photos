@@ -1,0 +1,348 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "slug": "tu-sala-es",
+ "address": "æ://motion_pictures/tu-sala-es",
+ "public_view": "https://molt.photos/tu-sala-es",
+ "title": "No empieces de cero: tu propia sala",
+ "subtitle": "Tutorial, secuela de «Ola abierta: emprende»: haz fork de esta sala (molt-photos), publícala con GitHub Pages, ponle tu marca y sube tus propias películas. Gratis, con crédito",
+ "duration": 60.73,
+ "video": {
+  "file": "video.mp4",
+  "width": 1080,
+  "height": 1920,
+  "bytes": 2466332,
+  "container": "mp4/h264+aac"
+ },
+ "poster": "poster.jpg",
+ "poster_png": "poster.png",
+ "derived_from": null,
+ "language": "es-419",
+ "cast": [
+  {
+   "id": "waetz",
+   "credit": "voz de wætz (narración, M2 +2.0)",
+   "voice": "waetz-es"
+  },
+  {
+   "id": "asimov",
+   "credit": "voz de Asimov (narración, F2 −1.5)",
+   "voice": "asimov-es"
+  }
+ ],
+ "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5), alternadas; los personajes no aparecen en pantalla",
+ "voices": [
+  {
+   "model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)",
+   "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+   "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
+   "short": "tiny-voca-latam es-419",
+   "short_license": "GPL-3.0 · modelo base Apache-2.0",
+   "language": "es-419",
+   "character": "waetz",
+   "voice": "M2 +2.0",
+   "base_speaker": "M2",
+   "pitch_shift_semitones": 2.0,
+   "cli_llc": {
+    "code": "M2 +2.0",
+    "role": "TEST PILOT",
+    "spectral_centroid_hz": 3491
+   },
+   "shift_method": "ffmpeg rubberband pitch=2^(st/12), formant shifted",
+   "id": "waetz-es"
+  },
+  {
+   "model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)",
+   "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+   "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
+   "short": "tiny-voca-latam es-419",
+   "short_license": "GPL-3.0 · modelo base Apache-2.0",
+   "language": "es-419",
+   "character": "asimov",
+   "voice": "F2 −1.5",
+   "base_speaker": "F2",
+   "pitch_shift_semitones": -1.5,
+   "cli_llc": {
+    "code": "F2 −1.5",
+    "role": "BODY",
+    "spectral_centroid_hz": 1459
+   },
+   "shift_method": "ffmpeg rubberband pitch=2^(st/12), formant shifted",
+   "id": "asimov-es"
+  }
+ ],
+ "voice_note": "Built-in synthetic speakers of open models. No person's voice was cloned. Consent records of the upstream training speakers were not re-verified for this release.",
+ "captions": {
+  "es": "captions.es.vtt",
+  "en": "captions.en.vtt"
+ },
+ "script": [
+  {
+   "n": 1,
+   "start": 0.8,
+   "end": 1.86,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "No empieces de cero.",
+    "en": "Don't start from zero."
+   },
+   "tts_input": "No empieces de cero."
+  },
+  {
+   "n": 2,
+   "start": 2.142,
+   "end": 4.76,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Empieza desde la sala del Instituto y hazla tuya.",
+    "en": "Start from the Institute's screening room and make it yours."
+   },
+   "tts_input": "Empieza desde la sala del Instituto, y hazla tuya."
+  },
+  {
+   "n": 3,
+   "start": 5.331,
+   "end": 8.61,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Paso uno: abre molt-photos y toca Fork.",
+    "en": "Step one: open molt-photos and tap Fork."
+   },
+   "tts_input": "Paso uno: abre, mólt fóutos, y toca fórk."
+  },
+  {
+   "n": 4,
+   "start": 9.661,
+   "end": 13.9,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Paso dos: Settings, Pages. Despliega desde la rama main.",
+    "en": "Step two: Settings, Pages. Deploy from the main branch."
+   },
+   "tts_input": "Paso dos: sétings, péiyes. Despliega desde la rama, méin."
+  },
+  {
+   "n": 5,
+   "start": 14.186,
+   "end": 17.76,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Tu sala queda en tu usuario punto github punto io.",
+    "en": "Your room lives at your-username dot github dot io."
+   },
+   "tts_input": "Tu sala queda en, tu usuario, punto guít jab, punto ai óu."
+  },
+  {
+   "n": 6,
+   "start": 18.322,
+   "end": 22.7,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Paso tres: tu marca. Ícono, colores, textos y anfitriones.",
+    "en": "Step three: your brand. Icon, colours, text and hosts."
+   },
+   "tts_input": "Paso tres: tu marca. Ícono, colores, textos, y anfitriones."
+  },
+  {
+   "n": 7,
+   "start": 23.652,
+   "end": 28.21,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Paso cuatro: tu película, en su carpeta dentro de films, con su manifiesto.",
+    "en": "Step four: your film, in its own folder inside films, with its manifest."
+   },
+   "tts_input": "Paso cuatro: tu película, en su carpeta dentro de films, con su manifiesto."
+  },
+  {
+   "n": 8,
+   "start": 28.488,
+   "end": 32.7,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Súmala al índice y a la cartelera, y cambia la versión de sw.js.",
+    "en": "Add it to the index and the listings, and change the version in sw.js."
+   },
+   "tts_input": "Súmala al índice y a la cartelera, y cambia la versión, de ese doble ve."
+  },
+  {
+   "n": 9,
+   "start": 33.263,
+   "end": 37.17,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Tu video lo haces con tus herramientas. La sala lo publica.",
+    "en": "You make your video with your own tools. The room publishes it."
+   },
+   "tts_input": "Tu video lo haces con tus herramientas. La sala, lo publica."
+  },
+  {
+   "n": 10,
+   "start": 37.451,
+   "end": 42.75,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Ojo: build.py todavía lee rutas del Instituto. Por ahora, edita a mano.",
+    "en": "Heads up: build.py still reads the Institute's paths. For now, edit by hand."
+   },
+   "tts_input": "Ojo: bild punto pai, todavía lee rutas del Instituto. Por ahora, edita a mano."
+  },
+  {
+   "n": 11,
+   "start": 43.501,
+   "end": 49.85,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Cambia el final: el æ dude es la firma del Instituto. Y da crédito a lo que reutilices.",
+    "en": "Change the ending: the æ dude is the Institute's signature. And credit what you reuse."
+   },
+   "tts_input": "Cambia el final: el a e dud, es la firma del Instituto. Y da crédito, a lo que reutilices."
+  },
+  {
+   "n": 12,
+   "start": 50.133,
+   "end": 52.47,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Tu nombre. Tu sala. Tus películas.",
+    "en": "Your name. Your room. Your films."
+   },
+   "tts_input": "Tu nombre. Tu sala. Tus películas."
+  },
+  {
+   "n": 13,
+   "start": 56.984,
+   "end": 59.07,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "#elearnlatam. #emprendelatam.",
+    "en": "#elearnlatam. #emprendelatam."
+   },
+   "tts_input": "I lérn látam. Emprende látam."
+  }
+ ],
+ "script_note": "Narración alternada wætz (M2 +2.0) / Asimov (F2 −1.5): tiny-voca-latam es-419 a velocidad 1.15 en CPU (tools/render.mjs), desplazamiento de tono en semitonos con ffmpeg rubberband y recorte del silencio del sintetizador. tts_input es lo que leyó el sintetizador (respellings como «Guít jab», «mólt fóutos», «fórk», «sétings», «péiyes», «méin», «punto ai óu», «ese doble ve», «bild punto pai», «a e dud», «I lérn látam»); text.es es el subtítulo. Brief de Yael: enseñar a usar æ://motion_pictures para hacer películas con su propia marca, sin empezar de cero. Guion de Hark; la traducción EN es de Hark, pendiente de revisión de Yael. Cada paso se comprobó contra el repositorio tal como está el 2026-12-01; la interfaz de GitHub está dibujada en línea (no son capturas), con las palabras que GitHub muestra en inglés.",
+ "molt": [
+  "🛬 brief: no empieces de cero; usa æ://motion_pictures para hacer películas con tu propia marca",
+  "💧 voz: tiny-voca-latam es-419 M2 +2.0 / F2 −1.5, en CPU",
+  "🦞 muda: 7 escenas de línea (no empieces de cero → Fork → Pages → tu marca → tu película → la verdad → tu firma) + æ dude (línea → neón), 30 fps, 1080×1920",
+  "🧶 tejido: voz + progresión con ducking + zumbido neón, −16 LUFS",
+  "📟 recibo: este manifiesto, con los pasos comprobados y los huecos; la firma del principal queda pendiente"
+ ],
+ "license": {
+  "film": "CC-BY-4.0",
+  "film_url": "https://creativecommons.org/licenses/by/4.0/",
+  "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+  "attribution": "No empieces de cero: tu propia sala · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+  "code": "GPL-3.0-or-later (tools/build.py, tools/film_sala.py)",
+  "voice_models": {
+   "tiny-voca-es": "Apache-2.0",
+   "tiny-voca-latam": "GPL-3.0-or-later"
+  },
+  "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute"
+ },
+ "credits": {
+  "direction": "Yael Méndez (principal; brief; corte sin aprobar)",
+  "narration": [
+   "wætz · tiny-voca-latam es-419 M2 +2.0",
+   "Asimov · tiny-voca-latam es-419 F2 −1.5"
+  ],
+  "ae_dude": "æ dude © Yael Méndez · Lutheran Institute (CC BY 4.0)",
+  "build": "Hark (agente), $0: CPU, sin GPU ni servicios pagos"
+ },
+ "sha256": "124944266acd21338be5acfa78eb3c7bc080a3890a58637139fcc634e64aef64",
+ "approved_by_principal": false,
+ "receipt": {
+  "emoji": "📟",
+  "script": "script[] in this manifest",
+  "voices_models": [
+   "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map) · M2 +2.0",
+   "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map) · F2 −1.5"
+  ],
+  "sources": [
+   {
+    "what": "repositorio LutheranInstitute/molt-photos (árbol, README, tools/build.py, tools/sw.template.js, sw.js, motion_pictures.json, assets/, LICENSE, LICENSE-FILMS.txt), leído el 2026-12-01; is_template: false, licencia GPL-3.0",
+    "credit": "Lutheran Institute · Yael Méndez",
+    "license": "GPL-3.0-or-later (código) · películas según su manifiesto",
+    "url": "https://github.com/LutheranInstitute/molt-photos"
+   },
+   {
+    "what": "sala publicada (GitHub Pages)",
+    "credit": "Lutheran Institute",
+    "license": "ver arriba",
+    "url": "https://lutheraninstitute.github.io/molt-photos/"
+   },
+   {
+    "what": "GitHub Pages: publicar desde una rama (Settings → Pages → Build and deployment → Deploy from a branch)",
+    "credit": "GitHub Docs, «Configuring a publishing source for your GitHub Pages site»",
+    "license": "cita factual",
+    "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site"
+   },
+   {
+    "what": "æ dude: dibujo de una sola línea (picasso/ae-logo-picasso-draw.mp4, a 1.8×) y encendido neón (neon/ae-logo-neon-live.mp4, con su zumbido)",
+    "credit": "æ dude · Yael Méndez · Lutheran Institute",
+    "license": "CC BY 4.0",
+    "url": "https://lutheraninstitute.github.io/ae-dude/"
+   },
+   {
+    "what": "música: progresión procedural original en Sol (G-D-Em-C-G-D-C-D, 80 bpm), sintetizada en Python (la de «Ola abierta: emprende»)",
+    "credit": "L:// LAB",
+    "license": "CC BY 4.0 (con la película)"
+   },
+   {
+    "what": "ventanas de GitHub dibujadas en línea, árbol de archivos, casillas de marca, tabla de licencias (Picasso line intelligence), PIL + ffmpeg en CPU",
+    "credit": "Hark para Yael Méndez · tools/film_sala.py",
+    "license": "CC BY 4.0 (imagen) · GPL-3.0-or-later (código)"
+   },
+   {
+    "what": "tipografías: Nimbus Sans Narrow Bold (URW base35), JetBrains Mono, DejaVu Sans Bold",
+    "credit": "URW++ / JetBrains / DejaVu",
+    "license": "AGPL-3.0 con excepción de fuentes / OFL-1.1 / licencia DejaVu"
+   }
+  ],
+  "license": {
+   "film": "CC-BY-4.0",
+   "film_url": "https://creativecommons.org/licenses/by/4.0/",
+   "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+   "attribution": "No empieces de cero: tu propia sala · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+   "code": "GPL-3.0-or-later (tools/build.py, tools/film_sala.py)",
+   "voice_models": {
+    "tiny-voca-es": "Apache-2.0",
+    "tiny-voca-latam": "GPL-3.0-or-later"
+   },
+   "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute"
+  },
+  "sha256": "124944266acd21338be5acfa78eb3c7bc080a3890a58637139fcc634e64aef64",
+  "sha256_of": "video.mp4",
+  "master": null,
+  "approved_by_principal": false,
+  "principal": "Yael Méndez",
+  "rules": [
+   "Ninguna voz se clona sin permiso de la persona.",
+   "Evidence ≠ Authority: Yael aprueba el corte final.",
+   "Many agents. One principal. HUMAN://ROOT."
+  ],
+  "created": "2026-12-01",
+  "built_by": "Hark (agent) for Yael Méndez · tools/build.py"
+ },
+ "notes": {
+  "steps_verified": "Pasos que funcionan con los archivos tal como están (2026-12-01): (1) Fork de LutheranInstitute/molt-photos (repositorio público; no está marcado como plantilla, así que no hay «Use this template»); (2) en el fork, Settings → Pages → Build and deployment → Source «Deploy from a branch», Branch «main» y «/ (root)», Save; la sala queda en https://<usuario>.github.io/molt-photos/ (todas las rutas son relativas y hay .nojekyll: se probó servida bajo otra ruta, /mi-sala/, sin ningún 404); (3) marca, a mano en GitHub («Edit this file» → «Commit changes»): assets/icon.svg, colores en assets/sala.css (:root --paper --y --b --g), textos de index.html, anfitriones assets/waetz.webp y assets/asimov.webp, más README.md, motion_pictures.json y cast/*.json; (4) película: carpeta films/<slug>/ con video.mp4, poster.jpg, captions.es.vtt, captions.en.vtt, manifest.json (ae.motion_picture/0.1) e index.html, copiando una carpeta existente como molde («Add file» → «Upload files»); (5) agregarla a motion_pictures.json (films[]) y a la cartelera de index.html, y cambiar const V = 'molt-…' en sw.js (y quitar de SHELL lo que se borre, o el service worker no se instala).",
+  "gaps": "Lo que un estudiante NO puede hacer solo con el repo: (a) tools/build.py no es portátil: lee guiones y videos de rutas /workspace/work/… del taller del Instituto al importarse; en un fork falla con FileNotFoundError (probado). Por eso la película dice «por ahora, edita a mano». (b) El video no se hace en el repo: tools/film_*.py son ejemplos (GPL) que dependen de rutas, voces (tiny-voca-latam) y recursos (ae-dude) fuera del repo. (c) La marca está repartida en varios archivos; no hay un archivo único de configuración de marca. (d) El final æ dude y los anfitriones wætz/Asimov son del Instituto (wætz: derechos pendientes de Yael; Asimov 1 © Menlo Research): hay que reemplazarlos. No se cambió la estructura del repo; un archivo de marca o un build.py portátil quedan como propuesta para Yael.",
+  "licenses": "Si se reutiliza algo de la sala: las 7 películas recientes son CC BY 4.0 (crédito); las 3 primeras (waetz-asimov-01-es/en, laboratorio-de-voz-es) son CC BY-SA 4.0 (crédito + misma licencia); el código (index.html, assets/*.js|css, sw.js, tools/) es GPL-3.0-or-later: un fork mantiene LICENSE. Las películas propias del estudiante llevan la licencia que el estudiante elija.",
+  "pages": "GitHub Pages es gratis para repositorios públicos; la primera publicación tarda unos minutos. Si se renombra el fork, cambia el final de la URL.",
+  "voices": "La película no remite a ningún servicio pago. El laboratorio de voz abierto (https://lutheraninstitute.github.io/tiny-voca-latam/, HTTP 200 el 2026-12-01) existe, pero la película no lo menciona.",
+  "signature": "approved_by_principal: false hasta que Yael apruebe el corte."
+ }
+}

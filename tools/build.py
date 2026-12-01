@@ -562,6 +562,72 @@ FILMS.insert(0, {
              "🦞 muda: 7 escenas de línea (¿cuánto cuesta? → brecha y costo → DeepSWE → el Hub → agentes y modelos pequeños → nuestro agente → aprende/emprende abierto) + æ dude (línea → neón), 30 fps, 1080×1920",
              "🧶 tejido: voz + progresión con ducking + zumbido neón, −16 LUFS", "📟 recibo: este manifiesto; la firma del principal queda pendiente"]})
 
+# ---------- No empieces de cero: tu propia sala (es-419) · tools/film_sala.py · tutorial sequel to «Ola abierta: emprende» ----------
+TS_DIR = "/workspace/work/film/tu-sala-es"
+_TS = json.load(open(TS_DIR + "/script.json"))
+_TS_T = {"1": 0.8, "2": 2.142, "3": 5.331, "4": 9.661, "5": 14.186, "6": 18.322, "7": 23.652, "8": 28.488, "9": 33.263,
+         "10": 37.451, "11": 43.501, "12": 50.133, "13": 56.984}   # = film_sala.py timeline (VO start, s)
+def _tsdur(n, who):
+    import wave
+    w = wave.open(f"{TS_DIR}/vo/{n:02d}-{who}.wav"); return round(w.getnframes() / w.getframerate(), 2)
+TS_SCRIPT = [{"n": l["n"], "start": _TS_T[str(l["n"])], "end": round(_TS_T[str(l["n"])] + _tsdur(l["n"], l["who"]), 2),
+              "speaker": {"waetz": "M2 +2.0", "asimov": "F2 −1.5"}[l["who"]], "character": l["who"],
+              "text": {"es": l["es"], "en": l["en"]}, "tts_input": l["say"]} for l in _TS]
+TS_LIC = {"film": "CC-BY-4.0", "film_url": "https://creativecommons.org/licenses/by/4.0/",
+          "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+          "attribution": "No empieces de cero: tu propia sala · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+          "code": "GPL-3.0-or-later (tools/build.py, tools/film_sala.py)",
+          "voice_models": {"tiny-voca-es": "Apache-2.0", "tiny-voca-latam": "GPL-3.0-or-later"},
+          "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute"}
+FILMS.insert(0, {
+    "slug": "tu-sala-es", "title": "No empieces de cero: tu propia sala",
+    "title_alt": "Tutorial, secuela de «Ola abierta: emprende»: haz fork de esta sala (molt-photos), publícala con GitHub Pages, ponle tu marca y sube tus propias películas. Gratis, con crédito",
+    "language": "es-419", "src": TS_DIR + "/final.mp4", "created": "2026-12-01", "license": TS_LIC,
+    "license_label": "CC BY 4.0 <i>(elegida por Yael: «más libre»)</i>", "poster_png": "poster.png",
+    "cast": [{"id": "waetz", "credit": "voz de wætz (narración, M2 +2.0)", "voice": "waetz-es"},
+             {"id": "asimov", "credit": "voz de Asimov (narración, F2 −1.5)", "voice": "asimov-es"}],
+    "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5), alternadas; los personajes no aparecen en pantalla",
+    "index_cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5)",
+    "voices": ["waetz-es", "asimov-es"], "script": TS_SCRIPT,
+    "script_note": ("Narración alternada wætz (M2 +2.0) / Asimov (F2 −1.5): tiny-voca-latam es-419 a velocidad 1.15 en CPU (tools/render.mjs), "
+                    "desplazamiento de tono en semitonos con ffmpeg rubberband y recorte del silencio del sintetizador. "
+                    "tts_input es lo que leyó el sintetizador (respellings como «Guít jab», «mólt fóutos», «fórk», «sétings», «péiyes», «méin», «punto ai óu», «ese doble ve», «bild punto pai», «a e dud», «I lérn látam»); text.es es el subtítulo. "
+                    "Brief de Yael: enseñar a usar æ://motion_pictures para hacer películas con su propia marca, sin empezar de cero. Guion de Hark; la traducción EN es de Hark, pendiente de revisión de Yael. "
+                    "Cada paso se comprobó contra el repositorio tal como está el 2026-12-01; la interfaz de GitHub está dibujada en línea (no son capturas), con las palabras que GitHub muestra en inglés."),
+    "notes": {"steps_verified": ("Pasos que funcionan con los archivos tal como están (2026-12-01): "
+                                 "(1) Fork de LutheranInstitute/molt-photos (repositorio público; no está marcado como plantilla, así que no hay «Use this template»); "
+                                 "(2) en el fork, Settings → Pages → Build and deployment → Source «Deploy from a branch», Branch «main» y «/ (root)», Save; la sala queda en https://<usuario>.github.io/molt-photos/ "
+                                 "(todas las rutas son relativas y hay .nojekyll: se probó servida bajo otra ruta, /mi-sala/, sin ningún 404); "
+                                 "(3) marca, a mano en GitHub («Edit this file» → «Commit changes»): assets/icon.svg, colores en assets/sala.css (:root --paper --y --b --g), textos de index.html, anfitriones assets/waetz.webp y assets/asimov.webp, más README.md, motion_pictures.json y cast/*.json; "
+                                 "(4) película: carpeta films/<slug>/ con video.mp4, poster.jpg, captions.es.vtt, captions.en.vtt, manifest.json (ae.motion_picture/0.1) e index.html, copiando una carpeta existente como molde («Add file» → «Upload files»); "
+                                 "(5) agregarla a motion_pictures.json (films[]) y a la cartelera de index.html, y cambiar const V = 'molt-…' en sw.js (y quitar de SHELL lo que se borre, o el service worker no se instala)."),
+              "gaps": ("Lo que un estudiante NO puede hacer solo con el repo: "
+                       "(a) tools/build.py no es portátil: lee guiones y videos de rutas /workspace/work/… del taller del Instituto al importarse; en un fork falla con FileNotFoundError (probado). Por eso la película dice «por ahora, edita a mano». "
+                       "(b) El video no se hace en el repo: tools/film_*.py son ejemplos (GPL) que dependen de rutas, voces (tiny-voca-latam) y recursos (ae-dude) fuera del repo. "
+                       "(c) La marca está repartida en varios archivos; no hay un archivo único de configuración de marca. "
+                       "(d) El final æ dude y los anfitriones wætz/Asimov son del Instituto (wætz: derechos pendientes de Yael; Asimov 1 © Menlo Research): hay que reemplazarlos. "
+                       "No se cambió la estructura del repo; un archivo de marca o un build.py portátil quedan como propuesta para Yael."),
+              "licenses": ("Si se reutiliza algo de la sala: las 7 películas recientes son CC BY 4.0 (crédito); las 3 primeras (waetz-asimov-01-es/en, laboratorio-de-voz-es) son CC BY-SA 4.0 (crédito + misma licencia); "
+                           "el código (index.html, assets/*.js|css, sw.js, tools/) es GPL-3.0-or-later: un fork mantiene LICENSE. Las películas propias del estudiante llevan la licencia que el estudiante elija."),
+              "pages": "GitHub Pages es gratis para repositorios públicos; la primera publicación tarda unos minutos. Si se renombra el fork, cambia el final de la URL.",
+              "voices": "La película no remite a ningún servicio pago. El laboratorio de voz abierto (https://lutheraninstitute.github.io/tiny-voca-latam/, HTTP 200 el 2026-12-01) existe, pero la película no lo menciona.",
+              "signature": "approved_by_principal: false hasta que Yael apruebe el corte."},
+    "sources": [
+        {"what": "repositorio LutheranInstitute/molt-photos (árbol, README, tools/build.py, tools/sw.template.js, sw.js, motion_pictures.json, assets/, LICENSE, LICENSE-FILMS.txt), leído el 2026-12-01; is_template: false, licencia GPL-3.0",
+         "credit": "Lutheran Institute · Yael Méndez", "license": "GPL-3.0-or-later (código) · películas según su manifiesto", "url": "https://github.com/LutheranInstitute/molt-photos"},
+        {"what": "sala publicada (GitHub Pages)", "credit": "Lutheran Institute", "license": "ver arriba", "url": "https://lutheraninstitute.github.io/molt-photos/"},
+        {"what": "GitHub Pages: publicar desde una rama (Settings → Pages → Build and deployment → Deploy from a branch)", "credit": "GitHub Docs, «Configuring a publishing source for your GitHub Pages site»", "license": "cita factual", "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site"},
+        {"what": "æ dude: dibujo de una sola línea (picasso/ae-logo-picasso-draw.mp4, a 1.8×) y encendido neón (neon/ae-logo-neon-live.mp4, con su zumbido)",
+         "credit": "æ dude · Yael Méndez · Lutheran Institute", "license": "CC BY 4.0", "url": "https://lutheraninstitute.github.io/ae-dude/"},
+        {"what": "música: progresión procedural original en Sol (G-D-Em-C-G-D-C-D, 80 bpm), sintetizada en Python (la de «Ola abierta: emprende»)", "credit": "L:// LAB", "license": "CC BY 4.0 (con la película)"},
+        {"what": "ventanas de GitHub dibujadas en línea, árbol de archivos, casillas de marca, tabla de licencias (Picasso line intelligence), PIL + ffmpeg en CPU", "credit": "Hark para Yael Méndez · tools/film_sala.py", "license": "CC BY 4.0 (imagen) · GPL-3.0-or-later (código)"},
+        {"what": "tipografías: Nimbus Sans Narrow Bold (URW base35), JetBrains Mono, DejaVu Sans Bold", "credit": "URW++ / JetBrains / DejaVu", "license": "AGPL-3.0 con excepción de fuentes / OFL-1.1 / licencia DejaVu"}],
+    "credits": {"direction": "Yael Méndez (principal; brief; corte sin aprobar)", "narration": ["wætz · tiny-voca-latam es-419 M2 +2.0", "Asimov · tiny-voca-latam es-419 F2 −1.5"],
+                "ae_dude": "æ dude © Yael Méndez · Lutheran Institute (CC BY 4.0)", "build": "Hark (agente), $0: CPU, sin GPU ni servicios pagos"},
+    "molt": ["🛬 brief: no empieces de cero; usa æ://motion_pictures para hacer películas con tu propia marca", "💧 voz: tiny-voca-latam es-419 M2 +2.0 / F2 −1.5, en CPU",
+             "🦞 muda: 7 escenas de línea (no empieces de cero → Fork → Pages → tu marca → tu película → la verdad → tu firma) + æ dude (línea → neón), 30 fps, 1080×1920",
+             "🧶 tejido: voz + progresión con ducking + zumbido neón, −16 LUFS", "📟 recibo: este manifiesto, con los pasos comprobados y los huecos; la firma del principal queda pendiente"]})
+
 LIC = {"films": "CC-BY-SA-4.0", "code": "GPL-3.0-or-later", "decision": "pending Yael Méndez (principal)",
        "voice_models": {"tiny-voca": "Apache-2.0", "tiny-voca-es": "Apache-2.0", "tiny-voca-latam": "GPL-3.0-or-later"},
        "asimov_renders": "CERN-OHL-S-2.0 (Asimov 1 © Menlo Research)"}
@@ -729,7 +795,7 @@ def sala(index):
 </section>
 </main>
 <footer>
-<p>Películas: CC BY-SA 4.0 (Ola abierta: emprende, ORIGIN, ¿Aguanta æ dude?, Opensourceware since 1517, #ELENCO, #CLI🍊LLC y #opensourcesince1517: CC BY 4.0, elegida por Yael) · código: GPL-3.0 · voces: tiny-voca (Apache-2.0), tiny-voca-latam (GPL-3.0) · Asimov 1 © Menlo Research, CERN-OHL-S-2.0. <b>Licencias pendientes de la decisión de Yael.</b></p>
+<p>Películas: CC BY-SA 4.0 (No empieces de cero: tu propia sala, Ola abierta: emprende, ORIGIN, ¿Aguanta æ dude?, Opensourceware since 1517, #ELENCO, #CLI🍊LLC y #opensourcesince1517: CC BY 4.0, elegida por Yael) · código: GPL-3.0 · voces: tiny-voca (Apache-2.0), tiny-voca-latam (GPL-3.0) · Asimov 1 © Menlo Research, CERN-OHL-S-2.0. <b>Licencias pendientes de la decisión de Yael.</b></p>
 <p class="mono"><a href="motion_pictures.json">motion_pictures.json</a> · <a href="{REPO}">código fuente</a></p>
 <p class="mono">L:// Instituto Luterano Latinoamericano · Yæl Méndez · #opensourceware</p>
 </footer>

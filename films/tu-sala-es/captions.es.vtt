@@ -1,0 +1,54 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:02.160
+No empieces de cero.
+
+2
+00:00:02.142 --> 00:00:05.060
+Empieza desde la sala del Instituto y hazla tuya.
+
+3
+00:00:05.331 --> 00:00:08.910
+Paso uno: abre molt-photos y toca Fork.
+
+4
+00:00:09.661 --> 00:00:14.200
+Paso dos: Settings, Pages. Despliega desde la rama main.
+
+5
+00:00:14.186 --> 00:00:18.060
+Tu sala queda en tu usuario punto github punto io.
+
+6
+00:00:18.322 --> 00:00:23.000
+Paso tres: tu marca. Ícono, colores, textos y anfitriones.
+
+7
+00:00:23.652 --> 00:00:28.510
+Paso cuatro: tu película, en su carpeta dentro de films, con su manifiesto.
+
+8
+00:00:28.488 --> 00:00:33.000
+Súmala al índice y a la cartelera, y cambia la versión de sw.js.
+
+9
+00:00:33.263 --> 00:00:37.470
+Tu video lo haces con tus herramientas. La sala lo publica.
+
+10
+00:00:37.451 --> 00:00:43.050
+Ojo: build.py todavía lee rutas del Instituto. Por ahora, edita a mano.
+
+11
+00:00:43.501 --> 00:00:50.150
+Cambia el final: el æ dude es la firma del Instituto. Y da crédito a lo que reutilices.
+
+12
+00:00:50.133 --> 00:00:52.770
+Tu nombre. Tu sala. Tus películas.
+
+13
+00:00:56.984 --> 00:00:59.370
+#elearnlatam. #emprendelatam.
+

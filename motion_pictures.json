@@ -22,6 +22,25 @@
  "season": 1,
  "films": [
   {
+   "slug": "tu-sala-es",
+   "address": "æ://motion_pictures/tu-sala-es",
+   "title": "No empieces de cero: tu propia sala",
+   "subtitle": "Tutorial, secuela de «Ola abierta: emprende»: haz fork de esta sala (molt-photos), publícala con GitHub Pages, ponle tu marca y sube tus propias películas. Gratis, con crédito",
+   "duration": 60.73,
+   "language": "es-419",
+   "cast": [
+    "waetz",
+    "asimov"
+   ],
+   "manifest": "films/tu-sala-es/manifest.json",
+   "page": "films/tu-sala-es/",
+   "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5)",
+   "poster": "films/tu-sala-es/poster.jpg",
+   "sha256": "124944266acd21338be5acfa78eb3c7bc080a3890a58637139fcc634e64aef64",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0"
+  },
+  {
    "slug": "ola-abierta-emprende-es",
    "address": "æ://motion_pictures/ola-abierta-emprende-es",
    "title": "Ola abierta: emprende",

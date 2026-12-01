@@ -1,0 +1,54 @@
+WEBVTT
+
+1
+00:00:00.800 --> 00:00:02.160
+Don't start from zero.
+
+2
+00:00:02.142 --> 00:00:05.060
+Start from the Institute's screening room and make it yours.
+
+3
+00:00:05.331 --> 00:00:08.910
+Step one: open molt-photos and tap Fork.
+
+4
+00:00:09.661 --> 00:00:14.200
+Step two: Settings, Pages. Deploy from the main branch.
+
+5
+00:00:14.186 --> 00:00:18.060
+Your room lives at your-username dot github dot io.
+
+6
+00:00:18.322 --> 00:00:23.000
+Step three: your brand. Icon, colours, text and hosts.
+
+7
+00:00:23.652 --> 00:00:28.510
+Step four: your film, in its own folder inside films, with its manifest.
+
+8
+00:00:28.488 --> 00:00:33.000
+Add it to the index and the listings, and change the version in sw.js.
+
+9
+00:00:33.263 --> 00:00:37.470
+You make your video with your own tools. The room publishes it.
+
+10
+00:00:37.451 --> 00:00:43.050
+Heads up: build.py still reads the Institute's paths. For now, edit by hand.
+
+11
+00:00:43.501 --> 00:00:50.150
+Change the ending: the æ dude is the Institute's signature. And credit what you reuse.
+
+12
+00:00:50.133 --> 00:00:52.770
+Your name. Your room. Your films.
+
+13
+00:00:56.984 --> 00:00:59.370
+#elearnlatam. #emprendelatam.
+
