@@ -428,6 +428,76 @@ FILMS.insert(0, {
              "🦞 muda: 6 escenas (Excel/XML → FreeCAD → CalculiX rev A → rev B → Results → firma) + æ dude (línea → neón), 30 fps, 1080×1920",
              "🧶 tejido: voz + progresión con ducking + zumbido neón, −16 LUFS", "📟 recibo: este manifiesto; la firma del principal queda pendiente"]})
 
+# ---------- ORIGIN · æ://🛩️ (es-419) · tools/film_origin.py · real footage of myaelmendez.github.io/origin/flight ----------
+OR_DIR = "/workspace/work/film/origin-flight-es"
+_OR = json.load(open(OR_DIR + "/script.json"))
+_OR_T = {"1": 0.9, "2": 5.814, "3": 11.009, "4": 15.398, "5": 18.329, "6": 23.963, "7": 28.462, "8": 33.451, "9": 36.38,
+         "10": 39.875, "11": 43.554, "12": 48.906, "13": 56.683}   # = film_origin.py timeline (VO start, s)
+def _ordur(n, who):
+    import wave
+    w = wave.open(f"{OR_DIR}/vo/{n:02d}-{who}.wav"); return round(w.getnframes() / w.getframerate(), 2)
+OR_SCRIPT = [{"n": l["n"], "start": _OR_T[str(l["n"])], "end": round(_OR_T[str(l["n"])] + _ordur(l["n"], l["who"]), 2),
+              "speaker": {"waetz": "M2 +2.0", "asimov": "F2 −1.5"}[l["who"]], "character": l["who"],
+              "text": {"es": l["es"], "en": l["en"]}, "tts_input": l["say"]} for l in _OR]
+OR_LIC = {"film": "CC-BY-4.0", "film_url": "https://creativecommons.org/licenses/by/4.0/",
+          "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+          "attribution": "ORIGIN · æ://🛩️ · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+          "code": "GPL-3.0-or-later (tools/build.py, tools/film_origin.py)",
+          "voice_models": {"tiny-voca-es": "Apache-2.0", "tiny-voca-latam": "GPL-3.0-or-later"},
+          "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+          "game": "ORIGIN (myaelmendez.github.io/origin/flight) · MIT, según su código fuente · inspirado en LOWLIGHT © 2026 Kevin Ngo, MIT (github.com/kevintngo/lowlight)",
+          "footage_note": "El metraje muestra la página ORIGIN (MIT); se incluye en esta película con atribución. La película no relicencia el juego."}
+FILMS.insert(0, {
+    "slug": "origin-flight-es", "title": "ORIGIN · æ://🛩️",
+    "title_alt": "Cada fork reclama su propio origen x0:y0:z0:æ0: despegas desde el tuyo y enciendes la red æ, nodo a nodo. Metraje real del juego en el navegador",
+    "language": "es-419", "src": OR_DIR + "/final.mp4", "created": "2026-12-01", "license": OR_LIC,
+    "license_label": "CC BY 4.0 <i>(elegida por Yael: «más libre»)</i> · juego ORIGIN y LOWLIGHT: MIT", "poster_png": "poster.png",
+    "cast": [{"id": "waetz", "credit": "voz de wætz (narración, M2 +2.0)", "voice": "waetz-es"},
+             {"id": "asimov", "credit": "voz de Asimov (narración, F2 −1.5)", "voice": "asimov-es"}],
+    "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5), alternadas; los personajes no aparecen en pantalla",
+    "index_cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5)",
+    "voices": ["waetz-es", "asimov-es"], "script": OR_SCRIPT,
+    "script_note": ("Narración alternada wætz (M2 +2.0) / Asimov (F2 −1.5): tiny-voca-latam es-419 a velocidad 1.15 en CPU (tools/render.mjs), "
+                    "desplazamiento de tono en semitonos con ffmpeg rubberband y recorte del silencio del sintetizador. "
+                    "tts_input es lo que leyó el sintetizador (respellings como «fórk», «Órigin», «Práivet Cláient», «a e ele punto net», «Méni éiyents. Uán prínsipal», «Lóu láit», «óupen sórs wer», «estárt a bísnes»); text.es es el subtítulo. "
+                    "Guion de Hark sobre el brief de Yael; la traducción EN es de Hark, pendiente de revisión de Yael. "
+                    "Las líneas 7 y 8 (el humano vuela; los agentes son los nodos; Many agents. One principal.) son una lectura, no una función del juego."),
+    "notes": {"footage": ("Metraje real: la página en vivo https://myaelmendez.github.io/origin/flight/ (HTTP 200) abierta en Chromium sin cabeza (Playwright) "
+                          "a 540×960 CSS px con device scale 2 (1080×1920). El código de la página dibuja cada cuadro; un reloj virtual "
+                          "(performance.now + requestAnimationFrame) la avanza a 30 fps exactos y Math.random tiene semilla, así que la captura es reproducible. "
+                          "Se usaron los controles de la propia página: clic en «Despegar» (#bPlay) y movimientos reales del puntero (pointermove) apuntando al próximo portal "
+                          "(piloto con script, no un humano). Al final el piloto se aleja de los portales a propósito para mostrar «CAE LA NOCHE». "
+                          "Resultado de esa partida: 34 nodos, mejor racha ×34. El juego es canvas 2D (no usa WebGL). "
+                          "Se instaló Noto Color Emoji en el navegador para que el 🛩️ del título se viera. Herramienta: tools/film_origin.py + capture.py (workdir)."),
+              "nightfall": ("En español la pantalla final dice «CAE LA NOCHE» (en inglés «NIGHTFALL»): la luz se gasta con el tiempo, cada portal acertado la recarga "
+                            "y cada portal fallado la baja y corta la racha."),
+              "nodes": "Ocho nodos, en el orden de la lista NODES de la página: x0:y0:z0:æ0, æææ.com, PrivateClient.ai, æl.net, L:// Institute, cli.llc, Teología LATAM, #OSW.",
+              "interpretation": ("«El humano vuela; los agentes son los nodos» es una lectura de Hark marcada en pantalla como «UNA LECTURA · INTERPRETACIÓN»; "
+                                 "el juego no lo afirma. «Many agents. One principal.» es una invariante de æ de Yael Méndez, no un texto del juego. "
+                                 "«Cada fork reclama su propio origen» sigue el modelo fork de æ; el juego solo muestra x0:y0:z0:æ0 como origen y primer nodo."),
+              "lowlight": ("LOWLIGHT es de Kevin Ngo (© 2026, MIT); su repositorio tiene un solo index.html (~11 KB) y la licencia, sin README. "
+                           "La página ORIGIN dice «Inspired by LOWLIGHT» y que su propio código es «a fresh, readable rewrite (canvas 2D, no WebGL needed), released under MIT as well». "
+                           "La película no afirma que Yael haya escrito LOWLIGHT ni que ORIGIN sea una copia de LOWLIGHT."),
+              "startabusiness": "«#opensourceware → #startabusiness» es el arco de la marca de Yael (cli.llc); ORIGIN no vende ni constituye nada.",
+              "music": "La música de la película es la partitura procedural de la sala; los tonos del juego (♪) no se grabaron."},
+    "sources": [
+        {"what": "ORIGIN · æ://🛩️ PRIVATE CLIENT · x0:y0:z0:æ0: código fuente y comportamiento (HUD nodos/racha, botones Despegar / Volar otra vez / Compartir, EN, ♪, CAE LA NOCHE / NIGHTFALL, lista NODES, nota de licencia MIT)",
+         "credit": "Yæl Méndez · MYaelMendez/MYaelMendez.github.io", "license": "MIT (según el código fuente)", "url": "https://myaelmendez.github.io/origin/flight/"},
+        {"what": "LOWLIGHT (index.html + LICENSE), en el que se inspira ORIGIN", "credit": "Kevin Ngo", "license": "MIT · Copyright (c) 2026 Kevin Ngo", "url": "https://github.com/kevintngo/lowlight"},
+        {"what": "metraje: captura cuadro a cuadro de la página en vivo (Chromium sin cabeza vía Playwright, reloj virtual 30 fps, piloto con script)", "credit": "Hark para Yael Méndez · capture.py", "license": "juego MIT · captura CC BY 4.0 con la película"},
+        {"what": "modelo fork de æ: «Every fork claims its own x0:y0:z0:æ0»; invariante «Many agents. One principal.»", "credit": "Yael Méndez", "license": "CC BY 4.0 (con la película)"},
+        {"what": "æ dude: dibujo de una sola línea (picasso/ae-logo-picasso-draw.mp4, a 1.8×) y encendido neón (neon/ae-logo-neon-live.mp4, con su zumbido)",
+         "credit": "æ dude · Yael Méndez · Lutheran Institute", "license": "CC BY 4.0", "url": "https://lutheraninstitute.github.io/ae-dude/"},
+        {"what": "música: progresión procedural original en Re (D-A-Bm-G-D-A-G-A, 84 bpm), sintetizada en Python", "credit": "L:// LAB", "license": "CC BY 4.0 (con la película)"},
+        {"what": "forks y orígenes, ruta de vuelo, jet de línea, diagrama humano/nodos, tarjetas de crédito y «Vuela tú» (Picasso line intelligence), PIL + ffmpeg en CPU", "credit": "Hark para Yael Méndez · tools/film_origin.py", "license": "CC BY 4.0 (imagen) · GPL-3.0-or-later (código)"},
+        {"what": "tipografías: Nimbus Sans Narrow Bold (URW base35), JetBrains Mono, DejaVu Sans Bold; emoji 🛩️: Noto Color Emoji", "credit": "URW++ / JetBrains / DejaVu / Google", "license": "AGPL-3.0 con excepción de fuentes / OFL-1.1 / licencia DejaVu / OFL-1.1"}],
+    "credits": {"direction": "Yael Méndez (principal; brief; corte sin aprobar)", "narration": ["wætz · tiny-voca-latam es-419 M2 +2.0", "Asimov · tiny-voca-latam es-419 F2 −1.5"],
+                "game": "ORIGIN · æ://🛩️ · Yæl Méndez (MIT)", "inspiration": "LOWLIGHT · Kevin Ngo (MIT) · github.com/kevintngo/lowlight",
+                "ae_dude": "æ dude © Yael Méndez · Lutheran Institute (CC BY 4.0)", "build": "Hark (agente), $0: CPU, sin GPU ni servicios pagos"},
+    "molt": ["🛬 brief: ORIGIN, despegar desde tu propio x0:y0:z0:æ0 y encender la red æ", "💧 voz: tiny-voca-latam es-419 M2 +2.0 / F2 −1.5, en CPU",
+             "🦞 muda: 3 tarjetas de línea + 3 tomas reales del juego (despegue, racha, cae la noche) + æ dude (línea → neón), 30 fps, 1080×1920",
+             "🧶 tejido: voz + progresión con ducking + zumbido neón, −16 LUFS", "📟 recibo: este manifiesto; la firma del principal queda pendiente"]})
+
 LIC = {"films": "CC-BY-SA-4.0", "code": "GPL-3.0-or-later", "decision": "pending Yael Méndez (principal)",
        "voice_models": {"tiny-voca": "Apache-2.0", "tiny-voca-es": "Apache-2.0", "tiny-voca-latam": "GPL-3.0-or-later"},
        "asimov_renders": "CERN-OHL-S-2.0 (Asimov 1 © Menlo Research)"}
@@ -595,7 +665,7 @@ def sala(index):
 </section>
 </main>
 <footer>
-<p>Películas: CC BY-SA 4.0 (¿Aguanta æ dude?, Opensourceware since 1517, #ELENCO, #CLI🍊LLC y #opensourcesince1517: CC BY 4.0, elegida por Yael) · código: GPL-3.0 · voces: tiny-voca (Apache-2.0), tiny-voca-latam (GPL-3.0) · Asimov 1 © Menlo Research, CERN-OHL-S-2.0. <b>Licencias pendientes de la decisión de Yael.</b></p>
+<p>Películas: CC BY-SA 4.0 (ORIGIN, ¿Aguanta æ dude?, Opensourceware since 1517, #ELENCO, #CLI🍊LLC y #opensourcesince1517: CC BY 4.0, elegida por Yael) · código: GPL-3.0 · voces: tiny-voca (Apache-2.0), tiny-voca-latam (GPL-3.0) · Asimov 1 © Menlo Research, CERN-OHL-S-2.0. <b>Licencias pendientes de la decisión de Yael.</b></p>
 <p class="mono"><a href="motion_pictures.json">motion_pictures.json</a> · <a href="{REPO}">código fuente</a></p>
 <p class="mono">L:// Instituto Luterano Latinoamericano · Yæl Méndez · #opensourceware</p>
 </footer>

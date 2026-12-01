@@ -1,0 +1,359 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "slug": "origin-flight-es",
+ "address": "æ://motion_pictures/origin-flight-es",
+ "public_view": "https://molt.photos/origin-flight-es",
+ "title": "ORIGIN · æ://🛩️",
+ "subtitle": "Cada fork reclama su propio origen x0:y0:z0:æ0: despegas desde el tuyo y enciendes la red æ, nodo a nodo. Metraje real del juego en el navegador",
+ "duration": 61.08,
+ "video": {
+  "file": "video.mp4",
+  "width": 1080,
+  "height": 1920,
+  "bytes": 2968148,
+  "container": "mp4/h264+aac"
+ },
+ "poster": "poster.jpg",
+ "poster_png": "poster.png",
+ "derived_from": null,
+ "language": "es-419",
+ "cast": [
+  {
+   "id": "waetz",
+   "credit": "voz de wætz (narración, M2 +2.0)",
+   "voice": "waetz-es"
+  },
+  {
+   "id": "asimov",
+   "credit": "voz de Asimov (narración, F2 −1.5)",
+   "voice": "asimov-es"
+  }
+ ],
+ "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5), alternadas; los personajes no aparecen en pantalla",
+ "voices": [
+  {
+   "model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)",
+   "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+   "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
+   "short": "tiny-voca-latam es-419",
+   "short_license": "GPL-3.0 · modelo base Apache-2.0",
+   "language": "es-419",
+   "character": "waetz",
+   "voice": "M2 +2.0",
+   "base_speaker": "M2",
+   "pitch_shift_semitones": 2.0,
+   "cli_llc": {
+    "code": "M2 +2.0",
+    "role": "TEST PILOT",
+    "spectral_centroid_hz": 3491
+   },
+   "shift_method": "ffmpeg rubberband pitch=2^(st/12), formant shifted",
+   "id": "waetz-es"
+  },
+  {
+   "model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)",
+   "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+   "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
+   "short": "tiny-voca-latam es-419",
+   "short_license": "GPL-3.0 · modelo base Apache-2.0",
+   "language": "es-419",
+   "character": "asimov",
+   "voice": "F2 −1.5",
+   "base_speaker": "F2",
+   "pitch_shift_semitones": -1.5,
+   "cli_llc": {
+    "code": "F2 −1.5",
+    "role": "BODY",
+    "spectral_centroid_hz": 1459
+   },
+   "shift_method": "ffmpeg rubberband pitch=2^(st/12), formant shifted",
+   "id": "asimov-es"
+  }
+ ],
+ "voice_note": "Built-in synthetic speakers of open models. No person's voice was cloned. Consent records of the upstream training speakers were not re-verified for this release.",
+ "captions": {
+  "es": "captions.es.vtt",
+  "en": "captions.en.vtt"
+ },
+ "script": [
+  {
+   "n": 1,
+   "start": 0.9,
+   "end": 5.56,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Cada fork reclama su propio origen: x0:y0:z0:æ0.",
+    "en": "Every fork claims its own origin: x0:y0:z0:æ0."
+   },
+   "tts_input": "Cada fórk reclama su propio origen: equis cero, ye cero, zeta cero, a e cero."
+  },
+  {
+   "n": 2,
+   "start": 5.814,
+   "end": 10.3,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "ORIGIN es un juego de Yæl Méndez, en el navegador: despegas desde el tuyo.",
+    "en": "ORIGIN is a browser game by Yæl Méndez: you take off from yours."
+   },
+   "tts_input": "Órigin es un juego de Yael Méndez, en el navegador: despegas desde el tuyo."
+  },
+  {
+   "n": 3,
+   "start": 11.009,
+   "end": 14.8,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Tocas «Despegar», y el jet Private Client sale del origen.",
+    "en": "You tap «Despegar» (take off), and the Private Client jet leaves the origin."
+   },
+   "tts_input": "Tocas despegar, y el jet Práivet Cláient, sale del origen."
+  },
+  {
+   "n": 4,
+   "start": 15.398,
+   "end": 18.08,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Cada portal que cruzas enciende un nodo de la red æ.",
+    "en": "Every gate you fly through lights a node of the æ network."
+   },
+   "tts_input": "Cada portal que cruzas, enciende un nodo de la red a e."
+  },
+  {
+   "n": 5,
+   "start": 18.329,
+   "end": 23.71,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Ocho nodos: el origen, PrivateClient.ai, æl.net, cli.llc…",
+    "en": "Eight nodes: the origin, PrivateClient.ai, æl.net, cli.llc…"
+   },
+   "tts_input": "Ocho nodos: el origen, Práivet Cláient, a e ele punto net, ce ele i, ele ele ce."
+  },
+  {
+   "n": 6,
+   "start": 23.963,
+   "end": 27.86,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Al centro es «perfecto»; si aciertas seguido, sube la racha.",
+    "en": "Dead center is «perfect»; hit them in a row and the streak climbs."
+   },
+   "tts_input": "Al centro, es perfecto. Si aciertas seguido, sube la racha."
+  },
+  {
+   "n": 7,
+   "start": 28.462,
+   "end": 33.2,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Una lectura nuestra: el humano vuela; los agentes son los nodos.",
+    "en": "Our reading: the human flies; the agents are the nodes."
+   },
+   "tts_input": "Una lectura nuestra: el humano vuela. Los agentes, son los nodos."
+  },
+  {
+   "n": 8,
+   "start": 33.451,
+   "end": 35.58,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Many agents. One principal.",
+    "en": "Many agents. One principal."
+   },
+   "tts_input": "Méni éiyents. Uán prínsipal."
+  },
+  {
+   "n": 9,
+   "start": 36.38,
+   "end": 39.62,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "La luz se gasta. Si fallas portales, cae la noche.",
+    "en": "The light runs down. Miss gates, and night falls."
+   },
+   "tts_input": "La luz se gasta. Si fallas portales, cae la noche."
+  },
+  {
+   "n": 10,
+   "start": 39.875,
+   "end": 42.95,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Al final ves tu red encendida, y vuelas otra vez.",
+    "en": "At the end you see your network lit, and you fly again."
+   },
+   "tts_input": "Al final, ves tu red encendida, y vuelas otra vez."
+  },
+  {
+   "n": 11,
+   "start": 43.554,
+   "end": 48.65,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Inspirado en LOWLIGHT, de Kevin Ngo, MIT. ORIGIN es una reescritura nueva.",
+    "en": "Inspired by LOWLIGHT, by Kevin Ngo, MIT. ORIGIN is a fresh rewrite."
+   },
+   "tts_input": "Inspirado en Lóu láit, de Kévin Ngó, em, i, te. Órigin es una reescritura nueva."
+  },
+  {
+   "n": 12,
+   "start": 48.906,
+   "end": 52.23,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "De #opensourceware a #startabusiness. Vuela tú.",
+    "en": "From #opensourceware to #startabusiness. Your turn to fly."
+   },
+   "tts_input": "De óupen sórs wer, a estárt a bísnes. Vuela tú."
+  },
+  {
+   "n": 13,
+   "start": 56.683,
+   "end": 58.15,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Despega desde tu origen.",
+    "en": "Take off from your origin."
+   },
+   "tts_input": "Despega desde tu origen."
+  }
+ ],
+ "script_note": "Narración alternada wætz (M2 +2.0) / Asimov (F2 −1.5): tiny-voca-latam es-419 a velocidad 1.15 en CPU (tools/render.mjs), desplazamiento de tono en semitonos con ffmpeg rubberband y recorte del silencio del sintetizador. tts_input es lo que leyó el sintetizador (respellings como «fórk», «Órigin», «Práivet Cláient», «a e ele punto net», «Méni éiyents. Uán prínsipal», «Lóu láit», «óupen sórs wer», «estárt a bísnes»); text.es es el subtítulo. Guion de Hark sobre el brief de Yael; la traducción EN es de Hark, pendiente de revisión de Yael. Las líneas 7 y 8 (el humano vuela; los agentes son los nodos; Many agents. One principal.) son una lectura, no una función del juego.",
+ "molt": [
+  "🛬 brief: ORIGIN, despegar desde tu propio x0:y0:z0:æ0 y encender la red æ",
+  "💧 voz: tiny-voca-latam es-419 M2 +2.0 / F2 −1.5, en CPU",
+  "🦞 muda: 3 tarjetas de línea + 3 tomas reales del juego (despegue, racha, cae la noche) + æ dude (línea → neón), 30 fps, 1080×1920",
+  "🧶 tejido: voz + progresión con ducking + zumbido neón, −16 LUFS",
+  "📟 recibo: este manifiesto; la firma del principal queda pendiente"
+ ],
+ "license": {
+  "film": "CC-BY-4.0",
+  "film_url": "https://creativecommons.org/licenses/by/4.0/",
+  "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+  "attribution": "ORIGIN · æ://🛩️ · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+  "code": "GPL-3.0-or-later (tools/build.py, tools/film_origin.py)",
+  "voice_models": {
+   "tiny-voca-es": "Apache-2.0",
+   "tiny-voca-latam": "GPL-3.0-or-later"
+  },
+  "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+  "game": "ORIGIN (myaelmendez.github.io/origin/flight) · MIT, según su código fuente · inspirado en LOWLIGHT © 2026 Kevin Ngo, MIT (github.com/kevintngo/lowlight)",
+  "footage_note": "El metraje muestra la página ORIGIN (MIT); se incluye en esta película con atribución. La película no relicencia el juego."
+ },
+ "credits": {
+  "direction": "Yael Méndez (principal; brief; corte sin aprobar)",
+  "narration": [
+   "wætz · tiny-voca-latam es-419 M2 +2.0",
+   "Asimov · tiny-voca-latam es-419 F2 −1.5"
+  ],
+  "game": "ORIGIN · æ://🛩️ · Yæl Méndez (MIT)",
+  "inspiration": "LOWLIGHT · Kevin Ngo (MIT) · github.com/kevintngo/lowlight",
+  "ae_dude": "æ dude © Yael Méndez · Lutheran Institute (CC BY 4.0)",
+  "build": "Hark (agente), $0: CPU, sin GPU ni servicios pagos"
+ },
+ "sha256": "462f6b2ab2399a284b0dcf1fcfbef01d31579a0f910a76fdf0885745e9a3805d",
+ "approved_by_principal": false,
+ "receipt": {
+  "emoji": "📟",
+  "script": "script[] in this manifest",
+  "voices_models": [
+   "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map) · M2 +2.0",
+   "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map) · F2 −1.5"
+  ],
+  "sources": [
+   {
+    "what": "ORIGIN · æ://🛩️ PRIVATE CLIENT · x0:y0:z0:æ0: código fuente y comportamiento (HUD nodos/racha, botones Despegar / Volar otra vez / Compartir, EN, ♪, CAE LA NOCHE / NIGHTFALL, lista NODES, nota de licencia MIT)",
+    "credit": "Yæl Méndez · MYaelMendez/MYaelMendez.github.io",
+    "license": "MIT (según el código fuente)",
+    "url": "https://myaelmendez.github.io/origin/flight/"
+   },
+   {
+    "what": "LOWLIGHT (index.html + LICENSE), en el que se inspira ORIGIN",
+    "credit": "Kevin Ngo",
+    "license": "MIT · Copyright (c) 2026 Kevin Ngo",
+    "url": "https://github.com/kevintngo/lowlight"
+   },
+   {
+    "what": "metraje: captura cuadro a cuadro de la página en vivo (Chromium sin cabeza vía Playwright, reloj virtual 30 fps, piloto con script)",
+    "credit": "Hark para Yael Méndez · capture.py",
+    "license": "juego MIT · captura CC BY 4.0 con la película"
+   },
+   {
+    "what": "modelo fork de æ: «Every fork claims its own x0:y0:z0:æ0»; invariante «Many agents. One principal.»",
+    "credit": "Yael Méndez",
+    "license": "CC BY 4.0 (con la película)"
+   },
+   {
+    "what": "æ dude: dibujo de una sola línea (picasso/ae-logo-picasso-draw.mp4, a 1.8×) y encendido neón (neon/ae-logo-neon-live.mp4, con su zumbido)",
+    "credit": "æ dude · Yael Méndez · Lutheran Institute",
+    "license": "CC BY 4.0",
+    "url": "https://lutheraninstitute.github.io/ae-dude/"
+   },
+   {
+    "what": "música: progresión procedural original en Re (D-A-Bm-G-D-A-G-A, 84 bpm), sintetizada en Python",
+    "credit": "L:// LAB",
+    "license": "CC BY 4.0 (con la película)"
+   },
+   {
+    "what": "forks y orígenes, ruta de vuelo, jet de línea, diagrama humano/nodos, tarjetas de crédito y «Vuela tú» (Picasso line intelligence), PIL + ffmpeg en CPU",
+    "credit": "Hark para Yael Méndez · tools/film_origin.py",
+    "license": "CC BY 4.0 (imagen) · GPL-3.0-or-later (código)"
+   },
+   {
+    "what": "tipografías: Nimbus Sans Narrow Bold (URW base35), JetBrains Mono, DejaVu Sans Bold; emoji 🛩️: Noto Color Emoji",
+    "credit": "URW++ / JetBrains / DejaVu / Google",
+    "license": "AGPL-3.0 con excepción de fuentes / OFL-1.1 / licencia DejaVu / OFL-1.1"
+   }
+  ],
+  "license": {
+   "film": "CC-BY-4.0",
+   "film_url": "https://creativecommons.org/licenses/by/4.0/",
+   "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+   "attribution": "ORIGIN · æ://🛩️ · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+   "code": "GPL-3.0-or-later (tools/build.py, tools/film_origin.py)",
+   "voice_models": {
+    "tiny-voca-es": "Apache-2.0",
+    "tiny-voca-latam": "GPL-3.0-or-later"
+   },
+   "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+   "game": "ORIGIN (myaelmendez.github.io/origin/flight) · MIT, según su código fuente · inspirado en LOWLIGHT © 2026 Kevin Ngo, MIT (github.com/kevintngo/lowlight)",
+   "footage_note": "El metraje muestra la página ORIGIN (MIT); se incluye en esta película con atribución. La película no relicencia el juego."
+  },
+  "sha256": "462f6b2ab2399a284b0dcf1fcfbef01d31579a0f910a76fdf0885745e9a3805d",
+  "sha256_of": "video.mp4",
+  "master": null,
+  "approved_by_principal": false,
+  "principal": "Yael Méndez",
+  "rules": [
+   "Ninguna voz se clona sin permiso de la persona.",
+   "Evidence ≠ Authority: Yael aprueba el corte final.",
+   "Many agents. One principal. HUMAN://ROOT."
+  ],
+  "created": "2026-12-01",
+  "built_by": "Hark (agent) for Yael Méndez · tools/build.py"
+ },
+ "notes": {
+  "footage": "Metraje real: la página en vivo https://myaelmendez.github.io/origin/flight/ (HTTP 200) abierta en Chromium sin cabeza (Playwright) a 540×960 CSS px con device scale 2 (1080×1920). El código de la página dibuja cada cuadro; un reloj virtual (performance.now + requestAnimationFrame) la avanza a 30 fps exactos y Math.random tiene semilla, así que la captura es reproducible. Se usaron los controles de la propia página: clic en «Despegar» (#bPlay) y movimientos reales del puntero (pointermove) apuntando al próximo portal (piloto con script, no un humano). Al final el piloto se aleja de los portales a propósito para mostrar «CAE LA NOCHE». Resultado de esa partida: 34 nodos, mejor racha ×34. El juego es canvas 2D (no usa WebGL). Se instaló Noto Color Emoji en el navegador para que el 🛩️ del título se viera. Herramienta: tools/film_origin.py + capture.py (workdir).",
+  "nightfall": "En español la pantalla final dice «CAE LA NOCHE» (en inglés «NIGHTFALL»): la luz se gasta con el tiempo, cada portal acertado la recarga y cada portal fallado la baja y corta la racha.",
+  "nodes": "Ocho nodos, en el orden de la lista NODES de la página: x0:y0:z0:æ0, æææ.com, PrivateClient.ai, æl.net, L:// Institute, cli.llc, Teología LATAM, #OSW.",
+  "interpretation": "«El humano vuela; los agentes son los nodos» es una lectura de Hark marcada en pantalla como «UNA LECTURA · INTERPRETACIÓN»; el juego no lo afirma. «Many agents. One principal.» es una invariante de æ de Yael Méndez, no un texto del juego. «Cada fork reclama su propio origen» sigue el modelo fork de æ; el juego solo muestra x0:y0:z0:æ0 como origen y primer nodo.",
+  "lowlight": "LOWLIGHT es de Kevin Ngo (© 2026, MIT); su repositorio tiene un solo index.html (~11 KB) y la licencia, sin README. La página ORIGIN dice «Inspired by LOWLIGHT» y que su propio código es «a fresh, readable rewrite (canvas 2D, no WebGL needed), released under MIT as well». La película no afirma que Yael haya escrito LOWLIGHT ni que ORIGIN sea una copia de LOWLIGHT.",
+  "startabusiness": "«#opensourceware → #startabusiness» es el arco de la marca de Yael (cli.llc); ORIGIN no vende ni constituye nada.",
+  "music": "La música de la película es la partitura procedural de la sala; los tonos del juego (♪) no se grabaron."
+ }
+}

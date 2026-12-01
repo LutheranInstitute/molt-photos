@@ -22,6 +22,25 @@
  "season": 1,
  "films": [
   {
+   "slug": "origin-flight-es",
+   "address": "æ://motion_pictures/origin-flight-es",
+   "title": "ORIGIN · æ://🛩️",
+   "subtitle": "Cada fork reclama su propio origen x0:y0:z0:æ0: despegas desde el tuyo y enciendes la red æ, nodo a nodo. Metraje real del juego en el navegador",
+   "duration": 61.08,
+   "language": "es-419",
+   "cast": [
+    "waetz",
+    "asimov"
+   ],
+   "manifest": "films/origin-flight-es/manifest.json",
+   "page": "films/origin-flight-es/",
+   "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5)",
+   "poster": "films/origin-flight-es/poster.jpg",
+   "sha256": "462f6b2ab2399a284b0dcf1fcfbef01d31579a0f910a76fdf0885745e9a3805d",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0"
+  },
+  {
    "slug": "aguanta-ae-dude-es",
    "address": "æ://motion_pictures/aguanta-ae-dude-es",
    "title": "¿Aguanta æ dude?",
