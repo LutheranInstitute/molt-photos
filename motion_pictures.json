@@ -22,6 +22,25 @@
  "season": 1,
  "films": [
   {
+   "slug": "aguanta-ae-dude-es",
+   "address": "æ://motion_pictures/aguanta-ae-dude-es",
+   "title": "¿Aguanta æ dude?",
+   "subtitle": "Secuela de Opensourceware since 1517: requisitos en Excel y XML → FreeCAD → CalculiX → de vuelta al Excel. Todo Opensourceware, $0, en CPU",
+   "duration": 60.12,
+   "language": "es-419",
+   "cast": [
+    "waetz",
+    "asimov"
+   ],
+   "manifest": "films/aguanta-ae-dude-es/manifest.json",
+   "page": "films/aguanta-ae-dude-es/",
+   "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5)",
+   "poster": "films/aguanta-ae-dude-es/poster.jpg",
+   "sha256": "cb47d3cff459d4d1a6c87d836b7466aee31b10f09c0e6e6469132661a57aae84",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0"
+  },
+  {
    "slug": "opensourceware-since-1517-es",
    "address": "æ://motion_pictures/opensourceware-since-1517-es",
    "title": "Opensourceware since 1517",

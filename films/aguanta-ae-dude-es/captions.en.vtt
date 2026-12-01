@@ -1,0 +1,54 @@
+WEBVTT
+
+1
+00:00:01.100 --> 00:00:04.540
+Will æ dude hold up? We ask with numbers.
+
+2
+00:00:04.537 --> 00:00:11.620
+The requirements are born in Excel and XML: 127 mm, PLA, 2 N, 1 mm limit.
+
+3
+00:00:12.069 --> 00:00:14.920
+FreeCAD models from those same numbers.
+
+4
+00:00:15.673 --> 00:00:19.510
+CalculiX simulates 2 N at the top of the æ, out of plane.
+
+5
+00:00:19.513 --> 00:00:23.500
+At 4 mm, it bends 1.24 mm. Fail.
+
+6
+00:00:24.154 --> 00:00:27.300
+We change one number: 4.5 mm.
+
+7
+00:00:27.302 --> 00:00:31.000
+0.899 mm. Pass, with a 10% margin.
+
+8
+00:00:31.000 --> 00:00:34.540
+Only 4.6 g more PLA.
+
+9
+00:00:34.940 --> 00:00:39.020
+The results go back into the same Excel: revisions A and B.
+
+10
+00:00:39.022 --> 00:00:44.400
+Instead of Rhino or SAP2000, open alternatives: $0, on CPU.
+
+11
+00:00:44.798 --> 00:00:48.500
+It's a simulation: not printed or tested yet.
+
+12
+00:00:48.499 --> 00:00:51.810
+The simulation informs; the human signs.
+
+13
+00:00:55.674 --> 00:00:59.320
+According to the simulation, it holds. All Opensourceware.
+

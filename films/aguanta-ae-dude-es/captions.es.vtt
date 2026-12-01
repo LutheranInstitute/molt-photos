@@ -1,0 +1,54 @@
+WEBVTT
+
+1
+00:00:01.100 --> 00:00:04.540
+¿Aguanta æ dude? Lo preguntamos con números.
+
+2
+00:00:04.537 --> 00:00:11.620
+Los requisitos nacen en Excel y XML: 127 mm, PLA, 2 N, límite 1 mm.
+
+3
+00:00:12.069 --> 00:00:14.920
+FreeCAD modela desde esos mismos números.
+
+4
+00:00:15.673 --> 00:00:19.510
+CalculiX simula 2 N en lo más alto de la æ, fuera del plano.
+
+5
+00:00:19.513 --> 00:00:23.500
+Con 4 mm, se dobla 1.24 mm. Falla.
+
+6
+00:00:24.154 --> 00:00:27.300
+Cambiamos un número: 4.5 mm.
+
+7
+00:00:27.302 --> 00:00:31.000
+0.899 mm. Pasa, con 10 % de margen.
+
+8
+00:00:31.000 --> 00:00:34.540
+Solo 4.6 g más de PLA.
+
+9
+00:00:34.940 --> 00:00:39.020
+Los resultados vuelven al mismo Excel: revisión A y B.
+
+10
+00:00:39.022 --> 00:00:44.400
+En vez de Rhino o SAP2000, alternativas abiertas: 0 dólares, en CPU.
+
+11
+00:00:44.798 --> 00:00:48.500
+Es una simulación: aún no se imprime ni se prueba.
+
+12
+00:00:48.499 --> 00:00:51.810
+La simulación informa; el humano firma.
+
+13
+00:00:55.674 --> 00:00:59.320
+Según la simulación, aguanta. Todo Opensourceware.
+

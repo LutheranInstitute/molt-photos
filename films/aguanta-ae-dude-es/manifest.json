@@ -1,0 +1,392 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "slug": "aguanta-ae-dude-es",
+ "address": "æ://motion_pictures/aguanta-ae-dude-es",
+ "public_view": "https://molt.photos/aguanta-ae-dude-es",
+ "title": "¿Aguanta æ dude?",
+ "subtitle": "Secuela de Opensourceware since 1517: requisitos en Excel y XML → FreeCAD → CalculiX → de vuelta al Excel. Todo Opensourceware, $0, en CPU",
+ "duration": 60.12,
+ "video": {
+  "file": "video.mp4",
+  "width": 1080,
+  "height": 1920,
+  "bytes": 2892861,
+  "container": "mp4/h264+aac"
+ },
+ "poster": "poster.jpg",
+ "poster_png": "poster.png",
+ "derived_from": null,
+ "language": "es-419",
+ "cast": [
+  {
+   "id": "waetz",
+   "credit": "voz de wætz (narración, M2 +2.0)",
+   "voice": "waetz-es"
+  },
+  {
+   "id": "asimov",
+   "credit": "voz de Asimov (narración, F2 −1.5)",
+   "voice": "asimov-es"
+  }
+ ],
+ "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5), alternadas; los personajes no aparecen en pantalla",
+ "voices": [
+  {
+   "model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)",
+   "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+   "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
+   "short": "tiny-voca-latam es-419",
+   "short_license": "GPL-3.0 · modelo base Apache-2.0",
+   "language": "es-419",
+   "character": "waetz",
+   "voice": "M2 +2.0",
+   "base_speaker": "M2",
+   "pitch_shift_semitones": 2.0,
+   "cli_llc": {
+    "code": "M2 +2.0",
+    "role": "TEST PILOT",
+    "spectral_centroid_hz": 3491
+   },
+   "shift_method": "ffmpeg rubberband pitch=2^(st/12), formant shifted",
+   "id": "waetz-es"
+  },
+  {
+   "model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)",
+   "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+   "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
+   "short": "tiny-voca-latam es-419",
+   "short_license": "GPL-3.0 · modelo base Apache-2.0",
+   "language": "es-419",
+   "character": "asimov",
+   "voice": "F2 −1.5",
+   "base_speaker": "F2",
+   "pitch_shift_semitones": -1.5,
+   "cli_llc": {
+    "code": "F2 −1.5",
+    "role": "BODY",
+    "spectral_centroid_hz": 1459
+   },
+   "shift_method": "ffmpeg rubberband pitch=2^(st/12), formant shifted",
+   "id": "asimov-es"
+  }
+ ],
+ "voice_note": "Built-in synthetic speakers of open models. No person's voice was cloned. Consent records of the upstream training speakers were not re-verified for this release.",
+ "captions": {
+  "es": "captions.es.vtt",
+  "en": "captions.en.vtt"
+ },
+ "script": [
+  {
+   "n": 1,
+   "start": 1.1,
+   "end": 4.24,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "¿Aguanta æ dude? Lo preguntamos con números.",
+    "en": "Will æ dude hold up? We ask with numbers."
+   },
+   "tts_input": "¿Aguanta, a e dud? Lo preguntamos, con números."
+  },
+  {
+   "n": 2,
+   "start": 4.537,
+   "end": 11.32,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Los requisitos nacen en Excel y XML: 127 mm, PLA, 2 N, límite 1 mm.",
+    "en": "The requirements are born in Excel and XML: 127 mm, PLA, 2 N, 1 mm limit."
+   },
+   "tts_input": "Los requisitos nacen en éksel y ex-em-ele: ciento veintisiete milímetros, pe, ele, a, dos niútons, límite un milímetro."
+  },
+  {
+   "n": 3,
+   "start": 12.069,
+   "end": 14.62,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "FreeCAD modela desde esos mismos números.",
+    "en": "FreeCAD models from those same numbers."
+   },
+   "tts_input": "Fri, cad, modela desde esos mismos números."
+  },
+  {
+   "n": 4,
+   "start": 15.673,
+   "end": 19.21,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "CalculiX simula 2 N en lo más alto de la æ, fuera del plano.",
+    "en": "CalculiX simulates 2 N at the top of the æ, out of plane."
+   },
+   "tts_input": "Cálculix simula dos niútons en lo más alto de la a e, fuera del plano."
+  },
+  {
+   "n": 5,
+   "start": 19.513,
+   "end": 23.2,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Con 4 mm, se dobla 1.24 mm. Falla.",
+    "en": "At 4 mm, it bends 1.24 mm. Fail."
+   },
+   "tts_input": "Con cuatro milímetros, se dobla uno punto veinticuatro. Falla."
+  },
+  {
+   "n": 6,
+   "start": 24.154,
+   "end": 27.0,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Cambiamos un número: 4.5 mm.",
+    "en": "We change one number: 4.5 mm."
+   },
+   "tts_input": "Cambiamos un número: cuatro punto cinco milímetros."
+  },
+  {
+   "n": 7,
+   "start": 27.302,
+   "end": 30.7,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "0.899 mm. Pasa, con 10 % de margen.",
+    "en": "0.899 mm. Pass, with a 10% margin."
+   },
+   "tts_input": "Cero punto ocho nueve nueve. Pasa, con diez por ciento de margen."
+  },
+  {
+   "n": 8,
+   "start": 31.0,
+   "end": 34.24,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Solo 4.6 g más de PLA.",
+    "en": "Only 4.6 g more PLA."
+   },
+   "tts_input": "Solo cuatro punto seis gramos más, de pe, ele, a."
+  },
+  {
+   "n": 9,
+   "start": 34.94,
+   "end": 38.72,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Los resultados vuelven al mismo Excel: revisión A y B.",
+    "en": "The results go back into the same Excel: revisions A and B."
+   },
+   "tts_input": "Los resultados vuelven al mismo éksel: revisión a, y be."
+  },
+  {
+   "n": 10,
+   "start": 39.022,
+   "end": 44.1,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "En vez de Rhino o SAP2000, alternativas abiertas: 0 dólares, en CPU.",
+    "en": "Instead of Rhino or SAP2000, open alternatives: $0, on CPU."
+   },
+   "tts_input": "En vez de Ráino o sap dos mil, alternativas abiertas: cero dólares, en ce pe u."
+  },
+  {
+   "n": 11,
+   "start": 44.798,
+   "end": 48.2,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Es una simulación: aún no se imprime ni se prueba.",
+    "en": "It's a simulation: not printed or tested yet."
+   },
+   "tts_input": "Es una simulación: aún no se imprime, ni se prueba."
+  },
+  {
+   "n": 12,
+   "start": 48.499,
+   "end": 51.51,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "La simulación informa; el humano firma.",
+    "en": "The simulation informs; the human signs."
+   },
+   "tts_input": "La simulación informa. El humano, firma."
+  },
+  {
+   "n": 13,
+   "start": 55.674,
+   "end": 59.02,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Según la simulación, aguanta. Todo Opensourceware.",
+    "en": "According to the simulation, it holds. All Opensourceware."
+   },
+   "tts_input": "Según la simulación, aguanta. Todo óupen sórs wer."
+  }
+ ],
+ "script_note": "Narración alternada wætz (M2 +2.0) / Asimov (F2 −1.5): tiny-voca-latam es-419 a velocidad 1.15 en CPU (tools/render.mjs), desplazamiento de tono en semitonos con ffmpeg rubberband y recorte del silencio del sintetizador. tts_input es lo que leyó el sintetizador (respellings como «a e dud», «éksel», «ex-em-ele», «Fri, cad», «Cálculix», «niútons», «pe, ele, a», «Ráino», «sap dos mil», «ce pe u», «óupen sórs wer»); text.es es el subtítulo. Título de trabajo de Yael. Guion de Hark sobre el brief de Yael; la traducción EN es de Hark, pendiente de revisión de Yael. Cada número sale de la tubería de ingeniería abierta (requirements.xlsx/.xml, results.xml, fem/result_*.json).",
+ "molt": [
+  "🛬 brief: ¿aguanta æ dude? La tubería abierta de ingeniería, con números reales",
+  "💧 voz: tiny-voca-latam es-419 M2 +2.0 / F2 −1.5, en CPU",
+  "🦞 muda: 6 escenas (Excel/XML → FreeCAD → CalculiX rev A → rev B → Results → firma) + æ dude (línea → neón), 30 fps, 1080×1920",
+  "🧶 tejido: voz + progresión con ducking + zumbido neón, −16 LUFS",
+  "📟 recibo: este manifiesto; la firma del principal queda pendiente"
+ ],
+ "license": {
+  "film": "CC-BY-4.0",
+  "film_url": "https://creativecommons.org/licenses/by/4.0/",
+  "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+  "attribution": "¿Aguanta æ dude? · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+  "code": "GPL-3.0-or-later (tools/build.py, tools/film_aguanta.py)",
+  "voice_models": {
+   "tiny-voca-es": "Apache-2.0",
+   "tiny-voca-latam": "GPL-3.0-or-later"
+  },
+  "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+  "cad_fem": "FreeCAD 1.0 (LGPL-2.1-or-later) · CalculiX ccx 2.23 (GPL-2.0-or-later) · Gmsh (GPL-2.0-or-later)"
+ },
+ "credits": {
+  "direction": "Yael Méndez (principal; idea, título y brief; corte sin aprobar)",
+  "narration": [
+   "wætz · tiny-voca-latam es-419 M2 +2.0",
+   "Asimov · tiny-voca-latam es-419 F2 −1.5"
+  ],
+  "cad_fem": [
+   "FreeCAD 1.0 · LGPL-2.1-or-later",
+   "CalculiX ccx 2.23 · GPL-2.0-or-later",
+   "Gmsh · GPL-2.0-or-later"
+  ],
+  "material": "PLA: Ultimaker PLA TDS (E, fluencia, densidad) · Poisson: tarjeta PLA-Generic de FreeCAD (CC-BY-3.0)",
+  "ae_dude": "æ dude © Yael Méndez · Lutheran Institute (CC BY 4.0)",
+  "build": "Hark (agente), $0: CPU, sin GPU ni servicios pagos"
+ },
+ "sha256": "cb47d3cff459d4d1a6c87d836b7466aee31b10f09c0e6e6469132661a57aae84",
+ "approved_by_principal": false,
+ "receipt": {
+  "emoji": "📟",
+  "script": "script[] in this manifest",
+  "voices_models": [
+   "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map) · M2 +2.0",
+   "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map) · F2 −1.5"
+  ],
+  "sources": [
+   {
+    "what": "requisitos (R-GEO-01 127 mm, R-GEO-02 4.0 → 4.5 mm, R-MAT-01 PLA, R-LOAD-02 2 N, R-ACC-02 < 1 mm, R-ACC-01 < 26.25 MPa) en requirements.xlsx y requirements.xml (+ XSD)",
+    "credit": "Yael Méndez (brief) · tubería #OSW de Hark",
+    "license": "dato del proyecto (prototipo no publicado)"
+   },
+   {
+    "what": "resultados por revisión: hoja «Results» de requirements.xlsx y results.xml (rev A FAIL, rev B PASS); fem/result_relief.json y fem/result_relief-4p5.json",
+    "credit": "write_results.py · CalculiX",
+    "license": "dato medido (simulación)"
+   },
+   {
+    "what": "PLA: módulo 3250 MPa, fluencia 52.5 MPa (XY), gravedad específica 1.24",
+    "credit": "Ultimaker PLA Technical data sheet",
+    "license": "cita factual",
+    "url": "https://um-support-files.ultimaker.com/materials/2.85mm/tds/PLA/Ultimaker-PLA-TDS-v5.00.pdf"
+   },
+   {
+    "what": "PLA: coeficiente de Poisson 0.36 (no está en la hoja de Ultimaker)",
+    "credit": "FreeCAD 1.0, tarjeta PLA-Generic (Uwe Stöhr)",
+    "license": "CC-BY-3.0",
+    "url": "https://raw.githubusercontent.com/FreeCAD/FreeCAD/1.0.0/src/Mod/Material/Resources/Materials/Standard/Thermoplast/PLA-Generic.FCMat"
+   },
+   {
+    "what": "FreeCAD 1.0 sin cabeza (Spreadsheet, PartDesign, FEM): modelo paramétrico y preparación del análisis",
+    "credit": "FreeCAD project",
+    "license": "LGPL-2.1-or-later",
+    "url": "https://www.freecad.org"
+   },
+   {
+    "what": "CalculiX ccx 2.23: solución FEM (Tet10, 176 354 y 185 449 nodos)",
+    "credit": "Guido Dhondt · CalculiX",
+    "license": "GPL-2.0-or-later",
+    "url": "http://www.calculix.de/"
+   },
+   {
+    "what": "Gmsh: malla tetraédrica (llamado por FreeCAD FEM)",
+    "credit": "C. Geuzaine, J.-F. Remacle · Gmsh",
+    "license": "GPL-2.0-or-later",
+    "url": "https://gmsh.info/"
+   },
+   {
+    "what": "imágenes FEM: out/ae-dude-fem-relief-9x16.mp4 (rev A, deformada exagerada), out/ae-dude-fem-relief-4p5.png (rev B, deformada ×11); render del STL out/ae-dude-osw.stl",
+    "credit": "Hark para Yael Méndez · render_fem.py / model_render.py (matplotlib, CPU) · æ dude © Yael Méndez · Lutheran Institute",
+    "license": "CC BY 4.0 (imágenes)"
+   },
+   {
+    "what": "principio «Evidence ≠ Authority: supervision informs, the human decides»",
+    "credit": "Yael Méndez",
+    "license": "CC BY 4.0 (con la película)"
+   },
+   {
+    "what": "æ dude: dibujo de una sola línea (picasso/ae-logo-picasso-draw.mp4, a 1.8×) y encendido neón (neon/ae-logo-neon-live.mp4, con su zumbido)",
+    "credit": "æ dude · Yael Méndez · Lutheran Institute",
+    "license": "CC BY 4.0",
+    "url": "https://lutheraninstitute.github.io/ae-dude/"
+   },
+   {
+    "what": "música: progresión procedural original en La (A-E-F#m-D-A-E-D-E, 78 bpm), sintetizada en Python",
+    "credit": "L:// LAB",
+    "license": "CC BY 4.0 (con la película)"
+   },
+   {
+    "what": "tablas, vista lateral de la carga, medidores, sellos y firma (Picasso line intelligence), PIL + ffmpeg en CPU",
+    "credit": "Hark para Yael Méndez · tools/film_aguanta.py",
+    "license": "CC BY 4.0 (imagen) · GPL-3.0-or-later (código)"
+   },
+   {
+    "what": "tipografías: Nimbus Sans Narrow Bold (URW base35), JetBrains Mono, DejaVu Sans Bold",
+    "credit": "URW++ / JetBrains / DejaVu",
+    "license": "AGPL-3.0 con excepción de fuentes / OFL-1.1 / licencia DejaVu"
+   }
+  ],
+  "license": {
+   "film": "CC-BY-4.0",
+   "film_url": "https://creativecommons.org/licenses/by/4.0/",
+   "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+   "attribution": "¿Aguanta æ dude? · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+   "code": "GPL-3.0-or-later (tools/build.py, tools/film_aguanta.py)",
+   "voice_models": {
+    "tiny-voca-es": "Apache-2.0",
+    "tiny-voca-latam": "GPL-3.0-or-later"
+   },
+   "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+   "cad_fem": "FreeCAD 1.0 (LGPL-2.1-or-later) · CalculiX ccx 2.23 (GPL-2.0-or-later) · Gmsh (GPL-2.0-or-later)"
+  },
+  "sha256": "cb47d3cff459d4d1a6c87d836b7466aee31b10f09c0e6e6469132661a57aae84",
+  "sha256_of": "video.mp4",
+  "master": null,
+  "approved_by_principal": false,
+  "principal": "Yael Méndez",
+  "rules": [
+   "Ninguna voz se clona sin permiso de la persona.",
+   "Evidence ≠ Authority: Yael aprueba el corte final.",
+   "Many agents. One principal. HUMAN://ROOT."
+  ],
+  "created": "2026-12-01",
+  "built_by": "Hark (agent) for Yael Méndez · tools/build.py"
+ },
+ "notes": {
+  "simulation": "Todo es simulación (FEM lineal estático, CalculiX). La pieza no se ha impreso ni probado físicamente; en pantalla: «SIMULACIÓN · NO IMPRESA · NO PROBADA».",
+  "load_case": "El empuje de 2 N se aplica fuera del plano (−Y, eje débil) sobre la franja superior de 2 mm de la silueta, que es lo más alto de la æ (encima de la cabeza), no la cabeza en sí; más gravedad; base del soporte fija. La nota de R-LOAD-02 en requirements.xml dice «top of head»; la película sigue la carga realmente aplicada.",
+  "numbers": "Rev A, 4.0 mm: desplazamiento máx. 1.243 mm (> 1 mm) → FALLA; von Mises 4.66 MPa. Rev B, 4.5 mm: 0.899 mm → PASA; von Mises 3.87 MPa (límite 26.25 MPa = fluencia 52.5 / FS 2). Masa PLA 56.11 → 60.70 g (+4.59 g, dicho «4.6 g»). La voz dice «1.24» para 1.243.",
+  "margin": "Margen ≈ 10 %: (1 − 0.899) / 1 = 10.1 % sobre el límite de desplazamiento; el de esfuerzo es mucho mayor.",
+  "deformation": "Las formas deformadas están exageradas (×8 / ×11) para que se vean; los valores no.",
+  "model_image": "La imagen del modelo en la escena 2 es un render (matplotlib, CPU) del STL que exportó FreeCAD 1.0 (out/ae-dude-osw.stl, rev A), no una captura de la interfaz de FreeCAD.",
+  "alternatives": "Rhino y SAP2000 se mencionan solo como las herramientas comerciales que muchos usan; aquí se probaron alternativas abiertas (FreeCAD; CalculiX + Gmsh). No se comparan ni se descalifican.",
+  "svg": "El paso imagen→SVG con Unlimited-SVG no se completó (no cupo en la RAM del entorno); la película no lo menciona y no afirma que se haya usado. La línea æ dude viene de LutheranInstitute/ae-dude.",
+  "pipeline": "Tubería prototipo (no publicada): /workspace/work/osw-pipeline (2 núcleos arm64, sin GPU, $0).",
+  "signature": "El recuadro «FIRMA DEL PRINCIPAL» queda vacío a propósito: approved_by_principal: false."
+ }
+}
