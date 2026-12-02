@@ -1,0 +1,19 @@
+Dot-lattice loops: ae dude + ORIGIN jet (2026-12-02)
+
+Engine and method: 0xSero/ascii-art (MIT License) - https://github.com/0xSero/ascii-art
+  Lattice (assets/lattice.json, from the Omarchy dot-hands by @samdape), scene engine (assets/engine.js),
+  photo_dots.py / render_map.py / build_scene.py. Look: ground #161616, tall-cell lattice ~19.3 x 36.4 px,
+  bright #f2f2f0 + dim #70706e, crimson #dc143c only on moving specks.
+  Local additions to engine.js (same loop rules): `scatter` layer (whole figure dissolves into the wind and
+  flies back home along the same path, one cycle per loop) and `trail` layer (contrail emitters that leave the
+  figure untouched, widening downstream).
+
+Source art:
+  ae dude - LutheranInstitute/ae-dude, picasso/ae-logo-picasso.png (segmented into regions, mapped to the lattice).
+  ORIGIN jet - geometry taken from drawJet() in origin/game/index.html (rear view: over-wing pods at +-.62,
+  T-tail with +-.42 stabiliser, v| check on the fin); length added and rendered as a simple 3D model
+  seen from behind and above (the game's chase-cam angle), then dot-mapped.
+
+Files: ae-dude-dots.mp4/.png/-sheet.png/.html, origin-jet-dots.mp4/.png/-sheet.png/.html
+Loops, not films: not listed in motion_pictures.json or the sala; not approved by the principal.
+Tool, scenes and how to rebuild: tools/dots/README.md

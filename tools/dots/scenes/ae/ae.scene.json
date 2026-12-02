@@ -1,0 +1,53 @@
+{
+ "title": "ae dude dust",
+ "size": [
+  1080,
+  1920
+ ],
+ "loop": 10,
+ "intro": 0,
+ "seed": 7,
+ "figure": {
+  "map": "ae.map.txt",
+  "scale": 1.0,
+  "cx": 545,
+  "centerCol": 24.5,
+  "dy": -10
+ },
+ "wind": {
+  "dir": [
+   -1,
+   -0.18
+  ],
+  "turb": 0.9
+ },
+ "layers": [
+  {
+   "type": "specks",
+   "count": 110
+  },
+  {
+   "type": "figure",
+   "shimmer": 0.07
+  },
+  {
+   "type": "scatter",
+   "out": [
+    0.5,
+    2.6,
+    0
+   ],
+   "back": [
+    5.2,
+    2.4,
+    2.2
+   ],
+   "speed": [
+    3,
+    8
+   ],
+   "extra": 0.9,
+   "red": 0.03
+  }
+ ]
+}
