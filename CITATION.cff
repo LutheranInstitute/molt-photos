@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Si usas esta sala o sus películas, cítala así · If you use this sala or its films, please cite it as below."
+title: "æ://motion_pictures · molt.photos"
+type: software
+authors:
+  - given-names: Yael
+    family-names: Méndez
+  - name: "Lutheran Institute (L:// Instituto Luterano Latinoamericano)"
+repository-code: "https://github.com/LutheranInstitute/molt-photos"
+url: "https://lutheraninstitute.github.io/molt-photos/"
+license: GPL-3.0-or-later
+keywords:
+  - opensourceware
+  - motion-pictures
+  - generative-video
+  - text-to-speech
+  - spanish
+abstract: "Sala de cine abierta: películas 9:16 narradas por wætz y Asimov, en estilo línea Picasso. Código GPL-3.0-or-later; películas nuevas CC BY 4.0. An open screening room of 9:16 films."

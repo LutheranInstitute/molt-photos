@@ -1,74 +1,198 @@
-# æ://motion_pictures · molt.photos
+<h1 align="center">æ://motion_pictures · molt.photos</h1>
 
-**Motion = state.** La sala de cine de L:// LAB, con **wætz** y **Asimov** como estrellas y anfitriones de la casa.
+<p align="center"><b>Sala de cine abierta: películas 9:16 narradas por wætz y Asimov, en estilo línea Picasso.</b><br>
+<i>An open screening room: 9:16 films narrated by wætz and Asimov, drawn in Picasso line style.</i></p>
 
-[English](README.en.md) · **Sala: <https://lutheraninstitute.github.io/molt-photos/>** · índice: [`motion_pictures.json`](motion_pictures.json)
+<p align="center">
+<a href="LICENSE"><img alt="code: GPL-3.0" src="https://img.shields.io/badge/code-GPL--3.0-1f6feb"></a>
+<a href="https://creativecommons.org/licenses/by/4.0/"><img alt="films: CC BY 4.0" src="https://img.shields.io/badge/films-CC%20BY%204.0-2ea043"></a>
+<a href="https://lutheraninstitute.github.io/molt-photos/"><img alt="GitHub Pages: live" src="https://img.shields.io/badge/GitHub%20Pages-live-111111"></a>
+<a href="https://x.com/hashtag/opensourceware"><img alt="#opensourceware" src="https://img.shields.io/badge/%23-opensourceware-f2c94c"></a>
+</p>
 
-> L:// Instituto Luterano Latinoamericano · Yæl Méndez · #opensourceware · *Make something agents want.*
+<p align="center">
+<a href="https://lutheraninstitute.github.io/molt-photos/films/luxar-ae-space-es/"><img src="films/luxar-ae-space-es/poster.jpg" width="180" alt="Luxar Lab · æ-space"></a>
+<a href="https://lutheraninstitute.github.io/molt-photos/films/origin-flight-es/"><img src="films/origin-flight-es/poster.jpg" width="180" alt="ORIGIN · æ://🛩️"></a>
+<a href="https://lutheraninstitute.github.io/molt-photos/films/opensourceware-since-1517-es/"><img src="films/opensourceware-since-1517-es/poster.jpg" width="180" alt="Opensourceware since 1517"></a>
+<a href="https://lutheraninstitute.github.io/molt-photos/dots/ae-dude-dots.html"><img src="dots/ae-dude-dots.png" width="180" alt="æ dude · capa de puntos"></a>
+</p>
 
-## La idea
+<h3 align="center">▶ <a href="https://lutheraninstitute.github.io/molt-photos/">Ver la sala · Watch</a></h3>
+<p align="center"><sub><b>molt.photos</b> es el dominio propio de la sala: <b>próximamente</b> (DNS aún no apuntado). Mientras tanto, la sala vive en GitHub Pages.<br>
+<b>molt.photos</b> is the sala's own domain: <b>coming soon</b> (DNS not pointed yet). Until then, the sala lives on GitHub Pages.</sub></p>
 
-Cada película es una **muda** (*molt*): una secuencia de estados que se suelta cuadro a cuadro.
+<p align="center"><a href="#español">Español</a> · <a href="#english">English</a></p>
 
-| estado | qué es |
-| --- | --- |
-| 🛬 | llega la idea (brief) |
-| 💧 | la voz: guion y voces abiertas |
-| 🦞 | la muda: los cuadros se renderizan, uno por uno |
-| 🧶 | el tejido: voz, música y cuadros se montan |
-| 📟 | el recibo: guion, voces/modelos, fuentes, licencia y SHA-256 del MP4 |
+---
 
-- `æ://motion_pictures/<slug>` resuelve a un manifiesto: [`films/<slug>/manifest.json`](films/) (`ae.motion_picture/0.1`).
-- `molt.photos/<slug>` es su vista pública: `films/<slug>/` en esta sala.
+## Español
 
-## Elenco
+**Motion = state.** Cada película es una *muda* (*molt*): una secuencia de estados que se suelta cuadro a cuadro, con un recibo al final. Todo está a la vista: guion, voces, fuentes de cada dato, licencia y SHA-256 del video viven en el `manifest.json` de cada película. Hecho con **$0**: solo CPU, sin GPU ni servicios pagos.
 
-| personaje | papel | voz EN | voz ES | ficha |
-| --- | --- | --- | --- | --- |
-| **wætz** | voz raíz · la idea | tiny-voca F2 “nous girl” | tiny-voca-latam es-419 F2 | [`cast/waetz.json`](cast/waetz.json) |
-| **Asimov** | voz de construcción · el plan | tiny-voca M2 “hermes-agent” | tiny-voca-latam es-419 M2 | [`cast/asimov.json`](cast/asimov.json) |
+### Cartelera
 
-Asimov 1 © Menlo Research, CERN-OHL-S-2.0 (renders del CAD sin modificar).
+Generada de [`motion_pictures.json`](motion_pictures.json) (de la más nueva a la más antigua).
 
-## Temporada 1
+| título | slug · manifiesto | duración | idioma | licencia | ver |
+| --- | --- | --- | --- | --- | --- |
+| **Luxar Lab · æ-space** | [`luxar-ae-space-es`](films/luxar-ae-space-es/manifest.json) | 59.2 s | es-419 | CC BY 4.0 | [▶ ver](https://lutheraninstitute.github.io/molt-photos/films/luxar-ae-space-es/) · [mp4](https://lutheraninstitute.github.io/molt-photos/films/luxar-ae-space-es/video.mp4) |
+| **No empieces de cero: tu propia sala** | [`tu-sala-es`](films/tu-sala-es/manifest.json) | 60.7 s | es-419 | CC BY 4.0 | [▶ ver](https://lutheraninstitute.github.io/molt-photos/films/tu-sala-es/) · [mp4](https://lutheraninstitute.github.io/molt-photos/films/tu-sala-es/video.mp4) |
+| **Ola abierta: emprende** | [`ola-abierta-emprende-es`](films/ola-abierta-emprende-es/manifest.json) | 60.5 s | es-419 | CC BY 4.0 | [▶ ver](https://lutheraninstitute.github.io/molt-photos/films/ola-abierta-emprende-es/) · [mp4](https://lutheraninstitute.github.io/molt-photos/films/ola-abierta-emprende-es/video.mp4) |
+| **ORIGIN · æ://🛩️** | [`origin-flight-es`](films/origin-flight-es/manifest.json) | 61.1 s | es-419 | CC BY 4.0 | [▶ ver](https://lutheraninstitute.github.io/molt-photos/films/origin-flight-es/) · [mp4](https://lutheraninstitute.github.io/molt-photos/films/origin-flight-es/video.mp4) |
+| **¿Aguanta æ dude?** | [`aguanta-ae-dude-es`](films/aguanta-ae-dude-es/manifest.json) | 60.1 s | es-419 | CC BY 4.0 | [▶ ver](https://lutheraninstitute.github.io/molt-photos/films/aguanta-ae-dude-es/) · [mp4](https://lutheraninstitute.github.io/molt-photos/films/aguanta-ae-dude-es/video.mp4) |
+| **Opensourceware since 1517** | [`opensourceware-since-1517-es`](films/opensourceware-since-1517-es/manifest.json) | 58.3 s | es-419 | CC BY 4.0 | [▶ ver](https://lutheraninstitute.github.io/molt-photos/films/opensourceware-since-1517-es/) · [mp4](https://lutheraninstitute.github.io/molt-photos/films/opensourceware-since-1517-es/video.mp4) |
+| **#ELENCO** | [`elenco-es`](films/elenco-es/manifest.json) | 54.4 s | es-419 | CC BY 4.0 | [▶ ver](https://lutheraninstitute.github.io/molt-photos/films/elenco-es/) · [mp4](https://lutheraninstitute.github.io/molt-photos/films/elenco-es/video.mp4) |
+| **#CLI🍊LLC** | [`clillc-es`](films/clillc-es/manifest.json) | 59.8 s | es-419 | CC BY 4.0 | [▶ ver](https://lutheraninstitute.github.io/molt-photos/films/clillc-es/) · [mp4](https://lutheraninstitute.github.io/molt-photos/films/clillc-es/video.mp4) |
+| **#opensourcesince1517** | [`opensourcesince1517-es`](films/opensourcesince1517-es/manifest.json) | 59.7 s | es-419 | CC BY 4.0 | [▶ ver](https://lutheraninstitute.github.io/molt-photos/films/opensourcesince1517-es/) · [mp4](https://lutheraninstitute.github.io/molt-photos/films/opensourcesince1517-es/video.mp4) |
+| **wætz & Asimov · 01** | [`waetz-asimov-01-es`](films/waetz-asimov-01-es/manifest.json) | 23.5 s | es-419 | CC BY-SA 4.0 ¹ | [▶ ver](https://lutheraninstitute.github.io/molt-photos/films/waetz-asimov-01-es/) · [mp4](https://lutheraninstitute.github.io/molt-photos/films/waetz-asimov-01-es/video.mp4) |
+| **wætz & Asimov · 01 (EN)** | [`waetz-asimov-01-en`](films/waetz-asimov-01-en/manifest.json) | 23.5 s | en | CC BY-SA 4.0 ¹ | [▶ ver](https://lutheraninstitute.github.io/molt-photos/films/waetz-asimov-01-en/) · [mp4](https://lutheraninstitute.github.io/molt-photos/films/waetz-asimov-01-en/video.mp4) |
+| **Laboratorio de voz abierto** | [`laboratorio-de-voz-es`](films/laboratorio-de-voz-es/manifest.json) | 48.7 s | es-419 | CC BY-SA 4.0 ¹ | [▶ ver](https://lutheraninstitute.github.io/molt-photos/films/laboratorio-de-voz-es/) · [mp4](https://lutheraninstitute.github.io/molt-photos/films/laboratorio-de-voz-es/video.mp4) |
 
-| slug | título | duración | idioma |
+<sub>¹ Las tres primeras películas siguen como dicen sus manifiestos: CC BY-SA 4.0 ([LICENSE-FILMS.txt](LICENSE-FILMS.txt)), decisión pendiente del principal. Todas traen subtítulos ES/EN; la traducción al inglés es de agente y espera revisión.</sub>
+
+### Elenco
+
+| personaje | papel | voz actual (es-419) | ficha |
 | --- | --- | --- | --- |
-| [`opensourcesince1517-es`](films/opensourcesince1517-es/) | #opensourcesince1517 (voces de wætz y Asimov) · **CC BY 4.0** | 59.7 s | es-419 (subtítulos ES/EN) |
-| [`waetz-asimov-01-es`](films/waetz-asimov-01-es/) | wætz & Asimov · 01 | 23.5 s | es-419 |
-| [`waetz-asimov-01-en`](films/waetz-asimov-01-en/) | wætz & Asimov · 01 (EN) | 23.5 s | en |
-| [`laboratorio-de-voz-es`](films/laboratorio-de-voz-es/) | Laboratorio de voz abierto (voces de wætz y Asimov) | 48.7 s | es-419 |
+| **wætz** | voz raíz · la idea · piloto de pruebas | tiny-voca-latam **M2 +2.0** | [`cast/waetz.json`](cast/waetz.json) |
+| **Asimov** | voz de construcción · el plan · el cuerpo | tiny-voca-latam **F2 −1.5** | [`cast/asimov.json`](cast/asimov.json) |
 
-Cada carpeta trae `video.mp4`, `poster.jpg`, `manifest.json` y subtítulos `captions.es.vtt` / `captions.en.vtt` generados de los tiempos del guion.
+Reparto vigente desde `elenco-es`; las películas anteriores usaron el reparto inverso (wætz F2, Asimov M2). Voces sintéticas integradas de modelos abiertos: **ninguna voz se clona sin permiso de la persona.** Asimov 1 © Menlo Research, CERN-OHL-S-2.0 (renders del CAD sin modificar).
 
-*Laboratorio de voz:* el `video.mp4` publicado es una copia de entrega del máster `tvl-lab-demo-es.mp4` (SHA-256 `680f35f3…a9dc`): imagen copiada bit a bit, audio re-codificado AAC 163 → 128 kbps para caber en el límite de subida de 4.5 MB del conector. Ambos hashes van en el recibo.
+### Cómo funciona
 
-## Reglas
+```
+🛬 guion ─► 💧 voces ─► 🦞 cuadros ─► 🧶 montaje ─► 📟 manifiesto ─► 🎬 sala
+```
 
-- **Ninguna voz se clona sin permiso de la persona.** Las voces son locutores sintéticos integrados de modelos abiertos.
-- **Evidence ≠ Authority:** la supervisión informa, la persona decide. **Yael aprueba el corte final**; hasta entonces cada manifiesto dice `approved_by_principal: false`.
-- **Many agents. One principal. HUMAN://ROOT.**
+1. **🛬 Guion** — brief del principal; cada dato lleva su fuente. Las leyendas se marcan como leyendas.
+2. **💧 Voces** — [tiny-voca-latam](https://github.com/LutheranInstitute/tiny-voca-latam) es-419 en **CPU**; wætz y Asimov se alternan. Las palabras en inglés se escriben fonéticamente y se guardan como `tts_input`.
+3. **🦞 Cuadros** — línea Picasso: una sola línea de tinta sobre papel crema, acentos de plano, tipografía condensada en mayúsculas; dibujados con Python + Pillow, más metraje real del navegador cuando hace falta. Final: æ dude (línea → neón) y luego la tarjeta L:// en estilo Biblia del Oso.
+4. **🧶 Montaje** — `ffmpeg`: 1080×1920, 30 fps, voz + música, **−16 LUFS**, subtítulos VTT ES/EN.
+5. **📟 Manifiesto** — `films/<slug>/manifest.json`, esquema `ae.motion_picture/0.1`: créditos, fuentes, licencia, SHA-256 y `approved_by_principal`.
+6. **🎬 Sala** — [`index.html`](index.html) estática, para teléfono primero, sin peticiones externas (CSP `default-src 'self'`), y un service worker ([`sw.js`](sw.js)) que la deja funcionar sin conexión una vez visitada.
 
-## Licencias (decisión pendiente de Yael)
+Los guiones de cada película están en [`tools/`](tools/) (`film_*.py`), y [`tools/build.py`](tools/build.py) regenera manifiestos, subtítulos y páginas.
 
-- Películas (video, pósters, subtítulos, guiones): **CC BY-SA 4.0** ([LICENSE-FILMS.txt](LICENSE-FILMS.txt)).
-- Excepción elegida por Yael («más libre»): **#opensourcesince1517** va bajo **CC BY 4.0** (<https://creativecommons.org/licenses/by/4.0/>); atribución en su `manifest.json`. Usa los recursos del æ dude (CC BY 4.0).
-- Código (`index.html`, `assets/*.js|css`, `sw.js`, `tools/`): **GPL-3.0-or-later** ([LICENSE](LICENSE)).
-- Modelos de voz: tiny-voca y tiny-voca-es **Apache-2.0**; tiny-voca-latam **GPL-3.0-or-later**.
-- Tipografías: Nimbus Sans Narrow Bold (URW, AGPL-3.0 con excepción de fuentes) y JetBrains Mono (OFL-1.1).
-- Fuentes de los cuadros de wætz & Asimov 01: el origen de las ilustraciones del taller no quedó registrado; consta como desconocido en cada recibo.
+### Capa de puntos
 
-## La sala
+[`tools/dots/`](tools/dots/README.md): foto o dibujo → retícula de puntos en dos tonos → loop sin costura, para intros, transiciones y finales. Motor y método de **[0xSero/ascii-art](https://github.com/0xSero/ascii-art) (MIT)**, con dos efectos nuestros: `scatter` (la figura se deshace en polvo y vuelve a casa) y `trail` (estela que no toca la figura). Loops en vivo: [æ dude](https://lutheraninstitute.github.io/molt-photos/dots/ae-dude-dots.html) · [jet de ORIGIN](https://lutheraninstitute.github.io/molt-photos/dots/origin-jet-dots.html) ([créditos](dots/CREDITS.txt)). Son recursos, no películas: no entran en la cartelera.
 
-Estática, para teléfono primero, sin peticiones externas (CSP `default-src 'self'`), y funciona sin conexión una vez visitada (service worker para la sala; los videos se transmiten desde el sitio). Para regenerar manifiestos, subtítulos y páginas: `python3 tools/build.py` (requiere `ffprobe`).
+### Haz tu propia sala
 
-## Apuntar molt.photos más tarde (no hecho)
+No empieces de cero (es la película [`tu-sala-es`](https://lutheraninstitute.github.io/molt-photos/films/tu-sala-es/)):
 
-Yael es dueño de `molt.photos`. Este repositorio **no** toca DNS ni el registrador. Cuando se decida:
+1. **Fork** de este repo (no es plantilla; el fork es el camino).
+2. **Settings → Pages → Deploy from a branch → `main` · `/ (root)`** → Save. Tu sala sale en `https://<tu-usuario>.github.io/molt-photos/`.
+3. Tu marca, a mano: [`assets/icon.svg`](assets/icon.svg), los colores en `:root` de [`assets/sala.css`](assets/sala.css), los textos de [`index.html`](index.html) y los personajes [`assets/waetz.webp`](assets/waetz.webp) / [`assets/asimov.webp`](assets/asimov.webp).
+4. Tu película: copia una carpeta `films/<slug>/` existente (video.mp4, poster.jpg, captions.*.vtt, manifest.json, index.html) y cámbiala.
+5. Regístrala en [`motion_pictures.json`](motion_pictures.json) y en la cartelera de `index.html`, y sube la versión `V` de [`sw.js`](sw.js) para que los teléfonos vean el cambio.
 
-1. Agregar un archivo `CNAME` en la raíz con una sola línea: `molt.photos`.
-2. En el registrador, registros `A` del apex a `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` (y `AAAA` `2606:50c0:8000::153` … `8003::153`), o `ALIAS/ANAME` a `lutheraninstitute.github.io`; `www` como `CNAME` a `lutheraninstitute.github.io`.
-3. En Settings → Pages, poner el dominio personalizado y activar *Enforce HTTPS*.
-4. Opcional: verificar el dominio en la cuenta de GitHub para evitar que otro lo reclame.
+**Límites conocidos (honestos):** [`tools/build.py`](tools/build.py) y los `tools/film_*.py` leen rutas de `/workspace` del taller, así que **fallan en un fork** (`FileNotFoundError`, probado). La marca está repartida en varios archivos (aún no hay un archivo de configuración) y el render del video ocurre fuera del repo. Por ahora, el camino de un fork es editar a mano.
 
-Las rutas son relativas, así que `molt.photos/<slug>` funcionará como `films/<slug>/` sin cambios (o con una página de redirección por slug).
+### Principios
+
+- **Many agents. One principal.** Muchos agentes, una persona responsable.
+- **Evidence ≠ Authority.** La supervisión informa; la persona decide. **Yæl aprueba el corte final**: hasta entonces cada manifiesto dice `approved_by_principal: false`.
+- **Fork freely. Preserve attribution.** Haz fork, cámbialo todo, conserva los créditos.
+
+### Licencias y créditos
+
+- **Código** (`index.html`, `assets/*.js|css`, `sw.js`, `tools/`): **GPL-3.0-or-later** ([LICENSE](LICENSE)).
+- **Películas nuevas** (video, pósters, subtítulos, guiones): **CC BY 4.0**, elegida por Yæl («más libre»); atribución en cada `manifest.json`. Las películas anteriores siguen la licencia que dice su manifiesto (CC BY-SA 4.0, [LICENSE-FILMS.txt](LICENSE-FILMS.txt)).
+- **tools/dots**: motor, retícula y scripts de [0xSero/ascii-art](https://github.com/0xSero/ascii-art), **MIT** © 2026 Sherif (0xSero) ([`LICENSE-ascii-art`](tools/dots/LICENSE-ascii-art)); retícula de los dot-hands de Omarchy por @samdape. Nuestros efectos y escenas: GPL-3.0.
+- **Voces**: tiny-voca y tiny-voca-es **Apache-2.0**; tiny-voca-latam **GPL-3.0-or-later**.
+- **Asimov 1** © Menlo Research, **CERN-OHL-S-2.0**. Créditos de terceros por película (p. ej. Luxar, BSD-3-Clause) en su manifiesto.
+- **Marcas, separadas a propósito:** el **æ dude** es la marca de Yæl Méndez como desarrollador (recursos usados en las películas bajo CC BY 4.0, según cada manifiesto); el emblema **L://** es del **Instituto Luterano Latinoamericano**. Son dos marcas distintas y nunca se fusionan en un solo logo. El personaje wætz: crédito Yael Méndez / L:// LAB; su licencia está pendiente.
+- **Tipografías**: Nimbus Sans Narrow Bold (URW, AGPL-3.0 con excepción de fuentes), JetBrains Mono (OFL-1.1); EB Garamond (OFL-1.1) en la tarjeta final.
+
+¿Quieres proponer una película? Lee [CONTRIBUTING.md](CONTRIBUTING.md). ¿Vas a citarla? [CITATION.cff](CITATION.cff).
+
+---
+
+## English
+
+**Motion = state.** Each film is a *molt*: a sequence of states shed frame by frame, with a receipt at the end. Everything is in the open: script, voices, a source for every fact, license and the video's SHA-256 live in each film's `manifest.json`. Made for **$0**: CPU only, no GPU, no paid services.
+
+### Now showing
+
+Generated from [`motion_pictures.json`](motion_pictures.json) (newest first).
+
+| title | slug · manifest | length | language | license | watch |
+| --- | --- | --- | --- | --- | --- |
+| **Luxar Lab · æ-space** | [`luxar-ae-space-es`](films/luxar-ae-space-es/manifest.json) | 59.2 s | es-419 | CC BY 4.0 | [▶ watch](https://lutheraninstitute.github.io/molt-photos/films/luxar-ae-space-es/) · [mp4](https://lutheraninstitute.github.io/molt-photos/films/luxar-ae-space-es/video.mp4) |
+| **No empieces de cero: tu propia sala** | [`tu-sala-es`](films/tu-sala-es/manifest.json) | 60.7 s | es-419 | CC BY 4.0 | [▶ watch](https://lutheraninstitute.github.io/molt-photos/films/tu-sala-es/) · [mp4](https://lutheraninstitute.github.io/molt-photos/films/tu-sala-es/video.mp4) |
+| **Ola abierta: emprende** | [`ola-abierta-emprende-es`](films/ola-abierta-emprende-es/manifest.json) | 60.5 s | es-419 | CC BY 4.0 | [▶ watch](https://lutheraninstitute.github.io/molt-photos/films/ola-abierta-emprende-es/) · [mp4](https://lutheraninstitute.github.io/molt-photos/films/ola-abierta-emprende-es/video.mp4) |
+| **ORIGIN · æ://🛩️** | [`origin-flight-es`](films/origin-flight-es/manifest.json) | 61.1 s | es-419 | CC BY 4.0 | [▶ watch](https://lutheraninstitute.github.io/molt-photos/films/origin-flight-es/) · [mp4](https://lutheraninstitute.github.io/molt-photos/films/origin-flight-es/video.mp4) |
+| **¿Aguanta æ dude?** | [`aguanta-ae-dude-es`](films/aguanta-ae-dude-es/manifest.json) | 60.1 s | es-419 | CC BY 4.0 | [▶ watch](https://lutheraninstitute.github.io/molt-photos/films/aguanta-ae-dude-es/) · [mp4](https://lutheraninstitute.github.io/molt-photos/films/aguanta-ae-dude-es/video.mp4) |
+| **Opensourceware since 1517** | [`opensourceware-since-1517-es`](films/opensourceware-since-1517-es/manifest.json) | 58.3 s | es-419 | CC BY 4.0 | [▶ watch](https://lutheraninstitute.github.io/molt-photos/films/opensourceware-since-1517-es/) · [mp4](https://lutheraninstitute.github.io/molt-photos/films/opensourceware-since-1517-es/video.mp4) |
+| **#ELENCO** | [`elenco-es`](films/elenco-es/manifest.json) | 54.4 s | es-419 | CC BY 4.0 | [▶ watch](https://lutheraninstitute.github.io/molt-photos/films/elenco-es/) · [mp4](https://lutheraninstitute.github.io/molt-photos/films/elenco-es/video.mp4) |
+| **#CLI🍊LLC** | [`clillc-es`](films/clillc-es/manifest.json) | 59.8 s | es-419 | CC BY 4.0 | [▶ watch](https://lutheraninstitute.github.io/molt-photos/films/clillc-es/) · [mp4](https://lutheraninstitute.github.io/molt-photos/films/clillc-es/video.mp4) |
+| **#opensourcesince1517** | [`opensourcesince1517-es`](films/opensourcesince1517-es/manifest.json) | 59.7 s | es-419 | CC BY 4.0 | [▶ watch](https://lutheraninstitute.github.io/molt-photos/films/opensourcesince1517-es/) · [mp4](https://lutheraninstitute.github.io/molt-photos/films/opensourcesince1517-es/video.mp4) |
+| **wætz & Asimov · 01** | [`waetz-asimov-01-es`](films/waetz-asimov-01-es/manifest.json) | 23.5 s | es-419 | CC BY-SA 4.0 ¹ | [▶ watch](https://lutheraninstitute.github.io/molt-photos/films/waetz-asimov-01-es/) · [mp4](https://lutheraninstitute.github.io/molt-photos/films/waetz-asimov-01-es/video.mp4) |
+| **wætz & Asimov · 01 (EN)** | [`waetz-asimov-01-en`](films/waetz-asimov-01-en/manifest.json) | 23.5 s | en | CC BY-SA 4.0 ¹ | [▶ watch](https://lutheraninstitute.github.io/molt-photos/films/waetz-asimov-01-en/) · [mp4](https://lutheraninstitute.github.io/molt-photos/films/waetz-asimov-01-en/video.mp4) |
+| **Laboratorio de voz abierto** | [`laboratorio-de-voz-es`](films/laboratorio-de-voz-es/manifest.json) | 48.7 s | es-419 | CC BY-SA 4.0 ¹ | [▶ watch](https://lutheraninstitute.github.io/molt-photos/films/laboratorio-de-voz-es/) · [mp4](https://lutheraninstitute.github.io/molt-photos/films/laboratorio-de-voz-es/video.mp4) |
+
+<sub>¹ The first three films stay as their manifests say: CC BY-SA 4.0 ([LICENSE-FILMS.txt](LICENSE-FILMS.txt)), pending the principal's decision. Every film has ES/EN captions; the English translation is agent-made and awaiting review.</sub>
+
+### Cast
+
+| character | role | current voice (es-419) | sheet |
+| --- | --- | --- | --- |
+| **wætz** | root voice · the idea · test pilot | tiny-voca-latam **M2 +2.0** | [`cast/waetz.json`](cast/waetz.json) |
+| **Asimov** | build voice · the plan · the body | tiny-voca-latam **F2 −1.5** | [`cast/asimov.json`](cast/asimov.json) |
+
+Current cast since `elenco-es`; earlier films used the inverse cast. Built-in synthetic speakers of open models: **no voice is cloned without the person's permission.** Asimov 1 © Menlo Research, CERN-OHL-S-2.0 (renders of the unmodified CAD).
+
+### How it works
+
+```
+🛬 script ─► 💧 voices ─► 🦞 frames ─► 🧶 cut ─► 📟 manifest ─► 🎬 sala
+```
+
+1. **🛬 Script** — the principal's brief; every fact carries its source. Legends are marked as legends.
+2. **💧 Voices** — [tiny-voca-latam](https://github.com/LutheranInstitute/tiny-voca-latam) es-419 on **CPU**; wætz and Asimov alternate lines. English words are spelled phonetically and kept as `tts_input`.
+3. **🦞 Frames** — Picasso line style: one continuous ink line on cream paper, blueprint accents, condensed uppercase type; drawn with Python + Pillow, plus real browser footage where needed. Finale: æ dude (line → neon), then the L:// card in Biblia del Oso woodcut style.
+4. **🧶 Cut** — `ffmpeg`: 1080×1920, 30 fps, voice + score, **−16 LUFS**, ES/EN VTT captions.
+5. **📟 Manifest** — `films/<slug>/manifest.json`, schema `ae.motion_picture/0.1`: credits, sources, license, SHA-256 and `approved_by_principal`.
+6. **🎬 Sala** — static, phone-first [`index.html`](index.html) with no external requests (CSP `default-src 'self'`) and a service worker ([`sw.js`](sw.js)) that keeps it working offline after the first visit.
+
+Per-film scripts live in [`tools/`](tools/) (`film_*.py`); [`tools/build.py`](tools/build.py) regenerates manifests, captions and pages.
+
+### Dot-lattice layer
+
+[`tools/dots/`](tools/dots/README.md): photo or drawing → two-tone dot lattice → seamless loop, for intros, transitions and finales. Engine and method by **[0xSero/ascii-art](https://github.com/0xSero/ascii-art) (MIT)**, plus two effects of ours: `scatter` (the figure dissolves and flies back home) and `trail` (a contrail that leaves the figure intact). Live loops: [æ dude](https://lutheraninstitute.github.io/molt-photos/dots/ae-dude-dots.html) · [ORIGIN jet](https://lutheraninstitute.github.io/molt-photos/dots/origin-jet-dots.html) ([credits](dots/CREDITS.txt)). They are assets, not films, so they are not in the listing.
+
+### Fork it: your own sala
+
+1. **Fork** this repo (it is not a template; forking is the path).
+2. **Settings → Pages → Deploy from a branch → `main` · `/ (root)`** → Save. Your sala appears at `https://<your-user>.github.io/molt-photos/`.
+3. Your brand, by hand: [`assets/icon.svg`](assets/icon.svg), the `:root` colours in [`assets/sala.css`](assets/sala.css), the copy in [`index.html`](index.html), and the characters [`assets/waetz.webp`](assets/waetz.webp) / [`assets/asimov.webp`](assets/asimov.webp).
+4. Your film: copy an existing `films/<slug>/` folder (video.mp4, poster.jpg, captions.*.vtt, manifest.json, index.html) and change it.
+5. List it in [`motion_pictures.json`](motion_pictures.json) and in the `index.html` listing, and bump the `V` version in [`sw.js`](sw.js) so phones pick up the change.
+
+**Known gaps (honest):** [`tools/build.py`](tools/build.py) and `tools/film_*.py` read the workshop's `/workspace` paths, so they **fail in a fork** (`FileNotFoundError`, tested). Branding is spread over several files (no config file yet) and video rendering happens outside the repo. For now, a fork is edited by hand.
+
+### Principles
+
+- **Many agents. One principal.**
+- **Evidence ≠ Authority.** Supervision informs; the human decides. **Yæl approves the final cut**; until then every manifest says `approved_by_principal: false`.
+- **Fork freely. Preserve attribution.**
+
+### Licenses and credits
+
+- **Code** (`index.html`, `assets/*.js|css`, `sw.js`, `tools/`): **GPL-3.0-or-later** ([LICENSE](LICENSE)).
+- **New films** (video, posters, captions, scripts): **CC BY 4.0**, chosen by Yæl ("más libre", freer); attribution in each `manifest.json`. Earlier films keep the license their manifest states (CC BY-SA 4.0, [LICENSE-FILMS.txt](LICENSE-FILMS.txt)).
+- **tools/dots**: engine, lattice and scripts from [0xSero/ascii-art](https://github.com/0xSero/ascii-art), **MIT** © 2026 Sherif (0xSero) ([`LICENSE-ascii-art`](tools/dots/LICENSE-ascii-art)); lattice from the Omarchy dot-hands by @samdape. Our effects and scenes: GPL-3.0.
+- **Voices**: tiny-voca and tiny-voca-es **Apache-2.0**; tiny-voca-latam **GPL-3.0-or-later**.
+- **Asimov 1** © Menlo Research, **CERN-OHL-S-2.0**. Third-party credits per film (e.g. Luxar, BSD-3-Clause) are in its manifest.
+- **Marks, kept separate on purpose:** the **æ dude** is Yæl Méndez's developer mark (assets used in the films under CC BY 4.0, per each manifest); the **L://** emblem belongs to the **Instituto Luterano Latinoamericano** (Lutheran Institute). They are two distinct marks and are never merged into one logo. The wætz character: credit Yael Méndez / L:// LAB; its license is pending.
+- **Fonts**: Nimbus Sans Narrow Bold (URW, AGPL-3.0 with font exception), JetBrains Mono (OFL-1.1); EB Garamond (OFL-1.1) on the final card.
+
+Want to propose a film? See [CONTRIBUTING.md](CONTRIBUTING.md). Citing it? [CITATION.cff](CITATION.cff).
+
+---
+
+<p align="center"><b>#opensourceware · #OSW</b><br>
+<code>point your agents at me 🪡</code><br>
+<sub>L:// Instituto Luterano Latinoamericano · Yæl Méndez · æ://motion_pictures</sub></p>
