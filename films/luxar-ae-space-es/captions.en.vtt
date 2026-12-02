@@ -1,0 +1,50 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:03.270
+Luxar Lab: æ-space.
+
+2
+00:00:03.669 --> 00:00:08.410
+Yael's GitHub, measured on November 30, is now a 3D scene.
+
+3
+00:00:08.680 --> 00:00:12.940
+436 repos, and æ is a real dimension:
+
+4
+00:00:13.211 --> 00:00:17.860
+379 forks, 37 of its own and 20 with Pages.
+
+5
+00:00:18.215 --> 00:00:21.000
+So is time: the month of the last push.
+
+6
+00:00:21.406 --> 00:00:25.940
+283 upstream owners, 380 fork edges.
+
+7
+00:00:26.202 --> 00:00:28.900
+Luxar compiles it. In its authors' words:
+
+8
+00:00:28.884 --> 00:00:35.030
+Compile, don't load. N dimensions, first class. Represent, don't rasterize.
+
+9
+00:00:35.483 --> 00:00:42.120
+42 Zarr files, each with its own SHA-256, chained in sequence.
+
+10
+00:00:42.395 --> 00:00:44.580
+And the verifier says OK.
+
+11
+00:00:45.028 --> 00:00:48.210
+Luxar compiles; the receipt is ours.
+
+12
+00:00:52.619 --> 00:00:53.940
+#opensourceware.
+

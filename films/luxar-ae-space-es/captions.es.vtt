@@ -1,0 +1,50 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:03.270
+Luxar Lab: æ-space.
+
+2
+00:00:03.669 --> 00:00:08.410
+El GitHub de Yael, medido el 30 de noviembre, ahora es una escena 3D.
+
+3
+00:00:08.680 --> 00:00:12.940
+436 repos, y æ es una dimensión real:
+
+4
+00:00:13.211 --> 00:00:17.860
+379 forks, 37 propios y 20 con Pages.
+
+5
+00:00:18.215 --> 00:00:21.000
+El tiempo también: el mes del último push.
+
+6
+00:00:21.406 --> 00:00:25.940
+283 dueños upstream, 380 aristas de fork.
+
+7
+00:00:26.202 --> 00:00:28.900
+La compila Luxar. Según sus autores:
+
+8
+00:00:28.884 --> 00:00:35.030
+Compila, no cargues. N dimensiones, de primera clase. Representa, no rasterices.
+
+9
+00:00:35.483 --> 00:00:42.120
+42 archivos Zarr, cada uno con su SHA-256, encadenados en secuencia.
+
+10
+00:00:42.395 --> 00:00:44.580
+El verificador dice OK.
+
+11
+00:00:45.028 --> 00:00:48.210
+Luxar compila; el recibo es nuestro.
+
+12
+00:00:52.619 --> 00:00:53.940
+#opensourceware.
+

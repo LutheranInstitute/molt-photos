@@ -628,6 +628,82 @@ FILMS.insert(0, {
              "🦞 muda: 7 escenas de línea (no empieces de cero → Fork → Pages → tu marca → tu película → la verdad → tu firma) + æ dude (línea → neón), 30 fps, 1080×1920",
              "🧶 tejido: voz + progresión con ducking + zumbido neón, −16 LUFS", "📟 recibo: este manifiesto, con los pasos comprobados y los huecos; la firma del principal queda pendiente"]})
 
+# ---------- Luxar Lab · æ-space (es-419) · tools/film_luxar.py + tools/capture_luxar.py · real footage of luxar-lab/index.html ----------
+LX_DIR = "/workspace/work/film/luxar-ae-space-es"
+_LX = json.load(open(LX_DIR + "/script.json"))
+_LX_T = {"1": 1.0, "2": 3.669, "3": 8.68, "4": 13.211, "5": 18.215, "6": 21.406, "7": 26.202, "8": 28.884, "9": 35.483,
+         "10": 42.395, "11": 45.028, "12": 52.619}   # = film_luxar.py timeline (VO start, s)
+def _lxdur(n, who):
+    import wave
+    w = wave.open(f"{LX_DIR}/vo/{n:02d}-{who}.wav"); return round(w.getnframes() / w.getframerate(), 2)
+LX_SCRIPT = [{"n": l["n"], "start": _LX_T[str(l["n"])], "end": round(_LX_T[str(l["n"])] + _lxdur(l["n"], l["who"]), 2),
+              "speaker": {"waetz": "M2 +2.0", "asimov": "F2 −1.5"}[l["who"]], "character": l["who"],
+              "text": {"es": l["es"], "en": l["en"]}, "tts_input": l["say"]} for l in _LX]
+LX_LIC = {"film": "CC-BY-4.0", "film_url": "https://creativecommons.org/licenses/by/4.0/",
+          "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+          "attribution": "Luxar Lab · æ-space · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+          "code": "GPL-3.0-or-later (tools/build.py, tools/film_luxar.py, tools/capture_luxar.py, tools/oso_card.py)",
+          "voice_models": {"tiny-voca-es": "Apache-2.0", "tiny-voca-latam": "GPL-3.0-or-later"},
+          "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+          "compiler": "Luxar (BSD-3-Clause, royerlab) · Loïc A. Royer · https://github.com/royerlab/luxar",
+          "footage_note": "El metraje muestra la página Luxar Lab æ-space (copia local de luxar-lab/index.html). La escena la compila Luxar (BSD-3-Clause, royerlab); la película no relicencia Luxar."}
+FILMS.insert(0, {
+    "slug": "luxar-ae-space-es", "title": "Luxar Lab · æ-space",
+    "title_alt": "El GitHub de Yael, medido el 2026-11-30, como escena 3D que se recorre en el navegador: æ (autoridad) y el tiempo son dimensiones reales, y un recibo æ-Zarr encadenado la sella. Compila Luxar; el recibo es nuestro",
+    "language": "es-419", "src": LX_DIR + "/final.mp4", "created": "2026-12-01", "license": LX_LIC,
+    "license_label": "CC BY 4.0 <i>(elegida por Yael: «más libre»)</i> · compilador Luxar: BSD-3-Clause (royerlab)", "poster_png": "poster.png",
+    "cast": [{"id": "waetz", "credit": "voz de wætz (narración, M2 +2.0)", "voice": "waetz-es"},
+             {"id": "asimov", "credit": "voz de Asimov (narración, F2 −1.5)", "voice": "asimov-es"}],
+    "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5), alternadas; los personajes no aparecen en pantalla",
+    "index_cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5)",
+    "voices": ["waetz-es", "asimov-es"], "script": LX_SCRIPT,
+    "script_note": ("Narración alternada wætz (M2 +2.0) / Asimov (F2 −1.5): tiny-voca-latam es-419 a velocidad 1.15 en CPU (tools/render.mjs), "
+                    "desplazamiento de tono en semitonos con ffmpeg rubberband y recorte del silencio del sintetizador. "
+                    "tts_input es lo que leyó el sintetizador (respellings como «Lúxar», «a e espéis», «guít jab», «fórks», «péiyes», «púsh», «ápstrim», «sárr», «shá, doscientos cincuenta y seis», «ókei», «Óupen sórs wer»); text.es es el subtítulo. "
+                    "Guion de Hark sobre el brief de Yael; la traducción EN es de Hark, pendiente de revisión de Yael. "
+                    "Cada número es de la medición del 2026-11-30 (recibo æ-zarr/1); no se re-midió. Las tres ideas de Luxar son afirmaciones de sus autores y se presentan como tales («según sus autores»)."),
+    "notes": {"numbers": ("Del recibo æ-zarr/1 (luxar-lab/lab/ae_zarr_receipt.json, generado 2026-12-01 18:48 CST) sobre la medición GitHub del 2026-11-30: "
+                          "436 repos (379 æ0 fork, 37 æ1 propio, 20 æ2 con Pages), 283 dueños upstream, 380 aristas de fork, 172 meses (tiempo 0–171). "
+                          "Contado = listado: tools/film_luxar.py comprueba con assert cada cifra contra lab_data.json antes de dibujar."),
+              "receipt": ("La escena son 42 archivos Zarr (67,473 bytes). Cada archivo tiene su sha256; en orden, cada enlace = sha256(previo + sha256 + ruta), "
+                          "la cadena parte del recibo anterior del patrimonio (6803e684…4873) y la raíz es el último enlace: 62903d88…cd9f. "
+                          "python3 lab/verify_ae_zarr.py imprimió «OK 42 archivos · raíz 62903d88d82149aaffff0d6c3245ca8504d04859336ad197ac3b664ed591cd9f» el 2026-12-01. "
+                          "El botón «Verificar datos» de la página (visto en el metraje) comprueba otra cosa: el SHA-256 de los datos JSON incrustados (6dff8567…4307), que coincidió."),
+              "footage": ("Metraje real: luxar-lab/index.html servido con python3 -m http.server y abierto en Chromium sin cabeza (Playwright) a 540×960 CSS px con device scale 2 (1080×1920), WebGL2 activo (SwiftShader). "
+                          "Un reloj virtual (performance.now + requestAnimationFrame) avanza la página cuadro a cuadro (5 ticks por cuadro de 30 fps para la órbita automática) y Math.random tiene semilla. "
+                          "Se usaron los controles de la propia página: deslizador «æ ≥» (0 → 1 → 2), deslizador «tiempo» (0 → 171), botón «Recibo» y «Verificar datos». Herramienta: tools/capture_luxar.py. "
+                          "En la película, el barrido de tiempo se recorre más rápido al inicio (meses casi vacíos) y más lento al final; los cuadros son los capturados."),
+              "luxar": ("Luxar (royerlab/luxar, BSD-3-Clause, Loïc A. Royer) compila la escena en un archivo .luxar.zarr. Sus tres ideas («compile, don't load»; «n dimensions are first class»; «represent, don't rasterize») "
+                        "son afirmaciones de sus autores, traducidas por Hark. Yael tiene un fork en MYaelMendez/luxar; la película no lo modificó ni instaló luxar. «Luxar compila; el recibo es nuestro»: el recibo æ-Zarr no es parte de Luxar."),
+              "ending": "Final: æ dude (línea → neón, con zumbido) y después la tarjeta final estilo Biblia del Oso con el emblema L:// del Instituto Luterano Latinoamericano y la rúbrica #opensourceware. Las dos marcas van separadas.",
+              "signature": "approved_by_principal: false hasta que Yael apruebe el corte."},
+    "sources": [
+        {"what": "recibo æ-Zarr (esquema æ-zarr/1, autoridad HUMAN://ROOT): 42 archivos, 67,473 bytes, raíz 62903d88…cd9f encadenada desde 6803e684…4873; conteos de la medición GitHub del 2026-11-30 (436 repos: 379 æ0, 37 æ1, 20 æ2; 283 dueños; 380 aristas; 172 meses)",
+         "credit": "Hark para Yael Méndez · luxar-lab/lab/ae_zarr_receipt.json + lab/verify_ae_zarr.py", "license": "dato factual"},
+        {"what": "escena: luxar-lab/lab/estate_luxar.py → ae_space.luxar.zarr (repos como puntos, dueños upstream en esfera de Fibonacci radio 300, conectoma fork → upstream; dimensiones x, y, z, æ 0..2, tiempo = mes del último push) y lab_data.json",
+         "credit": "Hark para Yael Méndez · Luxar Lab æ-space", "license": "datos del patrimonio GitHub de Yael"},
+        {"what": "Luxar: compilador de escenas n-dimensionales a Zarr v3; sus tres ideas (compile, don't load · n dimensions are first class · represent, don't rasterize), citadas como afirmaciones de sus autores",
+         "credit": "Loïc A. Royer · royerlab", "license": "BSD-3-Clause", "url": "https://github.com/royerlab/luxar"},
+        {"what": "metraje: captura cuadro a cuadro de luxar-lab/index.html (Chromium sin cabeza vía Playwright, reloj virtual 30 fps, controles de la página)",
+         "credit": "Hark para Yael Méndez · tools/capture_luxar.py", "license": "CC BY 4.0 con la película"},
+        {"what": "æ dude: dibujo de una sola línea (picasso/ae-logo-picasso-draw.mp4, a 1.8×) y encendido neón (neon/ae-logo-neon-live.mp4, con su zumbido)",
+         "credit": "æ dude · Yael Méndez · Lutheran Institute", "license": "CC BY 4.0", "url": "https://lutheraninstitute.github.io/ae-dude/"},
+        {"what": "tarjeta final estilo Biblia del Oso: marco oso-marco.png, emblema L:// (L-emblema-negro.png) del Instituto Luterano Latinoamericano, rúbrica #opensourceware, EB Garamond (tools/oso_card.py)",
+         "credit": "Lutheran Institute · Yael Méndez", "license": "CC BY 4.0 (con la película)"},
+        {"what": "música: progresión procedural original en Mi menor (Em-C-G-D-Em-C-Am-B7sus, 76 bpm), sintetizada en Python", "credit": "L:// LAB", "license": "CC BY 4.0 (con la película)"},
+        {"what": "título con esfera de línea, eje æ, esfera de dueños y aristas, cadena de 42 bloques, tarjetas de Luxar y créditos (Picasso line intelligence), PIL + ffmpeg en CPU desde lab_data.json y ae_zarr_receipt.json",
+         "credit": "Hark para Yael Méndez · tools/film_luxar.py", "license": "CC BY 4.0 (imagen) · GPL-3.0-or-later (código)"},
+        {"what": "tipografías: Nimbus Sans Narrow Bold (URW base35), JetBrains Mono, DejaVu Sans Bold, EB Garamond; en el metraje, Geist / Geist Mono de la página",
+         "credit": "URW++ / JetBrains / DejaVu / Georg Duffner y Octavio Pardo / Vercel", "license": "AGPL-3.0 con excepción de fuentes / OFL-1.1 / licencia DejaVu / OFL-1.1 / OFL-1.1"}],
+    "credits": {"direction": "Yael Méndez (principal; brief; corte sin aprobar)", "narration": ["wætz · tiny-voca-latam es-419 M2 +2.0", "Asimov · tiny-voca-latam es-419 F2 −1.5"],
+                "compiler": "Luxar · Loïc A. Royer · royerlab (BSD-3-Clause) · github.com/royerlab/luxar",
+                "data": "patrimonio GitHub de Yael Méndez, medido el 2026-11-30 · recibo æ-Zarr",
+                "ae_dude": "æ dude © Yael Méndez · Lutheran Institute (CC BY 4.0)", "final_card": "L:// Instituto Luterano Latinoamericano · estilo Biblia del Oso",
+                "build": "Hark (agente), $0: CPU, sin GPU ni servicios pagos"},
+    "molt": ["🛬 brief: el GitHub de Yael como escena Luxar, con æ y el tiempo como dimensiones reales, sellada por un recibo æ-Zarr", "💧 voz: tiny-voca-latam es-419 M2 +2.0 / F2 −1.5, en CPU",
+             "🦞 muda: 6 tarjetas de línea + 4 tomas reales del laboratorio (órbita, æ, tiempo, recibo) + æ dude (línea → neón) + tarjeta L:// estilo Biblia del Oso, 30 fps, 1080×1920",
+             "🧶 tejido: voz + progresión con ducking + zumbido neón, −16 LUFS", "📟 recibo: este manifiesto y la raíz æ-Zarr 62903d88…cd9f; la firma del principal queda pendiente"]})
+
 LIC = {"films": "CC-BY-SA-4.0", "code": "GPL-3.0-or-later", "decision": "pending Yael Méndez (principal)",
        "voice_models": {"tiny-voca": "Apache-2.0", "tiny-voca-es": "Apache-2.0", "tiny-voca-latam": "GPL-3.0-or-later"},
        "asimov_renders": "CERN-OHL-S-2.0 (Asimov 1 © Menlo Research)"}
@@ -795,7 +871,7 @@ def sala(index):
 </section>
 </main>
 <footer>
-<p>Películas: CC BY-SA 4.0 (No empieces de cero: tu propia sala, Ola abierta: emprende, ORIGIN, ¿Aguanta æ dude?, Opensourceware since 1517, #ELENCO, #CLI🍊LLC y #opensourcesince1517: CC BY 4.0, elegida por Yael) · código: GPL-3.0 · voces: tiny-voca (Apache-2.0), tiny-voca-latam (GPL-3.0) · Asimov 1 © Menlo Research, CERN-OHL-S-2.0. <b>Licencias pendientes de la decisión de Yael.</b></p>
+<p>Películas: CC BY-SA 4.0 (Luxar Lab · æ-space, No empieces de cero: tu propia sala, Ola abierta: emprende, ORIGIN, ¿Aguanta æ dude?, Opensourceware since 1517, #ELENCO, #CLI🍊LLC y #opensourcesince1517: CC BY 4.0, elegida por Yael) · código: GPL-3.0 · voces: tiny-voca (Apache-2.0), tiny-voca-latam (GPL-3.0) · Asimov 1 © Menlo Research, CERN-OHL-S-2.0. <b>Licencias pendientes de la decisión de Yael.</b></p>
 <p class="mono"><a href="motion_pictures.json">motion_pictures.json</a> · <a href="{REPO}">código fuente</a></p>
 <p class="mono">L:// Instituto Luterano Latinoamericano · Yæl Méndez · #opensourceware</p>
 </footer>
