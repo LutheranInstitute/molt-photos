@@ -1,0 +1,19 @@
+{
+  "format": "ae.motion_picture/0.1",
+  "title": "La película que aprendió a caminar",
+  "slug": "pelicula-que-camina-es",
+  "duration": 54,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "language": "es-419",
+  "cast": [
+    "waetz",
+    "asimov"
+  ],
+  "narration": "espeak-ng es-419; synthetic fallback NOT tiny-voca-latam",
+  "film_sha256": "0b2afa1d7d1e58295e4d5cf6746addaeee276133ddb6a5ac82116336e793fc56",
+  "approved_by_principal": false,
+  "actual_output": "CommandPrompt/motion-pictures-19.llm/film19.mp4",
+  "note": "New 2.5D illustrated film rendered from Institute character art. Synthetic TTS fallback. Not an Institute-canonical tiny-voca run. Institutional finale schematically recreated, not original licensed ae-dude footage."
+}
