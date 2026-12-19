@@ -256,7 +256,9 @@
   "build": "Hark (agente), $0: CPU, sin GPU ni servicios pagos"
  },
  "sha256": "e3ea792b8765eea102fe7ee5fb1dbb0a9bb8a4a98be4d7163f90cff2ee552955",
- "approved_by_principal": false,
+ "approved_by_principal": true,
+ "approved_at": "2026-12-19T14:58:00-06:00",
+ "approved_by": "Yael Méndez",
  "receipt": {
   "emoji": "📟",
   "script": "script[] in this manifest",
@@ -330,7 +332,7 @@
   "sha256": "e3ea792b8765eea102fe7ee5fb1dbb0a9bb8a4a98be4d7163f90cff2ee552955",
   "sha256_of": "video.mp4",
   "master": null,
-  "approved_by_principal": false,
+  "approved_by_principal": true,
   "principal": "Yael Méndez",
   "rules": [
    "Ninguna voz se clona sin permiso de la persona.",

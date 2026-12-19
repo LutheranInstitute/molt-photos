@@ -37,7 +37,9 @@
    "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5)",
    "poster": "films/luxar-ae-space-es/poster.jpg",
    "sha256": "e3ea792b8765eea102fe7ee5fb1dbb0a9bb8a4a98be4d7163f90cff2ee552955",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
+   "approved_at": "2026-12-19T14:58:00-06:00",
+   "approved_by": "Yael Méndez",
    "license": "CC-BY-4.0"
   },
   {
@@ -56,7 +58,9 @@
    "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5)",
    "poster": "films/tu-sala-es/poster.jpg",
    "sha256": "124944266acd21338be5acfa78eb3c7bc080a3890a58637139fcc634e64aef64",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
+   "approved_at": "2026-12-19T14:58:00-06:00",
+   "approved_by": "Yael Méndez",
    "license": "CC-BY-4.0"
   },
   {
@@ -75,7 +79,9 @@
    "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5)",
    "poster": "films/ola-abierta-emprende-es/poster.jpg",
    "sha256": "7c6dd0709fd954b1e5dd84938a63d2f33885bd94fe8c88771715b5807a85abfa",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
+   "approved_at": "2026-12-19T14:58:00-06:00",
+   "approved_by": "Yael Méndez",
    "license": "CC-BY-4.0"
   },
   {
@@ -94,7 +100,9 @@
    "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5)",
    "poster": "films/origin-flight-es/poster.jpg",
    "sha256": "462f6b2ab2399a284b0dcf1fcfbef01d31579a0f910a76fdf0885745e9a3805d",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
+   "approved_at": "2026-12-19T14:58:00-06:00",
+   "approved_by": "Yael Méndez",
    "license": "CC-BY-4.0"
   },
   {
@@ -113,7 +121,9 @@
    "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5)",
    "poster": "films/aguanta-ae-dude-es/poster.jpg",
    "sha256": "cb47d3cff459d4d1a6c87d836b7466aee31b10f09c0e6e6469132661a57aae84",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
+   "approved_at": "2026-12-19T14:58:00-06:00",
+   "approved_by": "Yael Méndez",
    "license": "CC-BY-4.0"
   },
   {
@@ -132,7 +142,9 @@
    "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5)",
    "poster": "films/opensourceware-since-1517-es/poster.jpg",
    "sha256": "3c343c5c9ec6c279b19c523a3999501f82e0673a4e8c0396775ded461f69c187",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
+   "approved_at": "2026-12-19T14:58:00-06:00",
+   "approved_by": "Yael Méndez",
    "license": "CC-BY-4.0"
   },
   {
@@ -173,7 +185,9 @@
    "cast_note": "voces de wætz y Asimov",
    "poster": "films/clillc-es/poster.jpg",
    "sha256": "6dbf8709fa3488bc80ec579a12295f1e0ed4f38bed9fe417e66c9a8d775032d0",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
+   "approved_at": "2026-12-19T14:58:00-06:00",
+   "approved_by": "Yael Méndez",
    "license": "CC-BY-4.0"
   },
   {
