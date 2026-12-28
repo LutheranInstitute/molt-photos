@@ -1,0 +1,589 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "slug": "conectados-instituto-es",
+ "address": "æ://motion_pictures/conectados-instituto-es",
+ "public_view": "https://molt.photos/conectados-instituto-es",
+ "title": "Conectados · Instituto Luterano",
+ "subtitle": "Seguí al Instituto y no te pierdas nada: sede, Classroom, WhatsApp, GitHub, Hugging Face, la sala de películas, Discord y redes. Todo en una sola dirección: lutheraninstitute.github.io/conectados. Inteligencia compartida. Autoridad humana",
+ "duration": 58.23,
+ "video": {
+  "file": "video.mp4",
+  "width": 1080,
+  "height": 1920,
+  "bytes": 2747209,
+  "container": "mp4/h264+aac"
+ },
+ "poster": "poster.jpg",
+ "poster_png": "poster.png",
+ "derived_from": null,
+ "language": "es-419",
+ "cast": [
+  {
+   "id": "waetz",
+   "credit": "voz de wætz (narración, M2 +2.0)",
+   "voice": "waetz-es"
+  },
+  {
+   "id": "asimov",
+   "credit": "voz de Asimov (narración, F2 −1.5)",
+   "voice": "asimov-es"
+  }
+ ],
+ "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5), alternadas; los personajes no aparecen en pantalla",
+ "voices": [
+  {
+   "model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)",
+   "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+   "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
+   "short": "tiny-voca-latam es-419",
+   "short_license": "GPL-3.0 · modelo base Apache-2.0",
+   "language": "es-419",
+   "character": "waetz",
+   "voice": "M2 +2.0",
+   "base_speaker": "M2",
+   "pitch_shift_semitones": 2.0,
+   "cli_llc": {
+    "code": "M2 +2.0",
+    "role": "TEST PILOT",
+    "spectral_centroid_hz": 3491
+   },
+   "shift_method": "ffmpeg rubberband pitch=2^(st/12), formant shifted",
+   "id": "waetz-es"
+  },
+  {
+   "model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)",
+   "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+   "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
+   "short": "tiny-voca-latam es-419",
+   "short_license": "GPL-3.0 · modelo base Apache-2.0",
+   "language": "es-419",
+   "character": "asimov",
+   "voice": "F2 −1.5",
+   "base_speaker": "F2",
+   "pitch_shift_semitones": -1.5,
+   "cli_llc": {
+    "code": "F2 −1.5",
+    "role": "BODY",
+    "spectral_centroid_hz": 1459
+   },
+   "shift_method": "ffmpeg rubberband pitch=2^(st/12), formant shifted",
+   "id": "asimov-es"
+  }
+ ],
+ "voice_note": "Built-in synthetic speakers of open models. No person's voice was cloned. Consent records of the upstream training speakers were not re-verified for this release.",
+ "captions": {
+  "es": "captions.es.vtt",
+  "en": "captions.en.vtt"
+ },
+ "script": [
+  {
+   "n": 1,
+   "start": 0.6,
+   "end": 3.881,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Conectados. Seguí al Instituto y no te pierdas nada.",
+    "en": "Connected. Follow the Institute and don't miss a thing."
+   },
+   "tts_input": "Conectados. Seguí al Instituto, y no te pierdas nada."
+  },
+  {
+   "n": 2,
+   "start": 4.331,
+   "end": 9.188,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "¿Dónde estamos? En la sede, en Classroom y en el canal de WhatsApp INSTITUTO.",
+    "en": "Where are we? On the main site, in Classroom and on the INSTITUTO WhatsApp channel."
+   },
+   "tts_input": "¿Dónde estamos? En la sede, en Clásrum, y en el canal de Guátsap, Instituto."
+  },
+  {
+   "n": 3,
+   "start": 9.738,
+   "end": 13.673,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "El código vive en GitHub; los talleres, en Hugging Face.",
+    "en": "The code lives on GitHub; the workshops, on Hugging Face."
+   },
+   "tts_input": "El código vive en Guít Jab. Los talleres, en Jáguin Féis."
+  },
+  {
+   "n": 4,
+   "start": 14.173,
+   "end": 16.155,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Las películas, en nuestra sala de cine.",
+    "en": "The films, in our screening room."
+   },
+   "tts_input": "Las películas, en nuestra sala de cine."
+  },
+  {
+   "n": 5,
+   "start": 16.555,
+   "end": 20.469,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Y también en Discord, LinkedIn, YouTube, Tumblr y Substack.",
+    "en": "And also on Discord, LinkedIn, YouTube, Tumblr and Substack."
+   },
+   "tts_input": "Y también en Díscord, Línkedin, Iutúb, Támbler, y Sábstak."
+  },
+  {
+   "n": 6,
+   "start": 21.218,
+   "end": 25.933,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Cada clase termina igual: tu copia propia, una prueba y algo que enseñar.",
+    "en": "Every class ends the same way: your own copy, a test and something to teach."
+   },
+   "tts_input": "Cada clase termina igual: tu copia propia, una prueba, y algo que enseñar."
+  },
+  {
+   "n": 7,
+   "start": 26.484,
+   "end": 29.7,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Legado, copia, prueba. Y si querés, enseñanza.",
+    "en": "Legacy, copy, test. And if you want, teaching."
+   },
+   "tts_input": "Legado, copia, prueba. Y si querés, enseñanza."
+  },
+  {
+   "n": 8,
+   "start": 30.749,
+   "end": 32.589,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "No hace falta guardar veinte enlaces.",
+    "en": "You don't need to save twenty links."
+   },
+   "tts_input": "No hace falta guardar veinte enlaces."
+  },
+  {
+   "n": 9,
+   "start": 32.989,
+   "end": 34.789,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Todo está en una sola dirección.",
+    "en": "Everything is at one single address."
+   },
+   "tts_input": "Todo está en una sola dirección."
+  },
+  {
+   "n": 10,
+   "start": 35.189,
+   "end": 39.471,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "lutheraninstitute.github.io/conectados",
+    "en": "lutheraninstitute.github.io/conectados"
+   },
+   "tts_input": "lúteran ínstitiut. punto, guít jab. punto, i, o. barra, conectados."
+  },
+  {
+   "n": 11,
+   "start": 40.221,
+   "end": 43.455,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Escaneá el código, entrá, guardala y sumate.",
+    "en": "Scan the code, open it, save it and join in."
+   },
+   "tts_input": "Escaneá el código, entrá, guardala, y sumate."
+  },
+  {
+   "n": 12,
+   "start": 45.204,
+   "end": 47.936,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Inteligencia compartida. Autoridad humana.",
+    "en": "Shared intelligence. Human authority."
+   },
+   "tts_input": "Inteligencia compartida. Autoridad humana."
+  }
+ ],
+ "script_note": "Narración alternada wætz (M2 +2.0) / Asimov (F2 −1.5): tiny-voca-latam es-419 a velocidad 1.15 en CPU (tools/render.mjs), desplazamiento de tono en semitonos con ffmpeg rubberband y recorte del silencio del sintetizador. tts_input es lo que leyó el sintetizador (respellings como «Clásrum», «Guátsap», «Guít Jab», «Jáguin Féis», «Díscord», «Línkedin», «Iutúb», «Támbler», «Sábstak», y la dirección «lúteran ínstitiut. punto, guít jab. punto, i, o. barra, conectados.»); text.es es el subtítulo. Guion de Hark sobre el propósito de Yael (2026-12-28), en voseo como sus publicaciones (Seguí, Escaneá, Entrá, Sumate, querés); la traducción EN es de Hark, pendiente de revisión de Yael.",
+ "links_page": "https://lutheraninstitute.github.io/conectados/",
+ "links_json": "https://lutheraninstitute.github.io/conectados/links.json",
+ "molt": [
+  "🛬 brief: propósito de Yael (2026-12-28): alumnos enlazados a todos los canales del Instituto, al día; una película no lleva enlaces → una sola dirección con QR",
+  "💧 voz: tiny-voca-latam es-419 M2 +2.0 / F2 −1.5, en CPU, 12 líneas alternadas, en voseo",
+  "🦞 muda: 12 escenas (papel crema de línea + una escena OSW gold: red de canales y legado → copia → prueba → enseñanza) + QR a /conectados/ + æ dude (línea → neón) + tarjeta L:// estilo Biblia del Oso, 30 fps, 1080×1920",
+  "🧶 tejido: voz + progresión con ducking, zumbido neón, −16 LUFS",
+  "📟 recibo: este manifiesto (con la lista de canales y cómo se verificó cada uno); la firma del principal queda pendiente"
+ ],
+ "festival": {
+  "intended_for": null,
+  "submitted": false,
+  "note": "No se envió a ningún lado; enviar es decisión de Yael."
+ },
+ "license": {
+  "film": "CC-BY-4.0",
+  "film_url": "https://creativecommons.org/licenses/by/4.0/",
+  "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+  "attribution": "Conectados · Instituto Luterano · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+  "code": "GPL-3.0-or-later (tools/film_conectados.py, tools/oso_card.py)",
+  "voice_models": {
+   "tiny-voca-es": "Apache-2.0",
+   "tiny-voca-latam": "GPL-3.0-or-later"
+  },
+  "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+  "links_page": "/conectados/ en LutheranInstitute/lutheraninstitute.github.io: código MIT, contenido CC BY-NC-SA 4.0"
+ },
+ "credits": {
+  "direction": "Yael Méndez (principal; propósito y brief; corte sin aprobar)",
+  "narration": [
+   "wætz · tiny-voca-latam es-419 M2 +2.0",
+   "Asimov · tiny-voca-latam es-419 F2 −1.5"
+  ],
+  "material": "página de enlaces lutheraninstitute.github.io/conectados (canales del Instituto verificados 2026-12-28)",
+  "ae_dude": "æ dude © Yael Méndez · Lutheran Institute (CC BY 4.0)",
+  "final_card": "L:// Instituto Luterano Latinoamericano · estilo Biblia del Oso · #InstitutoLuterano",
+  "fonts": "Nimbus Sans Narrow, JetBrains Mono, DejaVu Sans, EB Garamond",
+  "build": "Hark (agente), $0: CPU, sin GPU ni servicios pagos"
+ },
+ "sha256": "5fb6b5da8a12d38681f507529c35aa33b84f0b3509ba2999296b9b7f9995660d",
+ "approved_by_principal": false,
+ "receipt": {
+  "emoji": "📟",
+  "script": "script[] in this manifest",
+  "voices_models": [
+   "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map) · M2 +2.0",
+   "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map) · F2 −1.5"
+  ],
+  "sources": [
+   {
+    "what": "propósito (Yael, 2026-12-28): que los alumnos del Instituto queden enlazados a TODOS los perfiles y servidores del Instituto y se mantengan al día. Una película no lleva enlaces, así que apunta a una sola dirección con QR.",
+    "credit": "Yael Méndez (principal)",
+    "license": "CC BY 4.0 (con la película)",
+    "read": "2026-12-28"
+   },
+   {
+    "what": "página de enlaces /conectados/ (sede del Instituto) con 29 canales verificados + 3 servidores de Discord «pronto»; QR decodificado = https://lutheraninstitute.github.io/conectados/; links.json (osw.links.v1) para agentes",
+    "credit": "LutheranInstitute/lutheraninstitute.github.io",
+    "license": "código MIT · contenido CC BY-NC-SA 4.0 (licencia del repo de la sede)",
+    "url": "https://lutheraninstitute.github.io/conectados/",
+    "read": "2026-12-28"
+   },
+   {
+    "what": "canales mostrados y cómo se verificó cada uno (HTTP 200 / título de la página / enlace conocido de app)",
+    "credit": "verificación de Hark 2026-12-28",
+    "license": "dato factual",
+    "channels": [
+     {
+      "group": "Empezá acá",
+      "name": "Sede del Instituto",
+      "url": "https://lutheraninstitute.github.io/",
+      "status": "active",
+      "verified": "HTTP 200 (2026-12-28)"
+     },
+     {
+      "group": "Empezá acá",
+      "name": "Classroom · DIPLOMADO💻",
+      "url": "https://classroom.google.com/c/NzA3NjQyMTc1MzI2?cjc=fpbc3kw",
+      "status": "active",
+      "verified": "enlace de inscripción de Google Classroom; responde 200 tras el inicio de sesión de Google; código fpbc3kw en la memoria de Hark (verificado en vivo 2026-10-16)"
+     },
+     {
+      "group": "Empezá acá",
+      "name": "Canal de WhatsApp · INSTITUTO",
+      "url": "https://whatsapp.com/channel/0029Vb8EIghJuyABUPq3ky0n",
+      "status": "active",
+      "verified": "HTTP 200, og:title «INSTITUTO» (2026-12-28)"
+     },
+     {
+      "group": "Empezá acá",
+      "name": "Grupo de WhatsApp · #eLearnLATAM",
+      "url": "https://chat.whatsapp.com/IBfCSjTAA3h6OlppM8mUzh",
+      "status": "active",
+      "verified": "enlace de grupo de WhatsApp publicado en la sede y en whatsapp/channels.json (chat.whatsapp.com respondió 429 al robot: no se pudo abrir)"
+     },
+     {
+      "group": "WhatsApp",
+      "name": "Canal · TEOLOGÍA",
+      "url": "https://whatsapp.com/channel/0029VazbUxp4dTnKRaf7e03a",
+      "status": "active",
+      "verified": "HTTP 200, og:title «TEOLOGÍA» (2026-12-28)"
+     },
+     {
+      "group": "WhatsApp",
+      "name": "Grupo · Comunidad Tech",
+      "url": "https://chat.whatsapp.com/JrInHoMJ76r4xmXLNwva9r",
+      "status": "active",
+      "verified": "enlace de grupo publicado en whatsapp/channels.json y zacapa.ai (429 al robot)"
+     },
+     {
+      "group": "WhatsApp",
+      "name": "Todo WhatsApp",
+      "url": "https://lutheraninstitute.github.io/whatsapp/",
+      "status": "active",
+      "verified": "HTTP 200 (2026-12-28)"
+     },
+     {
+      "group": "Escuelas y Classroom",
+      "name": "Diplomado en Transformación Digital",
+      "url": "https://lutheraninstitute.github.io/diplomado-agentico/",
+      "status": "active",
+      "verified": "HTTP 200 (2026-12-28)"
+     },
+     {
+      "group": "Escuelas y Classroom",
+      "name": "Escuela de Teología",
+      "url": "https://lutheraninstitute.github.io/escuela-teologia/",
+      "status": "active",
+      "verified": "HTTP 200 (2026-12-28)"
+     },
+     {
+      "group": "Escuelas y Classroom",
+      "name": "Classroom · TEOLOGÍA LATAM",
+      "url": "https://classroom.google.com/c/ODA2NjU2ODIxNTg0?cjc=edejxhep",
+      "status": "active",
+      "verified": "enlace de inscripción de Google Classroom; 200 tras el inicio de sesión; enlazado desde escuela-teologia (memoria de Hark 2026-10-15)"
+     },
+     {
+      "group": "Escuelas y Classroom",
+      "name": "Biblioteca Luterana",
+      "url": "https://lutheraninstitute.github.io/teologia/",
+      "status": "active",
+      "verified": "HTTP 200 (2026-12-28)"
+     },
+     {
+      "group": "Código y talleres",
+      "name": "GitHub · LutheranInstitute",
+      "url": "https://github.com/LutheranInstitute",
+      "status": "active",
+      "verified": "HTTP 200 (2026-12-28)"
+     },
+     {
+      "group": "Código y talleres",
+      "name": "OSW Package",
+      "url": "https://github.com/LutheranInstitute/osw-package",
+      "status": "active",
+      "verified": "HTTP 200 (2026-12-28)"
+     },
+     {
+      "group": "Código y talleres",
+      "name": "Hugging Face · CommandPrompt",
+      "url": "https://huggingface.co/CommandPrompt",
+      "status": "active",
+      "verified": "HTTP 200, og:title «CommandPrompt (CLI.LLC)» (2026-12-28)"
+     },
+     {
+      "group": "Código y talleres",
+      "name": "Hugging Face · Lutheran",
+      "url": "https://huggingface.co/Lutheran",
+      "status": "active",
+      "verified": "HTTP 200, og:title «Lutheran (LALM1936 | Lutheran Institute)» (2026-12-28)"
+     },
+     {
+      "group": "Código y talleres",
+      "name": "Taller æ.store",
+      "url": "https://commandprompt-ae-package.static.hf.space/",
+      "status": "active",
+      "verified": "HTTP 200 (2026-12-28)"
+     },
+     {
+      "group": "Películas",
+      "name": "Sala æ://motion_pictures",
+      "url": "https://lutheraninstitute.github.io/molt-photos/",
+      "status": "active",
+      "verified": "HTTP 200 (2026-12-28)"
+     },
+     {
+      "group": "Discord",
+      "name": "Discord · æ.store",
+      "url": "https://discord.gg/bPypfRVMFd",
+      "status": "active",
+      "verified": "invitación creada 2026-12-28 con el bot del servidor (max_age 0, usos ilimitados); la API pública de Discord la resuelve a æ.store #general sin vencimiento"
+     },
+     {
+      "group": "Discord",
+      "name": "Discord · LUTERANA",
+      "url": null,
+      "status": "soon",
+      "verified": "servidor de Yael; sin invitación todavía"
+     },
+     {
+      "group": "Discord",
+      "name": "Discord · TEOLOGIA🟣ai",
+      "url": null,
+      "status": "soon",
+      "verified": "servidor de Yael; sin invitación todavía"
+     },
+     {
+      "group": "Discord",
+      "name": "Discord · Familias Cristianas por la Vida y por la Paz",
+      "url": null,
+      "status": "soon",
+      "verified": "servidor de Yael; sin invitación todavía"
+     },
+     {
+      "group": "Redes",
+      "name": "LinkedIn · Lutheran Institute",
+      "url": "https://www.linkedin.com/company/institutoluterano/",
+      "status": "active",
+      "verified": "enlace de la sede (schema sameAs); LinkedIn responde 999 a robots, enlace conocido"
+     },
+     {
+      "group": "Redes",
+      "name": "YouTube · LATAM School of Theology",
+      "url": "https://www.youtube.com/@teologialatam",
+      "status": "active",
+      "verified": "HTTP 200, título «LATAM School of Theology» (2026-12-28)"
+     },
+     {
+      "group": "Redes",
+      "name": "YouTube · WÆTZ",
+      "url": "https://www.youtube.com/@clillc",
+      "status": "active",
+      "verified": "HTTP 200, título «WÆTZ» (2026-12-28)"
+     },
+     {
+      "group": "Redes",
+      "name": "YouTube · æ-📺",
+      "url": "https://www.youtube.com/@llmstore",
+      "status": "active",
+      "verified": "HTTP 200, título «æ-📺» (2026-12-28)"
+     },
+     {
+      "group": "Redes",
+      "name": "Tumblr · elearnlatam",
+      "url": "https://www.tumblr.com/elearnlatam",
+      "status": "active",
+      "verified": "HTTP 200 (2026-12-28)"
+     },
+     {
+      "group": "Redes",
+      "name": "Tumblr · æ.store",
+      "url": "https://llm-store.tumblr.com/",
+      "status": "active",
+      "verified": "HTTP 200, título «æ.store» (2026-12-28)"
+     },
+     {
+      "group": "Redes",
+      "name": "Substack · privatecli",
+      "url": "https://privatecli.substack.com/",
+      "status": "active",
+      "verified": "HTTP 200 (2026-12-28)"
+     },
+     {
+      "group": "El Instituto",
+      "name": "I+D Institucional",
+      "url": "https://lutheraninstitute.github.io/investigacion/",
+      "status": "active",
+      "verified": "HTTP 200 (2026-12-28)"
+     },
+     {
+      "group": "El Instituto",
+      "name": "Sínodo Luterano Latinoamericano",
+      "url": "https://lutheraninstitute.github.io/sinodo/",
+      "status": "active",
+      "verified": "HTTP 200 (2026-12-28)"
+     },
+     {
+      "group": "El Instituto",
+      "name": "Misión Luterana Latinoamericana",
+      "url": "https://lutheraninstitute.github.io/mision/",
+      "status": "active",
+      "verified": "HTTP 200 (2026-12-28)"
+     },
+     {
+      "group": "El Instituto",
+      "name": "Historia",
+      "url": "https://lutheraninstitute.github.io/historia/",
+      "status": "active",
+      "verified": "HTTP 200 (2026-12-28)"
+     }
+    ],
+    "read": "2026-12-28"
+   },
+   {
+    "what": "Discord æ.store #general: invitación permanente discord.gg/bPypfRVMFd creada 2026-12-28 con el bot del servidor (max_age 0, usos ilimitados), resuelta por la API pública de Discord a «æ.store» #general sin vencimiento. LUTERANA, TEOLOGIA🟣ai y Familias Cristianas por la Vida y por la Paz: «pronto», sin invitación.",
+    "credit": "servidores de Yael Méndez",
+    "license": "dato factual",
+    "url": "https://discord.gg/bPypfRVMFd",
+    "read": "2026-12-28"
+   },
+   {
+    "what": "æ dude: dibujo de una sola línea (picasso/ae-logo-picasso-draw.mp4, a 1.8×) y encendido neón (neon/ae-logo-neon-live.mp4, con su zumbido)",
+    "credit": "æ dude · Yael Méndez · Lutheran Institute",
+    "license": "CC BY 4.0",
+    "url": "https://lutheraninstitute.github.io/ae-dude/"
+   },
+   {
+    "what": "tarjeta final estilo Biblia del Oso: marco oso-marco.png, emblema L:// (L-emblema-negro.png) del Instituto Luterano Latinoamericano, rúbrica #InstitutoLuterano, EB Garamond (tools/oso_card.py)",
+    "credit": "Lutheran Institute · Yael Méndez",
+    "license": "CC BY 4.0 (con la película)"
+   },
+   {
+    "what": "música: progresión procedural original en Mi menor (Em-C-G-D-Em-C-Am-B7sus, 76 bpm), sintetizada en Python (la misma de iaamano-es y aprender-computacion-2027-es)",
+    "credit": "L:// LAB",
+    "license": "CC BY 4.0 (con la película)"
+   },
+   {
+    "what": "escenas de línea (Picasso line intelligence en papel crema; una escena OSW gold: red dorada de nodos que conecta los canales y el tubo legado → copia → prueba → enseñanza, esta última opcional): tarjetas de canales, sala 9:16, 20 enlaces tachados que se juntan en 1, dirección deletreada y QR; PIL + ffmpeg en CPU",
+    "credit": "Hark para Yael Méndez · tools/film_conectados.py",
+    "license": "CC BY 4.0 (imagen) · GPL-3.0-or-later (código)"
+   },
+   {
+    "what": "tipografías: Nimbus Sans Narrow Bold (URW base35), JetBrains Mono, DejaVu Sans Bold, EB Garamond",
+    "credit": "URW++ / JetBrains / DejaVu / Georg Duffner y Octavio Pardo",
+    "license": "AGPL-3.0 con excepción de fuentes / OFL-1.1 / licencia DejaVu / OFL-1.1"
+   }
+  ],
+  "license": {
+   "film": "CC-BY-4.0",
+   "film_url": "https://creativecommons.org/licenses/by/4.0/",
+   "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+   "attribution": "Conectados · Instituto Luterano · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+   "code": "GPL-3.0-or-later (tools/film_conectados.py, tools/oso_card.py)",
+   "voice_models": {
+    "tiny-voca-es": "Apache-2.0",
+    "tiny-voca-latam": "GPL-3.0-or-later"
+   },
+   "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+   "links_page": "/conectados/ en LutheranInstitute/lutheraninstitute.github.io: código MIT, contenido CC BY-NC-SA 4.0"
+  },
+  "sha256": "5fb6b5da8a12d38681f507529c35aa33b84f0b3509ba2999296b9b7f9995660d",
+  "sha256_of": "video.mp4",
+  "master": null,
+  "approved_by_principal": false,
+  "principal": "Yael Méndez",
+  "rules": [
+   "Ninguna voz se clona sin permiso de la persona.",
+   "Evidence ≠ Authority: Yael aprueba el corte final.",
+   "Many agents. One principal. HUMAN://ROOT."
+  ],
+  "created": "2026-12-28",
+  "built_by": "Hark (agent) for Yael Méndez · tools/film_conectados.py"
+ },
+ "notes": {
+  "words": "El guion lo escribió Hark a partir del propósito de Yael (2026-12-28) y de los beats pedidos; no son citas textuales de Yael. «Inteligencia compartida. Autoridad humana.» sí es de Yael.",
+  "voseo": "Narración y textos en voseo como las publicaciones recientes de Yael (Seguí, Escaneá, Entrá, Sumate, querés, Empezá acá, Probá, Copiá).",
+  "links": "Una película no puede tener enlaces que se toquen: por eso todo apunta a una sola dirección, https://lutheraninstitute.github.io/conectados/, con QR en pantalla (decodificado en los fotogramas 38 s, 42,5 s y 47 s y en la página). La lista completa y cómo se verificó cada canal está en receipt.sources[2].channels y en links.json.",
+  "uncertain": "Grupos de WhatsApp (#eLearnLATAM, Comunidad Tech): chat.whatsapp.com respondió 429 al robot; se incluyen porque ya están publicados en la sede y en whatsapp/channels.json. LinkedIn responde 999 a robots; el enlace viene de la sede. Los enlaces de Classroom llevan el código de inscripción (fpbc3kw, edejxhep) y piden iniciar sesión con Google. El AGENTS.md de la sede dice «El código de la clase vive solo en Classroom» y «No card, no work»: Yael debe confirmar que los códigos pueden ir en una página pública y aprobar el cambio. Hugging Face CommandPrompt es la cuenta de CLI.LLC que usa el Instituto (taller æ.store); Hugging Face Lutheran se titula «LALM1936 | Lutheran Institute».",
+  "left_out": "Cuentas personales de Yael (X @yaelmendez, Instagram @y_a.e_l, canal de WhatsApp «yael 🗞️», Linktree Neuromitosis), el grupo de WhatsApp que Yael pidió no publicar todavía, el Classroom COLOQUIO LUTERANO (vacío), los otros servidores de Discord de Yael no ligados al Instituto (LLM⌨store, PRIVATECLIENT🟢ai, NURTURING Little Lives) y los de Discord «pronto» sin invitación.",
+  "discord": "Se creó una sola invitación permanente (æ.store #general). No se publicó nada en Discord.",
+  "ending": "Final: æ dude (línea → neón, con zumbido) y después la tarjeta final estilo Biblia del Oso con el emblema L:// y la rúbrica #InstitutoLuterano. Las dos marcas van separadas.",
+  "signature": "approved_by_principal: false hasta que Yael apruebe el corte y la página de enlaces."
+ }
+}
