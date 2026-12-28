@@ -1,0 +1,49 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:04.115
+AI by Hand: one passage at a time.
+
+2
+00:00:04.565 --> 00:00:09.433
+Like in music rehearsal: you take one difficult passage and work it with full attention.
+
+3
+00:00:09.703 --> 00:00:13.065
+Here, one difficult passage is one difficult operation.
+
+4
+00:00:13.465 --> 00:00:17.326
+Inspect a .æ package. Its root is root.json.
+
+5
+00:00:17.597 --> 00:00:22.529
+The validator says: invalid. «bytes» arrived as text, not as a number.
+
+6
+00:00:22.978 --> 00:00:27.277
+Fix one line: "30" in quotes becomes 30.
+
+7
+00:00:27.677 --> 00:00:32.524
+Rerun the test: valid. All 26 tests: OK.
+
+8
+00:00:32.924 --> 00:00:37.270
+Structure, signature and human approval: three separate answers.
+
+9
+00:00:37.620 --> 00:00:39.769
+Now explain it to a friend.
+
+10
+00:00:40.069 --> 00:00:42.627
+And rest before the next passage.
+
+11
+00:00:44.677 --> 00:00:47.730
+Don't measure learning in tokens or commits.
+
+12
+00:00:48.079 --> 00:00:49.873
+Measure what you can now do on your own.

@@ -1,0 +1,361 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "slug": "iaamano-es",
+ "address": "æ://motion_pictures/iaamano-es",
+ "public_view": "https://molt.photos/iaamano-es",
+ "title": "IA a Mano ✍️ · un pasaje a la vez",
+ "subtitle": "La pedagogía de IA a Mano como un ensayo de música: un pasaje difícil es una operación difícil. Inspecciona un .æ, corrige un manifiesto inválido, vuelve a correr la prueba, enséñalo a alguien más, descansa. Mide lo que puedes hacer solo",
+ "duration": 60.47,
+ "video": {
+  "file": "video.mp4",
+  "width": 1080,
+  "height": 1920,
+  "bytes": 2847126,
+  "container": "mp4/h264+aac"
+ },
+ "poster": "poster.jpg",
+ "poster_png": "poster.png",
+ "derived_from": null,
+ "language": "es-419",
+ "cast": [
+  {
+   "id": "waetz",
+   "credit": "voz de wætz (narración, M2 +2.0)",
+   "voice": "waetz-es"
+  },
+  {
+   "id": "asimov",
+   "credit": "voz de Asimov (narración, F2 −1.5)",
+   "voice": "asimov-es"
+  }
+ ],
+ "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5), alternadas; los personajes no aparecen en pantalla",
+ "voices": [
+  {
+   "model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)",
+   "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+   "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
+   "short": "tiny-voca-latam es-419",
+   "short_license": "GPL-3.0 · modelo base Apache-2.0",
+   "language": "es-419",
+   "character": "waetz",
+   "voice": "M2 +2.0",
+   "base_speaker": "M2",
+   "pitch_shift_semitones": 2.0,
+   "cli_llc": {
+    "code": "M2 +2.0",
+    "role": "TEST PILOT",
+    "spectral_centroid_hz": 3491
+   },
+   "shift_method": "ffmpeg rubberband pitch=2^(st/12), formant shifted",
+   "id": "waetz-es"
+  },
+  {
+   "model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)",
+   "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+   "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
+   "short": "tiny-voca-latam es-419",
+   "short_license": "GPL-3.0 · modelo base Apache-2.0",
+   "language": "es-419",
+   "character": "asimov",
+   "voice": "F2 −1.5",
+   "base_speaker": "F2",
+   "pitch_shift_semitones": -1.5,
+   "cli_llc": {
+    "code": "F2 −1.5",
+    "role": "BODY",
+    "spectral_centroid_hz": 1459
+   },
+   "shift_method": "ffmpeg rubberband pitch=2^(st/12), formant shifted",
+   "id": "asimov-es"
+  }
+ ],
+ "voice_note": "Built-in synthetic speakers of open models. No person's voice was cloned. Consent records of the upstream training speakers were not re-verified for this release.",
+ "captions": {
+  "es": "captions.es.vtt",
+  "en": "captions.en.vtt"
+ },
+ "script": [
+  {
+   "n": 1,
+   "start": 1.0,
+   "end": 3.815,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "IA a Mano: un pasaje a la vez.",
+    "en": "AI by Hand: one passage at a time."
+   },
+   "tts_input": "I. A. A mano. Un pasaje a la vez."
+  },
+  {
+   "n": 2,
+   "start": 4.565,
+   "end": 9.133,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Como en un ensayo de música: tomas un pasaje difícil y lo trabajas con atención.",
+    "en": "Like in music rehearsal: you take one difficult passage and work it with full attention."
+   },
+   "tts_input": "Como en un ensayo de música: tomas un pasaje difícil, y lo trabajas con atención."
+  },
+  {
+   "n": 3,
+   "start": 9.703,
+   "end": 12.765,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Aquí, un pasaje difícil es una operación difícil.",
+    "en": "Here, one difficult passage is one difficult operation."
+   },
+   "tts_input": "Aquí, un pasaje difícil es una operación difícil."
+  },
+  {
+   "n": 4,
+   "start": 13.465,
+   "end": 17.026,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Inspecciona un paquete .æ. Su raíz es root.json.",
+    "en": "Inspect a .æ package. Its root is root.json."
+   },
+   "tts_input": "Inspecciona un paquete punto, a e. Su raíz es, rut punto yéison."
+  },
+  {
+   "n": 5,
+   "start": 17.597,
+   "end": 22.229,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "El validador dice: inválido. «bytes» llegó como texto, no como número.",
+    "en": "The validator says: invalid. «bytes» arrived as text, not as a number."
+   },
+   "tts_input": "El validador dice: inválido. Báits llegó como texto, no como número."
+  },
+  {
+   "n": 6,
+   "start": 22.978,
+   "end": 26.977,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Corrige una línea: «30» entre comillas pasa a ser 30.",
+    "en": "Fix one line: \"30\" in quotes becomes 30."
+   },
+   "tts_input": "Corrige una línea: treinta, entre comillas, pasa a ser treinta."
+  },
+  {
+   "n": 7,
+   "start": 27.677,
+   "end": 32.224,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Vuelve a correr la prueba: válido. Las 26 pruebas: OK.",
+    "en": "Rerun the test: valid. All 26 tests: OK."
+   },
+   "tts_input": "Vuelve a correr la prueba: válido. Las veintiséis pruebas: ókei."
+  },
+  {
+   "n": 8,
+   "start": 32.924,
+   "end": 36.97,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Estructura, firma y aprobación humana: tres respuestas separadas.",
+    "en": "Structure, signature and human approval: three separate answers."
+   },
+   "tts_input": "Estructura, firma, y aprobación humana: tres respuestas separadas."
+  },
+  {
+   "n": 9,
+   "start": 37.62,
+   "end": 39.469,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Ahora explícaselo a un amigo.",
+    "en": "Now explain it to a friend."
+   },
+   "tts_input": "Ahora, explícaselo a un amigo."
+  },
+  {
+   "n": 10,
+   "start": 40.069,
+   "end": 42.327,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Y descansa antes del siguiente pasaje.",
+    "en": "And rest before the next passage."
+   },
+   "tts_input": "Y descansa, antes del siguiente pasaje."
+  },
+  {
+   "n": 11,
+   "start": 44.677,
+   "end": 47.43,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "No midas el aprendizaje en tokens ni en commits.",
+    "en": "Don't measure learning in tokens or commits."
+   },
+   "tts_input": "No midas el aprendizaje en tóukens, ni en cómits."
+  },
+  {
+   "n": 12,
+   "start": 48.079,
+   "end": 49.573,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Mide lo que puedes hacer solo.",
+    "en": "Measure what you can now do on your own."
+   },
+   "tts_input": "Mide lo que puedes hacer solo."
+  }
+ ],
+ "script_note": "Narración alternada wætz (M2 +2.0) / Asimov (F2 −1.5): tiny-voca-latam es-419 a velocidad 1.15 en CPU (tools/render.mjs), desplazamiento de tono en semitonos con ffmpeg rubberband y recorte del silencio del sintetizador. tts_input es lo que leyó el sintetizador (respellings como «I. A. A mano», «punto, a e», «rut punto yéison», «báits», «ókei», «tóukens», «cómits»); text.es es el subtítulo. Guion de Hark sobre las palabras de Yael (2026-12-28); la traducción EN es de Hark, pendiente de revisión de Yael.",
+ "molt": [
+  "🛬 brief: la pedagogía de IA a Mano (ensayo concentrado) mostrada con un pasaje real del OSW Package v0.2",
+  "💧 voz: tiny-voca-latam es-419 M2 +2.0 / F2 −1.5, en CPU",
+  "🦞 muda: 12 escenas de línea (pentagrama, pasaje, terminal con salida real, diff, tres respuestas, enseñar, silencio) + æ dude (línea → neón) + tarjeta L:// estilo Biblia del Oso, 30 fps, 1080×1920",
+  "🧶 tejido: voz + progresión con ducking, un silencio antes del siguiente pasaje, zumbido neón, −16 LUFS",
+  "📟 recibo: este manifiesto; la firma del principal queda pendiente"
+ ],
+ "festival": {
+  "intended_for": "Flick AI Film Festival · categoría 9:16",
+  "submitted": false,
+  "note": "No se envió a ningún lado; enviar es decisión de Yael."
+ },
+ "license": {
+  "film": "CC-BY-4.0",
+  "film_url": "https://creativecommons.org/licenses/by/4.0/",
+  "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+  "attribution": "IA a Mano · un pasaje a la vez · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+  "code": "GPL-3.0-or-later (tools/film_iaamano.py, tools/oso_card.py)",
+  "voice_models": {
+   "tiny-voca-es": "Apache-2.0",
+   "tiny-voca-latam": "GPL-3.0-or-later"
+  },
+  "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+  "osw_package": "osw-package: código MIT, texto CC BY 4.0 (LutheranInstitute)"
+ },
+ "credits": {
+  "direction": "Yael Méndez (principal; pedagogía y brief; corte sin aprobar)",
+  "narration": [
+   "wætz · tiny-voca-latam es-419 M2 +2.0",
+   "Asimov · tiny-voca-latam es-419 F2 −1.5"
+  ],
+  "material": "OSW Package v0.2 · LutheranInstitute/osw-package (osw_pkg.py, SPEC.md, tests)",
+  "ae_dude": "æ dude © Yael Méndez · Lutheran Institute (CC BY 4.0)",
+  "final_card": "L:// Instituto Luterano Latinoamericano · estilo Biblia del Oso · #IAaMano",
+  "fonts": "Nimbus Sans Narrow, JetBrains Mono, DejaVu Sans, EB Garamond",
+  "build": "Hark (agente), $0: CPU, sin GPU ni servicios pagos"
+ },
+ "sha256": "59e7d7c6565037ecdbfba08896842393f69ea99f095d006fac4e42fed4c5618d",
+ "approved_by_principal": false,
+ "receipt": {
+  "emoji": "📟",
+  "script": "script[] in this manifest",
+  "voices_models": [
+   "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map) · M2 +2.0",
+   "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map) · F2 −1.5"
+  ],
+  "sources": [
+   {
+    "what": "pedagogía de IA a Mano, en palabras de Yael (2026-12-28): ensayo concentrado / práctica deliberada; «One difficult passage becomes one difficult operation: inspect a .æ, correct one invalid manifest, rerun the test, then teach someone else. Rest before the next passage. Don't measure learning in tokens or commits. Measure what the learner can now do independently.»",
+    "credit": "Yael Méndez (principal)",
+    "license": "CC BY 4.0 (con la película)",
+    "read": "2026-12-28"
+   },
+   {
+    "what": "OSW Package v0.2 (propuesto): un paquete .æ tiene raíz root.json (esquema osw.ae/0.2); files[] declara path, bytes, media_type, sha256; cada inspección da tres respuestas separadas: estructura, firma y aprobación humana (nunca la da la inspección)",
+    "credit": "LutheranInstitute/osw-package · SPEC.md (rev 5270b6b)",
+    "license": "texto CC BY 4.0 · código MIT",
+    "url": "https://github.com/LutheranInstitute/osw-package/blob/main/SPEC.md",
+    "read": "2026-12-28"
+   },
+   {
+    "what": "citas en pantalla, en inglés, del README (según sus autores): «Portable intelligence, non-transferable authority.» y «.æ preserves the root. .llm transports intelligence.»",
+    "credit": "LutheranInstitute/osw-package · README.md",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/LutheranInstitute/osw-package",
+    "read": "2026-12-28"
+   },
+   {
+    "what": "salida real en terminal (2026-12-28): python3 osw_pkg.py inspect pasaje.æ con files[0].bytes = \"30\" (texto) → valid: false, errors «files[].bytes must be a non-negative integer: policy/publication.md» y «byte length mismatch: policy/publication.md», signature absent, executed false, exit 1; con bytes = 30 → valid: true, exit 0; python3 tests/test_acceptance.py → «Ran 26 tests in 0.082s» OK",
+    "credit": "Hark para Yael Méndez · pasaje.æ construido con pasaje/make.py (en el taller, no en el repo)",
+    "license": "dato factual",
+    "url": "https://github.com/LutheranInstitute/osw-package/blob/main/osw_pkg.py",
+    "read": "2026-12-28"
+   },
+   {
+    "what": "æ dude: dibujo de una sola línea (picasso/ae-logo-picasso-draw.mp4, a 1.8×) y encendido neón (neon/ae-logo-neon-live.mp4, con su zumbido)",
+    "credit": "æ dude · Yael Méndez · Lutheran Institute",
+    "license": "CC BY 4.0",
+    "url": "https://lutheraninstitute.github.io/ae-dude/"
+   },
+   {
+    "what": "tarjeta final estilo Biblia del Oso: marco oso-marco.png, emblema L:// (L-emblema-negro.png) del Instituto Luterano Latinoamericano, rúbrica #IAaMano, EB Garamond (tools/oso_card.py)",
+    "credit": "Lutheran Institute · Yael Méndez",
+    "license": "CC BY 4.0 (con la película)"
+   },
+   {
+    "what": "música: progresión procedural original en Mi menor (Em-C-G-D-Em-C-Am-B7sus, 76 bpm), sintetizada en Python; casi en silencio durante el descanso",
+    "credit": "L:// LAB",
+    "license": "CC BY 4.0 (con la película)"
+   },
+   {
+    "what": "pentagrama, pasaje marcado, árbol del paquete, terminal, diff de una línea, tres respuestas, dos perfiles de una sola línea, silencio de negra y créditos (Picasso line intelligence), PIL + ffmpeg en CPU",
+    "credit": "Hark para Yael Méndez · tools/film_iaamano.py",
+    "license": "CC BY 4.0 (imagen) · GPL-3.0-or-later (código)"
+   },
+   {
+    "what": "tipografías: Nimbus Sans Narrow Bold (URW base35), JetBrains Mono, DejaVu Sans Bold, EB Garamond",
+    "credit": "URW++ / JetBrains / DejaVu / Georg Duffner y Octavio Pardo",
+    "license": "AGPL-3.0 con excepción de fuentes / OFL-1.1 / licencia DejaVu / OFL-1.1"
+   }
+  ],
+  "license": {
+   "film": "CC-BY-4.0",
+   "film_url": "https://creativecommons.org/licenses/by/4.0/",
+   "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+   "attribution": "IA a Mano · un pasaje a la vez · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+   "code": "GPL-3.0-or-later (tools/film_iaamano.py, tools/oso_card.py)",
+   "voice_models": {
+    "tiny-voca-es": "Apache-2.0",
+    "tiny-voca-latam": "GPL-3.0-or-later"
+   },
+   "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+   "osw_package": "osw-package: código MIT, texto CC BY 4.0 (LutheranInstitute)"
+  },
+  "sha256": "59e7d7c6565037ecdbfba08896842393f69ea99f095d006fac4e42fed4c5618d",
+  "sha256_of": "video.mp4",
+  "master": null,
+  "approved_by_principal": false,
+  "principal": "Yael Méndez",
+  "rules": [
+   "Ninguna voz se clona sin permiso de la persona.",
+   "Evidence ≠ Authority: Yael aprueba el corte final.",
+   "Many agents. One principal. HUMAN://ROOT."
+  ],
+  "created": "2026-12-28",
+  "built_by": "Hark (agent) for Yael Méndez · tools/film_iaamano.py"
+ },
+ "notes": {
+  "pedagogy": "Las líneas siguen la secuencia de Yael (inspeccionar un .æ → corregir un manifiesto inválido → volver a correr la prueba → enseñarlo a alguien más → descansar → siguiente pasaje; no medir en tokens ni commits; medir lo que se puede hacer solo). El cierre «Mide lo que puedes hacer solo» es la sugerencia de Yael.",
+  "softened": "No se cita ningún estudio: la película dice solo «como en un ensayo de música» y no afirma resultados de la investigación sobre práctica deliberada. No se dice que iaamano.com esté en línea ni que apunte a esta película.",
+  "passage": "El pasaje mostrado es real: pasaje.æ (root.json osw.ae/0.2 + policy/publication.md, 30 bytes) se construyó el 2026-12-28 con files[0].bytes = \"30\" (texto) y luego 30 (número), y se inspeccionó con osw_pkg.py de LutheranInstitute/osw-package rev 5270b6b. Los textos de la terminal se copian de esa salida JSON (recortados: las claves archive_sha256, detected, format, id, kind, version, human_approval y authority_granted no se muestran; el sufijo «: policy/publication.md» de los errores se omite en pantalla). tools/film_iaamano.py comprueba con assert que bad.json/ok.json/tests.txt dicen lo que se dibuja.",
+  "friend": "La escena «explícaselo a un amigo» es ilustrativa (dos perfiles de línea), no una persona real.",
+  "quotes": "Las citas del README están en inglés tal como las escriben sus autores; la película no afirma que la especificación sea un estándar desplegado (el README dice «Proposed normalization, not a deployed standard»).",
+  "ending": "Final: æ dude (línea → neón, con zumbido) y después la tarjeta final estilo Biblia del Oso con el emblema L:// y la rúbrica #IAaMano. Las dos marcas van separadas.",
+  "signature": "approved_by_principal: false hasta que Yael apruebe el corte."
+ }
+}

@@ -22,6 +22,25 @@
  "season": 1,
  "films": [
   {
+   "slug": "iaamano-es",
+   "address": "æ://motion_pictures/iaamano-es",
+   "title": "IA a Mano ✍️ · un pasaje a la vez",
+   "subtitle": "La pedagogía de IA a Mano como un ensayo de música: un pasaje difícil es una operación difícil. Inspecciona un .æ, corrige un manifiesto inválido, vuelve a correr la prueba, enséñalo a alguien más, descansa. Mide lo que puedes hacer solo",
+   "duration": 60.47,
+   "language": "es-419",
+   "cast": [
+    "waetz",
+    "asimov"
+   ],
+   "manifest": "films/iaamano-es/manifest.json",
+   "page": "films/iaamano-es/",
+   "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5)",
+   "poster": "films/iaamano-es/poster.jpg",
+   "sha256": "59e7d7c6565037ecdbfba08896842393f69ea99f095d006fac4e42fed4c5618d",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0"
+  },
+  {
    "slug": "luxar-ae-space-es",
    "address": "æ://motion_pictures/luxar-ae-space-es",
    "title": "Luxar Lab · æ-space",
