@@ -1,0 +1,78 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "slug": "zacapamericana-01-ruta-al-atlantico",
+ "address": "æ://motion_pictures/zacapamericana-01-ruta-al-atlantico",
+ "public_view": "https://lutheraninstitute.github.io/molt-photos/films/zacapamericana-01-ruta-al-atlantico/",
+ "series": "Zacapamericana · Zacapa.ai",
+ "episode": 1,
+ "episodes_total": 6,
+ "title": "Ruta al Atlántico",
+ "subtitle": "Una pasajera pide que no borren la lluvia de Izabal.",
+ "duration": 64.0,
+ "video": {
+  "src": "https://commandprompt-ae.static.hf.space/Zacapamericana-Ruta-al-Atlantico.mp4",
+  "hosted": "Hugging Face Space CommandPrompt/ae (enlazado, no copiado al repo)",
+  "width": 540,
+  "height": 960,
+  "fps": 24,
+  "codec": "H.264/AAC",
+  "bytes": 3189267,
+  "sha256": "99b0d7161fd0dceff960195cb88f6ba98c29686e2428597a759a81882cd74d13"
+ },
+ "poster": "poster.jpg",
+ "poster_png": "poster.png",
+ "poster_note": "reescalado (Lanczos) desde https://commandprompt-ae.static.hf.space/zacapa/portada.jpg (540×960) a 720×1280 y 1080×1920",
+ "derived_from": {
+  "source_page": "https://commandprompt-ae.static.hf.space/zacapa/index.html",
+  "source_space": "https://huggingface.co/spaces/CommandPrompt/ae",
+  "video": "https://commandprompt-ae.static.hf.space/Zacapamericana-Ruta-al-Atlantico.mp4",
+  "poster": "https://commandprompt-ae.static.hf.space/zacapa/portada.jpg"
+ },
+ "language": "es",
+ "cast": [],
+ "cast_note": "Voces sintéticas: Tiny Voca LATAM · æ-F1 y æ-M1 (según la página de la serie). No son wætz ni Asimov.",
+ "voices": [
+  {
+   "voice": "æ-F1",
+   "model": "Tiny Voca LATAM"
+  },
+  {
+   "voice": "æ-M1",
+   "model": "Tiny Voca LATAM"
+  }
+ ],
+ "captions": [],
+ "captions_note": "La serie no tiene subtítulos publicados; no se agregaron VTT.",
+ "script": [],
+ "script_note": "Sin guion publicado; logline tomada de la página de la serie.",
+ "license": "MIT",
+ "license_note": "MIT según el README del Space de Hugging Face CommandPrompt/ae (metadato «license: mit»; el README dice que el código enlazado conserva su licencia). No hay licencia aparte para los videos: pendiente de confirmar con Yael.",
+ "credits": [
+  {
+   "role": "creación",
+   "name": "Yael Méndez / Zacapa.ai"
+  },
+  {
+   "role": "voces",
+   "name": "Tiny Voca LATAM · æ-F1 y æ-M1",
+   "url": "https://huggingface.co/spaces/CommandPrompt/tinyvoca-latam.llm"
+  },
+  {
+   "role": "publicación en la sala",
+   "name": "Hark para Yael Méndez"
+  }
+ ],
+ "sha256": "99b0d7161fd0dceff960195cb88f6ba98c29686e2428597a759a81882cd74d13",
+ "approved_by_principal": true,
+ "approval": {
+  "by": "Yael Méndez",
+  "words": "Ambos",
+  "date": "2026-12-28",
+  "note": "Serie propia de Yael; pidió agregarla a la sala."
+ },
+ "notes": [
+  "Ficción animada desde Zacapa.ai. #opensourceware #setuptosucceed",
+  "El video se sirve desde el Space de Hugging Face; si el Space cambia, la página deja de reproducir.",
+  "No se publicó en ningún otro lugar."
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "slug": "zacapamericana-04-santorini",
+ "address": "æ://motion_pictures/zacapamericana-04-santorini",
+ "public_view": "https://lutheraninstitute.github.io/molt-photos/films/zacapamericana-04-santorini/",
+ "series": "Zacapamericana · Zacapa.ai",
+ "episode": 4,
+ "episodes_total": 6,
+ "title": "Santorini · El último escalón",
+ "subtitle": "La sombra de la libreta dibuja una escalera. El último peldaño queda para mañana.",
+ "duration": 49.0,
+ "video": {
+  "src": "https://commandprompt-ae.static.hf.space/Zacapamericana-04-Santorini.mp4",
+  "hosted": "Hugging Face Space CommandPrompt/ae (enlazado, no copiado al repo)",
+  "width": 540,
+  "height": 960,
+  "fps": 24,
+  "codec": "H.264/AAC",
+  "bytes": 1734013,
+  "sha256": "25eeeb9f9a21bda838a145dfd94a304f39a992ac77baebd4943e81dfd0c35f55"
+ },
+ "poster": "poster.jpg",
+ "poster_png": "poster.png",
+ "poster_note": "reescalado (Lanczos) desde https://commandprompt-ae.static.hf.space/zacapa/santorini.jpg (540×960) a 720×1280 y 1080×1920",
+ "derived_from": {
+  "source_page": "https://commandprompt-ae.static.hf.space/zacapa/index.html",
+  "source_space": "https://huggingface.co/spaces/CommandPrompt/ae",
+  "video": "https://commandprompt-ae.static.hf.space/Zacapamericana-04-Santorini.mp4",
+  "poster": "https://commandprompt-ae.static.hf.space/zacapa/santorini.jpg"
+ },
+ "language": "es",
+ "cast": [],
+ "cast_note": "Voces sintéticas: Tiny Voca LATAM · æ-F1 y æ-M1 (según la página de la serie). No son wætz ni Asimov.",
+ "voices": [
+  {
+   "voice": "æ-F1",
+   "model": "Tiny Voca LATAM"
+  },
+  {
+   "voice": "æ-M1",
+   "model": "Tiny Voca LATAM"
+  }
+ ],
+ "captions": [],
+ "captions_note": "La serie no tiene subtítulos publicados; no se agregaron VTT.",
+ "script": [],
+ "script_note": "Sin guion publicado; logline tomada de la página de la serie.",
+ "license": "MIT",
+ "license_note": "MIT según el README del Space de Hugging Face CommandPrompt/ae (metadato «license: mit»; el README dice que el código enlazado conserva su licencia). No hay licencia aparte para los videos: pendiente de confirmar con Yael.",
+ "credits": [
+  {
+   "role": "creación",
+   "name": "Yael Méndez / Zacapa.ai"
+  },
+  {
+   "role": "voces",
+   "name": "Tiny Voca LATAM · æ-F1 y æ-M1",
+   "url": "https://huggingface.co/spaces/CommandPrompt/tinyvoca-latam.llm"
+  },
+  {
+   "role": "publicación en la sala",
+   "name": "Hark para Yael Méndez"
+  }
+ ],
+ "sha256": "25eeeb9f9a21bda838a145dfd94a304f39a992ac77baebd4943e81dfd0c35f55",
+ "approved_by_principal": true,
+ "approval": {
+  "by": "Yael Méndez",
+  "words": "Ambos",
+  "date": "2026-12-28",
+  "note": "Serie propia de Yael; pidió agregarla a la sala."
+ },
+ "notes": [
+  "Ficción animada desde Zacapa.ai. #opensourceware #setuptosucceed",
+  "El video se sirve desde el Space de Hugging Face; si el Space cambia, la página deja de reproducir.",
+  "No se publicó en ningún otro lugar."
+ ]
+}

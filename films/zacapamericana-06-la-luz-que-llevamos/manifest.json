@@ -1,0 +1,78 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "slug": "zacapamericana-06-la-luz-que-llevamos",
+ "address": "æ://motion_pictures/zacapamericana-06-la-luz-que-llevamos",
+ "public_view": "https://lutheraninstitute.github.io/molt-photos/films/zacapamericana-06-la-luz-que-llevamos/",
+ "series": "Zacapamericana · Zacapa.ai",
+ "episode": 6,
+ "episodes_total": 6,
+ "title": "La luz que llevamos",
+ "subtitle": "De Coronado a Minneapolis, Minnehaha Creek, los diez mil lagos y Duluth. Sears Tower al atardecer y Navy Pier de noche.",
+ "duration": 60.0,
+ "video": {
+  "src": "https://commandprompt-ae.static.hf.space/Zacapamericana-06-La-luz-que-llevamos-v2.mp4",
+  "hosted": "Hugging Face Space CommandPrompt/ae (enlazado, no copiado al repo)",
+  "width": 720,
+  "height": 1280,
+  "fps": 24,
+  "codec": "H.264/AAC",
+  "bytes": 4438208,
+  "sha256": "7094811600d8b097273851e5e9d49b13490de069376e793101d4f7f9191d06e5"
+ },
+ "poster": "poster.jpg",
+ "poster_png": "poster.png",
+ "poster_note": "reescalado (Lanczos) desde https://commandprompt-ae.static.hf.space/zacapa/chicago.jpg (360×640) a 720×1280 y 1080×1920",
+ "derived_from": {
+  "source_page": "https://commandprompt-ae.static.hf.space/zacapa/index.html",
+  "source_space": "https://huggingface.co/spaces/CommandPrompt/ae",
+  "video": "https://commandprompt-ae.static.hf.space/Zacapamericana-06-La-luz-que-llevamos-v2.mp4",
+  "poster": "https://commandprompt-ae.static.hf.space/zacapa/chicago.jpg"
+ },
+ "language": "es",
+ "cast": [],
+ "cast_note": "Voces sintéticas: Tiny Voca LATAM · æ-F1 y æ-M1 (según la página de la serie). No son wætz ni Asimov.",
+ "voices": [
+  {
+   "voice": "æ-F1",
+   "model": "Tiny Voca LATAM"
+  },
+  {
+   "voice": "æ-M1",
+   "model": "Tiny Voca LATAM"
+  }
+ ],
+ "captions": [],
+ "captions_note": "La serie no tiene subtítulos publicados; no se agregaron VTT.",
+ "script": [],
+ "script_note": "Sin guion publicado; logline tomada de la página de la serie.",
+ "license": "MIT",
+ "license_note": "MIT según el README del Space de Hugging Face CommandPrompt/ae (metadato «license: mit»; el README dice que el código enlazado conserva su licencia). No hay licencia aparte para los videos: pendiente de confirmar con Yael.",
+ "credits": [
+  {
+   "role": "creación",
+   "name": "Yael Méndez / Zacapa.ai"
+  },
+  {
+   "role": "voces",
+   "name": "Tiny Voca LATAM · æ-F1 y æ-M1",
+   "url": "https://huggingface.co/spaces/CommandPrompt/tinyvoca-latam.llm"
+  },
+  {
+   "role": "publicación en la sala",
+   "name": "Hark para Yael Méndez"
+  }
+ ],
+ "sha256": "7094811600d8b097273851e5e9d49b13490de069376e793101d4f7f9191d06e5",
+ "approved_by_principal": true,
+ "approval": {
+  "by": "Yael Méndez",
+  "words": "Ambos",
+  "date": "2026-12-28",
+  "note": "Serie propia de Yael; pidió agregarla a la sala."
+ },
+ "notes": [
+  "Ficción animada desde Zacapa.ai. #opensourceware #setuptosucceed",
+  "El video se sirve desde el Space de Hugging Face; si el Space cambia, la página deja de reproducir.",
+  "No se publicó en ningún otro lugar."
+ ]
+}
