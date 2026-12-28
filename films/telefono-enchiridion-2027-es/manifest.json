@@ -1,0 +1,421 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "slug": "telefono-enchiridion-2027-es",
+ "address": "æ://motion_pictures/telefono-enchiridion-2027-es",
+ "public_view": "https://molt.photos/telefono-enchiridion-2027-es",
+ "title": "Usar el teléfono como enchiridion en 2027",
+ "subtitle": "Enchiridion: lo que se tiene a mano. En 1529, el Catecismo Menor de Lutero, un manual para enseñar en casa, una parte a la vez. En 2027 lo que tenemos a mano es el teléfono: usalo como manual, no como feed. Un pasaje real en el celular, $0 y sin cuenta",
+ "duration": 60.53,
+ "video": {
+  "file": "video.mp4",
+  "width": 1080,
+  "height": 1920,
+  "bytes": 2901857,
+  "container": "mp4/h264+aac"
+ },
+ "poster": "poster.jpg",
+ "poster_png": "poster.png",
+ "derived_from": null,
+ "language": "es-419",
+ "cast": [
+  {
+   "id": "waetz",
+   "credit": "voz de wætz (narración, M2 +2.0)",
+   "voice": "waetz-es"
+  },
+  {
+   "id": "asimov",
+   "credit": "voz de Asimov (narración, F2 −1.5)",
+   "voice": "asimov-es"
+  }
+ ],
+ "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5), alternadas; los personajes no aparecen en pantalla",
+ "voices": [
+  {
+   "model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)",
+   "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+   "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
+   "short": "tiny-voca-latam es-419",
+   "short_license": "GPL-3.0 · modelo base Apache-2.0",
+   "language": "es-419",
+   "character": "waetz",
+   "voice": "M2 +2.0",
+   "base_speaker": "M2",
+   "pitch_shift_semitones": 2.0,
+   "cli_llc": {
+    "code": "M2 +2.0",
+    "role": "TEST PILOT",
+    "spectral_centroid_hz": 3491
+   },
+   "shift_method": "ffmpeg rubberband pitch=2^(st/12), formant shifted",
+   "id": "waetz-es"
+  },
+  {
+   "model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)",
+   "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+   "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
+   "short": "tiny-voca-latam es-419",
+   "short_license": "GPL-3.0 · modelo base Apache-2.0",
+   "language": "es-419",
+   "character": "asimov",
+   "voice": "F2 −1.5",
+   "base_speaker": "F2",
+   "pitch_shift_semitones": -1.5,
+   "cli_llc": {
+    "code": "F2 −1.5",
+    "role": "BODY",
+    "spectral_centroid_hz": 1459
+   },
+   "shift_method": "ffmpeg rubberband pitch=2^(st/12), formant shifted",
+   "id": "asimov-es"
+  }
+ ],
+ "voice_note": "Built-in synthetic speakers of open models. No person's voice was cloned. Consent records of the upstream training speakers were not re-verified for this release.",
+ "captions": {
+  "es": "captions.es.vtt",
+  "en": "captions.en.vtt"
+ },
+ "script": [
+  {
+   "n": 1,
+   "start": 0.6,
+   "end": 1.767,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "¿Qué es un enchiridion?",
+    "en": "What is an enchiridion?"
+   },
+   "tts_input": "¿Qué es un enquiridión?"
+  },
+  {
+   "n": 2,
+   "start": 1.917,
+   "end": 5.012,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "En griego: lo que se tiene a mano. Un manual.",
+    "en": "In Greek: what you keep at hand. A handbook."
+   },
+   "tts_input": "En griego: lo que se tiene a mano. Un manual."
+  },
+  {
+   "n": 3,
+   "start": 5.212,
+   "end": 9.676,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "En 1529, el Catecismo Menor de Lutero, conocido como Enchiridion.",
+    "en": "In 1529, Luther's Small Catechism, known as the Enchiridion."
+   },
+   "tts_input": "En mil quinientos veintinueve, el Catecismo Menor de Lutero, conocido como enquiridión."
+  },
+  {
+   "n": 4,
+   "start": 9.826,
+   "end": 13.056,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Un manual pequeño, para enseñar en casa, de manera sencilla.",
+    "en": "A small handbook, for teaching at home, in a simple way."
+   },
+   "tts_input": "Un manual pequeño, para enseñar en casa, de manera sencilla."
+  },
+  {
+   "n": 5,
+   "start": 13.205,
+   "end": 17.741,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Y aconsejaba: no todo a la vez. Una parte, y después la otra.",
+    "en": "And it advised: not everything at once. One part, then the next."
+   },
+   "tts_input": "Y aconsejaba: no todo a la vez. Una parte, y después la otra."
+  },
+  {
+   "n": 6,
+   "start": 17.991,
+   "end": 21.433,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "En 2027, lo que tenemos a mano es el teléfono.",
+    "en": "In 2027, what we keep at hand is the phone."
+   },
+   "tts_input": "En dos mil veintisiete, lo que tenemos a mano, es el teléfono."
+  },
+  {
+   "n": 7,
+   "start": 21.583,
+   "end": 26.526,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Usalo como manual, no como feed: pocas líneas, una dificultad, descanso.",
+    "en": "Use it as a handbook, not a feed: a few lines, one difficulty, rest."
+   },
+   "tts_input": "Usalo como manual, no como fid: pocas líneas, una dificultad, descanso."
+  },
+  {
+   "n": 8,
+   "start": 27.026,
+   "end": 30.472,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "El pasaje de hoy: abrí el taller æ.store en el celular.",
+    "en": "Today's passage: open the æ.store workshop on your phone."
+   },
+   "tts_input": "El pasaje de hoy: abrí el taller, e stor, en el celular."
+  },
+  {
+   "n": 9,
+   "start": 30.622,
+   "end": 35.473,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Probá el ejemplo. Después, la copia con «30» entre comillas: HOLD.",
+    "en": "Try the example. Then the copy with \"30\" in quotes: HOLD."
+   },
+   "tts_input": "Probá el ejemplo. Después, la copia con treinta entre comillas: jold."
+  },
+  {
+   "n": 10,
+   "start": 35.623,
+   "end": 39.927,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "La dificultad: 30 tiene que ser un número. Sin comillas, pasa.",
+    "en": "The difficulty: 30 has to be a number. Without quotes, it passes."
+   },
+   "tts_input": "La dificultad: treinta tiene que ser un número. Sin comillas, pasa."
+  },
+  {
+   "n": 11,
+   "start": 40.076,
+   "end": 44.928,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Tocá «Descargar ejemplo»: tu copia. Abrila: la huella coincide.",
+    "en": "Tap \"Download example\": your copy. Open it: the fingerprint matches."
+   },
+   "tts_input": "Tocá, descargar ejemplo: tu copia. Abrila: la huella coincide."
+  },
+  {
+   "n": 12,
+   "start": 45.079,
+   "end": 48.819,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Tu copia, comprobada. Ahora explicásela a alguien en casa.",
+    "en": "Your copy, checked. Now explain it to someone at home."
+   },
+   "tts_input": "Tu copia, comprobada. Ahora, explicásela a alguien en casa."
+  },
+  {
+   "n": 13,
+   "start": 49.118,
+   "end": 51.62,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Inteligencia compartida. Autoridad humana.",
+    "en": "Shared intelligence. Human authority."
+   },
+   "tts_input": "Inteligencia compartida. Autoridad humana."
+  }
+ ],
+ "script_note": "Narración alternada wætz (M2 +2.0) / Asimov (F2 −1.5): tiny-voca-latam es-419 a velocidad 1.15 en CPU (tools/render.mjs), desplazamiento de tono en semitonos con ffmpeg rubberband y recorte del silencio del sintetizador. tts_input es lo que leyó el sintetizador (respellings como «enquiridión», «mil quinientos veintinueve», «fid», «e stor», «jold»); text.es es el subtítulo. Guion de Hark sobre el concepto que Yael aprobó (2026-12-28), en voseo (Usalo, abrí, Probá, Tocá, Abrila, explicásela); el taller usa tú; la traducción EN es de Hark, pendiente de revisión de Yael.",
+ "pasaje": {
+  "where": "https://commandprompt-ae-package.static.hf.space/",
+  "time": "~15 min",
+  "cost": "$0",
+  "account": "no hace falta cuenta",
+  "steps": [
+   "Abrí el taller en el navegador del celular y elegí Español.",
+   "Tocá «Probar ejemplo .æ»: Vista previa «Root and payload digests match…», Firma ABSENT, Autoridad humana NONE · 0.",
+   "Descargá pasaje/pasaje-30.æ y abrilo con «Elegir paquete local»: «HOLD · Invalid payload inventory entry».",
+   "La dificultad: en root.json, \"bytes\": \"30\" es un texto; tiene que ser el número 30. Abrí pasaje/pasaje-ok.æ (la misma copia con 30 sin comillas): pasa.",
+   "Tocá «Descargar ejemplo»: es tu copia (sample.æ). Abrila con «Elegir paquete local»: el SHA-256 coincide con el del ejemplo.",
+   "Descansá. Después explicáselo a alguien en casa."
+  ],
+  "limits": "El taller solo inspecciona: no edita archivos ni tiene «Guardar». «Tu copia» es «Descargar ejemplo» (o compartir la página). La corrección \"30\" → 30 viene hecha en pasaje-ok.æ; para editar un .æ vos mismo hace falta una computadora (osw_pkg.py). Probado en Chromium móvil emulado a 390 px el 2026-12-28, no en un teléfono físico; en algunos teléfonos el archivo descargado puede llamarse sample.%C3%A6.",
+  "files": {
+   "pasaje-30.æ": {
+    "path": "pasaje/pasaje-30.æ",
+    "sha256": "c873c2b078121d4870070edb5917698f272f21a00a3a8f539a0a19579db21dbd"
+   },
+   "pasaje-ok.æ": {
+    "path": "pasaje/pasaje-ok.æ",
+    "sha256": "9f2d1d75244066685d51db1086a4b76229847aa8db8177e0bfdb6ba33c122193"
+   }
+  }
+ },
+ "molt": [
+  "🛬 brief: concepto de Yael — el Catecismo Menor (1529, Enchiridion) como raíz y un pasaje real en el celular",
+  "💧 voz: tiny-voca-latam es-419 M2 +2.0 / F2 −1.5, en CPU, 13 líneas alternadas, en voseo",
+  "🦞 muda: 13 escenas (papel crema de línea + marco Biblia del Oso para 1529 + el taller æ.store real a 390 px + escena OSW gold) + æ dude (línea → neón) + tarjeta L:// estilo Biblia del Oso, 30 fps, 1080×1920",
+  "🧶 tejido: voz + progresión con ducking y un descanso, zumbido neón, −16 LUFS",
+  "📟 recibo: este manifiesto; la firma del principal queda pendiente"
+ ],
+ "festival": {
+  "intended_for": null,
+  "submitted": false,
+  "note": "No se envió a ningún lado; enviar es decisión de Yael."
+ },
+ "license": {
+  "film": "CC-BY-4.0",
+  "film_url": "https://creativecommons.org/licenses/by/4.0/",
+  "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+  "attribution": "Usar el teléfono como enchiridion en 2027 · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+  "code": "GPL-3.0-or-later (tools/film_enchiridion.py, tools/oso_card.py)",
+  "voice_models": {
+   "tiny-voca-es": "Apache-2.0",
+   "tiny-voca-latam": "GPL-3.0-or-later"
+  },
+  "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+  "osw_package": "osw-package: código MIT, texto CC BY 4.0 (LutheranInstitute)",
+  "catechism": "Catecismo Menor: texto de 1529 y traducción de 1921 en dominio público; citas breves en español traducidas por Hark"
+ },
+ "credits": {
+  "direction": "Yael Méndez (principal; concepto aprobado; corte sin aprobar)",
+  "script": "Hark (agente), sobre el concepto de Yael",
+  "narration": [
+   "wætz · tiny-voca-latam es-419 M2 +2.0",
+   "Asimov · tiny-voca-latam es-419 F2 −1.5"
+  ],
+  "material": "Catecismo Menor de Lutero (1529; trad. Bente y Dau 1921) · taller æ.store (CommandPrompt/ae-package, Hugging Face) · OSW Package (LutheranInstitute/osw-package)",
+  "ae_dude": "æ dude © Yael Méndez · Lutheran Institute (CC BY 4.0)",
+  "final_card": "L:// Instituto Luterano Latinoamericano · estilo Biblia del Oso · #Enchiridion",
+  "fonts": "Nimbus Sans Narrow, JetBrains Mono, DejaVu Sans, EB Garamond",
+  "build": "Hark (agente), $0: CPU, sin GPU ni servicios pagos"
+ },
+ "sha256": "071a2ccbb235da51113665bbcb05fb5d83b0082dd69994bac3d9e9de94a02719",
+ "approved_by_principal": false,
+ "receipt": {
+  "emoji": "📟",
+  "script": "script[] in this manifest",
+  "voices_models": [
+   "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map) · M2 +2.0",
+   "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map) · F2 −1.5"
+  ],
+  "sources": [
+   {
+    "what": "concepto aprobado por Yael (2026-12-28): «el Pequeño Catecismo como raíz y un pasaje real que se hace en el celular»; enchiridion = manual, lo que se tiene a mano; el teléfono como manual, no como feed: pocas líneas, una dificultad, descanso; copia propia, prueba, enseñarlo en casa. Guion escrito por Hark en voseo; «Inteligencia compartida. Autoridad humana.» es frase de Yael",
+    "credit": "Yael Méndez (principal) · guion: Hark",
+    "license": "CC BY 4.0 (con la película)",
+    "read": "2026-12-28"
+   },
+   {
+    "what": "enchiridion: del griego ἐγχειρίδιον (enkheirídion) «manual», de ἐν «en» + χείρ «mano»",
+    "credit": "Wiktionary, «enchiridion»",
+    "license": "CC BY-SA (dato citado, no copiado)",
+    "url": "https://en.wiktionary.org/wiki/enchiridion",
+    "read": "2026-12-28"
+   },
+   {
+    "what": "1529: Lutero escribe el Catecismo Menor; en enero de 1529 salen los primeros pliegos (Tafeldrucke) de las partes, impresos en Wittenberg por Nickel Schirlenz, y en mayo el Catecismo Menor completo; ediciones tituladas «Enchiridion. Der kleine Catechismus» (p. ej. Leipzig 1547)",
+    "credit": "Wikipedia (de), «Der Kleine Katechismus»; Wikipedia (es), «Catecismo Menor de Lutero»",
+    "license": "dato factual",
+    "url": "https://de.wikipedia.org/wiki/Der_Kleine_Katechismus",
+    "read": "2026-12-28"
+   },
+   {
+    "what": "título en el Libro de Concordia: «Enchiridion. Der Kleine Katechismus D. Martini Lutheri für die gemeinen Pfarrherren und Prediger» / «ENCHIRIDION. The Small Catechism of Dr. Martin Luther for Ordinary Pastors and Preachers». La portada de la película es una composición tipográfica, no un facsímil",
+    "credit": "Concordia Triglotta (1921), trad. F. Bente y W. H. T. Dau, vía Wikisource",
+    "license": "dominio público",
+    "url": "https://en.wikisource.org/wiki/Luther%27s_Small_Catechism",
+    "read": "2026-12-28"
+   },
+   {
+    "what": "propósito y método: el prefacio da a pastores una ayuda y a los padres de familia una base para enseñar en casa; cada parte lleva «As the head of the family should teach it in a simple way to his household» (en pantalla: «como el jefe de familia debe enseñarlo de manera sencilla a su casa»); y aconseja «it is not necessary that you take up all the parts at once, but one after the other… otherwise they will be overwhelmed» (en pantalla: «no todas las partes a la vez, sino una después de la otra»). Partes: Diez Mandamientos, Credo, Padrenuestro, Bautismo, Confesión, Sacramento del Altar (Santa Cena). Versiones en español de Hark",
+    "credit": "Catecismo Menor, trad. Bente y Dau (1921), bookofconcord.org",
+    "license": "dominio público (trad. 1921)",
+    "url": "https://bookofconcord.org/small-catechism/",
+    "read": "2026-12-28"
+   },
+   {
+    "what": "el pasaje en el celular, capturado con Playwright (Chromium móvil, 390 px @2x, Español) el 2026-12-28: «Probar ejemplo .æ» → «sample.æ · osw.ae/0.2», Vista previa «Root and payload digests match; full schema/secret scan requires CLI», Firma ABSENT, Autoridad humana NONE · 0, SHA-256 94243d475a2796871f4160bec481debfc740f2850ec1b1e9267697c405e2c2d8; «Elegir paquete local» con pasaje-30.æ → «HOLD · Invalid payload inventory entry»; con pasaje-ok.æ → «Root and payload digests match; full schema/secret scan requires CLI»; «Descargar ejemplo» guarda sample.æ y al volver a abrirlo el SHA-256 es el mismo (94243d475a2796871f4160bec481debfc740f2850ec1b1e9267697c405e2c2d8)",
+    "credit": "taller æ.store · CommandPrompt/ae-package en Hugging Face",
+    "license": "captura de pantalla para mostrar el taller",
+    "url": "https://commandprompt-ae-package.static.hf.space/",
+    "read": "2026-12-28"
+   },
+   {
+    "what": "pasaje-30.æ y pasaje-ok.æ: dos paquetes .æ mínimos hechos por Hark (pasaje/mk.py), iguales salvo files[0].bytes = \"30\" (texto) frente a 30 (número). Con el validador canónico osw_pkg.py (rev 5270b6b): pasaje-30.æ → valid false, «files[].bytes must be a non-negative integer: policy/enchiridion.md»; pasaje-ok.æ → valid true; executed false en ambos. sha256 pasaje-30.æ c873c2b078121d4870070edb5917698f272f21a00a3a8f539a0a19579db21dbd, pasaje-ok.æ 9f2d1d75244066685d51db1086a4b76229847aa8db8177e0bfdb6ba33c122193",
+    "credit": "Hark para Yael Méndez · LutheranInstitute/osw-package",
+    "license": "CC BY 4.0 (con la película)",
+    "url": "https://github.com/LutheranInstitute/osw-package",
+    "read": "2026-12-28"
+   },
+   {
+    "what": "æ dude: dibujo de una sola línea (picasso/ae-logo-picasso-draw.mp4, a 1.8×) y encendido neón (neon/ae-logo-neon-live.mp4, con su zumbido)",
+    "credit": "æ dude · Yael Méndez · Lutheran Institute",
+    "license": "CC BY 4.0",
+    "url": "https://lutheraninstitute.github.io/ae-dude/"
+   },
+   {
+    "what": "marco estilo Biblia del Oso (oso-marco.png) para las escenas de 1529 y la tarjeta final con el emblema L:// (L-emblema-negro.png) del Instituto Luterano Latinoamericano, rúbrica #Enchiridion, EB Garamond (tools/oso_card.py)",
+    "credit": "Lutheran Institute · Yael Méndez",
+    "license": "CC BY 4.0 (con la película)"
+   },
+   {
+    "what": "música: progresión procedural original en Mi menor (Em-C-G-D-Em-C-Am-B7sus, 76 bpm), sintetizada en Python; baja a un susurro en el «descanso»",
+    "credit": "L:// LAB",
+    "license": "CC BY 4.0 (con la película)"
+   },
+   {
+    "what": "escenas de línea (Picasso line intelligence en papel crema; escena dorada OSW gold «a mano → en el bolsillo → en casa»): mano con libro, ἐγχειρίδιον, casa, teléfono en la mano, feed tachado frente a manual, teléfono con el taller real, diff de root.json, escalera dorada, créditos; PIL + ffmpeg en CPU",
+    "credit": "Hark para Yael Méndez · tools/film_enchiridion.py",
+    "license": "CC BY 4.0 (imagen) · GPL-3.0-or-later (código)"
+   },
+   {
+    "what": "tipografías: Nimbus Sans Narrow Bold (URW base35), JetBrains Mono, DejaVu Sans Bold, EB Garamond",
+    "credit": "URW++ / JetBrains / DejaVu / Georg Duffner y Octavio Pardo",
+    "license": "AGPL-3.0 con excepción de fuentes / OFL-1.1 / licencia DejaVu / OFL-1.1"
+   }
+  ],
+  "license": {
+   "film": "CC-BY-4.0",
+   "film_url": "https://creativecommons.org/licenses/by/4.0/",
+   "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+   "attribution": "Usar el teléfono como enchiridion en 2027 · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+   "code": "GPL-3.0-or-later (tools/film_enchiridion.py, tools/oso_card.py)",
+   "voice_models": {
+    "tiny-voca-es": "Apache-2.0",
+    "tiny-voca-latam": "GPL-3.0-or-later"
+   },
+   "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+   "osw_package": "osw-package: código MIT, texto CC BY 4.0 (LutheranInstitute)",
+   "catechism": "Catecismo Menor: texto de 1529 y traducción de 1921 en dominio público; citas breves en español traducidas por Hark"
+  },
+  "sha256": "071a2ccbb235da51113665bbcb05fb5d83b0082dd69994bac3d9e9de94a02719",
+  "sha256_of": "video.mp4",
+  "master": null,
+  "approved_by_principal": false,
+  "principal": "Yael Méndez",
+  "rules": [
+   "Ninguna voz se clona sin permiso de la persona.",
+   "Evidence ≠ Authority: Yael aprueba el corte final.",
+   "Many agents. One principal. HUMAN://ROOT."
+  ],
+  "created": "2026-12-28",
+  "built_by": "Hark (agent) for Yael Méndez · tools/film_enchiridion.py"
+ },
+ "notes": {
+  "history": "«Enchiridion» como nombre: el título Enchiridion aparece en ediciones del Catecismo Menor (p. ej. Leipzig 1547) y en el Libro de Concordia; la edición de Marburg de 1529 que lista Wikipedia (de) se titula «Der Kleine Catechismus», y no se verificó el título exacto de la primera edición de Wittenberg. Por eso la película dice «conocido como Enchiridion» y no «publicado como». No se dice «de bolsillo» como hecho: se dice «manual pequeño».",
+  "translation": "Las citas en pantalla («como el jefe de familia debe enseñarlo de manera sencilla a su casa»; «no todas las partes a la vez, sino una después de la otra») son versiones en español de Hark de la traducción inglesa de 1921; no son de una edición castellana publicada.",
+  "pasaje": "Todo lo que la película muestra en el teléfono es captura real del taller (Playwright, 390 px). El taller no edita ni guarda: la película no muestra un «Guardar»; «tu copia» es «Descargar ejemplo». La copia con «30» (pasaje-30.æ) y la corregida (pasaje-ok.æ) las hizo Hark y están en la sala junto a la película. No se probó en un teléfono físico.",
+  "domains": "La película no dice que ningún dominio esté en línea; solo muestra la dirección del Space en huggingface.",
+  "ending": "Final: æ dude (línea → neón, con zumbido) y después la tarjeta final estilo Biblia del Oso con el emblema L:// y la rúbrica #Enchiridion. Las dos marcas van separadas.",
+  "signature": "approved_by_principal: false hasta que Yael apruebe el corte."
+ }
+}

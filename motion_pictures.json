@@ -22,6 +22,25 @@
  "season": 1,
  "films": [
   {
+   "slug": "telefono-enchiridion-2027-es",
+   "address": "æ://motion_pictures/telefono-enchiridion-2027-es",
+   "title": "Usar el teléfono como enchiridion en 2027",
+   "subtitle": "Enchiridion: lo que se tiene a mano. En 1529, el Catecismo Menor de Lutero, un manual para enseñar en casa, una parte a la vez. En 2027 lo que tenemos a mano es el teléfono: usalo como manual, no como feed. Un pasaje real en el celular, $0 y sin cuenta",
+   "duration": 60.53,
+   "language": "es-419",
+   "cast": [
+    "waetz",
+    "asimov"
+   ],
+   "manifest": "films/telefono-enchiridion-2027-es/manifest.json",
+   "page": "films/telefono-enchiridion-2027-es/",
+   "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5)",
+   "poster": "films/telefono-enchiridion-2027-es/poster.jpg",
+   "sha256": "071a2ccbb235da51113665bbcb05fb5d83b0082dd69994bac3d9e9de94a02719",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0"
+  },
+  {
    "slug": "conectados-instituto-es",
    "address": "æ://motion_pictures/conectados-instituto-es",
    "title": "Conectados · Instituto Luterano",
