@@ -89,3 +89,6 @@ footer .mono{font-size:12px}
 .tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}th,td{border:2px solid var(--ink);padding:5px 6px;text-align:left;vertical-align:top}th{font:700 11px "Mono",monospace;text-transform:uppercase}
 .srcs,.moltlist{padding-left:20px;font-size:14px}.srcs li,.moltlist li{margin:4px 0}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+
+/* 2026-12-28: long URLs in card subtitles must wrap on phones */
+.card .meta, .card .meta .s, .card .meta .t, .card .meta .slug { min-width: 0; overflow-wrap: anywhere; }
