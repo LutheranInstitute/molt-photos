@@ -22,6 +22,25 @@
  "season": 1,
  "films": [
   {
+   "slug": "aprender-computacion-2027-es",
+   "address": "æ://motion_pictures/aprender-computacion-2027-es",
+   "title": "¿Cómo aprender computación en 2027?",
+   "subtitle": "No empezamos memorizando comandos: empezamos expresando una intención en nuestro propio idioma. Cinco prácticas de 15 minutos, una dificultad a la vez, de 3 a 103 años. Inteligencia compartida. Autoridad humana",
+   "duration": 60.47,
+   "language": "es-419",
+   "cast": [
+    "waetz",
+    "asimov"
+   ],
+   "manifest": "films/aprender-computacion-2027-es/manifest.json",
+   "page": "films/aprender-computacion-2027-es/",
+   "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5)",
+   "poster": "films/aprender-computacion-2027-es/poster.jpg",
+   "sha256": "7f397f701d250473e8134beb89a642c1fbc6ea29288374903446d268fe5f992b",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0"
+  },
+  {
    "slug": "iaamano-es",
    "address": "æ://motion_pictures/iaamano-es",
    "title": "IA a Mano ✍️ · un pasaje a la vez",

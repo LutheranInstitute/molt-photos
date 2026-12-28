@@ -1,0 +1,374 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "slug": "aprender-computacion-2027-es",
+ "address": "æ://motion_pictures/aprender-computacion-2027-es",
+ "public_view": "https://molt.photos/aprender-computacion-2027-es",
+ "title": "¿Cómo aprender computación en 2027?",
+ "subtitle": "No empezamos memorizando comandos: empezamos expresando una intención en nuestro propio idioma. Cinco prácticas de 15 minutos, una dificultad a la vez, de 3 a 103 años. Inteligencia compartida. Autoridad humana",
+ "duration": 60.47,
+ "video": {
+  "file": "video.mp4",
+  "width": 1080,
+  "height": 1920,
+  "bytes": 2884027,
+  "container": "mp4/h264+aac"
+ },
+ "poster": "poster.jpg",
+ "poster_png": "poster.png",
+ "derived_from": null,
+ "language": "es-419",
+ "cast": [
+  {
+   "id": "waetz",
+   "credit": "voz de wætz (narración, M2 +2.0)",
+   "voice": "waetz-es"
+  },
+  {
+   "id": "asimov",
+   "credit": "voz de Asimov (narración, F2 −1.5)",
+   "voice": "asimov-es"
+  }
+ ],
+ "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5), alternadas; los personajes no aparecen en pantalla",
+ "voices": [
+  {
+   "model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)",
+   "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+   "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
+   "short": "tiny-voca-latam es-419",
+   "short_license": "GPL-3.0 · modelo base Apache-2.0",
+   "language": "es-419",
+   "character": "waetz",
+   "voice": "M2 +2.0",
+   "base_speaker": "M2",
+   "pitch_shift_semitones": 2.0,
+   "cli_llc": {
+    "code": "M2 +2.0",
+    "role": "TEST PILOT",
+    "spectral_centroid_hz": 3491
+   },
+   "shift_method": "ffmpeg rubberband pitch=2^(st/12), formant shifted",
+   "id": "waetz-es"
+  },
+  {
+   "model": "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map)",
+   "model_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+   "model_license": "GPL-3.0-or-later (code/demo); underlying tiny-voca-es model Apache-2.0",
+   "short": "tiny-voca-latam es-419",
+   "short_license": "GPL-3.0 · modelo base Apache-2.0",
+   "language": "es-419",
+   "character": "asimov",
+   "voice": "F2 −1.5",
+   "base_speaker": "F2",
+   "pitch_shift_semitones": -1.5,
+   "cli_llc": {
+    "code": "F2 −1.5",
+    "role": "BODY",
+    "spectral_centroid_hz": 1459
+   },
+   "shift_method": "ffmpeg rubberband pitch=2^(st/12), formant shifted",
+   "id": "asimov-es"
+  }
+ ],
+ "voice_note": "Built-in synthetic speakers of open models. No person's voice was cloned. Consent records of the upstream training speakers were not re-verified for this release.",
+ "captions": {
+  "es": "captions.es.vtt",
+  "en": "captions.en.vtt"
+ },
+ "script": [
+  {
+   "n": 1,
+   "start": 0.6,
+   "end": 3.35,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "¿Cómo aprender computación en 2027?",
+    "en": "How do you learn computing in 2027?"
+   },
+   "tts_input": "¿Cómo aprender computación, en dos mil veintisiete?"
+  },
+  {
+   "n": 2,
+   "start": 3.6,
+   "end": 8.961,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "No empezamos memorizando comandos. Empezamos expresando una intención en nuestro propio idioma.",
+    "en": "We don't start by memorizing commands. We start by expressing an intention in our own language."
+   },
+   "tts_input": "No empezamos memorizando comandos. Empezamos expresando una intención, en nuestro propio idioma."
+  },
+  {
+   "n": 3,
+   "start": 9.31,
+   "end": 12.221,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Uno: duplicá un Space en Hugging Face.",
+    "en": "One: duplicate a Space on Hugging Face."
+   },
+   "tts_input": "Uno: duplicá un spéis, en Jáguin Féis."
+  },
+  {
+   "n": 4,
+   "start": 12.471,
+   "end": 15.037,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Dos: forkeá su código en GitHub.",
+    "en": "Two: fork its code on GitHub."
+   },
+   "tts_input": "Dos: forkeá su código, en Guít Jab."
+  },
+  {
+   "n": 5,
+   "start": 15.288,
+   "end": 19.064,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Tres: conversá con un modelo de lenguaje sobre un cambio pequeño.",
+    "en": "Three: talk with a language model about one small change."
+   },
+   "tts_input": "Tres: conversá con un modelo de lenguaje, sobre un cambio pequeño."
+  },
+  {
+   "n": 6,
+   "start": 19.314,
+   "end": 22.608,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Cuatro: inspeccioná lo que propone antes de ejecutarlo.",
+    "en": "Four: inspect what it proposes before you run it."
+   },
+   "tts_input": "Cuatro: inspeccioná lo que propone, antes de ejecutarlo."
+  },
+  {
+   "n": 7,
+   "start": 23.008,
+   "end": 27.026,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Cinco: enseñá a otra persona lo que ya podés hacer por tu cuenta.",
+    "en": "Five: teach someone else what you can already do on your own."
+   },
+   "tts_input": "Cinco: enseñá a otra persona, lo que ya podés hacer por tu cuenta."
+  },
+  {
+   "n": 8,
+   "start": 27.276,
+   "end": 29.621,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Enseñar temprano lo que aprendimos tarde.",
+    "en": "Teach them early what we learned late."
+   },
+   "tts_input": "Enseñar temprano, lo que aprendimos tarde."
+  },
+  {
+   "n": 9,
+   "start": 30.121,
+   "end": 33.899,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "No para que los principiantes empiecen de cero, sino para darles ventaja.",
+    "en": "Not so beginners start from zero, but to give them a head start."
+   },
+   "tts_input": "No para que los principiantes empiecen de cero, sino para darles ventaja."
+  },
+  {
+   "n": 10,
+   "start": 34.299,
+   "end": 37.542,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Cada práctica dura 15 minutos, una dificultad a la vez.",
+    "en": "Each practice lasts 15 minutes, one difficulty at a time."
+   },
+   "tts_input": "Cada práctica dura quince minutos. Una dificultad a la vez."
+  },
+  {
+   "n": 11,
+   "start": 37.791,
+   "end": 41.916,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "De 3 a 103 años, en español, inglés o portugués.",
+    "en": "From 3 to 103 years old, in Spanish, English or Portuguese."
+   },
+   "tts_input": "De tres a ciento tres años, en español, inglés, o portugués."
+  },
+  {
+   "n": 12,
+   "start": 42.166,
+   "end": 47.423,
+   "speaker": "F2 −1.5",
+   "character": "asimov",
+   "text": {
+    "es": "Empezás con una intención y terminás con algo que podés comprobar, conservar y enseñar.",
+    "en": "You start with an intention and end with something you can check, keep and teach."
+   },
+   "tts_input": "Empezás con una intención, y terminás con algo que podés comprobar, conservar, y enseñar."
+  },
+  {
+   "n": 13,
+   "start": 47.673,
+   "end": 50.175,
+   "speaker": "M2 +2.0",
+   "character": "waetz",
+   "text": {
+    "es": "Inteligencia compartida. Autoridad humana.",
+    "en": "Shared intelligence. Human authority."
+   },
+   "tts_input": "Inteligencia compartida. Autoridad humana."
+  }
+ ],
+ "script_note": "Narración alternada wætz (M2 +2.0) / Asimov (F2 −1.5): tiny-voca-latam es-419 a velocidad 1.15 en CPU (tools/render.mjs), desplazamiento de tono en semitonos con ffmpeg rubberband y recorte del silencio del sintetizador. tts_input es lo que leyó el sintetizador (respellings como «spéis», «Jáguin Féis», «Guít Jab», «dos mil veintisiete», «ciento tres»); text.es es el subtítulo. Guion con las palabras de Yael (2026-12-28), en voseo como su publicación (Duplicá, Forkeá, Conversá, Inspeccioná, Enseñá, podés, Empezás); el resto del taller usa tú; la traducción EN es de Hark, pendiente de revisión de Yael.",
+ "molt": [
+  "🛬 brief: las palabras de Yael sobre cómo aprender computación en 2027 (intención → cinco prácticas → enseñar temprano)",
+  "💧 voz: tiny-voca-latam es-419 M2 +2.0 / F2 −1.5, en CPU, 13 líneas alternadas, en voseo",
+  "🦞 muda: 13 escenas (papel crema de línea + el taller æ.store real a 390 px + una escena OSW gold y el póster de Yael) + æ dude (línea → neón) + tarjeta L:// estilo Biblia del Oso, 30 fps, 1080×1920",
+  "🧶 tejido: voz + progresión con ducking, zumbido neón, −16 LUFS",
+  "📟 recibo: este manifiesto; la firma del principal queda pendiente"
+ ],
+ "festival": {
+  "intended_for": null,
+  "submitted": false,
+  "note": "No se envió a ningún lado; enviar es decisión de Yael."
+ },
+ "license": {
+  "film": "CC-BY-4.0",
+  "film_url": "https://creativecommons.org/licenses/by/4.0/",
+  "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+  "attribution": "¿Cómo aprender computación en 2027? · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+  "code": "GPL-3.0-or-later (tools/film_aprender.py, tools/oso_card.py)",
+  "voice_models": {
+   "tiny-voca-es": "Apache-2.0",
+   "tiny-voca-latam": "GPL-3.0-or-later"
+  },
+  "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+  "osw_package": "osw-package: código MIT, texto CC BY 4.0 (LutheranInstitute)",
+  "poster": "«Teach them early» · Yael Méndez"
+ },
+ "credits": {
+  "direction": "Yael Méndez (principal; palabras y brief; corte sin aprobar)",
+  "narration": [
+   "wætz · tiny-voca-latam es-419 M2 +2.0",
+   "Asimov · tiny-voca-latam es-419 F2 −1.5"
+  ],
+  "material": "taller æ.store (CommandPrompt/ae-package, Hugging Face) · OSW Package (LutheranInstitute/osw-package) · póster «Teach them early» de Yael Méndez",
+  "ae_dude": "æ dude © Yael Méndez · Lutheran Institute (CC BY 4.0)",
+  "final_card": "L:// Instituto Luterano Latinoamericano · estilo Biblia del Oso · #opensourceware",
+  "fonts": "Nimbus Sans Narrow, JetBrains Mono, DejaVu Sans, EB Garamond",
+  "build": "Hark (agente), $0: CPU, sin GPU ni servicios pagos"
+ },
+ "sha256": "7f397f701d250473e8134beb89a642c1fbc6ea29288374903446d268fe5f992b",
+ "approved_by_principal": false,
+ "receipt": {
+  "emoji": "📟",
+  "script": "script[] in this manifest",
+  "voices_models": [
+   "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map) · M2 +2.0",
+   "tiny-voca-latam (tiny-voca-es + LATAM pronunciation map) · F2 −1.5"
+  ],
+  "sources": [
+   {
+    "what": "guion: palabras de Yael (2026-12-28), con voseo: «¿Cómo aprender computación en 2027? No empezamos memorizando comandos. Empezamos expresando una intención en nuestro propio idioma. 1. Duplicá un Space en Hugging Face. 2. Forkeá su código en GitHub. 3. Conversá con un modelo de lenguaje sobre un cambio pequeño. 4. Inspeccioná lo que propone antes de ejecutarlo. 5. Enseñá a otra persona lo que ya podés hacer por tu cuenta. Cada práctica dura 15 minutos, una dificultad a la vez. De 3 a 103 años, en español, inglés o portugués.» · «Vos · Tus archivos · Tus asistentes. Empezás con una intención y terminás con algo que podés comprobar, conservar y enseñar.» · «Teach them early what we learned late» → «Enseñar temprano lo que aprendimos tarde» · «No para que los principiantes empiecen de cero, sino para darles ventaja.» · «Inteligencia compartida. Autoridad humana.»",
+    "credit": "Yael Méndez (principal)",
+    "license": "CC BY 4.0 (con la película)",
+    "read": "2026-12-28"
+   },
+   {
+    "what": "taller æ.store (Space público «æ:/// Dos tiendas. Un ser humano.»): capturas reales con Playwright a 390 px (@2x), idioma Español, tras pulsar «Probar ejemplo .æ»; sección «Haz tu propia copia» con «Duplicar æ.store (menú del Space)» y «Hacer fork en GitHub» (enlace a github.com/LutheranInstitute/osw-package/fork); selector EN / ES / PT",
+    "credit": "CommandPrompt/ae-package en Hugging Face",
+    "license": "captura de pantalla para mostrar el taller",
+    "url": "https://huggingface.co/spaces/CommandPrompt/ae-package",
+    "read": "2026-12-28"
+   },
+   {
+    "what": "paso 4, salida real en terminal (reutilizada de iaamano-es, 2026-12-28): python3 osw_pkg.py inspect pasaje.æ con files[0].bytes = \"30\" (texto) → valid: false, error «files[].bytes must be a non-negative integer: policy/publication.md», executed false; con bytes = 30 → valid: true, executed false",
+    "credit": "LutheranInstitute/osw-package rev 5270b6b · pasaje.æ de Hark para Yael Méndez (pasaje/make.py)",
+    "license": "dato factual",
+    "url": "https://github.com/LutheranInstitute/osw-package/blob/main/osw_pkg.py",
+    "read": "2026-12-28"
+   },
+   {
+    "what": "póster «Teach them early» (estilo OSW gold): mostrado como imagen fija con el titular en inglés cubierto por «Enseñar temprano / lo que aprendimos tarde.»; el resto del póster (escalada mano a mano, legacy → copy → test → teaching, .æ / .llm, De 3 a 103, #opensourceware) queda como lo hizo Yael",
+    "credit": "Yael Méndez",
+    "license": "CC BY 4.0 (con la película)",
+    "read": "2026-12-28"
+   },
+   {
+    "what": "æ dude: dibujo de una sola línea (picasso/ae-logo-picasso-draw.mp4, a 1.8×) y encendido neón (neon/ae-logo-neon-live.mp4, con su zumbido)",
+    "credit": "æ dude · Yael Méndez · Lutheran Institute",
+    "license": "CC BY 4.0",
+    "url": "https://lutheraninstitute.github.io/ae-dude/"
+   },
+   {
+    "what": "tarjeta final estilo Biblia del Oso: marco oso-marco.png, emblema L:// (L-emblema-negro.png) del Instituto Luterano Latinoamericano, rúbrica #opensourceware, EB Garamond (tools/oso_card.py)",
+    "credit": "Lutheran Institute · Yael Méndez",
+    "license": "CC BY 4.0 (con la película)"
+   },
+   {
+    "what": "música: progresión procedural original en Mi menor (Em-C-G-D-Em-C-Am-B7sus, 76 bpm), sintetizada en Python (la misma de iaamano-es)",
+    "credit": "L:// LAB",
+    "license": "CC BY 4.0 (con la película)"
+   },
+   {
+    "what": "escenas de línea (Picasso line intelligence en papel crema; escena dorada OSW gold): comandos tachados, globo de intención, teléfono con el taller, diagrama de fork, diálogo ilustrativo, terminal, dos perfiles, escalera dorada con legado → copia → prueba → enseñanza, reloj de 15 minutos, créditos; PIL + ffmpeg en CPU",
+    "credit": "Hark para Yael Méndez · tools/film_aprender.py",
+    "license": "CC BY 4.0 (imagen) · GPL-3.0-or-later (código)"
+   },
+   {
+    "what": "tipografías: Nimbus Sans Narrow Bold (URW base35), JetBrains Mono, DejaVu Sans Bold, EB Garamond",
+    "credit": "URW++ / JetBrains / DejaVu / Georg Duffner y Octavio Pardo",
+    "license": "AGPL-3.0 con excepción de fuentes / OFL-1.1 / licencia DejaVu / OFL-1.1"
+   }
+  ],
+  "license": {
+   "film": "CC-BY-4.0",
+   "film_url": "https://creativecommons.org/licenses/by/4.0/",
+   "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+   "attribution": "¿Cómo aprender computación en 2027? · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+   "code": "GPL-3.0-or-later (tools/film_aprender.py, tools/oso_card.py)",
+   "voice_models": {
+    "tiny-voca-es": "Apache-2.0",
+    "tiny-voca-latam": "GPL-3.0-or-later"
+   },
+   "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+   "osw_package": "osw-package: código MIT, texto CC BY 4.0 (LutheranInstitute)",
+   "poster": "«Teach them early» · Yael Méndez"
+  },
+  "sha256": "7f397f701d250473e8134beb89a642c1fbc6ea29288374903446d268fe5f992b",
+  "sha256_of": "video.mp4",
+  "master": null,
+  "approved_by_principal": false,
+  "principal": "Yael Méndez",
+  "rules": [
+   "Ninguna voz se clona sin permiso de la persona.",
+   "Evidence ≠ Authority: Yael aprueba el corte final.",
+   "Many agents. One principal. HUMAN://ROOT."
+  ],
+  "created": "2026-12-28",
+  "built_by": "Hark (agent) for Yael Méndez · tools/film_aprender.py"
+ },
+ "notes": {
+  "words": "Todas las líneas son palabras de Yael (2026-12-28). Recortes: «Vos · Tus archivos · Tus asistentes» va solo en pantalla, no narrado, para que la película quepa en 60 s. «Teach them early what we learned late» se dice en español: «Enseñar temprano lo que aprendimos tarde».",
+  "voseo": "La narración y los textos en pantalla mantienen el voseo de la publicación de Yael (Duplicá, Forkeá, Conversá, Inspeccioná, Enseñá, podés, Empezás). Las capturas del taller muestran su propio texto en tú («Duplica», «Haz tu propia copia»), tal como está publicado.",
+  "taller": "El taller mostrado es el Space público CommandPrompt/ae-package (https://commandprompt-ae-package.static.hf.space/), capturado con Playwright a 390 px el 2026-12-28. La película no dice que ningún dominio (iaamano.com u otro) esté en línea.",
+  "dialogue": "El diálogo del paso 3 (««bytes» tiene que ser un número…» / «Cambio pequeño: una línea») es ilustrativo y va marcado así en pantalla; no es una conversación real con un modelo. El paso 4 sí es salida real de osw_pkg.py (pasaje de iaamano-es).",
+  "poster": "El póster de Yael dice en inglés «Teach them early what we learn late.»; en la película su titular queda cubierto por la versión en español. La escena dorada siguiente dibuja legado → copia → prueba → enseñanza en español.",
+  "ending": "Final: æ dude (línea → neón, con zumbido) y después la tarjeta final estilo Biblia del Oso con el emblema L:// y la rúbrica #opensourceware. Las dos marcas van separadas.",
+  "signature": "approved_by_principal: false hasta que Yael apruebe el corte."
+ }
+}
