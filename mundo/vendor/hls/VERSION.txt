@@ -1,0 +1,5 @@
+hls.js 1.7.5 · dist/hls.light.min.js · Apache-2.0 (LICENSE beside this file) · © Dailymotion and hls.js contributors
+source: https://registry.npmjs.org/hls.js/-/hls.js-1.7.5.tgz
+tarball sha256:          abcddc768851c45d70afb3edade9b3e5a2307e2d8380232446b0d51073e1a14e
+hls.light.min.js sha256: f7e2119b620b9e46b765e9fb85c4ef8a6295b07cf29b87907425103d76518a7f
+Loaded only by /mundo/ after the viewer accepts the external-signal notice, and only where the browser has no native HLS.

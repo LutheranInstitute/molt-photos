@@ -376,6 +376,117 @@ def check_repo(index):
     return films
 
 
+# ---------- mundo: an explicit zone OUTSIDE the sala (OSW-15) ----------
+MUNDO = "(mundo)"
+MUNDO_CHECK = "OSW-15 mundo stays outside the sala"
+MUNDO_SHELL = {"mundo/", "mundo/index.html", "mundo/mundo.css", "mundo/mundo.js", "mundo/channels.json"}
+MUNDO_WIDE = {"media-src", "connect-src"}  # the only directives allowed past 'self' (https: and blob:)
+HLS_PIN = {"mundo/vendor/hls/hls.light.min.js": "f7e2119b620b9e46b765e9fb85c4ef8a6295b07cf29b87907425103d76518a7f"}  # hls.js 1.7.5
+
+
+def loads_of(path):
+    """Every loadable reference (any origin) in one html/css/js file, as raw strings."""
+    src = open(path, encoding="utf-8", errors="replace").read()
+    refs, css, js = [], [], []
+    if path.endswith((".html", ".htm")):
+        p = RefParser()
+        p.feed(src)
+        refs += [u for _, u in p.refs]
+        css += [t for k, t in p.inline if k == "style"]
+        js += [t for k, t in p.inline if k == "script"]
+    elif path.endswith(".css"):
+        css.append(src)
+    else:
+        js.append(src)
+    for c in css:
+        refs += CSS_URL.findall(c) + CSS_IMPORT.findall(c)
+    for j in js:
+        refs += [next(g for g in m.groups() if g) for m in JS_LOAD.finditer(j)]
+        refs += re.findall(r"""(?:fetch|import|importScripts)\s*\(\s*[`'"]([^`'"]*mundo/[^`'"]*)""", j)
+    return refs
+
+
+def check_mundo(films):
+    folder = os.path.join(ROOT, "mundo")
+    if not os.path.isdir(folder):
+        add(MUNDO, MUNDO_CHECK, False, "mundo/ missing")
+        return
+    # 1. not a film: nothing in motion_pictures.json points into mundo/
+    as_film = [f.get("slug") for f in films if str(f.get("page") or "").startswith("mundo") or f.get("slug") == "mundo"]
+    add(MUNDO, MUNDO_CHECK, not as_film, ("listed as a film: " + ", ".join(map(str, as_film))) if as_film else "zone, not a film")
+    # 2. the sala and every film never load a /mundo/ resource (text links <a href> are fine)
+    shell = ["index.html", "assets/sala.css", "assets/sala.js", "paegr/index.html", "paegr/paegr-tv.css",
+             "paegr/paegr-tv.js", "paegr/r/index.html", "paegr/r/verify.js"]
+    paths = [os.path.join(ROOT, r) for r in shell]
+    for f in films:
+        page = os.path.join(ROOT, (f.get("page") or f"films/{f.get('slug')}/").rstrip("/"))
+        if os.path.isdir(page):
+            paths += [x for x in walk(page) if x.endswith(TEXT_EXT)]
+    leaks = []
+    for x in paths:
+        if os.path.exists(x):
+            leaks += [f"{os.path.relpath(x, ROOT)}: {u}" for u in loads_of(x) if "mundo/" in u or u.rstrip("/").endswith("mundo")]
+    add(MUNDO, "OSW-15 sala and films never load /mundo/", not leaks, "; ".join(leaks) or f"{len(paths)} files scanned")
+    # 3. sw.js precaches only the mundo page shell + channels.json (never streams, never other origins)
+    sw = open(os.path.join(ROOT, "sw.js"), encoding="utf-8").read()
+    m = re.search(r"const\s+SHELL\s*=\s*(\[.*?\]);", sw, re.S)
+    entries = [e for e in (json.loads(m.group(1)) if m else []) if "mundo" in e]
+    extra = [e for e in entries if e not in MUNDO_SHELL]
+    add(MUNDO, "OSW-15 sw.js caches only the mundo shell", not extra, ("not shell: " + ", ".join(extra)) if extra else f"{len(entries)} mundo paths")
+    # 4. CSP: only media-src/connect-src widened, to https:/blob: only; every other directive self/none
+    pages = [x for x in walk(folder) if x.endswith((".html", ".htm"))]
+    bad_csp, wide, novp = [], [], []
+    for x in pages:
+        rp = RefParser()
+        rp.feed(open(x, encoding="utf-8", errors="replace").read())
+        if not rp.viewport:
+            novp.append(os.path.relpath(x, ROOT))
+        if not rp.csp:
+            bad_csp.append(f"{os.path.relpath(x, ROOT)}: no CSP")
+        for c in rp.csp:
+            for d in [d.strip() for d in c.split(";") if d.strip()]:
+                name, *vals = d.split()
+                for v in vals:
+                    if v in ("'self'", "'none'"):
+                        continue
+                    if name in MUNDO_WIDE and v in ("https:", "blob:"):
+                        wide.append(f"{name} {v}")
+                    else:
+                        bad_csp.append(f"{os.path.relpath(x, ROOT)}: {name} {v}")
+    add(MUNDO, "OSW-15 mundo CSP widened only for media", not bad_csp, "; ".join(bad_csp) or "default/script/style/img/font 'self'")
+    # The widening itself is a known finding against OSW-1, kept as an explicit exemption in proofs/exemptions.json.
+    add(MUNDO, "OSW-1 no other-origin loads", not wide, ("CSP allows " + ", ".join(sorted(set(wide))) + " for external signals") if wide else "")
+    add(MUNDO, "OSW-6 viewport meta", not novp, "; ".join(novp))
+    # 5. page promises: no autoplay, basic list without JS, reduced motion, pinned + licensed hls.js, no logo loads
+    html = open(os.path.join(folder, "index.html"), encoding="utf-8").read() if os.path.exists(os.path.join(folder, "index.html")) else ""
+    css_js = "".join(open(x, encoding="utf-8").read() for x in walk(folder) if x.endswith((".css", "mundo.js")))
+    probs = []
+    if re.search(r"<(video|audio)[^>]*\bautoplay", html, re.I) or ".autoplay" in css_js:
+        probs.append("autoplay")
+    if 'id="basic"' not in html or html.count("<li>") < 1:
+        probs.append("no basic (no-JS) list")
+    if "prefers-reduced-motion" not in css_js:
+        probs.append("no prefers-reduced-motion")
+    if '"logo"' in css_js or ".logo" in css_js:
+        probs.append("mundo.js/css reads logo URLs")
+    for rel, h in HLS_PIN.items():
+        fp = os.path.join(ROOT, rel)
+        if not os.path.exists(fp) or sha256(fp) != h:
+            probs.append(f"{rel} differs from pin")
+        if not os.path.exists(os.path.join(os.path.dirname(fp), "LICENSE")):
+            probs.append(f"{os.path.dirname(rel)}/: no LICENSE")
+    try:
+        d = json.load(open(os.path.join(folder, "channels.json"), encoding="utf-8"))
+        n = len(d["channels"])
+        if html.count("<li>") != n:
+            probs.append(f"basic list has {html.count('<li>')} items, channels.json {n}: run scripts/mundo_build.py")
+        if not os.path.exists(os.path.join(folder, "SOURCE.md")):
+            probs.append("no mundo/SOURCE.md attribution")
+    except Exception as e:  # noqa: BLE001
+        probs.append(f"channels.json: {e}")
+    add(MUNDO, "OSW-15 mundo page promises", not probs, "; ".join(probs) or "no autoplay · basic list · reduced motion · hls.js 1.7.5 pinned + LICENSE")
+
+
 def main():
     exempt = {}
     ep = os.path.join(ROOT, "proofs", "exemptions.json")
@@ -388,6 +499,7 @@ def main():
             continue
         page = (f.get("page") or f"films/{f['slug']}/").rstrip("/")
         check_film(f["slug"], os.path.join(ROOT, page), f)
+    check_mundo(films)
     used = set()
     for r in results:
         k = (r["film"], r["check"])
