@@ -1,0 +1,425 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "kind": "live-html",
+ "slug": "osw-01-hombros-de-gigantes-es",
+ "address": "æ://motion_pictures/osw-01-hombros-de-gigantes-es",
+ "public_view": "https://lutheraninstitute.github.io/molt-photos/films/osw-01-hombros-de-gigantes-es/",
+ "public_view_note": "molt.photos todavía no apunta a la sala (DNS sin configurar); la vista pública es GitHub Pages.",
+ "title": "OSW · sobre hombros de gigantes",
+ "subtitle": "Primer film OSW en HTML vivo: una sola página que es la película, su fuente y su exportación. Intención, no empieces de cero, conversá, inspeccioná, enseñá, opensourceware.",
+ "duration": 60.0,
+ "language": "es-419",
+ "languages_live": [
+  "es",
+  "en"
+ ],
+ "live": {
+  "page": "index.html",
+  "code": [
+   "film.js",
+   "film.css"
+  ],
+  "clock": "determinista, T = 60 s, frame(t) dibuja cualquier instante desde t",
+  "prng": "mulberry32 (semillas 1517 y 42)",
+  "stage": "9:16, unidad --u = ancho/100, devicePixelRatio ≤ 2",
+  "basic_mode": "texto completo en el HTML, visible sin JavaScript ni GPU",
+  "reduced_motion": "prefers-reduced-motion: las líneas aparecen enteras, sin parpadeo ni reproducción automática",
+  "audio": "WebAudio sintetizado, apagado hasta que la persona toca ♪",
+  "record": "● grabar: MediaRecorder sobre el canvas + la música, MP4 si el navegador lo admite, si no WebM, con enlace de descarga simple",
+  "source": "{ } fuente: la página muestra y descarga su propio código"
+ },
+ "offline": true,
+ "osw_rule": "Lo nuestro funciona con todos los sistemas OSW: todos los archivos en esta carpeta, sin CDN, sin APIs de un solo proveedor, CSP solo 'self'.",
+ "files": {
+  "assets/L-emblema-crema.png": "48a93db94e679520fb06e926e7c843cf0d465f4a4074907013b5c852cbf0c1d9",
+  "assets/ae-dude-neon.png": "e525a606b45a10446bcf7ff249eb67d1d1cfa096a35462d1730679ba2a021b2d",
+  "assets/fonts/EBGaramond-Italic.woff2": "1d0ad0cc60ce1002c50b5d8f2ac6a269d664f7b97955cdfa2953448b4aa8ea0a",
+  "assets/fonts/EBGaramond-Regular.woff2": "a10877b2c1d5409f7e284763343fb1cb7d235e6985ff4e75954c8a88b02c53b4",
+  "assets/fonts/JetBrainsMono.woff2": "38b8113dbcf42e705b243e5df6f3becf7633e7459a1b620fe04ca05bf1d8f9fe",
+  "assets/fonts/OFL-EBGaramond.txt": "0985066662eb755ed3683ae5482a81a9195b49ce3f7e165cc2388b3dbece7dd7",
+  "assets/fonts/OFL-JetBrainsMono.txt": "07a0dae55c50dda2ddf676dd5104fbbe8548d7be4dc8e97feb4aac05aee4b4a0",
+  "assets/icon.svg": "c053fd8caf0a6c1198882489cdac5606ecc4d00261834748b991769d51f55fc6",
+  "captions.en.vtt": "a474b989d9303e7d41686ac55b13c6c01986114af3f797e84af6eb8d842e6897",
+  "captions.es.vtt": "a7f3a5abb68dbbe1b2da70992b1ae5d23cfcfd74aa694699193263963e5d6c9c",
+  "film.css": "add6a03e1c098ebd36968e94e0d635b2cd489149e888a287b0b2ef45bff1be41",
+  "film.js": "834bc2f34fe5bb1e86b7fa2a39a0ec2158fd0bb405ce68921546182208006d70",
+  "index.html": "c891997e7b31802d5a042cf9e83589338bc1215a48ccb913f08400a74ac35f0e",
+  "poster.jpg": "722d04fb2c54b32b31eca90e53e35b07d6ca85c0df923ceb80fb745c2be6e544",
+  "poster.png": "803ad2a9fb885bb63b1c4479a20dbda2f03293c722df616968fd217142d8a090",
+  "video.mp4": "be316e67431ab3b7a276bd72d5c341c85de3569fc1ca5ccabe29e187d46851b1"
+ },
+ "video": {
+  "file": "video.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "bytes": 2087509,
+  "container": "mp4/h264+aac",
+  "loudness_lufs": -16.0,
+  "rendered": "Playwright headless: frame(i/30) para i = 0…1799 → PNG → x264 crf 28 -tune animation; audio OfflineAudioContext 48 kHz + 8.5 dB + alimiter 0.84"
+ },
+ "poster": "poster.jpg",
+ "poster_png": "poster.png",
+ "poster_from": "frame(3.8)",
+ "captions": {
+  "es": "captions.es.vtt",
+  "en": "captions.en.vtt"
+ },
+ "scenes": [
+  {
+   "start": 0,
+   "end": 5,
+   "id": "title",
+   "chapter": {
+    "es": "",
+    "en": ""
+   }
+  },
+  {
+   "start": 5,
+   "end": 12,
+   "id": "intent",
+   "chapter": {
+    "es": "01 / INTENCIÓN",
+    "en": "01 / INTENT"
+   }
+  },
+  {
+   "start": 12,
+   "end": 19,
+   "id": "fork",
+   "chapter": {
+    "es": "02 / NO EMPIECES DE CERO",
+    "en": "02 / DON'T START FROM ZERO"
+   }
+  },
+  {
+   "start": 19,
+   "end": 26,
+   "id": "talk",
+   "chapter": {
+    "es": "03 / CONVERSÁ",
+    "en": "03 / TALK"
+   }
+  },
+  {
+   "start": 26,
+   "end": 33,
+   "id": "inspect",
+   "chapter": {
+    "es": "04 / INSPECCIONÁ",
+    "en": "04 / INSPECT"
+   }
+  },
+  {
+   "start": 33,
+   "end": 40,
+   "id": "teach",
+   "chapter": {
+    "es": "05 / ENSEÑÁ",
+    "en": "05 / TEACH"
+   }
+  },
+  {
+   "start": 40,
+   "end": 47,
+   "id": "osw",
+   "chapter": {
+    "es": "06 / OPENSOURCEWARE",
+    "en": "06 / OPENSOURCEWARE"
+   }
+  },
+  {
+   "start": 47,
+   "end": 51,
+   "id": "source",
+   "chapter": {
+    "es": "{ } / FUENTE",
+    "en": "{ } / SOURCE"
+   }
+  },
+  {
+   "start": 51,
+   "end": 55.5,
+   "id": "aedude",
+   "chapter": {
+    "es": "",
+    "en": ""
+   }
+  },
+  {
+   "start": 55.5,
+   "end": 60,
+   "id": "card",
+   "chapter": {
+    "es": "",
+    "en": ""
+   }
+  }
+ ],
+ "script": [
+  {
+   "n": 1,
+   "start": 0.4,
+   "end": 4.6,
+   "position": "title",
+   "html": "OSW ·<br><i>sobre hombros de gigantes</i>",
+   "text": {
+    "es": "OSW · sobre hombros de gigantes",
+    "en": "OSW · on the shoulders of giants"
+   }
+  },
+  {
+   "n": 2,
+   "start": 5.4,
+   "end": 11.6,
+   "position": "top",
+   "html": "<i>Intent:</i> any new computer user builds on the shoulders of giants",
+   "text": {
+    "es": "Intent: any new computer user builds on the shoulders of giants",
+    "en": "Intent: any new computer user builds on the shoulders of giants"
+   }
+  },
+  {
+   "n": 3,
+   "start": 6.6,
+   "end": 11.6,
+   "position": "bot",
+   "html": "Intención: toda persona nueva en la computación construye sobre hombros de gigantes.",
+   "text": {
+    "es": "Intención: toda persona nueva en la computación construye sobre hombros de gigantes.",
+    "en": ""
+   }
+  },
+  {
+   "n": 4,
+   "start": 12.4,
+   "end": 18.6,
+   "position": "top",
+   "html": "No empieces de cero.",
+   "text": {
+    "es": "No empieces de cero.",
+    "en": "Don't start from zero."
+   }
+  },
+  {
+   "n": 5,
+   "start": 13.6,
+   "end": 18.6,
+   "position": "bot",
+   "html": "Duplicá un <b>Space</b>.<br>Forkeá en <b>GitHub</b>.",
+   "text": {
+    "es": "Duplicá un Space. Forkeá en GitHub.",
+    "en": "Duplicate a Space. Fork on GitHub."
+   }
+  },
+  {
+   "n": 6,
+   "start": 19.4,
+   "end": 25.6,
+   "position": "top",
+   "html": "Conversá con un modelo",
+   "text": {
+    "es": "Conversá con un modelo",
+    "en": "Talk with a model"
+   }
+  },
+  {
+   "n": 7,
+   "start": 20.6,
+   "end": 25.6,
+   "position": "bot",
+   "html": "sobre un cambio pequeño.",
+   "text": {
+    "es": "sobre un cambio pequeño.",
+    "en": "about one small change."
+   }
+  },
+  {
+   "n": 8,
+   "start": 26.4,
+   "end": 32.6,
+   "position": "top",
+   "html": "Inspeccioná antes de ejecutar.",
+   "text": {
+    "es": "Inspeccioná antes de ejecutar.",
+    "en": "Inspect before you run."
+   }
+  },
+  {
+   "n": 9,
+   "start": 28.2,
+   "end": 32.6,
+   "position": "bot",
+   "html": "<b>Evidence ≠ Authority</b><br><i>la supervisión informa, la persona decide</i>",
+   "text": {
+    "es": "Evidence ≠ Authority la supervisión informa, la persona decide",
+    "en": "Evidence ≠ Authority supervision informs, the human decides"
+   }
+  },
+  {
+   "n": 10,
+   "start": 33.4,
+   "end": 39.6,
+   "position": "top",
+   "html": "Enseñá lo que ya podés hacer solo.",
+   "text": {
+    "es": "Enseñá lo que ya podés hacer solo.",
+    "en": "Teach what you can already do on your own."
+   }
+  },
+  {
+   "n": 11,
+   "start": 34.8,
+   "end": 39.6,
+   "position": "bot",
+   "html": "<i>«Teach them early what we learned late.»</i>",
+   "text": {
+    "es": "«Teach them early what we learned late.»",
+    "en": "«Teach them early what we learned late.»"
+   }
+  },
+  {
+   "n": 12,
+   "start": 40.4,
+   "end": 46.6,
+   "position": "top",
+   "html": "Construimos las condiciones para que otros puedan construir las suyas.",
+   "text": {
+    "es": "Construimos las condiciones para que otros puedan construir las suyas.",
+    "en": "We build the conditions so others can build their own."
+   }
+  },
+  {
+   "n": 13,
+   "start": 42.6,
+   "end": 46.6,
+   "position": "bot",
+   "html": "Lo nuestro funciona con todos los sistemas <b>OSW</b>.",
+   "text": {
+    "es": "Lo nuestro funciona con todos los sistemas OSW.",
+    "en": "What is ours works on every OSW system."
+   }
+  },
+  {
+   "n": 14,
+   "start": 47.3,
+   "end": 50.8,
+   "position": "top",
+   "html": "Esta película es su propia fuente.",
+   "text": {
+    "es": "Esta película es su propia fuente.",
+    "en": "This film is its own source."
+   }
+  },
+  {
+   "n": 15,
+   "start": 48.2,
+   "end": 50.8,
+   "position": "bot",
+   "html": "<b>{ } fuente</b> · forkeame · hacé la tuya",
+   "text": {
+    "es": "{ } fuente · forkeame · hacé la tuya",
+    "en": "{ } source · fork me · make yours"
+   }
+  },
+  {
+   "n": 16,
+   "start": 56.4,
+   "end": 60,
+   "position": "card",
+   "html": "<b>#opensourceware</b><br>Lutheran Institute<br><i>æ://motion_pictures</i>",
+   "text": {
+    "es": "#opensourceware Lutheran Institute æ://motion_pictures",
+    "en": "#opensourceware Lutheran Institute æ://motion_pictures"
+   }
+  }
+ ],
+ "script_note": "Película sin narración: el texto en pantalla son las palabras de Yael (algunas en inglés, tal como las escribió). La glosa en español de la línea 01 y la traducción EN son de Hark, pendientes de revisión de Yael.",
+ "cast": [],
+ "cast_note": "sin voces: wætz y Asimov no participan en este film (excepción al formato de la sala; Yael pidió un film en HTML vivo con música sintetizada)",
+ "license": {
+  "film": "CC-BY-4.0",
+  "film_url": "https://creativecommons.org/licenses/by/4.0/",
+  "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+  "attribution": "OSW · sobre hombros de gigantes · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+  "code": "MIT (film.js, film.css, index.html de esta carpeta)",
+  "fonts": "SIL OFL 1.1: EB Garamond (The EB Garamond Project Authors), JetBrains Mono (The JetBrains Mono Project Authors); avisos en assets/fonts/",
+  "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+  "emblem": "L:// · Instituto Luterano Latinoamericano"
+ },
+ "credits": {
+  "direction": "Yael Méndez (principal; palabras y brief; corte sin aprobar)",
+  "build": "Hark (agente), $0: Canvas 2D + WebAudio, sin GPU ni servicios pagos",
+  "ae_dude": "æ dude © Yael Méndez · Lutheran Institute (CC BY 4.0)",
+  "emblem": "L:// Instituto Luterano Latinoamericano",
+  "fonts": "EB Garamond, JetBrains Mono (SIL OFL 1.1)",
+  "score": "sintetizada en film.js (WebAudio)"
+ },
+ "sha256": "be316e67431ab3b7a276bd72d5c341c85de3569fc1ca5ccabe29e187d46851b1",
+ "approved_by_principal": false,
+ "receipt": {
+  "emoji": "📟",
+  "sources": [
+   {
+    "what": "palabras en pantalla de Yael Méndez (2026-12-28): título «OSW · sobre hombros de gigantes»; «Intent: any new computer user builds on the shoulders of giants»; duplicá un Space, forkeá en GitHub; conversá con un modelo sobre un cambio pequeño; inspeccioná antes de ejecutar; enseñá lo que ya podés hacer solo; «Teach them early what we learned late.»; «Construimos las condiciones para que otros puedan construir las suyas.»; «Lo nuestro funciona con todos los sistemas OSW.»",
+    "credit": "Yael Méndez (principal)",
+    "license": "CC BY 4.0 (con la película)",
+    "read": "2026-12-28"
+   },
+   {
+    "what": "principio «Evidence ≠ Authority: supervision informs, the human decides»",
+    "credit": "Yael Méndez (principal)",
+    "license": "CC BY 4.0 (con la película)"
+   },
+   {
+    "what": "patrón de película en HTML vivo (reloj determinista, PRNG con semilla, frame(t), tabla de escenas, tabla de cues, modo básico, botón fuente, grabación en el navegador)",
+    "credit": "aprendido de #attentionisallyouneed de Yael Méndez (2026-12-28)",
+    "license": "—"
+   },
+   {
+    "what": "æ dude neón (assets/ae-dude-neon.png, de LutheranInstitute/motion-pictures assets/ae-dude-neon-512.png)",
+    "credit": "æ dude · Yael Méndez · Lutheran Institute",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/LutheranInstitute/motion-pictures/tree/main/assets"
+   },
+   {
+    "what": "emblema L:// (assets/L-emblema-crema.png, reducido a 480 px)",
+    "credit": "Instituto Luterano Latinoamericano · Lutheran Institute",
+    "license": "CC BY 4.0 (con la película)"
+   },
+   {
+    "what": "música: acordes Em–C–G–D–Em–C–Am–B a 64 bpm, campanas por capítulo y zumbido neón, sintetizados con WebAudio en film.js (sin archivos de audio); la pista del MP4 se renderizó con OfflineAudioContext del mismo código",
+    "credit": "Hark para Yael Méndez",
+    "license": "CC BY 4.0 (sonido) · MIT (código)"
+   }
+  ],
+  "license": {
+   "film": "CC-BY-4.0",
+   "film_url": "https://creativecommons.org/licenses/by/4.0/",
+   "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+   "attribution": "OSW · sobre hombros de gigantes · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+   "code": "MIT (film.js, film.css, index.html de esta carpeta)",
+   "fonts": "SIL OFL 1.1: EB Garamond (The EB Garamond Project Authors), JetBrains Mono (The JetBrains Mono Project Authors); avisos en assets/fonts/",
+   "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+   "emblem": "L:// · Instituto Luterano Latinoamericano"
+  },
+  "sha256": "be316e67431ab3b7a276bd72d5c341c85de3569fc1ca5ccabe29e187d46851b1",
+  "sha256_of": "video.mp4",
+  "approved_by_principal": false,
+  "principal": "Yael Méndez",
+  "rules": [
+   "Evidence ≠ Authority: Yael aprueba el corte final.",
+   "Lo nuestro funciona con todos los sistemas OSW.",
+   "Many agents. One principal. HUMAN://ROOT."
+  ],
+  "created": "2026-12-28",
+  "built_by": "Hark (agent) for Yael Méndez"
+ },
+ "notes": {
+  "exceptions": "Sin narración tiny-voca (no hay voces de wætz ni Asimov). Final: imagen fija del æ dude neón con parpadeo dibujado en canvas (no los MP4 picasso/neón, para que la página sea liviana y funcione sin conexión), luego el emblema L:// crema sobre negro con «#opensourceware · Lutheran Institute · æ://motion_pictures» (no la tarjeta Biblia del Oso). Las dos marcas van separadas.",
+  "illustrative": "El diff «titulo = \"Hola\" → \"Hola, mundo\"», la lupa con ✓ estructura/fuentes/licencia y el botón «>_ run» son ilustrativos: no muestran una inspección real.",
+  "meta": "La escena { } / FUENTE muestra líneas reales de film.js (la función frame), dibujadas carácter por carácter.",
+  "signature": "approved_by_principal: false hasta que Yael apruebe el corte."
+ }
+}

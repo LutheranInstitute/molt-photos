@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob:; media-src 'self' blob:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>OSW · sobre hombros de gigantes · æ://motion_pictures</title>
+<meta name="description" content="Primer film OSW en HTML vivo: una sola página que es la película, su fuente y su exportación. Intención, no empieces de cero, conversá, inspeccioná, enseñá, opensourceware.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="film.css">
+<script src="film.js" defer></script>
+</head>
+<body>
+<header class="top">
+<a class="back" href="../../index.html">← sala</a>
+<span class="addr">&gt;_ æ://motion_pictures/osw-01-hombros-de-gigantes-es</span>
+</header>
+
+<main>
+<div class="player">
+<div id="stage" class="stage" role="img" aria-label="OSW · sobre hombros de gigantes · película en vivo; tocá para pausar">
+<canvas id="cv" width="1080" height="1920"></canvas>
+<div id="bar" class="bar" aria-hidden="true"></div>
+</div>
+<p id="cues" class="sr" aria-live="polite"></p>
+<div class="ctl" role="toolbar" aria-label="controles">
+<button type="button" id="b-play" aria-label="reproducir">▶</button>
+<button type="button" id="b-sound">♪ sonido: no</button>
+<span class="seg"><button type="button" id="b-es" aria-pressed="true">ES</button><button type="button" id="b-en" aria-pressed="false">EN</button></span>
+<button type="button" id="b-src">{ } fuente</button>
+<button type="button" id="b-rec">● grabar</button>
+<button type="button" id="b-basic">modo básico</button>
+</div>
+<p class="dl"><a id="dl" hidden>⬇</a> <span id="note" hidden></span></p>
+<p class="dl"><a href="video.mp4" download>⬇ video.mp4</a> · <a href="captions.es.vtt">es.vtt</a> · <a href="captions.en.vtt">en.vtt</a> · <a href="manifest.json">manifest.json</a></p>
+<section id="src" class="src" hidden>
+<h2>{ } fuente</h2>
+<p>Esta página es la película. Descargá los archivos, cambiá las tablas <code>SCENES</code> y <code>CUES</code> en <code>film.js</code> y tenés tu propia película. · <a href="index.html" download>index.html</a> · <a href="film.js" download>film.js</a> · <a href="film.css" download>film.css</a> · <a href="https://github.com/LutheranInstitute/molt-photos/tree/main/films/osw-01-hombros-de-gigantes-es">forkeame en GitHub</a></p>
+<pre id="srctext"></pre>
+</section>
+</div>
+
+<article id="basic" class="basic">
+<p class="kick">Modo básico · la película completa en texto (sin JavaScript, sin GPU)</p>
+<h1>OSW · sobre hombros de gigantes</h1>
+<p class="lede">Primer film OSW en HTML vivo: una sola página que es la película, su fuente y su exportación. 60 s · 9:16 · es-419 (EN con el botón).</p>
+<ol class="chapters">
+<li><h2>01 / INTENCIÓN</h2><p lang="en"><i>Intent:</i> any new computer user builds on the shoulders of giants</p><p>Intención: toda persona nueva en la computación construye sobre hombros de gigantes.</p><p class="pic">Una sola línea dorada dibuja a tres personas: la grande carga a la mediana, la mediana a la pequeña, y la pequeña alcanza una llave.</p></li>
+<li><h2>02 / NO EMPIECES DE CERO</h2><p>No empieces de cero.</p><p>Duplicá un Space. Forkeá en GitHub.</p><p class="pic">Una rama sale del tronco <code>main</code>: «fork → tu copia». Una tarjeta Space se duplica.</p></li>
+<li><h2>03 / CONVERSÁ</h2><p>Conversá con un modelo sobre un cambio pequeño.</p><p class="pic">Dos perfiles de línea conversan; un diff de una sola línea: <code>- titulo = "Hola"</code> → <code>+ titulo = "Hola, mundo"</code>.</p></li>
+<li><h2>04 / INSPECCIONÁ</h2><p>Inspeccioná antes de ejecutar.</p><p><b lang="en">Evidence ≠ Authority</b> — la supervisión informa, la persona decide.</p><p class="pic">Una lupa recorre el cambio: ✓ estructura ✓ fuentes ✓ licencia. El botón <code>&gt;_ run</code> espera el sí humano.</p></li>
+<li><h2>05 / ENSEÑÁ</h2><p>Enseñá lo que ya podés hacer solo.</p><p lang="en"><i>«Teach them early what we learned late.»</i></p><p class="pic">Una persona alta le pasa la llave a una pequeña.</p></li>
+<li><h2>06 / OPENSOURCEWARE</h2><p>Construimos las condiciones para que otros puedan construir las suyas.</p><p>Lo nuestro funciona con todos los sistemas OSW.</p><p class="pic">Una red se abre desde un nodo dorado; un ovni de línea pasa en su órbita punteada.</p></li>
+<li><h2>{ } / FUENTE</h2><p>Esta película es su propia fuente. { } fuente · forkeame · hacé la tuya.</p><p class="pic">Aparece un fragmento real de <code>film.js</code>: la función <code>frame(t)</code>.</p></li>
+<li><h2>Final</h2><p>æ dude (neón) · después el emblema L:// del Instituto Luterano Latinoamericano, como marcas separadas.</p><p><b>#opensourceware</b> · Lutheran Institute · <i>æ://motion_pictures</i></p></li>
+</ol>
+<details>
+<summary>English</summary>
+<p>01 / INTENT — <i>Intent:</i> any new computer user builds on the shoulders of giants. 02 / DON'T START FROM ZERO — Duplicate a Space. Fork on GitHub. 03 / TALK — Talk with a model about one small change. 04 / INSPECT — Inspect before you run. Evidence ≠ Authority: supervision informs, the human decides. 05 / TEACH — Teach what you can already do on your own. «Teach them early what we learned late.» 06 / OPENSOURCEWARE — We build the conditions so others can build their own. What is ours works on every OSW system. { } / SOURCE — This film is its own source: fork me, make yours. (English translation by Hark, pending Yael's review.)</p>
+</details>
+<h2>Créditos y licencias</h2>
+<ul class="credits">
+<li>Dirección y palabras: Yael Méndez (principal). Corte sin aprobar: <code>approved_by_principal: false</code> — Evidence ≠ Authority.</li>
+<li>Construcción: Hark (agente) para Yael Méndez · Canvas 2D + WebAudio · $0, sin GPU ni servicios pagos.</li>
+<li>Contenido: CC BY 4.0 · Código (film.js, film.css, index.html): MIT.</li>
+<li>æ dude (neón) © Yael Méndez · Lutheran Institute (CC BY 4.0). Emblema L:// · Instituto Luterano Latinoamericano.</li>
+<li>Tipografías incluidas (SIL OFL 1.1): EB Garamond (The EB Garamond Project Authors), JetBrains Mono (The JetBrains Mono Project Authors) · <a href="assets/fonts/OFL-EBGaramond.txt">OFL EB Garamond</a> · <a href="assets/fonts/OFL-JetBrainsMono.txt">OFL JetBrains Mono</a>.</li>
+<li>Música: sintetizada en el navegador (WebAudio), sin archivos de audio.</li>
+<li>Funciona sin conexión: todos los archivos están en esta carpeta; ningún CDN.</li>
+</ul>
+</article>
+</main>
+</body>
+</html>

@@ -142,6 +142,24 @@
    "license_note": "según README del Space CommandPrompt/ae; licencia de los videos pendiente de confirmar con Yael"
   },
   {
+   "slug": "osw-01-hombros-de-gigantes-es",
+   "address": "æ://motion_pictures/osw-01-hombros-de-gigantes-es",
+   "kind": "live-html",
+   "title": "OSW · sobre hombros de gigantes",
+   "subtitle": "Primer film OSW en HTML vivo: una sola página que es la película, su fuente y su exportación. Intención, no empieces de cero, conversá, inspeccioná, enseñá, opensourceware.",
+   "duration": 60.0,
+   "language": "es-419",
+   "cast": [],
+   "manifest": "films/osw-01-hombros-de-gigantes-es/manifest.json",
+   "page": "films/osw-01-hombros-de-gigantes-es/",
+   "cast_note": "sin voces · película en HTML vivo con música sintetizada",
+   "poster": "films/osw-01-hombros-de-gigantes-es/poster.jpg",
+   "sha256": "be316e67431ab3b7a276bd72d5c341c85de3569fc1ca5ccabe29e187d46851b1",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0",
+   "offline": true
+  },
+  {
    "slug": "telefono-enchiridion-2027-es",
    "address": "æ://motion_pictures/telefono-enchiridion-2027-es",
    "title": "Usar el teléfono como enchiridion en 2027",
