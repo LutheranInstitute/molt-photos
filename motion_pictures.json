@@ -160,6 +160,26 @@
    "offline": true
   },
   {
+   "slug": "osw-02-duplica-un-space-es",
+   "series": "OSW",
+   "episode": 2,
+   "address": "æ://motion_pictures/osw-02-duplica-un-space-es",
+   "kind": "live-html",
+   "title": "OSW · 02 · Duplicá un Space",
+   "subtitle": "Serie OSW · 02. El primer paso del manifiesto 2027: duplicá un Space en Hugging Face. Tu propia copia en minutos, una prueba que podés correr y algo que podés enseñar. Reto de 15 minutos.",
+   "duration": 60.0,
+   "language": "es-419",
+   "cast": [],
+   "manifest": "films/osw-02-duplica-un-space-es/manifest.json",
+   "page": "films/osw-02-duplica-un-space-es/",
+   "cast_note": "sin voces · película en HTML vivo con música sintetizada",
+   "poster": "films/osw-02-duplica-un-space-es/poster.jpg",
+   "sha256": "663a0a6cf1558056b68718fac6591a85fd7ddf818bb01c5ec5c9d11080264cdf",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0",
+   "offline": true
+  },
+  {
    "slug": "osw-01-hombros-de-gigantes-es",
    "address": "æ://motion_pictures/osw-01-hombros-de-gigantes-es",
    "kind": "live-html",
@@ -175,7 +195,9 @@
    "sha256": "be316e67431ab3b7a276bd72d5c341c85de3569fc1ca5ccabe29e187d46851b1",
    "approved_by_principal": false,
    "license": "CC-BY-4.0",
-   "offline": true
+   "offline": true,
+   "series": "OSW",
+   "episode": 1
   },
   {
    "slug": "telefono-enchiridion-2027-es",
