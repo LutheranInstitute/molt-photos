@@ -1,0 +1,58 @@
+{
+ "format": "ae.sala.config/0.1",
+ "_doc": "La identidad de tu sala en un solo archivo. Cambiá estos valores en tu fork; tools/make_film.py y tools/build.py los leen. Después de cambiar colores corré: python3 tools/build.py brand",
+ "sala": {
+  "name": "æ://motion_pictures",
+  "domain": "molt.photos",
+  "public_url": "https://molt.photos/",
+  "mirror": "https://lutheraninstitute.github.io/molt-photos/",
+  "repo": "https://github.com/LutheranInstitute/molt-photos",
+  "address_prefix": "æ://motion_pictures/",
+  "principal": "Yael Méndez",
+  "principal_short": "Yael"
+ },
+ "mark": "æ",
+ "colors": {
+  "paper": "#f3eee3",
+  "ink": "#111111",
+  "mute": "#5d5a54",
+  "y": "#f0be28",
+  "b": "#2864d2",
+  "g": "#32a050",
+  "film_paper": "#F3EEE3",
+  "film_ink": "#1A1816",
+  "rubric": "#961E18"
+ },
+ "fonts": {
+  "title": "fonts/NimbusSansNarrow-Bold.otf",
+  "mono": "fonts/JetBrainsMono.ttf"
+ },
+ "voices": {
+  "tts": "tiny-voca-latam",
+  "tts_url": "https://github.com/LutheranInstitute/tiny-voca-latam",
+  "accent": "es-419",
+  "speed": 1.15,
+  "cast": {
+   "waetz": {"name": "wætz", "speaker": "M2", "semitones": 2.0},
+   "asimov": {"name": "Asimov", "speaker": "F2", "semitones": -1.5}
+  }
+ },
+ "final_card": {
+  "tag": "#MOTIONPICTURES",
+  "lines": ["LUTHERAN INSTITUTE", "æ://motion_pictures"],
+  "seconds": 2.5
+ },
+ "license": {
+  "film": "CC-BY-4.0",
+  "label": "CC BY 4.0",
+  "film_url": "https://creativecommons.org/licenses/by/4.0/",
+  "code": "GPL-3.0-or-later"
+ },
+ "film_spec": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "lufs": -16,
+  "max_bytes": 3000000
+ }
+}

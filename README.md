@@ -88,7 +88,35 @@ No empieces de cero (es la película [`tu-sala-es`](https://lutheraninstitute.gi
 4. Tu película: copia una carpeta `films/<slug>/` existente (video.mp4, poster.jpg, captions.*.vtt, manifest.json, index.html) y cámbiala.
 5. Regístrala en [`motion_pictures.json`](motion_pictures.json) y en la cartelera de `index.html`, y sube la versión `V` de [`sw.js`](sw.js) para que los teléfonos vean el cambio.
 
-**Límites conocidos (honestos):** [`tools/build.py`](tools/build.py) y los `tools/film_*.py` leen rutas de `/workspace` del taller, así que **fallan en un fork** (`FileNotFoundError`, probado). La marca está repartida en varios archivos (aún no hay un archivo de configuración) y el render del video ocurre fuera del repo. Por ahora, el camino de un fork es editar a mano.
+**Antes** había que editar todo a mano; ahora hay un camino con comandos: mirá la sección siguiente.
+
+### Hacé tu propia película en 15 minutos
+
+Necesitás `git`, Python 3.10+, Node 18+ y `ffmpeg` (con `rubberband` si podés; si no, el tono se hace con otro filtro). Todo corre en tu CPU, **$0**, sin GPU ni servicios pagos.
+
+1. Hacé **fork** de este repo y cloná tu fork. Al lado (en la misma carpeta padre) cloná las voces:
+   ```bash
+   git clone https://github.com/<tu-usuario>/molt-photos.git
+   git clone https://github.com/LutheranInstitute/tiny-voca-latam.git
+   (cd tiny-voca-latam/tools && npm install)
+   cd molt-photos && pip install -r requirements.txt
+   ```
+   La primera vez, la voz baja el modelo tiny-voca-es (~21 MB, Apache-2.0) de Hugging Face.
+2. Poné tu marca en **un solo archivo**, [`sala.config.json`](sala.config.json): nombre de la sala, dominio, colores, tipografías, voces (`speaker` y `semitones` de cada personaje), tarjeta final y licencia. Aplicá los colores con `python3 tools/build.py brand`.
+3. Escribí tu guion copiando [`examples/hola-sala-es/script.json`](examples/hola-sala-es/script.json): `slug`, `title`, `tag` y `lines` (cada línea con `who`, `es`, y si querés `say` fonético y `en`). Alterná las voces.
+4. Hacé la película:
+   ```bash
+   python3 tools/make_film.py examples/hola-sala-es/script.json
+   ```
+   Sale en `build/<slug>/`: `video.mp4` (1080×1920, 30 fps, −16 LUFS), `captions.es.vtt` (y `.en.vtt` si pusiste `en`), `poster.png/.jpg` y `film.json`. Los **subtítulos salen siempre**, del texto del guion. Mirá el video antes de seguir.
+5. Publicala en tu sala:
+   ```bash
+   python3 tools/build.py add build/<slug>
+   git add films/<slug> motion_pictures.json index.html sw.js && git commit -m "película <slug>" && git push
+   ```
+   `add` escribe `films/<slug>/` (video, póster, subtítulos, `manifest.json` con su SHA-256, página), la suma arriba en `motion_pictures.json` y en la cartelera, y sube la versión de `sw.js`. No toca las otras películas. Si activaste Pages (paso 2 de arriba), en un minuto la ves en `https://<tu-usuario>.github.io/molt-photos/films/<slug>/`.
+
+Cada película sale con `approved_by_principal: false`: vos decidís cuándo un corte queda aprobado. Los `tools/film_*.py` son las películas del taller del Instituto (leen rutas de su taller); para un fork, el camino es `make_film.py` + `build.py add`. El final con æ dude en neón y la tarjeta Biblia del Oso necesitan recursos del Instituto que no están en este repo; `make_film.py` cierra con una tarjeta simple tomada de `final_card`.
 
 ### Principios
 
@@ -171,7 +199,7 @@ Per-film scripts live in [`tools/`](tools/) (`film_*.py`); [`tools/build.py`](to
 4. Your film: copy an existing `films/<slug>/` folder (video.mp4, poster.jpg, captions.*.vtt, manifest.json, index.html) and change it.
 5. List it in [`motion_pictures.json`](motion_pictures.json) and in the `index.html` listing, and bump the `V` version in [`sw.js`](sw.js) so phones pick up the change.
 
-**Known gaps (honest):** [`tools/build.py`](tools/build.py) and `tools/film_*.py` read the workshop's `/workspace` paths, so they **fail in a fork** (`FileNotFoundError`, tested). Branding is spread over several files (no config file yet) and video rendering happens outside the repo. For now, a fork is edited by hand.
+**Now with commands (fork-safe):** set your brand in [`sala.config.json`](sala.config.json) (`python3 tools/build.py brand`), clone [tiny-voca-latam](https://github.com/LutheranInstitute/tiny-voca-latam) next to your fork and run `npm install` in its `tools/`, `pip install -r requirements.txt`, then `python3 tools/make_film.py examples/hola-sala-es/script.json` (writes `build/<slug>/`: 9:16 MP4 at −16 LUFS, VTT captions from the script, posters, `film.json`) and `python3 tools/build.py add build/<slug>` (publishes into `films/<slug>/`, `motion_pictures.json`, the listing and `sw.js`). Step-by-step in Spanish: «Hacé tu propia película en 15 minutos». `tools/film_*.py` remain the Institute workshop's own film scripts.
 
 ### Principles
 

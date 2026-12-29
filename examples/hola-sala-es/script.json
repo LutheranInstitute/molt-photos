@@ -1,0 +1,15 @@
+{
+ "_doc": "Guion de ejemplo (~15 s). who = waetz | asimov (sala.config.json → voices.cast). es = subtítulo y texto en pantalla; say = lo que lee la voz (escribí fonético las palabras en inglés, p. ej. «guít jab»); en = subtítulo en inglés (opcional). Alterná las voces.",
+ "slug": "hola-sala-es",
+ "title": "Hola, sala",
+ "subtitle": "Película de ejemplo: un guion, dos voces y subtítulos, hecha en tu propia computadora.",
+ "tag": "#HOLASALA",
+ "language": "es-419",
+ "lines": [
+  {"who": "waetz", "es": "¡Hola! Esta es tu propia sala de cine.", "en": "Hi! This is your own movie theater."},
+  {"who": "asimov", "es": "Escribís un guion y la máquina pone las voces.", "en": "You write a script and the machine adds the voices."},
+  {"who": "waetz", "es": "Un comando, y sale tu película con subtítulos.", "en": "One command, and out comes your film with captions."},
+  {"who": "asimov", "es": "Vos decidís qué se publica.", "en": "You decide what gets published."}
+ ],
+ "sources": []
+}
