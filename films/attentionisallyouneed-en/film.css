@@ -1,0 +1,35 @@
+/* #attentionisallyouneed · Yael Méndez · code MIT · fonts SIL OFL 1.1 (assets/fonts/) */
+@font-face{font-family:"JetBrains Mono";src:url("assets/fonts/JetBrainsMono.woff2") format("woff2");font-weight:100 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Space Grotesk";src:url("assets/fonts/space-grotesk-latin-500-normal.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Space Grotesk";src:url("assets/fonts/space-grotesk-latin-700-normal.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
+:root{--gr:#00ff9d;--fg:#e8fff6;--gd:#ffc24a;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--fg:#e8fff6}}
+:root[data-theme="dark"]{--fg:#e8fff6}
+html,body{height:100%;margin:0;background:#000;overflow:hidden}
+body{display:flex;align-items:center;justify-content:center;font-family:"Space Grotesk",system-ui,sans-serif;color:var(--fg);-webkit-user-select:none;user-select:none}
+#stage{position:relative;overflow:hidden;background:#000}
+#c{position:absolute;inset:0;width:100%;height:100%}
+.cue{position:absolute;left:0;right:0;text-align:center;opacity:0;padding:0 6%;line-height:1.25;pointer-events:none;text-shadow:0 0 calc(var(--u)*2) #000}
+.top{top:9%}.mid{top:38%}.bot{bottom:5%}.chap{top:5.2%;font:700 calc(var(--u)*2.8) "JetBrains Mono",monospace;letter-spacing:.2em;color:var(--gd)}
+#btns{position:absolute;left:3%;right:3%;top:1.4%;display:flex;gap:1.2%;z-index:3;flex-wrap:wrap}
+#btns button{font:500 calc(var(--u)*2.4) "JetBrains Mono",monospace;letter-spacing:.06em;background:rgba(6,16,18,.45);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#bfeff0;border:1px solid rgba(61,240,255,.35);border-radius:99px;padding:.35em .9em;cursor:pointer;white-space:nowrap}#btns button.on{color:#000;background:var(--gr);border-color:var(--gr)}#btns .sp{flex:1}
+.p1{top:15%}.p2{top:19.5%}.p3{top:24%}.p4{top:28.5%}.uri{font:700 calc(var(--u)*4.2) "JetBrains Mono",ui-monospace,monospace;text-shadow:0 0 calc(var(--u)*3) currentColor}.c1{color:#3df0ff}.c2{color:#dff6ff}.c3{color:#ffc24a}.c4{color:#00ff9d}
+.hash{font:700 calc(var(--u)*5) "JetBrains Mono",ui-monospace,monospace;color:var(--gr);text-shadow:0 0 calc(var(--u)*3) rgba(0,255,157,.6)}
+.h2{font:700 calc(var(--u)*5) "JetBrains Mono",ui-monospace,monospace;color:var(--gd);text-shadow:0 0 calc(var(--u)*3) rgba(255,194,74,.5)}
+.sm{font:400 calc(var(--u)*3.4) "JetBrains Mono",ui-monospace,monospace;color:#9fdde0}
+.big{font:700 calc(var(--u)*9.5) "Space Grotesk",system-ui,sans-serif;line-height:1.04;letter-spacing:-.02em}
+.end{font-size:calc(var(--u)*10.5);background:linear-gradient(100deg,#e8fff6 20%,var(--gd) 80%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
+#scrim{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,.85),rgba(0,0,0,.2) 75%);opacity:0;pointer-events:none}
+#fade{position:absolute;inset:0;background:#000;opacity:1;pointer-events:none}
+#bar{position:absolute;left:0;bottom:0;height:3px;background:var(--gr);width:0;opacity:.7}
+#hint{position:absolute;right:3%;bottom:.8%;font:400 calc(var(--u)*2.6) "JetBrains Mono",monospace;color:#6aa;opacity:.6}
+button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+#mark{position:absolute;left:50%;top:21%;width:calc(var(--u)*20);margin-left:calc(var(--u)*-10);opacity:0;pointer-events:none}
+#basic{display:none;max-width:42em;margin:0 auto;padding:18px 15px 40px;font:16px/1.5 Arial,sans-serif;color:#edf4eb}
+#basic a{color:#f7ce74}#basic h1{font-size:1.5em;margin:.4em 0;word-break:break-word}#basic ol{list-style:none;padding:0}#basic li{padding:10px 0;border-top:1px solid #38483d}#basic small{color:#b9c8bd}#basic .rail{font:12px monospace;color:#9fdde0;border-bottom:1px solid #495750;padding-bottom:8px}
+
+/* OSW: no-JS basic mode without an inline <noscript><style> (CSP self-only) */
+html:not(.js) #stage{display:none}html:not(.js) #basic{display:block}html:not(.js) body{display:block!important;overflow:auto!important;height:auto!important}html:not(.js){overflow:auto!important;height:auto!important}
+.mt{margin-top:2.5vmin}.gold{color:#ffc24a}
+html.export #btns,html.export #hint,html.export #bar{display:none}
+#basic .osw{margin-top:1.5em;border-top:1px solid #38483d;padding-top:10px}

@@ -1,0 +1,416 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "kind": "live-html",
+ "slug": "attentionisallyouneed-en",
+ "address": "æ://motion_pictures/attentionisallyouneed-en",
+ "public_view": "https://lutheraninstitute.github.io/molt-photos/films/attentionisallyouneed-en/",
+ "public_view_note": "molt.photos todavía no apunta a la sala (DNS sin configurar); la vista pública es GitHub Pages.",
+ "title": "#attentionisallyouneed — American Engineering",
+ "subtitle": "Film de Yael en HTML vivo (three.js): texto → tokens, píxeles → parches, MCP abre herramientas, cambia la señal y aparece el Internet de los Agentes. EN/ES.",
+ "duration": 38.0,
+ "language": "en",
+ "languages_live": [
+  "en",
+  "es"
+ ],
+ "live": {
+  "page": "index.html",
+  "code": [
+   "film.js",
+   "film.css",
+   "boot.js",
+   "assets/three.min.js"
+  ],
+  "engine": "three.js r128 (WebGL), vendored",
+  "clock": "determinista, T = 38 s, frame(t) dibuja cualquier instante desde t",
+  "prng": "mulberry32 (semilla 20261229)",
+  "stage": "9:16, unidad --u = ancho/100, devicePixelRatio ≤ 2",
+  "basic_mode": "texto completo en el HTML (ES/EN), visible sin JavaScript o sin WebGL",
+  "reduced_motion": "prefers-reduced-motion: sin reproducción automática; imagen fija del cierre (t = 35 s), tocar para reproducir",
+  "audio": "WebAudio sintetizado (pad + blips), apagado hasta que la persona toca 🔊",
+  "record": "● rec: MediaRecorder sobre un canvas 720×1280 + audio, MP4 si el navegador lo admite, si no WebM; ↓ guarda con un enlace de descarga normal (blob:)",
+  "source": "{ } source: descarga un único HTML autocontenido (página + css + js + three.js + fuentes en línea), como el archivo original"
+ },
+ "offline": true,
+ "osw_rule": "Lo nuestro funciona con todos los sistemas OSW: todos los archivos en esta carpeta, sin CDN, sin APIs de un solo proveedor, CSP solo 'self'.",
+ "osw_changes": [
+  "three.js r128 desde cdnjs → assets/three.min.js (MIT, con licencia)",
+  "Google Fonts → assets/fonts/*.woff2 (OFL, con avisos)",
+  "<style>/<script> en línea → film.css / film.js / boot.js (CSP 'self')",
+  "<noscript><style> → clase html.js (boot.js)",
+  "2 atributos style en cues → clases .mt y .gold (el grabador dibuja .gold en dorado como en pantalla)",
+  "imagen data: del modo básico → assets/ball.webp",
+  "window.claude.use('downloads') → enlaces de descarga blob: + <a download>",
+  "prefers-reduced-motion añadido",
+  "las texturas de canvas esperan a que carguen las fuentes (máx. 2,5 s)",
+  "?export=1 expone frame(t) y renderAudio() para renderizar video.mp4",
+  "línea de licencias/enlaces al pie del modo básico",
+  "meta claude:search → meta description (mismo texto)"
+ ],
+ "original": {
+  "file": "_attentionisallyouneed _ American Engineering.html",
+  "sha256": "fa5e260fd539d08cb35790cdd2a475de91c381fe06fdb79c3b3171a944ee54d7",
+  "bytes": 37325,
+  "note": "Diseño, texto, escenas y sonido sin cambios."
+ },
+ "files": {
+  "assets/LICENSE-three.txt": "7dddf7c5b8fd10ee654db8857d75d104b5557889aa5a91fc4ca545ea7c07062f",
+  "assets/ball.webp": "88ae7814612d06acc0ba1926d29dad0032b3fb0006b1304a250a1cfce29364ef",
+  "assets/fonts/JetBrainsMono.woff2": "38b8113dbcf42e705b243e5df6f3becf7633e7459a1b620fe04ca05bf1d8f9fe",
+  "assets/fonts/OFL-JetBrainsMono.txt": "b2fe5e8987594e9ffd1d2ca52a2f5d73eb8335243893c5d6254b5ad69269591d",
+  "assets/fonts/OFL-SpaceGrotesk.txt": "c6dec685825f73b18c20926fddc65e8315642e12986f15db0699170940a09efc",
+  "assets/fonts/space-grotesk-latin-500-normal.woff2": "9105c6ab2d4daeff1f0aa487ea33f02dc68cd1fc469aab6c4917877f241deab7",
+  "assets/fonts/space-grotesk-latin-700-normal.woff2": "33d055773b9cbf6fa9efb87dde5eb1605dcf24de375a1ed578d103219dabd095",
+  "assets/three.min.js": "9274bbcec8d96168626c732b5d31c775aa8cfb7eaa0599bec0c175908a2c1ce2",
+  "boot.js": "400a4b14f57d28b7ceab4102fc2a1a3cf8bb6e9bc420aa3fc5b22052478d056a",
+  "captions.en.vtt": "4a8777cec6dab8cdcbaba3061fc687869955e1f5792caa56ce899643d57626e0",
+  "captions.es.vtt": "5a0963d712f88af8d3bf4d5ece5b15bfd845e3d36939c1957ae3c64256e3ab4f",
+  "film.css": "55c025b0ea01774bc8e1eadeb89ffd4251336d16a2dab1b0b80ee33f984b1d66",
+  "film.js": "67a18d5845e498f2fe5bab2ee9c0d90081fc044f08be18e40e75bc180a71b488",
+  "index.html": "62de15db84e64c6b4cef60c855994c065db33e6bc63e905a674c7d029a2fdb5b",
+  "poster.jpg": "65948e6337af26e80a041c136ed90901de70635db7dbb4412a9213938cee40a3",
+  "poster.png": "7018823ac1a457ea45b031588e16dc470b5a397818c24e7eb1e562e8608b0b38",
+  "video.mp4": "d6b1ec8feb90b645a4be4d9bd91f96ffbadab163584b72d8bf6bdfd77acdb4d0"
+ },
+ "video": {
+  "file": "video.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "bytes": 3001792,
+  "container": "mp4/h264+aac",
+  "loudness_lufs": -16.0,
+  "rendered": "Playwright headless (SwiftShader WebGL): ATT.frame(i/30) para i = 0…1139 → captura 1080×1920 → x264; audio = el mismo grafo WebAudio en OfflineAudioContext 48 kHz + ganancia + alimiter → −16 LUFS. Una pasada de 38 s (la página hace bucle). Sin botones ni barra, como el grabador de la página."
+ },
+ "poster": "poster.jpg",
+ "poster_png": "poster.png",
+ "poster_from": "póster de Yael (PNG 941×1672) escalado a 1080×1920 y 720×1280",
+ "captions": {
+  "en": "captions.en.vtt",
+  "es": "captions.es.vtt"
+ },
+ "captions_note": "Sin narración: los VTT son el texto en pantalla (EN de Yael; ES del diccionario ES de la propia página).",
+ "scenes": [
+  {
+   "start": 0,
+   "end": 4,
+   "id": "title",
+   "chapter": "#attentionisallyouneed"
+  },
+  {
+   "start": 4,
+   "end": 11,
+   "id": "tokens",
+   "chapter": "01 / TOKENS"
+  },
+  {
+   "start": 11,
+   "end": 18,
+   "id": "patches",
+   "chapter": "02 / PATCHES"
+  },
+  {
+   "start": 18,
+   "end": 24.5,
+   "id": "protocols",
+   "chapter": "03 / PROTOCOLS"
+  },
+  {
+   "start": 24.5,
+   "end": 27.5,
+   "id": "senal",
+   "chapter": "04 / SEÑAL"
+  },
+  {
+   "start": 27.5,
+   "end": 33,
+   "id": "internet-of-agents",
+   "chapter": "05 / INTERNET OF AGENTS"
+  },
+  {
+   "start": 33,
+   "end": 38,
+   "id": "end",
+   "chapter": "06 / OPENSOURCEWARE"
+  }
+ ],
+ "script": [
+  {
+   "n": 1,
+   "start": 0.3,
+   "end": 3.9,
+   "position": "mid",
+   "text": {
+    "en": "#attentionisallyouneed",
+    "es": "#attentionisallyouneed"
+   }
+  },
+  {
+   "n": 2,
+   "start": 1.6,
+   "end": 3.9,
+   "position": "bot",
+   "text": {
+    "en": "it’s a vision model world.",
+    "es": "es un mundo de modelos de visión."
+   }
+  },
+  {
+   "n": 3,
+   "start": 4.2,
+   "end": 11,
+   "position": "chap",
+   "text": {
+    "en": "01 / TOKENS",
+    "es": "01 / TOKENS"
+   }
+  },
+  {
+   "n": 4,
+   "start": 4.6,
+   "end": 10.8,
+   "position": "top",
+   "text": {
+    "en": "text → tokens LLMs transform text to tokens.",
+    "es": "texto → tokens Los LLM convierten texto en tokens."
+   }
+  },
+  {
+   "n": 5,
+   "start": 8.2,
+   "end": 10.8,
+   "position": "bot",
+   "text": {
+    "en": "#allyouneedisattention",
+    "es": "#allyouneedisattention"
+   }
+  },
+  {
+   "n": 6,
+   "start": 11.2,
+   "end": 18,
+   "position": "chap",
+   "text": {
+    "en": "02 / PATCHES",
+    "es": "02 / PATCHES"
+   }
+  },
+  {
+   "n": 7,
+   "start": 11.5,
+   "end": 17.8,
+   "position": "top",
+   "text": {
+    "en": "pixels → patches → tokens",
+    "es": "píxeles → parches → tokens"
+   }
+  },
+  {
+   "n": 8,
+   "start": 13,
+   "end": 17.8,
+   "position": "bot",
+   "text": {
+    "en": "vision models read the world in patches.",
+    "es": "los modelos de visión leen el mundo en parches."
+   }
+  },
+  {
+   "n": 9,
+   "start": 18.2,
+   "end": 24.5,
+   "position": "chap",
+   "text": {
+    "en": "03 / PROTOCOLS",
+    "es": "03 / PROTOCOLS"
+   }
+  },
+  {
+   "n": 10,
+   "start": 18.5,
+   "end": 24.2,
+   "position": "top",
+   "text": {
+    "en": "#mcp",
+    "es": "#mcp"
+   }
+  },
+  {
+   "n": 11,
+   "start": 19,
+   "end": 24.2,
+   "position": "p1",
+   "text": {
+    "en": "ftp:// · file transfer",
+    "es": "ftp:// · transferencia de archivos"
+   }
+  },
+  {
+   "n": 12,
+   "start": 19.9,
+   "end": 24.2,
+   "position": "p2",
+   "text": {
+    "en": "https:// · web",
+    "es": "https:// · web"
+   }
+  },
+  {
+   "n": 13,
+   "start": 20.8,
+   "end": 24.2,
+   "position": "p3",
+   "text": {
+    "en": "mcp:// · a2a",
+    "es": "mcp:// · a2a"
+   }
+  },
+  {
+   "n": 14,
+   "start": 22,
+   "end": 24.2,
+   "position": "p4",
+   "text": {
+    "en": "æ:/// · human intent",
+    "es": "æ:/// · intención humana"
+   }
+  },
+  {
+   "n": 15,
+   "start": 24.7,
+   "end": 27.5,
+   "position": "chap",
+   "text": {
+    "en": "04 / SEÑAL",
+    "es": "04 / SEÑAL"
+   }
+  },
+  {
+   "n": 16,
+   "start": 24.8,
+   "end": 27.3,
+   "position": "top",
+   "text": {
+    "en": "Cambia de señal. No de control.>_æ:",
+    "es": "Cambia de señal. No de control.>_æ:"
+   }
+  },
+  {
+   "n": 17,
+   "start": 27.7,
+   "end": 33,
+   "position": "chap",
+   "text": {
+    "en": "05 / INTERNET OF AGENTS",
+    "es": "05 / INTERNET OF AGENTS"
+   }
+  },
+  {
+   "n": 18,
+   "start": 27.9,
+   "end": 33,
+   "position": "top",
+   "text": {
+    "en": "#internetofagents The Internet of Things never arrived. The Internet of Agents is already here.",
+    "es": "#internetofagents El Internet de las Cosas nunca llegó. El Internet de los Agentes ya está aquí."
+   }
+  },
+  {
+   "n": 19,
+   "start": 30.4,
+   "end": 33,
+   "position": "bot",
+   "text": {
+    "en": "#agenticengineering",
+    "es": "#agenticengineering"
+   }
+  },
+  {
+   "n": 20,
+   "start": 33.4,
+   "end": 37.6,
+   "position": "mid",
+   "text": {
+    "en": "American Engineering.",
+    "es": "American Engineering."
+   }
+  },
+  {
+   "n": 21,
+   "start": 33.6,
+   "end": 37.6,
+   "position": "chap",
+   "text": {
+    "en": "06 / OPENSOURCEWARE",
+    "es": "06 / OPENSOURCEWARE"
+   }
+  },
+  {
+   "n": 22,
+   "start": 34.6,
+   "end": 37.6,
+   "position": "bot",
+   "text": {
+    "en": "#attentionisallyouneed #allyouneedisattention #mcp #agenticengineering #internetofagents @yaelmendez · æ://motion-pictures",
+    "es": "#attentionisallyouneed #allyouneedisattention #mcp #agenticengineering #internetofagents @yaelmendez · æ://motion-pictures"
+   }
+  }
+ ],
+ "cast": [],
+ "cast_note": "sin voces: film propio de Yael, sin wætz ni Asimov; sin tarjeta Biblia del Oso (excepción: es su film terminado, tal cual)",
+ "license": {
+  "status": "pending Yael",
+  "note": "El archivo original no declara licencia. Propuesta por defecto de la sala: código MIT, contenido CC BY 4.0 — pendiente de confirmar con Yael.",
+  "film": "CC-BY-4.0 (pending Yael)",
+  "code": "MIT (pending Yael): index.html, film.js, film.css, boot.js",
+  "third_party": {
+   "three.js r128": "MIT © 2010-2021 three.js authors (assets/LICENSE-three.txt)",
+   "JetBrains Mono": "SIL OFL 1.1 © 2020 The JetBrains Mono Project Authors (assets/fonts/OFL-JetBrainsMono.txt)",
+   "Space Grotesk": "SIL OFL 1.1 © 2020 The Space Grotesk Project Authors (assets/fonts/OFL-SpaceGrotesk.txt; latin subset via @fontsource/space-grotesk 6.0.1)"
+  },
+  "attribution": "#attentionisallyouneed — American Engineering · Yael Méndez (@yaelmendez) · æ://motion_pictures"
+ },
+ "credits": {
+  "film": "Yael Méndez (@yaelmendez): dirección, diseño, código, texto, sonido y póster",
+  "osw_edition": "Hark (agente) para Yael Méndez: archivos locales, CSP, descargas, movimiento reducido, render del MP4 · $0",
+  "engine": "three.js r128 (MIT)",
+  "fonts": "JetBrains Mono, Space Grotesk (SIL OFL 1.1)",
+  "score": "sintetizada en film.js (WebAudio)"
+ },
+ "sources": [
+  {
+   "what": "película completa (HTML de un solo archivo, 38 s, three.js r128) y póster",
+   "credit": "Yael Méndez",
+   "received": "2026-12-28"
+  }
+ ],
+ "sha256": "d6b1ec8feb90b645a4be4d9bd91f96ffbadab163584b72d8bf6bdfd77acdb4d0",
+ "approved_by_principal": true,
+ "approval": "Yael, «Si», 2026-12-28 (film propio de Yael, terminado; pidió añadirlo a la sala)",
+ "receipt": {
+  "emoji": "📟",
+  "license": {
+   "status": "pending Yael",
+   "note": "El archivo original no declara licencia. Propuesta por defecto de la sala: código MIT, contenido CC BY 4.0 — pendiente de confirmar con Yael.",
+   "film": "CC-BY-4.0 (pending Yael)",
+   "code": "MIT (pending Yael): index.html, film.js, film.css, boot.js",
+   "third_party": {
+    "three.js r128": "MIT © 2010-2021 three.js authors (assets/LICENSE-three.txt)",
+    "JetBrains Mono": "SIL OFL 1.1 © 2020 The JetBrains Mono Project Authors (assets/fonts/OFL-JetBrainsMono.txt)",
+    "Space Grotesk": "SIL OFL 1.1 © 2020 The Space Grotesk Project Authors (assets/fonts/OFL-SpaceGrotesk.txt; latin subset via @fontsource/space-grotesk 6.0.1)"
+   },
+   "attribution": "#attentionisallyouneed — American Engineering · Yael Méndez (@yaelmendez) · æ://motion_pictures"
+  },
+  "sha256": "d6b1ec8feb90b645a4be4d9bd91f96ffbadab163584b72d8bf6bdfd77acdb4d0",
+  "sha256_of": "video.mp4",
+  "approved_by_principal": true,
+  "principal": "Yael Méndez",
+  "rules": [
+   "Evidence ≠ Authority: Yael decide.",
+   "Lo nuestro funciona con todos los sistemas OSW.",
+   "Many agents. One principal. HUMAN://ROOT."
+  ],
+  "created": "2026-12-28",
+  "built_by": "Yael Méndez · edición OSW por Hark (agent)"
+ }
+}
