@@ -17,6 +17,8 @@ main,footer{max-width:1080px;margin:0 auto;padding:0 18px}
 .addr{flex:1;min-width:0;font-size:13px;font-weight:700;display:flex;flex-wrap:wrap;column-gap:6px}
 .addr .dot{color:var(--mute)}
 .pr{font-size:12px;color:var(--mute);white-space:nowrap}
+.pg{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;border:var(--line) solid var(--ink);background:#00f3ff;font:700 13px "Mono",ui-monospace,monospace;text-decoration:none;white-space:nowrap}
+.pg:focus-visible,.pg:hover{outline:4px solid var(--y);outline-offset:2px}
 .kick{font-size:13px;color:var(--mute);margin:22px 0 8px}
 .hero h1{font-size:clamp(64px,22vw,168px)}
 .lede{font-size:17px;max-width:40em;margin:14px 0 10px}

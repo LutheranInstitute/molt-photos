@@ -20,12 +20,12 @@ Regenerar: `python3 scripts/proofs_index.py` · verificar: `python3 scripts/proo
 | OSW-11 | approved_by_principal es false hasta que Yael apruebe el corte final. Si es true, el manifiesto trae la evi… | static | [authority.md](authority.md) |
 | OSW-12 | motion_pictures.json es JSON válido, films es una lista, cada entrada tiene slug y page, y no hay dos slug… | static | [integrity.md](integrity.md) |
 | OSW-13 | No existe CNAME: no hay dominio propio hasta que Yael apunte el DNS de molt.photos. | static | [integrity.md](integrity.md) |
-| OSW-14 | Control de pantalla de solo lectura: un agente muestra y señala, nunca hace clic por la persona, y deja un… | none: no implementado. En main (999dc8f) no existe ?agent ni verbos de agente; lo único que existe es la superficie de exportación de specs/viewport.md (?export=1, frame(t), setLang, renderAudio) y un recibo por película (<section id="recibo">), no por paso. Queda declarado como promesa pendiente hasta que Yael lo apruebe y exista código y prueba. | [authority.md](authority.md) |
+| OSW-14 | Pægr sella cada aprobación: approved_by_principal: true vale solo si approvals/<slug>.json verifica (recibo… | static (sello + recibo por aprobación, check_osw.py); browser (/paegr/: recibo con WASM y sin WASM, descarga, 0 pedidos a otros orígenes, 2026-12-29); none (control de pantalla de solo lectura para agentes, recibo por paso de specs/viewport.md: sin implementar) | [authority.md](authority.md) |
 
 ## Archivos de prueba
 
 - [access.md](access.md) · Prueba · para cualquiera · método: static + browser + none · checks: OSW-5 captions ES+EN; OSW-6 viewport meta; OSW-7 basic mode without JS; OSW-8 prefers-reduced-motion
-- [authority.md](authority.md) · Prueba · autoridad · método: static + none · checks: OSW-11 approval honest
+- [authority.md](authority.md) · Prueba · autoridad · método: static + browser + none · checks: OSW-11 approval honest; OSW-14 approval sealed by Pægr
 - [integrity.md](integrity.md) · Prueba · integridad · método: static · checks: OSW-0 folder exists; OSW-10 manifest parses; OSW-10 sha256 match; OSW-12 motion_pictures.json valid; OSW-12 unique ids; OSW-13 no CNAME
 - [licences.md](licences.md) · Prueba · licencias · método: static · checks: OSW-9 licence beside vendored
 - [offline.md](offline.md) · Prueba · fuera de línea · método: static + browser · checks: OSW-4 sw.js SHELL paths exist; OSW-4 sala registers sw.js
@@ -40,5 +40,19 @@ Regenerar: `python3 scripts/proofs_index.py` · verificar: `python3 scripts/proo
 - `zacapamericana-05-puente-de-coronado` · OSW-1 no other-origin loads · Same as zacapamericana-01: linked video from the Hugging Face Space, CSP media-src widened.
 - `zacapamericana-06-la-luz-que-llevamos` · OSW-1 no other-origin loads · Same as zacapamericana-01: linked video from the Hugging Face Space, CSP media-src widened.
 - `(sala)` · OSW-9 licence beside vendored · OPEN FINDING: fonts/JetBrainsMono.ttf and fonts/NimbusSansNarrow-Bold.otf (sala shell) have no licence text beside them. JetBrains Mono is OFL-1.1; the Nimbus Sans Narrow licence (URW) must be confirmed before a file is added. Left for Yael, not fixed in this PR.
+- `zacapamericana-01-ruta-al-atlantico` · OSW-14 approval sealed by Pægr · aprobada antes de Pægr · «Ambos» (Yael Méndez, 2026-12-28). Sin recibo Pægr; Yael puede sellarla en /paegr/ si quiere.
+- `zacapamericana-02-ruta-sinozacapaneca` · OSW-14 approval sealed by Pægr · aprobada antes de Pægr · «Ambos» (Yael Méndez, 2026-12-28). Sin recibo Pægr; Yael puede sellarla en /paegr/ si quiere.
+- `zacapamericana-03-japoneco-zacapones-tokio` · OSW-14 approval sealed by Pægr · aprobada antes de Pægr · «Ambos» (Yael Méndez, 2026-12-28). Sin recibo Pægr; Yael puede sellarla en /paegr/ si quiere.
+- `zacapamericana-04-santorini` · OSW-14 approval sealed by Pægr · aprobada antes de Pægr · «Ambos» (Yael Méndez, 2026-12-28). Sin recibo Pægr; Yael puede sellarla en /paegr/ si quiere.
+- `zacapamericana-05-puente-de-coronado` · OSW-14 approval sealed by Pægr · aprobada antes de Pægr · «Ambos» (Yael Méndez, 2026-12-28). Sin recibo Pægr; Yael puede sellarla en /paegr/ si quiere.
+- `zacapamericana-06-la-luz-que-llevamos` · OSW-14 approval sealed by Pægr · aprobada antes de Pægr · «Ambos» (Yael Méndez, 2026-12-28). Sin recibo Pægr; Yael puede sellarla en /paegr/ si quiere.
+- `attentionisallyouneed-en` · OSW-14 approval sealed by Pægr · aprobada antes de Pægr · Yael, «Si», 2026-12-28 (film propio de Yael, terminado; pidió añadirlo a la sala). Sin recibo Pægr; Yael puede sellarla en /paegr/ si quiere.
+- `luxar-ae-space-es` · OSW-14 approval sealed by Pægr · aprobada antes de Pægr · approved_by Yael Méndez, approved_at 2026-12-19T14:58:00-06:00; el manifiesto no guarda sus palabras. Sin recibo Pægr; Yael puede sellarla en /paegr/ si quiere.
+- `tu-sala-es` · OSW-14 approval sealed by Pægr · aprobada antes de Pægr · approved_by Yael Méndez, approved_at 2026-12-19T14:58:00-06:00; el manifiesto no guarda sus palabras. Sin recibo Pægr; Yael puede sellarla en /paegr/ si quiere.
+- `ola-abierta-emprende-es` · OSW-14 approval sealed by Pægr · aprobada antes de Pægr · approved_by Yael Méndez, approved_at 2026-12-19T14:58:00-06:00; el manifiesto no guarda sus palabras. Sin recibo Pægr; Yael puede sellarla en /paegr/ si quiere.
+- `origin-flight-es` · OSW-14 approval sealed by Pægr · aprobada antes de Pægr · approved_by Yael Méndez, approved_at 2026-12-19T14:58:00-06:00; el manifiesto no guarda sus palabras. Sin recibo Pægr; Yael puede sellarla en /paegr/ si quiere.
+- `aguanta-ae-dude-es` · OSW-14 approval sealed by Pægr · aprobada antes de Pægr · approved_by Yael Méndez, approved_at 2026-12-19T14:58:00-06:00; el manifiesto no guarda sus palabras. Sin recibo Pægr; Yael puede sellarla en /paegr/ si quiere.
+- `opensourceware-since-1517-es` · OSW-14 approval sealed by Pægr · aprobada antes de Pægr · approved_by Yael Méndez, approved_at 2026-12-19T14:58:00-06:00; el manifiesto no guarda sus palabras. Sin recibo Pægr; Yael puede sellarla en /paegr/ si quiere.
+- `clillc-es` · OSW-14 approval sealed by Pægr · aprobada antes de Pægr · approved_by Yael Méndez, approved_at 2026-12-19T14:58:00-06:00; el manifiesto no guarda sus palabras. Sin recibo Pægr; Yael puede sellarla en /paegr/ si quiere.
 
 Una excepción es un hallazgo conocido, no una prueba aprobada. Yael decide.

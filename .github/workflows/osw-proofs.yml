@@ -16,5 +16,7 @@ jobs:
           python-version: "3.12"
       - name: check_osw (static OSW promises, every film in motion_pictures.json)
         run: python3 scripts/check_osw.py -v
+      - name: proofs/status.json and the /paegr/ basic list are generated and current
+        run: python3 scripts/check_osw.py --status-check
       - name: proofs index is generated and current
         run: python3 scripts/proofs_index.py --check

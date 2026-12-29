@@ -2,6 +2,8 @@
 """check_osw.py · static OSW checks for æ://motion_pictures (molt-photos).
 
 Stdlib only. Run from anywhere:  python3 scripts/check_osw.py [--json]
+  --status        write proofs/status.json and the basic (no-JS) list in paegr/index.html
+  --status-check  exit 1 if either is stale (CI)
 Every check has an id that matches a promise in specs/osw.md (OSW-n).
 A finding listed in proofs/exemptions.json is reported as EXEMPT (with its
 reason) instead of FAIL. Exit code 1 if any FAIL remains.
@@ -23,6 +25,7 @@ TEXT_EXT = (".html", ".htm", ".css", ".js", ".mjs")
 FONT_EXT = (".woff2", ".woff", ".ttf", ".otf")
 
 results = []  # dicts: film, check, status, detail
+SHAS = {}  # film -> manifest_sha (authority keys removed)
 
 
 def add(film, check, ok, detail=""):
@@ -42,6 +45,72 @@ def other_origin(url):
     if u.scheme in ("http", "https") or url.strip().startswith("//"):
         return (u.hostname or "").lower() not in SELF_HOSTS
     return False
+
+
+# ---------- Pægr approvals (OSW-14) ----------
+AUTH_KEYS = ("approved_by_principal", "approval", "approved_by", "approved_at")
+APPROVAL_FORMAT = "ae.osw.approval/0.1"
+SEAL_CHECK = "OSW-14 approval sealed by Pægr"
+GRANDFATHER = "aprobada antes de Pægr"
+PAEGR_PIN = {  # vendor/paegr/ · LutheranInstitute/paegr main d30f2b0 (PÆGR 0.4.0)
+    "paegr.js": "a431658ac04ea08078299bb7119bbffbba83b5599cbb461c323dbe4b1d716fdf",
+    "paegr_core.wasm": "993746538cb58058658b0de1c4a04874c1a3f19975faf98a79ff239527abfa4d",
+}
+
+
+def js_json(o):
+    """JSON.stringify(o) byte for byte (key order kept, no spaces, non-ASCII as is)."""
+    return json.dumps(o, ensure_ascii=False, separators=(",", ":"))
+
+
+def manifest_sha(m):
+    """SHA-256 of the manifest without its authority keys (sorted keys, compact JSON).
+    Flipping approved_by_principal does not change it; any other edit does. Integral floats count as ints,
+    so re-saving the manifest with another JSON tool (Python or JS) keeps the same hash."""
+    def norm(v):  # 2.0 and 2 are the same number in JSON (JS writes 2); keep the hash tool-independent
+        if isinstance(v, float) and v.is_integer():
+            return int(v)
+        if isinstance(v, dict):
+            return {k: norm(x) for k, x in v.items()}
+        if isinstance(v, list):
+            return [norm(x) for x in v]
+        return v
+    core = norm({k: v for k, v in m.items() if k not in AUTH_KEYS})
+    return hashlib.sha256(json.dumps(core, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode()).hexdigest()
+
+
+def verify_receipt(r):
+    """PAEGR.verify(r).ok in Python: sha256(prev + "|" + JSON.stringify(r without hash/uri/ae))."""
+    c = {k: v for k, v in r.items() if k not in ("hash", "uri", "ae")}
+    return hashlib.sha256((str(r.get("prev")) + "|" + js_json(c)).encode()).hexdigest() == r.get("hash")
+
+
+def check_approval(film, msha):
+    """None if approvals/<film>.json is absent, else (ok, detail)."""
+    p = os.path.join(ROOT, "approvals", film + ".json")
+    if not os.path.exists(p):
+        return None
+    try:
+        a = json.load(open(p, encoding="utf-8"), object_pairs_hook=dict)
+        r = a["receipt"]
+        probs = []
+        if a.get("format") != APPROVAL_FORMAT:
+            probs.append(f"format ≠ {APPROVAL_FORMAT}")
+        if a.get("film") != film or r.get("film") != film:
+            probs.append("film id does not match")
+        if a.get("manifest_sha256") != msha or r.get("manifest_sha256") != msha:
+            probs.append("manifest_sha256 does not match the manifest as committed")
+        if r.get("tier") != "æ2" or r.get("authority") != "principal · human hold":
+            probs.append("receipt is not an æ2 human hold")
+        if not str(a.get("words", "")).strip() or a.get("words") != r.get("words"):
+            probs.append("words empty or not the sealed words")
+        if a.get("t") != r.get("t"):
+            probs.append("timestamp differs from the receipt")
+        if not verify_receipt(r):
+            probs.append("receipt hash does not verify")
+        return (not probs, "; ".join(probs) or f"sello Pægr verificado · {r.get('ae', '')}")
+    except Exception as e:  # noqa: BLE001
+        return (False, f"approvals/{film}.json unreadable: {e}")
 
 
 # ---------- loadable references (not citation links) ----------
@@ -230,12 +299,23 @@ def check_film(film, folder, entry):
         add(film, "OSW-5 captions ES+EN", not caps, "missing " + ", ".join(caps) if caps else "")
 
     appr = m.get("approved_by_principal")
-    evidence = any(k in m for k in ("approval", "approved_by", "approved_at"))
+    msha = manifest_sha(m)
+    SHAS[film] = msha
+    seal = check_approval(film, msha)
+    evidence = any(k in m for k in ("approval", "approved_by", "approved_at")) or bool(seal and seal[0])
     ok = appr is False or (appr is True and evidence)
     if entry.get("approved_by_principal") not in (None, appr):
         ok = False
     add(film, "OSW-11 approval honest", ok,
         "" if ok else f"approved_by_principal={appr!r} evidence={evidence} index={entry.get('approved_by_principal')!r}")
+
+    # OSW-14: approved_by_principal true only with a verifying Pægr approval (approvals/<film>.json)
+    if seal is not None:
+        add(film, SEAL_CHECK, seal[0], seal[1] + ("" if appr is True or not seal[0] else " · falta approved_by_principal: true"))
+    elif appr is True:
+        add(film, SEAL_CHECK, False, f"approved_by_principal true without approvals/{film}.json")
+    else:
+        add(film, SEAL_CHECK, True, "espera la firma de Yael")
 
     probs = check_licences(film, folder)
     add(film, "OSW-9 licence beside vendored", not probs, "; ".join(probs))
@@ -261,7 +341,8 @@ def check_repo(index):
     add(film, "OSW-13 no CNAME", not os.path.exists(os.path.join(ROOT, "CNAME")), "CNAME present" if os.path.exists(os.path.join(ROOT, "CNAME")) else "")
     # sala shell: own pages scanned like a film
     bad, novp = [], []
-    for rel in ["index.html", "assets/sala.css", "assets/sala.js", "sw.js"]:
+    for rel in ["index.html", "assets/sala.css", "assets/sala.js", "sw.js", "paegr/index.html", "paegr/paegr-tv.css",
+                "paegr/paegr-tv.js", "paegr/r/index.html", "paegr/r/verify.js", "vendor/paegr/paegr.js"]:
         p = os.path.join(ROOT, rel)
         if os.path.exists(p):
             b, parser = scan_text(p, rel)
@@ -282,7 +363,16 @@ def check_repo(index):
     reg = "serviceWorker" in open(os.path.join(ROOT, "assets/sala.js"), encoding="utf-8").read()
     add(film, "OSW-4 sala registers sw.js", reg, "" if reg else "assets/sala.js does not register a service worker")
     probs = check_licences(film, os.path.join(ROOT, "fonts")) + check_licences(film, os.path.join(ROOT, "assets"))
+    vd = os.path.join(ROOT, "vendor", "paegr")
+    if not os.path.exists(os.path.join(vd, "LICENSE")):
+        probs.append("vendor/paegr/: no LICENSE beside PÆGR")
     add(film, "OSW-9 licence beside vendored", not probs, "; ".join(probs))
+    bad = [n for n, h in PAEGR_PIN.items() if not os.path.exists(os.path.join(vd, n)) or sha256(os.path.join(vd, n)) != h]
+    add(film, "OSW-10 vendor/paegr pinned", not bad, ("differs from pin: " + ", ".join(bad)) if bad else "PÆGR 0.4.0 · d30f2b0")
+    slugs = {f.get("slug") for f in films}
+    ad = os.path.join(ROOT, "approvals")
+    orphan = [n for n in sorted(os.listdir(ad)) if n.endswith(".json") and n[:-5] not in slugs] if os.path.isdir(ad) else []
+    add(film, SEAL_CHECK, not orphan, ("approvals for unknown films: " + ", ".join(orphan)) if orphan else "approvals/ ↔ motion_pictures.json")
     return films
 
 
@@ -308,6 +398,8 @@ def main():
         if k not in used:
             results.append({"film": k[0], "check": k[1], "status": "FAIL",
                             "detail": "stale exemption: this check passes now (or does not exist); remove it from proofs/exemptions.json"})
+    if "--status" in sys.argv or "--status-check" in sys.argv:
+        sys.exit(write_status(films, check="--status-check" in sys.argv))
     if "--json" in sys.argv:
         print(json.dumps(results, ensure_ascii=False, indent=1))
     else:
@@ -318,6 +410,83 @@ def main():
         c = {s: sum(r["status"] == s for r in results) for s in ("PASS", "FAIL", "EXEMPT")}
         print(f"\ncheck_osw: {len(films)} films · {c['PASS']} pass · {c['EXEMPT']} exempt · {c['FAIL']} fail")
     sys.exit(1 if any(r["status"] == "FAIL" for r in results) else 0)
+
+
+STATUS = os.path.join(ROOT, "proofs", "status.json")
+PAGE = os.path.join(ROOT, "paegr", "index.html")
+BEGIN, END = "<!-- status:begin · generated by scripts/check_osw.py --status -->", "<!-- status:end -->"
+LABEL = {"paso": "✓ pasó", "espera": "● espera tu firma", "fallo": "✗ falló", "exenta": "⊘ exenta"}
+
+
+def build_status(films):
+    out = []
+    for f in films:
+        sid = f.get("slug")
+        rs = [r for r in results if r["film"] == sid]
+        fails = [{"check": r["check"], "detail": r["detail"]} for r in rs if r["status"] == "FAIL"]
+        exem = [{"check": r["check"], "reason": r.get("reason", "")} for r in rs if r["status"] == "EXEMPT"]
+        seal = [r for r in rs if r["check"] == SEAL_CHECK]
+        sealed = bool(seal) and seal[0]["status"] == "PASS" and "sello Pægr verificado" in seal[0]["detail"]
+        appr = None
+        try:
+            page = (f.get("page") or f"films/{sid}/").rstrip("/")
+            appr = json.load(open(os.path.join(ROOT, page, "manifest.json"), encoding="utf-8")).get("approved_by_principal")
+        except Exception:  # noqa: BLE001
+            pass
+        grand = [e for e in exem if e["check"] == SEAL_CHECK and e["reason"].startswith(GRANDFATHER)]
+        other = [e for e in exem if e not in grand]
+        state = "fallo" if fails else "exenta" if other else "espera" if appr is not True else "paso"
+        out.append({"id": sid, "title": f.get("title", sid), "page": f.get("page") or f"films/{sid}/", "state": state,
+                    "checks": {"passed": sum(r["status"] == "PASS" for r in rs), "total": len(rs)},
+                    "exempt": exem, "failures": fails, "approved_by_principal": appr, "sealed_by_paegr": sealed,
+                    "grandfathered": bool(grand), "manifest_sha256": SHAS.get(sid)})
+    sala = [r for r in results if r["film"] == "(sala)"]
+    count = {k: sum(x["state"] == k for x in out) for k in ("paso", "espera", "fallo", "exenta")}
+    return {"format": "ae.osw.status/0.1",
+            "note": "Generated by scripts/check_osw.py --status; CI fails if stale. Evidence ≠ authority: Yael decides.",
+            "manifest_sha256": "sha256 of manifest.json without approved_by_principal/approval/approved_by/approved_at, sorted keys, compact JSON",
+            "counts": count,
+            "sala": {"passed": sum(r["status"] == "PASS" for r in sala), "total": len(sala),
+                     "exempt": [{"check": r["check"], "reason": r.get("reason", "")} for r in sala if r["status"] == "EXEMPT"],
+                     "failures": [{"check": r["check"], "detail": r["detail"]} for r in sala if r["status"] == "FAIL"]},
+            "films": out}
+
+
+def esc(t):
+    return str(t).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
+
+
+def basic_block(st):
+    c = st["counts"]
+    li = []
+    for x in st["films"]:
+        why = "; ".join([e["reason"] for e in x["exempt"]] + [e["check"] + ": " + e["detail"] for e in x["failures"]])
+        li.append(f'<li class="st-{x["state"]}"><b>{LABEL[x["state"]]}</b> · <a href="../{esc(x["page"])}">{esc(x["title"])}</a>'
+                  f' <span class="n">{x["checks"]["passed"]}/{x["checks"]["total"]}</span>'
+                  + (f'<br><small>{esc(why)}</small>' if why else "") + "</li>")
+    return (f'{BEGIN}\n<p class="counts" id="counts">✓ {c["paso"]} pasó · ● {c["espera"]} espera tu firma · ✗ {c["fallo"]} falló · ⊘ {c["exenta"]} exenta</p>\n'
+            f'<ol class="status" id="status">\n' + "\n".join(li) + f"\n</ol>\n{END}")
+
+
+def write_status(films, check=False):
+    st = build_status(films)
+    js = json.dumps(st, ensure_ascii=False, indent=1) + "\n"
+    page = open(PAGE, encoding="utf-8").read() if os.path.exists(PAGE) else ""
+    i, j = page.find(BEGIN), page.find(END)
+    newpage = page[:i] + basic_block(st) + page[j + len(END):] if i >= 0 and j > i else page
+    if check:
+        stale = []
+        if not os.path.exists(STATUS) or open(STATUS, encoding="utf-8").read() != js:
+            stale.append("proofs/status.json")
+        if i < 0 or j < i or newpage != page:
+            stale.append("paegr/index.html basic list")
+        print("status: stale → run python3 scripts/check_osw.py --status: " + ", ".join(stale) if stale else "status: current", st["counts"])
+        return 1 if stale else 0
+    open(STATUS, "w", encoding="utf-8").write(js)
+    if newpage != page:
+        open(PAGE, "w", encoding="utf-8").write(newpage)
+    print("wrote proofs/status.json + paegr/index.html basic list", st["counts"])
+    return 0
 
 
 if __name__ == "__main__":
