@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob:; media-src 'self' blob:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>OSW · 02 · Duplicá un Space · æ://motion_pictures</title>
+<meta name="description" content="Serie OSW · 02. El primer paso del manifiesto 2027: duplicá un Space en Hugging Face. No empieces de cero: tu propia copia en minutos, una prueba que podés correr y algo que podés enseñar.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="film.css">
+<script src="film.js" defer></script>
+</head>
+<body>
+<header class="top">
+<a class="back" href="../../index.html">← sala</a>
+<span class="addr">&gt;_ æ://motion_pictures/osw-02-duplica-un-space-es</span>
+</header>
+
+<main>
+<div class="player">
+<div id="stage" class="stage" role="img" aria-label="OSW · 02 · Duplicá un Space · película en vivo; tocá para pausar">
+<canvas id="cv" width="1080" height="1920"></canvas>
+<div id="bar" class="bar" aria-hidden="true"></div>
+</div>
+<p id="cues" class="sr" aria-live="polite"></p>
+<div class="ctl" role="toolbar" aria-label="controles">
+<button type="button" id="b-play" aria-label="reproducir">▶</button>
+<button type="button" id="b-sound">♪ sonido: no</button>
+<span class="seg"><button type="button" id="b-es" aria-pressed="true">ES</button><button type="button" id="b-en" aria-pressed="false">EN</button></span>
+<button type="button" id="b-src">{ } fuente</button>
+<button type="button" id="b-rec">● grabar</button>
+<button type="button" id="b-basic">modo básico</button>
+</div>
+<p class="dl"><a id="dl" hidden>⬇</a> <span id="note" hidden></span></p>
+<p class="dl"><a href="video.mp4" download>⬇ video.mp4</a> · <a href="captions.es.vtt">es.vtt</a> · <a href="captions.en.vtt">en.vtt</a> · <a href="manifest.json">manifest.json</a></p>
+<section id="src" class="src" hidden>
+<h2>{ } fuente</h2>
+<p>Esta página es la película. Descargá los archivos, cambiá las tablas <code>SCENES</code> y <code>CUES</code> en <code>film.js</code> y tenés tu propia película. · <a href="index.html" download>index.html</a> · <a href="film.js" download>film.js</a> · <a href="film.css" download>film.css</a> · <a href="https://github.com/LutheranInstitute/molt-photos/tree/main/films/osw-02-duplica-un-space-es">forkeame en GitHub</a></p>
+<pre id="srctext"></pre>
+</section>
+</div>
+
+<article id="basic" class="basic">
+<p class="kick">Modo básico · la película completa en texto (sin JavaScript, sin GPU)</p>
+<p class="kick">Serie OSW · 02</p>
+<h1>Duplicá un Space</h1>
+<p class="lede">El primer paso del manifiesto 2027. 60 s · 9:16 · es-419 (EN con el botón). Taller: <a href="https://commandprompt-ae-package.static.hf.space/">commandprompt-ae-package<wbr>.static.hf.space</a> (Space <a href="https://huggingface.co/spaces/CommandPrompt/ae-package">CommandPrompt/<wbr>ae-package</a>).</p>
+<ol class="chapters">
+<li><h2>01 / NO EMPIECES DE CERO</h2><p>No empieces de cero. Tu propia copia, en minutos. El original queda intacto.</p><p class="pic">Una tarjeta «æ.store · CommandPrompt/ae-package» y, por un arco dorado, su copia «tu-usuario/ae-package».</p></li>
+<li><h2>02 / ABRÍ EL SPACE</h2><p>Abrí el Space y entrá con tu cuenta. Arriba a la derecha: los tres puntos → <b>Duplicate this Space</b>.</p><p class="pic">Una ventana de línea con <code>huggingface.co/spaces/CommandPrompt/ae-package</code>; el menú muestra «Duplicate this Space» y «Clone repository». Dibujado según la documentación de Hugging Face.</p></li>
+<li><h2>03 / ELEGÍ</h2><p>Elegí dueño, nombre y visibilidad. Viene privado por defecto. Un Space estático es gratis.</p><p class="pic">Formulario ilustrativo dibujado a mano: Owner, Space name, Visibility (Private, por defecto), Hardware (CPU basic, gratis), botón «Duplicate Space».</p></li>
+<li><h2>04 / TU COPIA</h2><p>Ya es tuyo: un repo git con sus archivos. Cada commit reconstruye tu Space.</p><p class="pic">Archivos: .gitattributes, README.md, app.mjs, index.html, inspector.mjs, sample.æ, style.css.</p></li>
+<li><h2>05 / PROBÁ</h2><p>Una prueba que podés correr: <b>Probar ejemplo .æ</b> → los digests coinciden.</p><p class="pic">Resultado real del Space original (2026-12-28): «sample.æ · osw.ae/0.2» · Vista previa: «Root and payload digests match» · Firma: ABSENT · Autoridad humana: NONE · 0 · SHA-256 94243d47<wbr>5a279687<wbr>1f4160be<wbr>c481debf<wbr>c740f285<wbr>0ec1b1e9<wbr>267697c4<wbr>05e2c2d8.</p></li>
+<li><h2>06 / LA REGLA</h2><p>La regla de la clase: 1 tu propia copia · 2 una prueba que podés correr · 3 algo que podés enseñar.</p><p><i>Inspeccionar no otorga autoridad.</i></p></li>
+<li><h2>07 / RETO · 15 MIN</h2><p>Reto: 15 minutos. 1 duplicá el Space · 2 tocá «Probar ejemplo .æ» · 3 cambiá una línea · 4 enseñáselo a alguien.</p></li>
+<li><h2>PRÓXIMO · 03</h2><p>Próximo episodio: 03 · <b>Forkeá en GitHub</b>.</p></li>
+<li><h2>Final</h2><p>æ dude (neón) · después el emblema L:// del Instituto Luterano Latinoamericano, como marcas separadas.</p><p><b>#opensourceware</b> · Lutheran Institute · <i>æ://motion_pictures</i></p></li>
+</ol>
+<details>
+<summary>English</summary>
+<p>OSW Series · 02 · Duplicate a Space — first step of the 2027 manifesto. 01 / DON'T START FROM ZERO — Your own copy, in minutes. The original stays intact. 02 / OPEN THE SPACE — Open the Space and sign in. Top right: ··· → Duplicate this Space. 03 / CHOOSE — Choose owner, name and visibility. It is private by default. A static Space is free. 04 / YOUR COPY — It's yours: a git repo with its files. Every commit rebuilds your Space. 05 / TEST — A test you can run: Try sample .æ → the digests match. 06 / THE RULE — your own copy · a test you can run · something you can teach. Inspecting never grants authority. 07 / CHALLENGE · 15 MIN — duplicate the Space · tap «Try sample .æ» · change one line · teach it to someone. NEXT · 03 — Fork on GitHub. (English translation by Hark, pending Yael's review.)</p>
+</details>
+<h2>Fuentes</h2>
+<ul class="credits">
+<li>Pasos de duplicación: <a href="https://huggingface.co/docs/hub/spaces-overview#duplicating-a-space">Hugging Face · Spaces Overview · Duplicating a Space</a> (leído 2026-12-28): tres puntos arriba a la derecha → «Duplicate this Space»; dueño, nombre, visibilidad (privado por defecto), hardware (CPU Basic por defecto); los Spaces estáticos son gratis.</li>
+<li>Taller: README y archivos del Space <a href="https://huggingface.co/spaces/CommandPrompt/ae-package">CommandPrompt/<wbr>ae-package</a> (estático, público), sección «Learn by making a copy».</li>
+</ul>
+<h2>Créditos y licencias</h2>
+<ul class="credits">
+<li>Dirección y palabras: Yael Méndez (principal), del manifiesto pedagógico 2027. Corte sin aprobar: <code>approved_by_principal: false</code> — Evidence ≠ Authority.</li>
+<li>Construcción: Hark (agente) para Yael Méndez · Canvas 2D + WebAudio · $0, sin GPU ni servicios pagos.</li>
+<li>Contenido: CC BY 4.0 · Código (film.js, film.css, index.html): MIT.</li>
+<li>æ dude (neón) © Yael Méndez · Lutheran Institute (CC BY 4.0). Emblema L:// · Instituto Luterano Latinoamericano.</li>
+<li>Hugging Face y su interfaz son de Hugging Face; aquí solo se dibujan en línea para enseñar, sin capturas de pantalla.</li>
+<li>Tipografías incluidas (SIL OFL 1.1): EB Garamond (The EB Garamond Project Authors), JetBrains Mono (The JetBrains Mono Project Authors) · <a href="assets/fonts/OFL-EBGaramond.txt">OFL EB Garamond</a> · <a href="assets/fonts/OFL-JetBrainsMono.txt">OFL JetBrains Mono</a>.</li>
+<li>Música: sintetizada en el navegador (WebAudio), sin archivos de audio.</li>
+<li>Funciona sin conexión: todos los archivos están en esta carpeta; ningún CDN.</li>
+</ul>
+</article>
+</main>
+</body>
+</html>

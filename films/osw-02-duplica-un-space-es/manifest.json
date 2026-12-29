@@ -1,0 +1,460 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "kind": "live-html",
+ "slug": "osw-02-duplica-un-space-es",
+ "address": "æ://motion_pictures/osw-02-duplica-un-space-es",
+ "public_view": "https://lutheraninstitute.github.io/molt-photos/films/osw-02-duplica-un-space-es/",
+ "public_view_note": "molt.photos todavía no apunta a la sala (DNS sin configurar); la vista pública es GitHub Pages.",
+ "title": "OSW · 02 · Duplicá un Space",
+ "subtitle": "Serie OSW · 02. El primer paso del manifiesto 2027: duplicá un Space en Hugging Face. Tu propia copia en minutos, una prueba que podés correr y algo que podés enseñar. Reto de 15 minutos.",
+ "duration": 60.0,
+ "language": "es-419",
+ "languages_live": [
+  "es",
+  "en"
+ ],
+ "live": {
+  "page": "index.html",
+  "code": [
+   "film.js",
+   "film.css"
+  ],
+  "clock": "determinista, T = 60 s, frame(t) dibuja cualquier instante desde t",
+  "prng": "mulberry32 (semilla 42)",
+  "stage": "9:16, unidad --u = ancho/100, devicePixelRatio ≤ 2",
+  "basic_mode": "texto completo en el HTML, visible sin JavaScript ni GPU",
+  "reduced_motion": "prefers-reduced-motion: las líneas aparecen enteras, sin parpadeo ni reproducción automática",
+  "audio": "WebAudio sintetizado, apagado hasta que la persona toca ♪",
+  "record": "● grabar: MediaRecorder sobre el canvas + la música, MP4 si el navegador lo admite, si no WebM, con enlace de descarga simple",
+  "source": "{ } fuente: la página muestra y descarga su propio código"
+ },
+ "offline": true,
+ "osw_rule": "Lo nuestro funciona con todos los sistemas OSW: todos los archivos en esta carpeta, sin CDN, sin APIs de un solo proveedor, CSP solo 'self'.",
+ "files": {
+  "assets/L-emblema-crema.png": "48a93db94e679520fb06e926e7c843cf0d465f4a4074907013b5c852cbf0c1d9",
+  "assets/ae-dude-neon.png": "e525a606b45a10446bcf7ff249eb67d1d1cfa096a35462d1730679ba2a021b2d",
+  "assets/fonts/EBGaramond-Italic.woff2": "1d0ad0cc60ce1002c50b5d8f2ac6a269d664f7b97955cdfa2953448b4aa8ea0a",
+  "assets/fonts/EBGaramond-Regular.woff2": "a10877b2c1d5409f7e284763343fb1cb7d235e6985ff4e75954c8a88b02c53b4",
+  "assets/fonts/JetBrainsMono.woff2": "38b8113dbcf42e705b243e5df6f3becf7633e7459a1b620fe04ca05bf1d8f9fe",
+  "assets/fonts/OFL-EBGaramond.txt": "0985066662eb755ed3683ae5482a81a9195b49ce3f7e165cc2388b3dbece7dd7",
+  "assets/fonts/OFL-JetBrainsMono.txt": "07a0dae55c50dda2ddf676dd5104fbbe8548d7be4dc8e97feb4aac05aee4b4a0",
+  "assets/icon.svg": "c053fd8caf0a6c1198882489cdac5606ecc4d00261834748b991769d51f55fc6",
+  "captions.en.vtt": "7b4de3cb5a137dca0bae4429b2a1c195cca1f7d1de27e2909ee4693c1546f58b",
+  "captions.es.vtt": "7199d4758a786c2ac53a67bb2c28fb9382f2cef2da728f3792477ad1fd59908b",
+  "film.css": "e782124aa0637224adcd59fbaf7d00ee2969f6cd46128b9e161f569cdf732b87",
+  "film.js": "533280a6070d96a45bc4592f8ee19b4126f57f9e33e59b57393e4a6a5f92ab9f",
+  "index.html": "73241cc3b5b97d7fd6d19bac591f935bdb3ad9a82485a5c155f69ad1fec88a0e",
+  "poster.jpg": "54fb312904b822205edd27a1381001c3eab97154e910bedce4093f780c6b07ed",
+  "poster.png": "1cb080671f814e96b5c266ad78e7541092a133740676763e94bdf13d811e4632",
+  "video.mp4": "663a0a6cf1558056b68718fac6591a85fd7ddf818bb01c5ec5c9d11080264cdf"
+ },
+ "video": {
+  "file": "video.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "bytes": 2299763,
+  "container": "mp4/h264+aac",
+  "loudness_lufs": -16.0,
+  "rendered": "Playwright headless: frame(i/30) para i = 0…1799 → PNG → x264 crf 28 -tune animation; audio OfflineAudioContext 48 kHz + 8.4 dB + alimiter 0.84"
+ },
+ "poster": "poster.jpg",
+ "poster_png": "poster.png",
+ "poster_from": "frame(3.8)",
+ "series": "OSW",
+ "episode": 2,
+ "captions": {
+  "es": "captions.es.vtt",
+  "en": "captions.en.vtt"
+ },
+ "scenes": [
+  {
+   "start": 0,
+   "end": 4.5,
+   "id": "title",
+   "chapter": {
+    "es": "",
+    "en": ""
+   }
+  },
+  {
+   "start": 4.5,
+   "end": 10.5,
+   "id": "zero",
+   "chapter": {
+    "es": "01 / NO EMPIECES DE CERO",
+    "en": "01 / DON'T START FROM ZERO"
+   }
+  },
+  {
+   "start": 10.5,
+   "end": 17.5,
+   "id": "open",
+   "chapter": {
+    "es": "02 / ABRÍ EL SPACE",
+    "en": "02 / OPEN THE SPACE"
+   }
+  },
+  {
+   "start": 17.5,
+   "end": 24.5,
+   "id": "form",
+   "chapter": {
+    "es": "03 / ELEGÍ",
+    "en": "03 / CHOOSE"
+   }
+  },
+  {
+   "start": 24.5,
+   "end": 31,
+   "id": "copy",
+   "chapter": {
+    "es": "04 / TU COPIA",
+    "en": "04 / YOUR COPY"
+   }
+  },
+  {
+   "start": 31,
+   "end": 38,
+   "id": "test",
+   "chapter": {
+    "es": "05 / PROBÁ",
+    "en": "05 / TEST"
+   }
+  },
+  {
+   "start": 38,
+   "end": 43.5,
+   "id": "rule",
+   "chapter": {
+    "es": "06 / LA REGLA",
+    "en": "06 / THE RULE"
+   }
+  },
+  {
+   "start": 43.5,
+   "end": 49.5,
+   "id": "dare",
+   "chapter": {
+    "es": "07 / RETO · 15 MIN",
+    "en": "07 / CHALLENGE · 15 MIN"
+   }
+  },
+  {
+   "start": 49.5,
+   "end": 52.5,
+   "id": "next",
+   "chapter": {
+    "es": "PRÓXIMO · 03",
+    "en": "NEXT · 03"
+   }
+  },
+  {
+   "start": 52.5,
+   "end": 56.2,
+   "id": "aedude",
+   "chapter": {
+    "es": "",
+    "en": ""
+   }
+  },
+  {
+   "start": 56.2,
+   "end": 60,
+   "id": "card",
+   "chapter": {
+    "es": "",
+    "en": ""
+   }
+  }
+ ],
+ "script": [
+  {
+   "n": 1,
+   "start": 0.4,
+   "end": 4.2,
+   "position": "title",
+   "html": "Duplicá<br><i>un Space</i>",
+   "text": {
+    "es": "Duplicá un Space",
+    "en": "Duplicate a Space"
+   }
+  },
+  {
+   "n": 2,
+   "start": 4.9,
+   "end": 10.2,
+   "position": "top",
+   "html": "No empieces de cero.",
+   "text": {
+    "es": "No empieces de cero.",
+    "en": "Don't start from zero."
+   }
+  },
+  {
+   "n": 3,
+   "start": 6,
+   "end": 10.2,
+   "position": "bot",
+   "html": "Tu propia copia, en minutos.<br><i>El original queda intacto.</i>",
+   "text": {
+    "es": "Tu propia copia, en minutos. El original queda intacto.",
+    "en": "Your own copy, in minutes. The original stays intact."
+   }
+  },
+  {
+   "n": 4,
+   "start": 10.9,
+   "end": 17.2,
+   "position": "top",
+   "html": "Abrí el Space y entrá con tu cuenta.",
+   "text": {
+    "es": "Abrí el Space y entrá con tu cuenta.",
+    "en": "Open the Space and sign in."
+   }
+  },
+  {
+   "n": 5,
+   "start": 12.6,
+   "end": 17.2,
+   "position": "bot",
+   "html": "Arriba a la derecha: <b>···</b> → <b>Duplicate this Space</b>",
+   "text": {
+    "es": "Arriba a la derecha: ··· → Duplicate this Space",
+    "en": "Top right: ··· → Duplicate this Space"
+   }
+  },
+  {
+   "n": 6,
+   "start": 17.9,
+   "end": 24.2,
+   "position": "top",
+   "html": "Elegí dueño, nombre y visibilidad.",
+   "text": {
+    "es": "Elegí dueño, nombre y visibilidad.",
+    "en": "Choose owner, name and visibility."
+   }
+  },
+  {
+   "n": 7,
+   "start": 19.6,
+   "end": 24.2,
+   "position": "bot",
+   "html": "Viene <b>privado</b> por defecto.<br>Un Space estático es gratis.",
+   "text": {
+    "es": "Viene privado por defecto. Un Space estático es gratis.",
+    "en": "It is private by default. A static Space is free."
+   }
+  },
+  {
+   "n": 8,
+   "start": 24.9,
+   "end": 30.7,
+   "position": "top",
+   "html": "Ya es tuyo: un repo git con sus archivos.",
+   "text": {
+    "es": "Ya es tuyo: un repo git con sus archivos.",
+    "en": "It's yours: a git repo with its files."
+   }
+  },
+  {
+   "n": 9,
+   "start": 26.6,
+   "end": 30.7,
+   "position": "bot",
+   "html": "Cada commit reconstruye tu Space.",
+   "text": {
+    "es": "Cada commit reconstruye tu Space.",
+    "en": "Every commit rebuilds your Space."
+   }
+  },
+  {
+   "n": 10,
+   "start": 31.4,
+   "end": 37.7,
+   "position": "top",
+   "html": "Una prueba que podés correr:",
+   "text": {
+    "es": "Una prueba que podés correr:",
+    "en": "A test you can run:"
+   }
+  },
+  {
+   "n": 11,
+   "start": 33.4,
+   "end": 37.7,
+   "position": "bot",
+   "html": "<b>Probar ejemplo .æ</b> → los digests coinciden.",
+   "text": {
+    "es": "Probar ejemplo .æ → los digests coinciden.",
+    "en": "Try sample .æ → the digests match."
+   }
+  },
+  {
+   "n": 12,
+   "start": 38.4,
+   "end": 43.2,
+   "position": "top",
+   "html": "La regla de la clase",
+   "text": {
+    "es": "La regla de la clase",
+    "en": "The class rule"
+   }
+  },
+  {
+   "n": 13,
+   "start": 40.6,
+   "end": 43.2,
+   "position": "bot",
+   "html": "<i>Inspeccionar no otorga autoridad.</i>",
+   "text": {
+    "es": "Inspeccionar no otorga autoridad.",
+    "en": "Inspecting never grants authority."
+   }
+  },
+  {
+   "n": 14,
+   "start": 43.9,
+   "end": 49.2,
+   "position": "top",
+   "html": "Reto: 15 minutos.",
+   "text": {
+    "es": "Reto: 15 minutos.",
+    "en": "Challenge: 15 minutes."
+   }
+  },
+  {
+   "n": 15,
+   "start": 49.8,
+   "end": 52.3,
+   "position": "top",
+   "html": "Próximo episodio",
+   "text": {
+    "es": "Próximo episodio",
+    "en": "Next episode"
+   }
+  },
+  {
+   "n": 16,
+   "start": 50.2,
+   "end": 52.3,
+   "position": "bot",
+   "html": "03 · <b>Forkeá en GitHub</b>",
+   "text": {
+    "es": "03 · Forkeá en GitHub",
+    "en": "03 · Fork on GitHub"
+   }
+  },
+  {
+   "n": 17,
+   "start": 56.9,
+   "end": 60,
+   "position": "card",
+   "html": "<b>#opensourceware</b><br>Lutheran Institute<br><i>æ://motion_pictures</i>",
+   "text": {
+    "es": "#opensourceware Lutheran Institute æ://motion_pictures",
+    "en": "#opensourceware Lutheran Institute æ://motion_pictures"
+   }
+  }
+ ],
+ "script_note": "Película sin narración: texto en pantalla en español (voseo) basado en el manifiesto 2027 de Yael; la traducción EN es de Hark, pendiente de revisión de Yael. Las etiquetas de la interfaz de Hugging Face quedan en inglés, como en el sitio.",
+ "cast": [],
+ "cast_note": "sin voces: wætz y Asimov no participan en este film (excepción al formato de la sala; Yael pidió un film en HTML vivo con música sintetizada)",
+ "license": {
+  "film": "CC-BY-4.0",
+  "film_url": "https://creativecommons.org/licenses/by/4.0/",
+  "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+  "attribution": "OSW · 02 · Duplicá un Space · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+  "code": "MIT (film.js, film.css, index.html de esta carpeta)",
+  "fonts": "SIL OFL 1.1: EB Garamond (The EB Garamond Project Authors), JetBrains Mono (The JetBrains Mono Project Authors); avisos en assets/fonts/",
+  "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+  "emblem": "L:// · Instituto Luterano Latinoamericano"
+ },
+ "credits": {
+  "direction": "Yael Méndez (principal; palabras y brief; corte sin aprobar)",
+  "build": "Hark (agente), $0: Canvas 2D + WebAudio, sin GPU ni servicios pagos",
+  "ae_dude": "æ dude © Yael Méndez · Lutheran Institute (CC BY 4.0)",
+  "emblem": "L:// Instituto Luterano Latinoamericano",
+  "fonts": "EB Garamond, JetBrains Mono (SIL OFL 1.1)",
+  "score": "sintetizada en film.js (WebAudio)"
+ },
+ "sha256": "663a0a6cf1558056b68718fac6591a85fd7ddf818bb01c5ec5c9d11080264cdf",
+ "approved_by_principal": false,
+ "receipt": {
+  "emoji": "📟",
+  "sources": [
+   {
+    "what": "palabras de Yael Méndez: manifiesto pedagógico 2027 («¿Cómo aprender computación en 2027?»: duplicá un Space en HF, forkeá en GitHub…; prácticas de 15 min; regla: cada clase termina con tu propia copia, una prueba y algo que podés enseñar; nunca empezar de cero)",
+    "credit": "Yael Méndez (principal)",
+    "license": "CC BY 4.0 (con la película)",
+    "read": "2026-12-28"
+   },
+   {
+    "what": "pasos para duplicar: tres puntos arriba a la derecha → «Duplicate this Space»; se eligen dueño, nombre, visibilidad (privado por defecto), hardware (CPU Basic por defecto), almacenamiento y secretos/variables; los Spaces estáticos son gratis para todos; cada commit reconstruye el Space; un Space guarda su código en un repo git",
+    "credit": "Hugging Face · Spaces Overview",
+    "url": "https://huggingface.co/docs/hub/spaces-overview#duplicating-a-space",
+    "read": "2026-12-28"
+   },
+   {
+    "what": "taller: Space CommandPrompt/ae-package (sdk static, público), título «æ.store · Two stores. One human.», archivos .gitattributes, README.md, app.mjs, index.html, inspector.mjs, sample.æ, style.css; README «Learn by making a copy» (Duplicate Space, fork, try the sample, change one line, teach another person; «Inspect never grants authority»)",
+    "credit": "Yael Méndez · CommandPrompt",
+    "url": "https://huggingface.co/api/spaces/CommandPrompt/ae-package",
+    "read": "2026-12-28"
+   },
+   {
+    "what": "resultado real de «Probar ejemplo .æ» en el Space original (UI en Español, Playwright 390 px): «sample.æ · osw.ae/0.2» · Vista previa «Root and payload digests match; full schema/secret scan requires CLI» · Firma ABSENT · Autoridad humana NONE · 0 · SHA-256 94243d475a2796871f4160bec481debfc740f2850ec1b1e9267697c405e2c2d8 (igual al sha256sum de sample.æ descargado)",
+    "credit": "medición de Hark",
+    "url": "https://commandprompt-ae-package.static.hf.space/",
+    "read": "2026-12-28 18:59 CST"
+   },
+   {
+    "what": "patrón de película en HTML vivo (reloj determinista, frame(t), tablas de escenas y cues, modo básico, fuente, grabación)",
+    "credit": "aprendido de #attentionisallyouneed de Yael Méndez; reusa la estructura de osw-01-hombros-de-gigantes-es",
+    "license": "—"
+   },
+   {
+    "what": "æ dude neón (assets/ae-dude-neon.png, de LutheranInstitute/motion-pictures assets/ae-dude-neon-512.png)",
+    "credit": "æ dude · Yael Méndez · Lutheran Institute",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/LutheranInstitute/motion-pictures/tree/main/assets"
+   },
+   {
+    "what": "emblema L:// (assets/L-emblema-crema.png)",
+    "credit": "Instituto Luterano Latinoamericano · Lutheran Institute",
+    "license": "CC BY 4.0 (con la película)"
+   },
+   {
+    "what": "música: acordes Em–C–G–D–Em–C–Am–B a 64 bpm, campanas por capítulo y zumbido neón, sintetizados con WebAudio en film.js; la pista del MP4 se renderizó con OfflineAudioContext del mismo código",
+    "credit": "Hark para Yael Méndez",
+    "license": "CC BY 4.0 (sonido) · MIT (código)"
+   }
+  ],
+  "license": {
+   "film": "CC-BY-4.0",
+   "film_url": "https://creativecommons.org/licenses/by/4.0/",
+   "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+   "attribution": "OSW · 02 · Duplicá un Space · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+   "code": "MIT (film.js, film.css, index.html de esta carpeta)",
+   "fonts": "SIL OFL 1.1: EB Garamond (The EB Garamond Project Authors), JetBrains Mono (The JetBrains Mono Project Authors); avisos en assets/fonts/",
+   "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+   "emblem": "L:// · Instituto Luterano Latinoamericano"
+  },
+  "sha256": "663a0a6cf1558056b68718fac6591a85fd7ddf818bb01c5ec5c9d11080264cdf",
+  "sha256_of": "video.mp4",
+  "approved_by_principal": false,
+  "principal": "Yael Méndez",
+  "rules": [
+   "Evidence ≠ Authority: Yael aprueba el corte final.",
+   "Lo nuestro funciona con todos los sistemas OSW.",
+   "Many agents. One principal. HUMAN://ROOT."
+  ],
+  "created": "2026-12-28",
+  "built_by": "Hark (agent) for Yael Méndez"
+ },
+ "notes": {
+  "exceptions": "Sin voces de wætz ni Asimov; final como osw-01: æ dude neón fijo con parpadeo en canvas → emblema L:// crema con «#opensourceware · Lutheran Institute · æ://motion_pictures» (no la tarjeta Biblia del Oso). Marcas separadas.",
+  "illustrative": "La interfaz de Hugging Face está dibujada en línea según su documentación, no capturada. El formulario de duplicación (orden de campos, botón «Duplicate Space», chevrons) es ilustrativo; los campos Owner/Space name/Visibility (Private por defecto)/Hardware (CPU basic) vienen de la documentación. «tu-usuario» y la URL «tu-usuario-ae-package.static.hf.space» son ejemplos (patrón del host del Space original). El resultado de «Probar ejemplo .æ» es real, medido en el Space original; una copia sin cambios tiene los mismos archivos. «Un Space estático es gratis»: según Hugging Face; duplicar un Space Gradio o Docker requiere plan pago.",
+  "teaser": "Próximo episodio anunciado: 03 «Forkeá en GitHub» (aún no existe).",
+  "signature": "approved_by_principal: false hasta que Yael apruebe el corte."
+ }
+}
