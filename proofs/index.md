@@ -21,6 +21,7 @@ Regenerar: `python3 scripts/proofs_index.py` · verificar: `python3 scripts/proo
 | OSW-12 | motion_pictures.json es JSON válido, films es una lista, cada entrada tiene slug y page, y no hay dos slug… | static | [integrity.md](integrity.md) |
 | OSW-13 | No existe CNAME: no hay dominio propio hasta que Yael apunte el DNS de molt.photos. | static | [integrity.md](integrity.md) |
 | OSW-14 | Pægr sella cada aprobación: approved_by_principal: true vale solo si approvals/<slug>.json verifica (recibo… | static (sello + recibo por aprobación, check_osw.py); browser (/paegr/: recibo con WASM y sin WASM, descarga, 0 pedidos a otros orígenes, 2026-12-29); none (control de pantalla de solo lectura para agentes, recibo por paso de specs/viewport.md: sin implementar) | [authority.md](authority.md) |
+| OSW-15 | mundo/ es una zona explícita fuera de la sala (Yael, «Si», 2026-12-29): una guía de señales públicas en esp… | static (check_osw.py, zona (mundo)); browser (0 pedidos antes del toque, aviso, solo el origen de la señal después; 2026-12-29) | [mundo.md](mundo.md) |
 
 ## Archivos de prueba
 
@@ -28,6 +29,7 @@ Regenerar: `python3 scripts/proofs_index.py` · verificar: `python3 scripts/proo
 - [authority.md](authority.md) · Prueba · autoridad · método: static + browser + none · checks: OSW-11 approval honest; OSW-14 approval sealed by Pægr
 - [integrity.md](integrity.md) · Prueba · integridad · método: static · checks: OSW-0 folder exists; OSW-10 manifest parses; OSW-10 sha256 match; OSW-12 motion_pictures.json valid; OSW-12 unique ids; OSW-13 no CNAME
 - [licences.md](licences.md) · Prueba · licencias · método: static · checks: OSW-9 licence beside vendored
+- [mundo.md](mundo.md) · Prueba · mundo, fuera de la sala · método: static + browser · checks: OSW-15 mundo stays outside the sala; OSW-15 sala and films never load /mundo/; OSW-15 sw.js caches only the mundo shell; OSW-15 mundo CSP widened only for media; OSW-15 mundo page promises
 - [offline.md](offline.md) · Prueba · fuera de línea · método: static + browser · checks: OSW-4 sw.js SHELL paths exist; OSW-4 sala registers sw.js
 - [self-hosted.md](self-hosted.md) · Prueba · autoalojada · método: static · checks: OSW-1 no other-origin loads
 
@@ -54,5 +56,6 @@ Regenerar: `python3 scripts/proofs_index.py` · verificar: `python3 scripts/proo
 - `aguanta-ae-dude-es` · OSW-14 approval sealed by Pægr · aprobada antes de Pægr · approved_by Yael Méndez, approved_at 2026-12-19T14:58:00-06:00; el manifiesto no guarda sus palabras. Sin recibo Pægr; Yael puede sellarla en /paegr/ si quiere.
 - `opensourceware-since-1517-es` · OSW-14 approval sealed by Pægr · aprobada antes de Pægr · approved_by Yael Méndez, approved_at 2026-12-19T14:58:00-06:00; el manifiesto no guarda sus palabras. Sin recibo Pægr; Yael puede sellarla en /paegr/ si quiere.
 - `clillc-es` · OSW-14 approval sealed by Pægr · aprobada antes de Pægr · approved_by Yael Méndez, approved_at 2026-12-19T14:58:00-06:00; el manifiesto no guarda sus palabras. Sin recibo Pægr; Yael puede sellarla en /paegr/ si quiere.
+- `(mundo)` · OSW-1 no other-origin loads · Zona fuera de la sala, aprobada por Yael («Si», 2026-12-29 04:12 CST): /mundo/ es una guía de señales públicas (datos iptv-org) y su CSP abre media-src/connect-src a https: (y blob: para MediaSource) para que la señal que tocás se reproduzca. No es una película ni cuenta como sala; el resto de su CSP es 'self' y OSW-15 lo prueba. Nada se pide afuera hasta tocar un canal y aceptar el aviso.
 
 Una excepción es un hallazgo conocido, no una prueba aprobada. Yael decide.

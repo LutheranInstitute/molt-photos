@@ -14,7 +14,7 @@ Métodos de prueba:
 
 Idea tomada de telepath-computer/television (MIT): cada promesa con su prueba escrita, un índice generado, revisiones en cada commit y una guía de instalación que un agente puede leer. Solo la idea; no se copió código.
 
-Alcance: la sala (`index.html`, `assets/`, `fonts/`, `sw.js`, `motion_pictures.json`) y cada película listada en `motion_pictures.json` (`films/<slug>/`). Las excepciones viven en `proofs/exemptions.json`, cada una con su razón.
+Alcance: la sala (`index.html`, `assets/`, `fonts/`, `sw.js`, `motion_pictures.json`) y cada película listada en `motion_pictures.json` (`films/<slug>/`). Las excepciones viven en `proofs/exemptions.json`, cada una con su razón. **Fuera del alcance: `mundo/`** (ver «Fuera de la sala» abajo): una zona aparte, no una película, que no se cuenta en `motion_pictures.json` ni en `proofs/status.json`.
 
 ## Integridad
 
@@ -48,3 +48,7 @@ Alcance: la sala (`index.html`, `assets/`, `fonts/`, `sw.js`, `motion_pictures.j
 
 - **OSW-11** · `approved_by_principal` es `false` hasta que Yael apruebe el corte final. Si es `true`, el manifiesto trae la evidencia (`approval`, `approved_by` o `approved_at`) y el índice dice lo mismo que el manifiesto. — static
 - **OSW-14** · Pægr sella cada aprobación: `approved_by_principal: true` vale solo si `approvals/<slug>.json` verifica (recibo PÆGR æ2 «principal · human hold», SHA-256 recalculado en Python, mismo `manifest_sha256`, las palabras de Yael selladas). La página `/paegr/` lee `proofs/status.json`, pasa cada película por el pager y, al mantener v| 2 s sobre una que espera firma, da el recibo y el archivo de aprobación; no cambia nada por sí sola, el archivo entra por PR. Sin control remoto en ninguna parte. Las aprobadas antes de Pægr quedan como excepción con la cita de su manifiesto. — static (sello + recibo por aprobación, `check_osw.py`); browser (`/paegr/`: recibo con WASM y sin WASM, descarga, 0 pedidos a otros orígenes, 2026-12-29); none (control de pantalla de solo lectura para agentes, recibo por paso de `specs/viewport.md`: sin implementar)
+
+## Fuera de la sala
+
+- **OSW-15** · `mundo/` es una zona explícita fuera de la sala (Yael, «Si», 2026-12-29): una guía de señales públicas en español (datos de iptv-org, The Unlicense) que vive dentro del væwport, pero las señales no. No es una película: no está en `motion_pictures.json` ni en `proofs/status.json`. La sala y las películas nunca cargan nada de `/mundo/` (solo un enlace de texto «🌎 mundo · externo» en el encabezado de la sala). Su CSP es `'self'` salvo `media-src`/`connect-src`, abiertos a `https:` (y `blob:` para MediaSource), documentado como excepción a OSW-1. Cero pedidos a otros orígenes hasta que tocás un canal y aceptás el aviso «Señal externa»; sin autoplay, sin control remoto; logos solo como texto; hls.js 1.7.5 copiado y fijado por SHA-256 con su LICENSE (Apache-2.0); `sw.js` guarda solo la página y `channels.json`, nunca señales. — static (`check_osw.py`, zona `(mundo)`); browser (0 pedidos antes del toque, aviso, solo el origen de la señal después; 2026-12-29)
