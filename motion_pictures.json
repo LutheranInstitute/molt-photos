@@ -142,6 +142,24 @@
    "license_note": "según README del Space CommandPrompt/ae; licencia de los videos pendiente de confirmar con Yael"
   },
   {
+   "slug": "attentionisallyouneed-en",
+   "address": "æ://motion_pictures/attentionisallyouneed-en",
+   "kind": "live-html",
+   "title": "#attentionisallyouneed — American Engineering",
+   "subtitle": "Film de Yael en HTML vivo (three.js): texto → tokens, píxeles → parches, MCP abre herramientas, cambia la señal y aparece el Internet de los Agentes. EN/ES.",
+   "duration": 38.0,
+   "language": "en",
+   "cast": [],
+   "manifest": "films/attentionisallyouneed-en/manifest.json",
+   "page": "films/attentionisallyouneed-en/",
+   "cast_note": "film de Yael Méndez · HTML vivo (three.js) · EN/ES",
+   "poster": "films/attentionisallyouneed-en/poster.jpg",
+   "sha256": "d6b1ec8feb90b645a4be4d9bd91f96ffbadab163584b72d8bf6bdfd77acdb4d0",
+   "approved_by_principal": true,
+   "license": "CC-BY-4.0 (pending Yael)",
+   "offline": true
+  },
+  {
    "slug": "osw-01-hombros-de-gigantes-es",
    "address": "æ://motion_pictures/osw-01-hombros-de-gigantes-es",
    "kind": "live-html",
