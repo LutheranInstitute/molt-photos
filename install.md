@@ -46,6 +46,7 @@ Calcular un SHA-256: `sha256sum films/<slug>/video.mp4`
 ```bash
 python3 scripts/check_osw.py -v          # promesas OSW, película por película
 python3 scripts/proofs_index.py --check  # el índice de pruebas está al día
+python3 scripts/check_osw.py --status    # regenera proofs/status.json y la lista de /paegr/ (CI: --status-check)
 ```
 
 Solo Python 3, sin instalar nada. Si `check_osw.py` marca **FAIL** en tu película, arreglá tu película. No agregues tu película a `proofs/exemptions.json` para que pase: una excepción la decide Yael, con su razón escrita. Si cambiaste `specs/osw.md` o `proofs/*.md`, regenerá el índice con `python3 scripts/proofs_index.py` (no se edita a mano).
@@ -66,6 +67,19 @@ Abrí el pull request **en borrador**. En la descripción: qué es la película,
 
 Yael mira el corte y decide. Si aprueba, se registra con sus palabras y la fecha (`approved_by_principal: true` + `approval`) y Yael hace el merge. Si no, se corrige en la misma rama. Nunca marques como aprobado algo que Yael no aprobó.
 
+### Sellar con Pægr (OSW-14)
+
+TV es una computadora; no hay control remoto: Pægr es donde Yael sella.
+
+1. Yael abre https://lutheraninstitute.github.io/molt-photos/paegr/ (📟 Pægr en la cabecera de la sala). La página lee `proofs/status.json`: ✓ pasó, ● espera tu firma, ✗ falló, ⊘ exenta (con su razón).
+2. Toca una película que espera su firma, escribe sus palabras y mantiene **v|** dos segundos. PÆGR (núcleo WASM, respaldo JS) da un recibo æ2 y el botón **descargar aprobación**: un archivo `<slug>.json` con el recibo, el `manifest_sha256`, la hora y sus palabras. El enlace *verificar recibo* lo comprueba en `/paegr/r/`.
+3. La página no cambia nada. Yael, o un agente por instrucción de Yael, abre un PR que:
+   - agrega el archivo tal cual en `approvals/<slug>.json`;
+   - pone `"approved_by_principal": true` y `"approval": {"by": "Yael Méndez", "words": "<sus palabras>", "date": "AAAA-MM-DD", "paegr": "approvals/<slug>.json"}` en `films/<slug>/manifest.json`, y `approved_by_principal: true` en su entrada de `motion_pictures.json`;
+   - regenera el estado: `python3 scripts/check_osw.py --status`.
+4. `check_osw.py` acepta el `true` solo si el archivo verifica (recibo íntegro, æ2 «principal · human hold», mismo `manifest_sha256`, mismas palabras). El `manifest_sha256` no cuenta las claves de autoridad, así que poner el `true` no lo rompe; cualquier otro cambio al manifiesto sí, y hay que volver a sellar.
+5. Un agente nunca genera ni edita un archivo de aprobación por su cuenta. Sin la mano de Yael en v| no hay sello.
+
 ---
 
 ## English (short)
@@ -78,3 +92,4 @@ For an agent told "Read install.md and help me publish a film in the sala":
 4. Run `python3 scripts/check_osw.py -v` and `python3 scripts/proofs_index.py --check` (stdlib Python only). Fix your film; do not exempt it yourself.
 5. Open a **draft** PR with your check results. CI (`osw-proofs`) runs on every push.
 6. Yael (the principal) reviews and decides. Evidence ≠ authority.
+7. Sealing (OSW-14): Yael opens `/paegr/`, taps a film awaiting her signature, writes her words and holds v| for 2 s. PÆGR gives an æ2 receipt and a downloadable `<slug>.json`. A PR (by Yael or an agent on her instruction) adds it to `approvals/`, sets `approved_by_principal: true` + `approval` in the manifest and `motion_pictures.json`, and runs `python3 scripts/check_osw.py --status`. `check_osw.py` accepts true only when that file verifies. Agents never create approval files themselves. No remote control anywhere.

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self' 'sha256-MkNiNqDWPnwG4UUVsDu9KzUXMCq0Ws6IrwKtSQtGVvU='; script-src 'self' 'wasm-unsafe-eval'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f3eee3">
+<title>æQR · verificar recibo · Pægr TV</title>
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/sala.css">
+<link rel="stylesheet" href="../paegr-tv.css">
+</head>
+<body class="ptv">
+<header class="top"><a class="mark" href="../../index.html" aria-label="sala"><span class="sq y"></span><span class="sq b"></span><span class="sq g"></span><b>æ</b></a><div class="addr"><span>æ://motion_pictures</span><span class="dot">·</span><span>pægr · æQR</span></div></header>
+<main>
+<section>
+<p class="kick">&gt;_ æQR · verificar · verify</p>
+<h2>Recibo</h2>
+<p class="ok" id="st">sin recibo · no receipt</p>
+<p class="mono" id="ae"></p>
+<ol class="status" id="t"></ol>
+<p class="sub">Prueba de integridad: el SHA-256 se recalcula en tu dispositivo (WASM o JS). No es una firma y no se envía nada a ningún servidor: el recibo viaja en el #fragmento. · Integrity check computed on your device; not a signature; nothing is sent anywhere.</p>
+</section>
+<section class="js-only">
+<h2>Aprobación</h2>
+<label class="words" for="file">Verificá un archivo <code>approvals/&lt;película&gt;.json</code> · verify an approval file
+<input id="file" type="file" accept="application/json,.json"></label>
+<p class="ok" id="fst"></p>
+<ol class="status" id="ft"></ol>
+</section>
+<noscript><p class="sub">Sin JavaScript no se puede recalcular el hash. Corré <code>python3 scripts/check_osw.py</code> en el repo. · Without JavaScript, run check_osw.py.</p></noscript>
+</main>
+<footer><p class="sub"><a href="../">← Pægr TV</a> · 📟 PÆGR 0.4.0 · MIT</p></footer>
+<script src="../../vendor/paegr/paegr.js"></script>
+<script src="verify.js"></script>
+</body>
+</html>
