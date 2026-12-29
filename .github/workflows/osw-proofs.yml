@@ -1,0 +1,20 @@
+# æ://motion_pictures · OSW proofs: static checks + generated proof index on every push and PR.
+# Python stdlib only. No secrets, no installs.
+name: osw-proofs
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  proofs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: check_osw (static OSW promises, every film in motion_pictures.json)
+        run: python3 scripts/check_osw.py -v
+      - name: proofs index is generated and current
+        run: python3 scripts/proofs_index.py --check
