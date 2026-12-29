@@ -1,0 +1,324 @@
+#!/usr/bin/env python3
+"""check_osw.py · static OSW checks for æ://motion_pictures (molt-photos).
+
+Stdlib only. Run from anywhere:  python3 scripts/check_osw.py [--json]
+Every check has an id that matches a promise in specs/osw.md (OSW-n).
+A finding listed in proofs/exemptions.json is reported as EXEMPT (with its
+reason) instead of FAIL. Exit code 1 if any FAIL remains.
+
+Measured, not declared. Evidence ≠ authority: a green run proves only the
+static promises listed in proofs/; Yael decides.
+"""
+import hashlib
+import json
+import os
+import re
+import sys
+from html.parser import HTMLParser
+from urllib.parse import urlparse
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SELF_HOSTS = {"lutheraninstitute.github.io", "molt.photos"}
+TEXT_EXT = (".html", ".htm", ".css", ".js", ".mjs")
+FONT_EXT = (".woff2", ".woff", ".ttf", ".otf")
+
+results = []  # dicts: film, check, status, detail
+
+
+def add(film, check, ok, detail=""):
+    results.append({"film": film, "check": check, "status": "PASS" if ok else "FAIL", "detail": detail})
+
+
+def sha256(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for b in iter(lambda: f.read(1 << 20), b""):
+            h.update(b)
+    return h.hexdigest()
+
+
+def other_origin(url):
+    u = urlparse(url.strip())
+    if u.scheme in ("http", "https") or url.strip().startswith("//"):
+        return (u.hostname or "").lower() not in SELF_HOSTS
+    return False
+
+
+# ---------- loadable references (not citation links) ----------
+LOAD_ATTRS = {  # tag -> attributes that make the browser fetch something
+    "script": ("src",), "img": ("src", "srcset"), "source": ("src", "srcset"),
+    "video": ("src", "poster"), "audio": ("src",), "track": ("src",),
+    "iframe": ("src",), "embed": ("src",), "object": ("data",), "input": ("src",),
+    "image": ("href", "xlink:href"), "use": ("href", "xlink:href"),
+}
+LINK_LOAD_RELS = {"stylesheet", "preload", "modulepreload", "prefetch", "icon",
+                  "manifest", "apple-touch-icon", "preconnect", "dns-prefetch", "mask-icon"}
+CSS_URL = re.compile(r"url\(\s*['\"]?([^'\")\s]+)", re.I)
+CSS_IMPORT = re.compile(r"@import\s+(?:url\()?\s*['\"]([^'\"]+)", re.I)
+JS_LOAD = re.compile(
+    r"(?:\bfetch|\bimportScripts|\bimport|new\s+(?:Worker|SharedWorker|EventSource|WebSocket|Audio)|"
+    r"\.open|sendBeacon)\s*\(\s*[`'\"]((?:https?:)?//[^`'\"]+)|"
+    r"\bfrom\s+[`'\"]((?:https?:)?//[^`'\"]+)|"
+    r"\.(?:src|href)\s*=\s*[`'\"]((?:https?:)?//[^`'\"]+)", re.I)
+CSP_TOKEN = re.compile(r"(?:https?:)?//[^\s;'\"]+|\b[\w*.-]+\.(?:co|com|net|org|io|space|app|dev)\b", re.I)
+
+
+class RefParser(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.refs, self.csp, self.viewport, self.noscript = [], [], False, False
+        self._in = None
+        self.inline = []  # (kind, text) for <style>/<script> bodies
+
+    def handle_starttag(self, tag, attrs):
+        a = {k.lower(): (v or "") for k, v in attrs}
+        for att in LOAD_ATTRS.get(tag, ()):
+            if a.get(att):
+                vals = [p.strip().split(" ")[0] for p in a[att].split(",")] if att == "srcset" else [a[att]]
+                self.refs += [(f"<{tag} {att}>", v) for v in vals]
+        if tag == "link":
+            rels = set(a.get("rel", "").lower().split())
+            if rels & LINK_LOAD_RELS and a.get("href"):
+                self.refs.append((f"<link rel={a.get('rel')}>", a["href"]))
+        if tag == "meta":
+            if a.get("http-equiv", "").lower() == "content-security-policy":
+                self.csp.append(a.get("content", ""))
+            if a.get("name", "").lower() == "viewport":
+                self.viewport = True
+        if tag == "noscript":
+            self.noscript = True
+        if a.get("style"):
+            self.refs += [("style=url()", u) for u in CSS_URL.findall(a["style"])]
+        if tag in ("style", "script") and not a.get("src"):
+            self._in = tag
+
+    def handle_endtag(self, tag):
+        if tag == self._in:
+            self._in = None
+
+    def handle_data(self, data):
+        if self._in:
+            self.inline.append((self._in, data))
+
+
+def scan_text(path, rel):
+    """Return (loadable other-origin refs, parser-or-None)."""
+    with open(path, encoding="utf-8", errors="replace") as f:
+        src = f.read()
+    found, p = [], None
+    css, js = [], []
+    if path.endswith((".html", ".htm")):
+        p = RefParser()
+        p.feed(src)
+        found += [(k, u) for k, u in p.refs]
+        css += [t for k, t in p.inline if k == "style"]
+        js += [t for k, t in p.inline if k == "script"]
+        for c in p.csp:
+            for tok in CSP_TOKEN.findall(c):
+                host = urlparse(tok if "//" in tok else "//" + tok).hostname or tok
+                if host.lstrip("*.") not in SELF_HOSTS:
+                    found.append(("CSP allows", tok))
+    elif path.endswith(".css"):
+        css.append(src)
+    else:
+        js.append(src)
+    for c in css:
+        found += [("css url()", u) for u in CSS_URL.findall(c)]
+        found += [("css @import", u) for u in CSS_IMPORT.findall(c)]
+    for j in js:
+        for m in JS_LOAD.finditer(j):
+            found.append(("js load", next(g for g in m.groups() if g)))
+    bad = [(k, u) for k, u in found if k == "CSP allows" or other_origin(u)]
+    return [f"{rel}: {k} {u}" for k, u in bad], p
+
+
+def walk(folder):
+    for dp, dn, fn in os.walk(folder):
+        dn[:] = [d for d in dn if not d.startswith(".")]
+        for n in sorted(fn):
+            yield os.path.join(dp, n)
+
+
+def check_licences(film, folder):
+    """OSW-9: a licence/OFL text beside every vendored lib or font."""
+    probs = []
+    for path in walk(folder):
+        name = os.path.basename(path).lower()
+        d = os.path.dirname(path)
+        sib = [s.lower() for s in os.listdir(d)]
+        if name.endswith(FONT_EXT):
+            lic = [s for s in sib if (s.startswith(("ofl", "license", "licence")) and s.endswith((".txt", ".md")))]
+            if not lic:
+                probs.append(f"{os.path.relpath(path, ROOT)}: no OFL/LICENSE file beside font")
+        if re.match(r"three(\.module)?(\.min)?\.js$", name):
+            if not any(("license" in s or "licence" in s) and "three" in s for s in sib):
+                probs.append(f"{os.path.relpath(path, ROOT)}: vendored three.js without LICENSE-three")
+    return probs
+
+
+def check_film(film, folder, entry):
+    rel = os.path.relpath(folder, ROOT)
+    if not os.path.isdir(folder):
+        add(film, "OSW-0 folder exists", False, f"{rel}/ missing")
+        return
+    add(film, "OSW-0 folder exists", True, rel + "/")
+
+    # OSW-1/2: no loadable other-origin references
+    bad, live = [], False
+    pages = []
+    for path in walk(folder):
+        if path.endswith(TEXT_EXT):
+            b, p = scan_text(path, os.path.relpath(path, ROOT))
+            bad += b
+            if p is not None:
+                pages.append((os.path.relpath(path, ROOT), p))
+        if os.path.basename(path) == "film.js":
+            live = True
+    add(film, "OSW-1 no other-origin loads", not bad, "; ".join(bad))
+
+    # OSW-6 (static part): every page declares a mobile viewport
+    novp = [r for r, p in pages if not p.viewport]
+    add(film, "OSW-6 viewport meta", not novp, "; ".join(novp))
+
+    # OSW-7/8 for live HTML films: basic text mode + reduced motion
+    if live:
+        css_js = "".join(open(p, encoding="utf-8", errors="replace").read()
+                         for p in walk(folder) if p.endswith((".css", ".js")))
+        add(film, "OSW-8 prefers-reduced-motion", "prefers-reduced-motion" in css_js,
+            "" if "prefers-reduced-motion" in css_js else "live film has no prefers-reduced-motion rule")
+        idx = os.path.join(folder, "index.html")
+        html = open(idx, encoding="utf-8", errors="replace").read() if os.path.exists(idx) else ""
+        basic = bool(re.search(r'class="[^"]*\bbasic\b|id="basic"|<noscript', html))
+        add(film, "OSW-7 basic mode without JS", basic, "" if basic else "no basic/noscript block in index.html")
+
+    # OSW-10/11: manifest parses; hashes match; approval honest
+    mpath = os.path.join(folder, "manifest.json")
+    try:
+        m = json.load(open(mpath, encoding="utf-8"))
+    except Exception as e:  # noqa: BLE001
+        add(film, "OSW-10 manifest parses", False, f"{rel}/manifest.json: {e}")
+        return
+    add(film, "OSW-10 manifest parses", True, "")
+    mism = []
+    files = m.get("files") or {}
+    if isinstance(files, dict):
+        for fp, h in files.items():
+            p = os.path.join(folder, fp)
+            if not os.path.exists(p):
+                mism.append(f"{fp}: listed but missing")
+            elif sha256(p) != h:
+                mism.append(f"{fp}: sha256 differs")
+    v = m.get("video")
+    vfile = v.get("file") if isinstance(v, dict) else (v if isinstance(v, str) and not v.startswith("http") else None)
+    linked = isinstance(v, dict) and str(v.get("src", "")).startswith("http")
+    if vfile and m.get("sha256"):
+        p = os.path.join(folder, vfile)
+        if not os.path.exists(p):
+            mism.append(f"{vfile}: missing")
+        elif sha256(p) != m["sha256"]:
+            mism.append(f"{vfile}: sha256 differs from manifest.sha256")
+        if isinstance(v, dict) and v.get("bytes") and os.path.exists(p) and os.path.getsize(p) != v["bytes"]:
+            mism.append(f"{vfile}: bytes differ")
+    if entry.get("sha256") and m.get("sha256") and entry["sha256"] != m["sha256"]:
+        mism.append("motion_pictures.json sha256 ≠ manifest sha256")
+    note = f"{len(files)} files + video" if files else ("video linked, not hashed locally" if linked else "video")
+    add(film, "OSW-10 sha256 match", not mism, "; ".join(mism) or note)
+
+    # OSW-5: a film with a local video carries ES and EN captions
+    if vfile:
+        caps = [c for c in ("captions.es.vtt", "captions.en.vtt") if not os.path.exists(os.path.join(folder, c))]
+        add(film, "OSW-5 captions ES+EN", not caps, "missing " + ", ".join(caps) if caps else "")
+
+    appr = m.get("approved_by_principal")
+    evidence = any(k in m for k in ("approval", "approved_by", "approved_at"))
+    ok = appr is False or (appr is True and evidence)
+    if entry.get("approved_by_principal") not in (None, appr):
+        ok = False
+    add(film, "OSW-11 approval honest", ok,
+        "" if ok else f"approved_by_principal={appr!r} evidence={evidence} index={entry.get('approved_by_principal')!r}")
+
+    probs = check_licences(film, folder)
+    add(film, "OSW-9 licence beside vendored", not probs, "; ".join(probs))
+
+
+def check_repo(index):
+    film = "(sala)"
+    # motion_pictures.json
+    try:
+        d = json.load(open(os.path.join(ROOT, "motion_pictures.json"), encoding="utf-8"))
+        films = d["films"]
+        assert isinstance(films, list)
+        add(film, "OSW-12 motion_pictures.json valid", True, f"{len(films)} films")
+    except Exception as e:  # noqa: BLE001
+        add(film, "OSW-12 motion_pictures.json valid", False, str(e))
+        return []
+    slugs = [f.get("slug") for f in films]
+    dup = sorted({s for s in slugs if slugs.count(s) > 1})
+    missing = [i for i, f in enumerate(films) if not f.get("slug") or not f.get("page")]
+    add(film, "OSW-12 unique ids", not dup and not missing,
+        ("duplicates: " + ", ".join(dup) if dup else "") + (f" entries without slug/page: {missing}" if missing else ""))
+    # CNAME must not exist (no custom domain until Yael points DNS)
+    add(film, "OSW-13 no CNAME", not os.path.exists(os.path.join(ROOT, "CNAME")), "CNAME present" if os.path.exists(os.path.join(ROOT, "CNAME")) else "")
+    # sala shell: own pages scanned like a film
+    bad, novp = [], []
+    for rel in ["index.html", "assets/sala.css", "assets/sala.js", "sw.js"]:
+        p = os.path.join(ROOT, rel)
+        if os.path.exists(p):
+            b, parser = scan_text(p, rel)
+            bad += b
+            if parser is not None and not parser.viewport:
+                novp.append(rel)
+    add(film, "OSW-1 no other-origin loads", not bad, "; ".join(bad))
+    add(film, "OSW-6 viewport meta", not novp, "; ".join(novp))
+    # sw.js SHELL
+    sw = open(os.path.join(ROOT, "sw.js"), encoding="utf-8").read()
+    m = re.search(r"const\s+SHELL\s*=\s*(\[.*?\]);", sw, re.S)
+    if not m:
+        add(film, "OSW-4 sw.js SHELL paths exist", False, "SHELL array not found")
+    else:
+        shell = json.loads(m.group(1))
+        miss = [s for s in shell if s not in ("./",) and not os.path.exists(os.path.join(ROOT, s.rstrip("/")))]
+        add(film, "OSW-4 sw.js SHELL paths exist", not miss, "; ".join(miss) or f"{len(shell)} paths")
+    reg = "serviceWorker" in open(os.path.join(ROOT, "assets/sala.js"), encoding="utf-8").read()
+    add(film, "OSW-4 sala registers sw.js", reg, "" if reg else "assets/sala.js does not register a service worker")
+    probs = check_licences(film, os.path.join(ROOT, "fonts")) + check_licences(film, os.path.join(ROOT, "assets"))
+    add(film, "OSW-9 licence beside vendored", not probs, "; ".join(probs))
+    return films
+
+
+def main():
+    exempt = {}
+    ep = os.path.join(ROOT, "proofs", "exemptions.json")
+    if os.path.exists(ep):
+        for e in json.load(open(ep, encoding="utf-8"))["exemptions"]:
+            exempt[(e["film"], e["check"])] = e["reason"]
+    films = check_repo(None)
+    for f in films:
+        if not f.get("slug"):
+            continue
+        page = (f.get("page") or f"films/{f['slug']}/").rstrip("/")
+        check_film(f["slug"], os.path.join(ROOT, page), f)
+    used = set()
+    for r in results:
+        k = (r["film"], r["check"])
+        if r["status"] == "FAIL" and k in exempt:
+            r["status"], r["reason"] = "EXEMPT", exempt[k]
+            used.add(k)
+    for k in exempt:
+        if k not in used:
+            results.append({"film": k[0], "check": k[1], "status": "FAIL",
+                            "detail": "stale exemption: this check passes now (or does not exist); remove it from proofs/exemptions.json"})
+    if "--json" in sys.argv:
+        print(json.dumps(results, ensure_ascii=False, indent=1))
+    else:
+        for r in results:
+            if r["status"] != "PASS" or "-v" in sys.argv:
+                extra = f"  [reason: {r['reason']}]" if r.get("reason") else ""
+                print(f"{r['status']:6} {r['film']:44} {r['check']:34} {r['detail'][:400]}{extra}")
+        c = {s: sum(r["status"] == s for r in results) for s in ("PASS", "FAIL", "EXEMPT")}
+        print(f"\ncheck_osw: {len(films)} films · {c['PASS']} pass · {c['EXEMPT']} exempt · {c['FAIL']} fail")
+    sys.exit(1 if any(r["status"] == "FAIL" for r in results) else 0)
+
+
+if __name__ == "__main__":
+    main()

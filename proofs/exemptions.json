@@ -1,0 +1,13 @@
+{
+  "format": "ae.osw.exemptions/0.1",
+  "note": "Explicit, reasoned exceptions to scripts/check_osw.py. An exemption is a known finding, not a pass. Only Yael (principal) decides whether one may stay. check_osw.py fails if an exemption goes stale.",
+  "exemptions": [
+    {"film": "zacapamericana-01-ruta-al-atlantico", "check": "OSW-1 no other-origin loads", "reason": "Yael's own linked series (approved «Ambos», 2026-12-28): video streams from commandprompt-ae.static.hf.space (302 to *.hf.co) and the page CSP widens media-src for it. Not offline, not self-hosted. Open question for Yael: vendor the MP4 or keep it linked."},
+    {"film": "zacapamericana-02-ruta-sinozacapaneca", "check": "OSW-1 no other-origin loads", "reason": "Same as zacapamericana-01: linked video from the Hugging Face Space, CSP media-src widened."},
+    {"film": "zacapamericana-03-japoneco-zacapones-tokio", "check": "OSW-1 no other-origin loads", "reason": "Same as zacapamericana-01: linked video from the Hugging Face Space, CSP media-src widened."},
+    {"film": "zacapamericana-04-santorini", "check": "OSW-1 no other-origin loads", "reason": "Same as zacapamericana-01: linked video from the Hugging Face Space, CSP media-src widened."},
+    {"film": "zacapamericana-05-puente-de-coronado", "check": "OSW-1 no other-origin loads", "reason": "Same as zacapamericana-01: linked video from the Hugging Face Space, CSP media-src widened."},
+    {"film": "zacapamericana-06-la-luz-que-llevamos", "check": "OSW-1 no other-origin loads", "reason": "Same as zacapamericana-01: linked video from the Hugging Face Space, CSP media-src widened."},
+    {"film": "(sala)", "check": "OSW-9 licence beside vendored", "reason": "OPEN FINDING: fonts/JetBrainsMono.ttf and fonts/NimbusSansNarrow-Bold.otf (sala shell) have no licence text beside them. JetBrains Mono is OFL-1.1; the Nimbus Sans Narrow licence (URW) must be confirmed before a file is added. Left for Yael, not fixed in this PR."}
+  ]
+}
