@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zacapa.ai: el siguiente puente</title>
+<meta name="description" content="Póster interactivo de Zacapa.ai. Dibujá con el dedo sobre el cuaderno y tu trazo se vuelve un puente de luz. Alguien más cruzará por ahí.">
+<meta name="theme-color" content="#0b1412">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark}
+html,body{height:100%;margin:0;background:#0b1412;overscroll-behavior:none}
+body{display:grid;place-items:center;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);box-sizing:border-box}
+canvas{width:min(100vw,56.25dvh);aspect-ratio:9/16;max-height:100dvh;touch-action:none;cursor:crosshair;-webkit-user-select:none;user-select:none}
+</style></head><body>
+<canvas id="c" role="img" tabindex="0" aria-label="Zacapa.ai. Dibujá en el cuaderno y tu trazo se vuelve un puente. Doble toque para empezar de nuevo."></canvas>
+<script>
+// Zacapa.ai · æ:/// · el siguiente puente · MIT · IA a Mano 2027 #opensourceware
+const W=720,H=1280,c=document.getElementById('c'),x=c.getContext('2d');
+const dpr=Math.min(devicePixelRatio||1,3);c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const demo=[...Array(60)].map((_,i)=>{const u=i/59;return[360+Math.sin(u*7)*120*(1-u*.5),580+u*360]});
+let path=demo,t0=performance.now(),tDone=0,drawing=false,mine=false,touched=false;
+const smooth=p=>p.map((q,i)=>{let sx=0,sy=0,n=0;for(let k=-3;k<=3;k++){const r=p[i+k];if(r){sx+=r[0];sy+=r[1];n++}}return[sx/n,sy/n]});
+const poly=(p,f,s)=>{x.beginPath();p.forEach((q,i)=>i?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]));if(f){x.closePath();x.fillStyle=f;x.fill()}if(s){x.strokeStyle=s;x.stroke()}};
+const text=(s,y,z,col,it,a=1)=>{x.globalAlpha=a;x.font=`${it?'italic 500':'600'} ${z}px 'Cormorant Garamond',Georgia,serif`;x.fillStyle=col;x.textAlign='center';x.fillText(s,W/2,y,660);x.globalAlpha=1};
+// paisaje fijo, pintado una vez
+const bg=document.createElement('canvas');bg.width=W*dpr;bg.height=H*dpr;const b=bg.getContext('2d');b.setTransform(dpr,0,0,dpr,0,0);
+const drawBg=()=>{b.clearRect(0,0,W,H);let g=b.createLinearGradient(0,0,0,620);g.addColorStop(0,'#0b1412');g.addColorStop(.6,'#8a5a22');g.addColorStop(.72,'#1b2119');g.addColorStop(1,'#0b1412');
+ b.fillStyle=g;b.fillRect(0,0,W,H);
+ [[350,'#3b3522'],[400,'#232a20'],[455,'#131d18']].forEach(([y,col],k)=>{b.beginPath();b.moveTo(0,620);for(let i=0;i<=W;i+=10)b.lineTo(i,y+Math.sin(i/90+k*2)*24+Math.sin(i/37+k)*7);b.lineTo(W,620);b.closePath();b.fillStyle=col;b.fill()});
+ // cuaderno con sombra
+ b.shadowColor='#0008';b.shadowBlur=30;b.shadowOffsetY=12;
+ b.beginPath();[[50,570],[345,590],[360,610],[375,590],[670,570],[705,950],[380,975],[360,990],[340,975],[15,950]].forEach((q,i)=>i?b.lineTo(...q):b.moveTo(...q));b.closePath();b.fillStyle='#ead9b0';b.fill();
+ b.shadowColor='transparent';
+ b.strokeStyle='#8b744822';b.lineWidth=1;for(let y=640;y<950;y+=28){b.beginPath();b.moveTo(70,y);b.lineTo(340,y+6);b.moveTo(380,y+6);b.lineTo(665,y);b.stroke()}
+ b.lineWidth=2;b.strokeStyle='#8b744888';b.beginPath();b.moveTo(360,610);b.lineTo(360,988);b.stroke();
+ // el puente anterior, en lápiz: lo que otros ya aprendieron
+ b.strokeStyle='#8b744899';b.beginPath();[[75,800],[140,780],[210,795],[300,775]].forEach((q,i)=>i?b.lineTo(...q):b.moveTo(...q));b.stroke();
+ for(let i=80;i<300;i+=36){b.beginPath();b.arc(i+18,830,18,Math.PI,0);b.stroke()}
+ b.beginPath();b.moveTo(75,812);b.lineTo(305,812);b.stroke();
+ b.font="italic 500 22px 'Cormorant Garamond',Georgia,serif";b.fillStyle='#8b7448aa';b.textAlign='left';b.fillText('el puente de ayer',80,872)};drawBg();
+document.fonts&&document.fonts.ready.then(drawBg);
+function frame(now){
+ const t=(now-t0)/1000,p=still||drawing?1:Math.min(t/(mine?1.2:4),1);
+ x.drawImage(bg,0,0,W,H);
+ // sol
+ const g=x.createRadialGradient(530,300,4,530,300,90+p*90);g.addColorStop(0,'#fff0c4');g.addColorStop(.18,'#ffc25acc');g.addColorStop(1,'#ffc25a00');
+ x.fillStyle=g;x.fillRect(250,60,470,480);
+ // puente nuevo
+ const s=path.slice(0,Math.max(2,Math.ceil(path.length*p)));
+ x.lineCap=x.lineJoin='round';x.strokeStyle='#8d7a55';
+ s.forEach((q,i)=>{if(i%4)return;const h=16+(q[1]-560)/12;
+  x.lineWidth=7;x.beginPath();x.moveTo(q[0],q[1]);x.lineTo(q[0],q[1]+h);x.stroke();
+  const r=s[i+4];if(r){x.lineWidth=4;x.beginPath();x.moveTo(q[0],q[1]+h);x.quadraticCurveTo((q[0]+r[0])/2,(q[1]+r[1])/2,r[0],r[1]+h);x.stroke()}});
+ x.lineWidth=18;poly(s,0,'#b8a27a');
+ x.shadowColor='#ffb830';x.shadowBlur=24;x.lineWidth=5;poly(s,0,'#ffd36b');
+ const head=s[s.length-1];x.fillStyle='#fff6d8';x.beginPath();x.arc(head[0],head[1],8,0,7);x.fill();
+ // alguien cruza: una luz recorre el puente terminado
+ if(p>=1&&!drawing&&!still){const u=((now-tDone)/1000/5)%1,q=path[Math.floor(u*(path.length-1))];
+  x.shadowBlur=30;x.fillStyle='#fffbe8';x.beginPath();x.arc(q[0],q[1]-10,6,0,7);x.fill()}
+ // estrellas
+ const a=still?0:now/1000;x.fillStyle='#fff6d8';
+ for(let i=0;i<26;i++){x.globalAlpha=.3+.6*Math.abs(Math.sin(a+i));x.beginPath();x.arc((i*197)%W+Math.sin(a/2+i)*14,150+(i*89)%400-(still?0:Math.sin(a/3+i)*20),2,0,7);x.fill()}
+ x.globalAlpha=1;x.shadowBlur=0;
+ text('Zacapa.ai · æ:///',110,58,'#f4dfae');
+ text(mine?'Ahora enseñás vos':'Ahora te toca a vos',1070,74,'#f4dfae');
+ text(mine?'alguien más cruzará por aquí':'dibujá el siguiente puente',1125,46,'#f4dfae',1);
+ if(!touched&&!still)text('tocá el cuaderno y dibujá',1172,26,'#f4dfae',1,.35+.35*Math.sin(now/500));
+ if(mine&&!drawing)text('doble toque · empezar de nuevo',1172,24,'#c9a25c',1,.6);
+ text('IA a Mano · 2027  #opensourceware',1215,30,'#c9a25c',1);
+ requestAnimationFrame(frame)}
+const pt=e=>{const r=c.getBoundingClientRect();return[(e.clientX-r.left)*W/r.width,Math.max(560,Math.min(950,(e.clientY-r.top)*H/r.height))]};
+c.onpointerdown=e=>{c.setPointerCapture(e.pointerId);drawing=true;touched=true;mine=false;path=[pt(e)]};
+c.onpointermove=e=>{if(!drawing)return;const q=pt(e),l=path[path.length-1],d=Math.hypot(q[0]-l[0],q[1]-l[1]);for(let i=8;i<=d;i+=8)path.push([l[0]+(q[0]-l[0])*i/d,l[1]+(q[1]-l[1])*i/d])};
+c.onpointerup=c.onpointercancel=()=>{drawing=false;if(path.length<8)path=demo;else{path=smooth(path);mine=true}t0=performance.now();tDone=t0+(mine?1200:4000)};
+c.ondblclick=()=>{path=demo;mine=false;t0=performance.now();tDone=t0+4000};
+c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){c.ondblclick();e.preventDefault()}};
+tDone=t0+4000;requestAnimationFrame(frame);
+</script></body></html>
