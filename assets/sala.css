@@ -92,3 +92,8 @@ footer .mono{font-size:12px}
 
 /* 2026-12-28: long URLs in card subtitles must wrap on phones */
 .card .meta, .card .meta .s, .card .meta .t, .card .meta .slug { min-width: 0; overflow-wrap: anywhere; }
+
+/* portada (Yael, 2026-12-28) */
+.portada{max-width:440px;margin:0 auto 2rem;padding:0 1rem;text-align:center}
+.portada img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 10px 30px #0004}
+.portada .sub{margin-top:.6rem}
