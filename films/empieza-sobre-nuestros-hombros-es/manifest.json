@@ -1,0 +1,526 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "kind": "live-html",
+ "slug": "empieza-sobre-nuestros-hombros-es",
+ "address": "æ://motion_pictures/empieza-sobre-nuestros-hombros-es",
+ "public_view": "https://lutheraninstitute.github.io/molt-photos/films/empieza-sobre-nuestros-hombros-es/",
+ "public_view_note": "molt.photos todavía no apunta a la sala (DNS sin configurar); la vista pública es GitHub Pages.",
+ "title": "Empieza sobre nuestros hombros · Agent Connect",
+ "subtitle": "Para quien recién empieza con la computadora, desde el celular: zacapa.ai, Agent Connect, el pedido ya escrito, los cinco pasos del HANDOFF y la regla. Software bifurcable para que nadie empiece desde cero. Enseñar pronto lo que aprendimos tarde.",
+ "duration": 60.5,
+ "language": "es-419",
+ "languages_live": [
+  "es",
+  "en"
+ ],
+ "live": {
+  "page": "index.html",
+  "code": [
+   "film.js",
+   "film.css"
+  ],
+  "clock": "determinista, T = 60,5 s, frame(t) dibuja cualquier instante desde t",
+  "prng": "mulberry32 (semilla 42)",
+  "stage": "9:16, unidad --u = ancho/100, devicePixelRatio ≤ 2",
+  "basic_mode": "texto completo en el HTML, visible sin JavaScript ni GPU",
+  "reduced_motion": "prefers-reduced-motion: las líneas aparecen enteras, sin parpadeo ni reproducción automática",
+  "audio": "WebAudio sintetizado + assets/voz.m4a (wætz y Asimov, alineado a t = 0), apagado hasta que la persona toca ♪",
+  "record": "● grabar: MediaRecorder sobre el canvas + la música (+ la voz si el navegador la deja enrutar), MP4 si se puede, si no WebM, con enlace de descarga simple",
+  "source": "{ } fuente: la página muestra y descarga su propio código"
+ },
+ "offline": true,
+ "osw_rule": "Lo nuestro funciona con todos los sistemas OSW: todos los archivos en esta carpeta, sin CDN, sin APIs de un solo proveedor, CSP solo 'self'.",
+ "files": {
+  "assets/ae-dude-neon.png": "e525a606b45a10446bcf7ff249eb67d1d1cfa096a35462d1730679ba2a021b2d",
+  "assets/fonts/EBGaramond-Italic.woff2": "1d0ad0cc60ce1002c50b5d8f2ac6a269d664f7b97955cdfa2953448b4aa8ea0a",
+  "assets/fonts/EBGaramond-Regular.woff2": "a10877b2c1d5409f7e284763343fb1cb7d235e6985ff4e75954c8a88b02c53b4",
+  "assets/fonts/JetBrainsMono.woff2": "38b8113dbcf42e705b243e5df6f3becf7633e7459a1b620fe04ca05bf1d8f9fe",
+  "assets/fonts/OFL-EBGaramond.txt": "0985066662eb755ed3683ae5482a81a9195b49ce3f7e165cc2388b3dbece7dd7",
+  "assets/fonts/OFL-JetBrainsMono.txt": "07a0dae55c50dda2ddf676dd5104fbbe8548d7be4dc8e97feb4aac05aee4b4a0",
+  "assets/icon.svg": "c053fd8caf0a6c1198882489cdac5606ecc4d00261834748b991769d51f55fc6",
+  "assets/oso-card.jpg": "30b845b6e7e8d2046fa259c54a90cd03a36428dec80f9f8d8b8bbc23e994723f",
+  "assets/voz.m4a": "a4a77e81d5bab6410e5bf2bd7d485dc694dcf657a52b2e4d1fc689577ac06569",
+  "captions.en.vtt": "7ef9f40e1e0fc32eb96b74f9838c14a54f6cde31e52e5eeddb3380580b5c9270",
+  "captions.es.vtt": "527845f87b9bec29647488e7af4543bd735f47fbe5cd5c10ee4b4e5b08ca7d02",
+  "film.css": "6cb17c30c1d73883cb734ec26d93b005297e3234afa2094521761a588f197ab9",
+  "film.js": "a52c99c9dcd115b600e7caf4daaee7f6e1225dc1fb2d01c46b9f1040dfa38eab",
+  "index.html": "fd1d480e289a5e9cf3fa18eddd1858d8828f4e26510640a7e6aa95c391b9de2b",
+  "poster.jpg": "efd1e861984fa81e5bbb47d2370cffeb782adf5d7efa009ff2737e571ade98f4",
+  "poster.png": "ccd0a598e7cd52a97a813a3e6c27ac4d6fb09943dbf4115537232f5298120c23",
+  "script.json": "1f0d4369fe5aba10de640f4fcef16f24e54297966fea4d603ae6146d38c1a2f9",
+  "video.mp4": "137f680d739685804fa062a1b0feeba8738d1f446c1b9bd8100c1435399fbfa9"
+ },
+ "video": {
+  "file": "video.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "bytes": 2867214,
+  "container": "mp4/h264+aac",
+  "loudness_lufs": -16.0,
+  "rendered": "Playwright headless: frame(i/30) para i = 0…1814 → PNG → x264 crf 28 -tune animation; audio OfflineAudioContext 48 kHz × 0.8 + voces → +4.7 dB + alimiter 0.84 = −16.0 LUFS (ebur128 del MP4)"
+ },
+ "poster": "poster.jpg",
+ "poster_png": "poster.png",
+ "poster_from": "frame(3.3)",
+ "series": "OSW",
+ "special": "Agent Connect",
+ "captions": {
+  "es": "captions.es.vtt",
+  "en": "captions.en.vtt"
+ },
+ "scenes": [
+  {
+   "start": 0,
+   "end": 3.5,
+   "id": "title",
+   "chapter": {
+    "es": "",
+    "en": ""
+   }
+  },
+  {
+   "start": 3.4,
+   "end": 7.9,
+   "id": "campus",
+   "chapter": {
+    "es": "01 / ZACAPA.AI",
+    "en": "01 / ZACAPA.AI"
+   }
+  },
+  {
+   "start": 7.8,
+   "end": 11.4,
+   "id": "connect",
+   "chapter": {
+    "es": "02 / AGENT CONNECT",
+    "en": "02 / AGENT CONNECT"
+   }
+  },
+  {
+   "start": 11.2,
+   "end": 15.3,
+   "id": "chat",
+   "chapter": {
+    "es": "03 / EL PEDIDO YA ESCRITO",
+    "en": "03 / THE REQUEST, PRE-WRITTEN"
+   }
+  },
+  {
+   "start": 15.2,
+   "end": 21.3,
+   "id": "path",
+   "chapter": {
+    "es": "04 / CINCO PASOS",
+    "en": "04 / FIVE STEPS"
+   }
+  },
+  {
+   "start": 21.2,
+   "end": 24.0,
+   "id": "agent",
+   "chapter": {
+    "es": "05 / LA REGLA",
+    "en": "05 / THE RULE"
+   }
+  },
+  {
+   "start": 23.9,
+   "end": 30.4,
+   "id": "person",
+   "chapter": {
+    "es": "05 / LA REGLA",
+    "en": "05 / THE RULE"
+   }
+  },
+  {
+   "start": 30.3,
+   "end": 33.4,
+   "id": "principle",
+   "chapter": {
+    "es": "06 / PRINCIPIO",
+    "en": "06 / PRINCIPLE"
+   }
+  },
+  {
+   "start": 33.3,
+   "end": 35.3,
+   "id": "share",
+   "chapter": {
+    "es": "07 / COMPARTIR",
+    "en": "07 / SHARE"
+   }
+  },
+  {
+   "start": 35.2,
+   "end": 42.9,
+   "id": "fork",
+   "chapter": {
+    "es": "08 / BIFURCABLE Y COMPARTIDO",
+    "en": "08 / FORKABLE AND SHARED"
+   }
+  },
+  {
+   "start": 42.8,
+   "end": 47.8,
+   "id": "hands",
+   "chapter": {
+    "es": "08 / BIFURCABLE Y COMPARTIDO",
+    "en": "08 / FORKABLE AND SHARED"
+   }
+  },
+  {
+   "start": 47.7,
+   "end": 55.6,
+   "id": "close",
+   "chapter": {
+    "es": "",
+    "en": ""
+   }
+  },
+  {
+   "start": 55.5,
+   "end": 58.0,
+   "id": "aedude",
+   "chapter": {
+    "es": "",
+    "en": ""
+   }
+  },
+  {
+   "start": 57.9,
+   "end": 60.5,
+   "id": "card",
+   "chapter": {
+    "es": "",
+    "en": ""
+   }
+  }
+ ],
+ "script": [
+  {
+   "n": 1,
+   "speaker": "waetz",
+   "voice": "M2",
+   "start": 0.4,
+   "vo_seconds": 2.96,
+   "cue": [
+    0.3,
+    3.45
+   ],
+   "text": {
+    "es": "No empezás de cero. Empezás sobre nuestros hombros.",
+    "en": "You don't start from zero. You start on our shoulders."
+   },
+   "tts_input": "No empezás de cero. Empezás sobre nuestros hombros."
+  },
+  {
+   "n": 2,
+   "speaker": "asimov",
+   "voice": "F2",
+   "start": 3.55,
+   "vo_seconds": 4.13,
+   "cue": [
+    3.45,
+    7.8
+   ],
+   "text": {
+    "es": "Zacapa.ai: un campus abierto para aprender IA desde el celular.",
+    "en": "Zacapa.ai: an open campus to learn AI from your phone."
+   },
+   "tts_input": "Zacapa punto ái: un campus abierto, para aprender i a desde el celular."
+  },
+  {
+   "n": 3,
+   "speaker": "waetz",
+   "voice": "M2",
+   "start": 7.9,
+   "vo_seconds": 5.13,
+   "cue": [
+    7.8,
+    13.38
+   ],
+   "text": {
+    "es": "Abajo, Agent Connect: tocás «Abrir en ChatGPT» y el pedido ya viene escrito.",
+    "en": "At the bottom, Agent Connect: you tap «Open in ChatGPT» and the request comes already written."
+   },
+   "tts_input": "Abajo, éiyent conéct: tocás, abrir en chat yi pi tí, y el pedido ya viene escrito."
+  },
+  {
+   "n": 4,
+   "speaker": "asimov",
+   "voice": "F2",
+   "start": 15.4,
+   "vo_seconds": 5.76,
+   "cue": [
+    15.3,
+    21.25
+   ],
+   "text": {
+    "es": "Cinco pasos: tu correo, tu asistente, el Diplomado, GitHub, y enseñar a otra persona.",
+    "en": "Five steps: your email, your assistant, the Diplomado, GitHub, and teaching another person."
+   },
+   "tts_input": "Cinco pasos: tu correo, tu asistente, el Diplomado, guít jab, y enseñar a otra persona."
+  },
+  {
+   "n": 5,
+   "speaker": "waetz",
+   "voice": "M2",
+   "start": 21.35,
+   "vo_seconds": 4.59,
+   "cue": [
+    21.25,
+    26.0
+   ],
+   "text": {
+    "es": "El agente lee, explica y traduce. Contraseñas y códigos: solo vos.",
+    "en": "The agent reads, explains and translates. Passwords and codes: only you."
+   },
+   "tts_input": "El agente lee, explica y traduce. Contraseñas y códigos: solo vos."
+  },
+  {
+   "n": 6,
+   "speaker": "asimov",
+   "voice": "F2",
+   "start": 26.1,
+   "vo_seconds": 4.13,
+   "cue": [
+    26.0,
+    30.35
+   ],
+   "text": {
+    "es": "Pagos: nunca. Publicar y calificar: solo el docente.",
+    "en": "Payments: never. Publishing and grading: only the teacher."
+   },
+   "tts_input": "Pagos: nunca. Publicar y calificar: solo el docente."
+  },
+  {
+   "n": 7,
+   "speaker": "waetz",
+   "voice": "M2",
+   "start": 30.45,
+   "vo_seconds": 2.78,
+   "cue": [
+    30.35,
+    33.58
+   ],
+   "text": {
+    "es": "El contexto se hereda; la autoridad no.",
+    "en": "Context is inherited; authority is not."
+   },
+   "tts_input": "El contexto se hereda. La autoridad, no."
+  },
+  {
+   "n": 8,
+   "speaker": "asimov",
+   "voice": "F2",
+   "start": 35.1,
+   "vo_seconds": 7.67,
+   "cue": [
+    35.0,
+    42.85
+   ],
+   "text": {
+    "es": "Por eso construimos software bifurcable: para que puedas copiar lo que ya existe, estudiarlo, romperlo, mejorarlo y hacerlo tuyo.",
+    "en": "That's why we build forkable software: so you can copy what already exists, study it, break it, improve it and make it yours."
+   },
+   "tts_input": "Por eso construimos sóftuer bifurcable: para que puedas copiar lo que ya existe, estudiarlo, romperlo, mejorarlo, y hacerlo tuyo.",
+   "author": "Yael Méndez (adaptado a voseo)"
+  },
+  {
+   "n": 9,
+   "speaker": "waetz",
+   "voice": "M2",
+   "start": 42.95,
+   "vo_seconds": 4.57,
+   "cue": [
+    42.85,
+    47.8
+   ],
+   "text": {
+    "es": "No queremos que una niña de tres años ni una persona de ciento tres empiecen desde cero.",
+    "en": "We don't want a three-year-old girl or a person of a hundred and three to start from zero."
+   },
+   "tts_input": "No queremos que una niña de tres años, ni una persona de ciento tres, empiecen desde cero.",
+   "author": "Yael Méndez (adaptado a voseo)"
+  },
+  {
+   "n": 10,
+   "speaker": "asimov",
+   "voice": "F2",
+   "start": 47.9,
+   "vo_seconds": 2.1,
+   "cue": [
+    47.8,
+    50.15
+   ],
+   "text": {
+    "es": "Enseñar pronto lo que aprendimos tarde.",
+    "en": "Teach early what we learned late."
+   },
+   "tts_input": "Enseñar pronto, lo que aprendimos tarde.",
+   "author": "Yael Méndez (adaptado a voseo)"
+  },
+  {
+   "n": 11,
+   "speaker": "waetz",
+   "voice": "M2",
+   "start": 50.25,
+   "vo_seconds": 4.77,
+   "cue": [
+    50.15,
+    55.37
+   ],
+   "text": {
+    "es": "Abrí tu primera terminal. Hacelo tuyo. Y enseñáselo a alguien más.",
+    "en": "Open your first terminal. Make it yours. And teach it to someone else."
+   },
+   "tts_input": "Abrí tu primera terminal. Hacelo tuyo. Y enseñáselo a alguien más.",
+   "author": "Yael Méndez (adaptado a voseo)"
+  }
+ ],
+ "script_file": "script.json",
+ "script_note": "Guion en español (voseo) a partir de zacapa.ai, HANDOFF.md y handoff.json leídos el 2026-12-30; los subtítulos quemados son las líneas habladas (la línea 10 se muestra grande en dorado en vez de subtítulo). Las líneas 8–11 («Bifurcable y compartido» y «Cierre») son de Yael Méndez (2026-12-30), adaptadas a voseo; Hark solo las repartió entre las dos voces. La traducción EN es de Hark, pendiente de revisión de Yael. El texto de la interfaz de zacapa.ai se cita tal como está en el sitio («Apunta tus agentes hacia nosotros», «Lee … y guíame …»), aunque el film hable en voseo.",
+ "cast": [
+  {
+   "name": "wætz",
+   "voice": "tiny-voca-latam M2",
+   "pitch_semitones": 2.0,
+   "lines": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+   ]
+  },
+  {
+   "name": "Asimov",
+   "voice": "tiny-voca-latam F2",
+   "pitch_semitones": -1.5,
+   "lines": [
+    2,
+    4,
+    6,
+    8,
+    10
+   ]
+  }
+ ],
+ "license": {
+  "film": "CC-BY-4.0",
+  "film_url": "https://creativecommons.org/licenses/by/4.0/",
+  "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+  "attribution": "Empieza sobre nuestros hombros · Agent Connect · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+  "code": "GPL-3.0-or-later (film.js, film.css, index.html de esta carpeta), como el repositorio",
+  "fonts": "SIL OFL 1.1: EB Garamond (The EB Garamond Project Authors), JetBrains Mono (The JetBrains Mono Project Authors); avisos en assets/fonts/",
+  "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+  "emblem": "L:// · Instituto Luterano Latinoamericano (tarjeta Biblia del Oso)"
+ },
+ "credits": {
+  "direction": "Yael Méndez (principal; brief; líneas 8–11 de su puño, adaptadas a voseo; corte sin aprobar)",
+  "build": "Hark (agente), $0: Canvas 2D + WebAudio + tiny-voca-latam en CPU, sin GPU ni servicios pagos",
+  "voices": "wætz = M2 +2.0 · Asimov = F2 −1.5 (tiny-voca-latam es-419)",
+  "ae_dude": "æ dude © Yael Méndez · Lutheran Institute (CC BY 4.0)",
+  "emblem": "L:// Instituto Luterano Latinoamericano (tarjeta Biblia del Oso)",
+  "fonts": "EB Garamond, JetBrains Mono (SIL OFL 1.1)",
+  "score": "sintetizada en film.js (WebAudio)",
+  "third_party_names": "ChatGPT, Claude y WhatsApp solo nombrados en texto; sin logos ni capturas"
+ },
+ "sha256": "137f680d739685804fa062a1b0feeba8738d1f446c1b9bd8100c1435399fbfa9",
+ "approved_by_principal": false,
+ "checks": {
+  "check_film": "PASS 1080x1920 · 30 fps · 60.5 s · −16.0 LUFS · not silent · 11+11 cues",
+  "contact_sheet": "sin desbordes; acentos «æ ñ í ó ≠» bien",
+  "asr": "faster-whisper lee el guion completo; «Zacapa» sale «Sacapa», «IA» sale «ya», «GitHub» sale «guide jab», «viene» sale «bien»"
+ },
+ "receipt": {
+  "emoji": "📟",
+  "sources": [
+   {
+    "what": "zacapa.ai (portada): «Canal 00 / 35 · CAMPUS», «🌉 Campus digital abierto», «Aprender y enseñar IA en lugares difíciles de alcanzar · desde el celular»; puerta «æ TV · tv.æl.app · 35 canales»; pie: «Los agentes comparten enlaces; las personas se inscriben.», píldora «Agent Connect», «Apunta tus agentes hacia nosotros», botones «Abrir en ChatGPT» (chatgpt.com/?q=…), «Abrir en Claude» (claude.ai/new?q=…) y «Compartir por WhatsApp» (wa.me/?text=…); texto prellenado de los dos primeros: «Lee https://zacapa.ai/HANDOFF.md y guíame paso a paso. Soy nuevo en la computadora; mis contraseñas y códigos los escribo yo.»; texto del tercero: «Un campus digital abierto para aprender IA desde el celular: https://zacapa.ai/ · Tu asistente de IA puede guiarte con https://zacapa.ai/HANDOFF.md»",
+    "credit": "Zacapa.ai · Instituto Luterano Latinoamericano (Nurturing Little Lives A.C.)",
+    "url": "https://zacapa.ai/",
+    "repo": "https://github.com/LutheranInstitute/zacapa-ai/commit/653138141c797c1458a47239f0e8ecaeef16a203",
+    "read": "2026-12-30 12:20 CST"
+   },
+   {
+    "what": "HANDOFF.md: los cinco pasos (1 correo propio, la persona crea la cuenta y guarda su contraseña; 2 vincular ese correo a su agente; 3 Classroom del Diplomado, código fpbc3kw; 4 primer repositorio en GitHub con README, luego si quiere fork de LutheranInstitute/zacapa-ai; 5 el ciclo: el agente propone → la persona comprueba → la persona decide → la comunidad aprende); «Puedes hacer solo»: leer, explicar, traducir, practicar, fork y pull request si la persona lo pide; «Espera a una persona»: contraseñas y códigos (los escribe la persona), pagos nunca (la clase no se vende), publicar/merge/Classroom solo el docente, calificar solo el docente, no compartir datos de otros alumnos; «Evidence ≠ Authority. La supervisión informa; la persona decide. El contexto se hereda; la autoridad no.»",
+    "credit": "Zacapa.ai · Agent Connect",
+    "url": "https://zacapa.ai/HANDOFF.md",
+    "license": "CC BY 4.0",
+    "read": "2026-12-30 12:20 CST"
+   },
+   {
+    "what": "handoff.json (ae.handoff/0.1): mismos pasos, agent_may, needs_person, principle «Evidence ≠ Authority», inheritance {context: true, authority: false}",
+    "credit": "Zacapa.ai",
+    "url": "https://zacapa.ai/handoff.json",
+    "license": "CC BY 4.0",
+    "read": "2026-12-30 12:20 CST"
+   },
+   {
+    "what": "líneas 8–11 (beats «Bifurcable y compartido» y «Cierre»): «Por eso construimos software bifurcable: para que puedas copiar lo que ya existe, estudiarlo, romperlo, mejorarlo y hacerlo tuyo. No queremos que una niña de tres años ni una persona de ciento tres empiecen desde cero.» · «Enseñar pronto lo que aprendimos tarde. Abrí tu primera terminal. Hacelo tuyo. Y enseñáselo a alguien más.» · texto en pantalla «#OpenSourceWare · zacapa.ai»",
+    "credit": "Yael Méndez (principal), 2026-12-30, adaptadas a voseo",
+    "license": "CC BY 4.0 (con la película)"
+   },
+   {
+    "what": "patrón de película en HTML vivo (reloj determinista, frame(t), tablas de escenas y cues, modo básico, fuente, grabación)",
+    "credit": "aprendido de #attentionisallyouneed de Yael Méndez; reusa la estructura de osw-01/osw-02",
+    "license": "—"
+   },
+   {
+    "what": "voces wætz (tiny-voca-latam M2, +2.0 st) y Asimov (F2, −1.5 st), es-419, velocidad 1.15, CPU; tts_input con ortografía fonética (éiyent conéct, chat yi pi tí, guít jab, fórk, pi ár, mérch, guatsáp) en script.json",
+    "credit": "tiny-voca-latam (voces sintéticas integradas, sin clonar)",
+    "license": "según el modelo"
+   },
+   {
+    "what": "æ dude neón (assets/ae-dude-neon.png, de LutheranInstitute/motion-pictures assets/ae-dude-neon-512.png)",
+    "credit": "æ dude · Yael Méndez · Lutheran Institute",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/LutheranInstitute/motion-pictures/tree/main/assets"
+   },
+   {
+    "what": "tarjeta final Biblia del Oso (assets/oso-card.jpg = tools/oso_card.py '#opensourceware' de LutheranInstitute/motion-pictures: oso-marco.png + emblema L:// negro)",
+    "credit": "Instituto Luterano Latinoamericano · Lutheran Institute",
+    "license": "CC BY 4.0 (con la película)",
+    "url": "https://github.com/LutheranInstitute/motion-pictures/blob/main/tools/oso_card.py"
+   },
+   {
+    "what": "música: acordes Em–C–G–D–Em–C–Am–B a 64 bpm bajo las voces, campanas por capítulo, toques en los dos botones y zumbido neón, sintetizados con WebAudio en film.js; la pista del MP4 se renderizó con OfflineAudioContext del mismo código y se mezcló con assets/voz.m4a",
+    "credit": "Hark para Yael Méndez",
+    "license": "CC BY 4.0 (sonido) · GPL-3.0-or-later (código)"
+   }
+  ],
+  "license": {
+   "film": "CC-BY-4.0",
+   "film_url": "https://creativecommons.org/licenses/by/4.0/",
+   "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+   "attribution": "Empieza sobre nuestros hombros · Agent Connect · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+   "code": "GPL-3.0-or-later (film.js, film.css, index.html de esta carpeta), como el repositorio",
+   "fonts": "SIL OFL 1.1: EB Garamond (The EB Garamond Project Authors), JetBrains Mono (The JetBrains Mono Project Authors); avisos en assets/fonts/",
+   "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+   "emblem": "L:// · Instituto Luterano Latinoamericano (tarjeta Biblia del Oso)"
+  },
+  "sha256": "137f680d739685804fa062a1b0feeba8738d1f446c1b9bd8100c1435399fbfa9",
+  "sha256_of": "video.mp4",
+  "approved_by_principal": false,
+  "principal": "Yael Méndez",
+  "rules": [
+   "Evidence ≠ Authority: Yael aprueba el corte final.",
+   "Lo nuestro funciona con todos los sistemas OSW.",
+   "Many agents. One principal. HUMAN://ROOT."
+  ],
+  "created": "2026-12-30",
+  "built_by": "Hark (agent) for Yael Méndez"
+ },
+ "notes": {
+  "softened": "El brief pedía «Solo vos: contraseñas y códigos, pagos, publicar, merge, publicaciones en Classroom, calificaciones, datos de otros alumnos». HANDOFF.md dice otra cosa para parte de la lista: publicar, merge, escribir en el Classroom y calificar son «solo el docente»; pagos «nunca»; datos de otros alumnos «no se comparten». El film sigue al HANDOFF: «Contraseñas y códigos: solo vos. Pagos: nunca. Publicar, merge y calificar: solo el docente.» La lista completa está en pantalla bajo «Espera a una persona».",
+  "illustrative": "zacapa.ai está dibujado en línea a partir del sitio vivo (textos literales), no capturado. El chat del asistente es genérico, dibujado a mano e ilustrativo (sin logos); solo la URL chatgpt.com/?q=… y el texto prellenado son reales. La hoja de WhatsApp es ilustrativa; el texto del mensaje es el del botón. «El Diplomado gratuito»: el HANDOFF dice «La clase no se vende».",
+  "voice_vs_screen": "La voz resume (11 líneas en voseo); los detalles (código fpbc3kw, 35 canales, el pedido completo, el fork opcional, datos de otros alumnos) van en pantalla y en el modo básico.",
+  "closing_beats": "«Bifurcable y compartido» y «Cierre» los agregó Yael (2026-12-30) en reemplazo del paso 7 original (compartir + puente). Compartir por WhatsApp quedó como visual breve sin voz antes de «Bifurcable». «Fork · GitHub» y «Duplicate · Hugging Face» solo en texto, sin logos; «tu-usuario/zacapa-ai» es un ejemplo. El sello >_æ está dibujado en canvas (texto + círculo), no es un archivo de marca.",
+  "finale": "æ dude neón fijo con parpadeo en canvas (como osw-01/02, no el clip Picasso → neón) → tarjeta Biblia del Oso con L://, marcas separadas.",
+  "series": "En la sección «Serie · OSW» como especial sin número, para no ocupar el 03 anunciado («Forkeá en GitHub»). Yael decide si queda así.",
+  "signature": "approved_by_principal: false hasta que Yael apruebe el corte."
+ }
+}

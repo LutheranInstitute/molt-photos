@@ -1,0 +1,105 @@
+[
+ {
+  "n": 1,
+  "who": "waetz",
+  "spk": "M2",
+  "es": "No empezás de cero. Empezás sobre nuestros hombros.",
+  "say": "No empezás de cero. Empezás sobre nuestros hombros.",
+  "tts_input": "No empezás de cero. Empezás sobre nuestros hombros.",
+  "en": "You don't start from zero. You start on our shoulders."
+ },
+ {
+  "n": 2,
+  "who": "asimov",
+  "spk": "F2",
+  "es": "Zacapa.ai: un campus abierto para aprender IA desde el celular.",
+  "say": "Zacapa punto ái: un campus abierto, para aprender i a desde el celular.",
+  "tts_input": "Zacapa punto ái: un campus abierto, para aprender i a desde el celular.",
+  "en": "Zacapa.ai: an open campus to learn AI from your phone."
+ },
+ {
+  "n": 3,
+  "who": "waetz",
+  "spk": "M2",
+  "es": "Abajo, Agent Connect: tocás «Abrir en ChatGPT» y el pedido ya viene escrito.",
+  "say": "Abajo, éiyent conéct: tocás, abrir en chat yi pi tí, y el pedido ya viene escrito.",
+  "tts_input": "Abajo, éiyent conéct: tocás, abrir en chat yi pi tí, y el pedido ya viene escrito.",
+  "en": "At the bottom, Agent Connect: you tap «Open in ChatGPT» and the request comes already written."
+ },
+ {
+  "n": 4,
+  "who": "asimov",
+  "spk": "F2",
+  "es": "Cinco pasos: tu correo, tu asistente, el Diplomado, GitHub, y enseñar a otra persona.",
+  "say": "Cinco pasos: tu correo, tu asistente, el Diplomado, guít jab, y enseñar a otra persona.",
+  "tts_input": "Cinco pasos: tu correo, tu asistente, el Diplomado, guít jab, y enseñar a otra persona.",
+  "en": "Five steps: your email, your assistant, the Diplomado, GitHub, and teaching another person."
+ },
+ {
+  "n": 5,
+  "who": "waetz",
+  "spk": "M2",
+  "es": "El agente lee, explica y traduce. Contraseñas y códigos: solo vos.",
+  "say": "El agente lee, explica y traduce. Contraseñas y códigos: solo vos.",
+  "tts_input": "El agente lee, explica y traduce. Contraseñas y códigos: solo vos.",
+  "en": "The agent reads, explains and translates. Passwords and codes: only you."
+ },
+ {
+  "n": 6,
+  "who": "asimov",
+  "spk": "F2",
+  "es": "Pagos: nunca. Publicar y calificar: solo el docente.",
+  "say": "Pagos: nunca. Publicar y calificar: solo el docente.",
+  "tts_input": "Pagos: nunca. Publicar y calificar: solo el docente.",
+  "en": "Payments: never. Publishing and grading: only the teacher."
+ },
+ {
+  "n": 7,
+  "who": "waetz",
+  "spk": "M2",
+  "es": "El contexto se hereda; la autoridad no.",
+  "say": "El contexto se hereda. La autoridad, no.",
+  "tts_input": "El contexto se hereda. La autoridad, no.",
+  "en": "Context is inherited; authority is not."
+ },
+ {
+  "n": 8,
+  "who": "asimov",
+  "spk": "F2",
+  "es": "Por eso construimos software bifurcable: para que puedas copiar lo que ya existe, estudiarlo, romperlo, mejorarlo y hacerlo tuyo.",
+  "say": "Por eso construimos sóftuer bifurcable: para que puedas copiar lo que ya existe, estudiarlo, romperlo, mejorarlo, y hacerlo tuyo.",
+  "tts_input": "Por eso construimos sóftuer bifurcable: para que puedas copiar lo que ya existe, estudiarlo, romperlo, mejorarlo, y hacerlo tuyo.",
+  "en": "That's why we build forkable software: so you can copy what already exists, study it, break it, improve it and make it yours.",
+  "author": "Yael Méndez (adaptado a voseo)"
+ },
+ {
+  "n": 9,
+  "who": "waetz",
+  "spk": "M2",
+  "es": "No queremos que una niña de tres años ni una persona de ciento tres empiecen desde cero.",
+  "say": "No queremos que una niña de tres años, ni una persona de ciento tres, empiecen desde cero.",
+  "tts_input": "No queremos que una niña de tres años, ni una persona de ciento tres, empiecen desde cero.",
+  "en": "We don't want a three-year-old girl or a person of a hundred and three to start from zero.",
+  "author": "Yael Méndez (adaptado a voseo)"
+ },
+ {
+  "n": 10,
+  "who": "asimov",
+  "spk": "F2",
+  "es": "Enseñar pronto lo que aprendimos tarde.",
+  "say": "Enseñar pronto, lo que aprendimos tarde.",
+  "tts_input": "Enseñar pronto, lo que aprendimos tarde.",
+  "en": "Teach early what we learned late.",
+  "author": "Yael Méndez (adaptado a voseo)"
+ },
+ {
+  "n": 11,
+  "who": "waetz",
+  "spk": "M2",
+  "es": "Abrí tu primera terminal. Hacelo tuyo. Y enseñáselo a alguien más.",
+  "say": "Abrí tu primera terminal. Hacelo tuyo. Y enseñáselo a alguien más.",
+  "tts_input": "Abrí tu primera terminal. Hacelo tuyo. Y enseñáselo a alguien más.",
+  "en": "Open your first terminal. Make it yours. And teach it to someone else.",
+  "author": "Yael Méndez (adaptado a voseo)"
+ }
+]
