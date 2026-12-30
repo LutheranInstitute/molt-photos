@@ -4,7 +4,7 @@
  "manifest_sha256": "sha256 of manifest.json without approved_by_principal/approval/approved_by/approved_at, sorted keys, compact JSON",
  "counts": {
   "paso": 8,
-  "espera": 11,
+  "espera": 12,
   "fallo": 0,
   "exenta": 6
  },
@@ -190,6 +190,22 @@
    "sealed_by_paegr": false,
    "grandfathered": true,
    "manifest_sha256": "c967054b04c65a01c6316907ece4366d0f3f4c4fb4e2ed692bad598f15752005"
+  },
+  {
+   "id": "empieza-sobre-nuestros-hombros-es",
+   "title": "Empieza sobre nuestros hombros · Agent Connect",
+   "page": "films/empieza-sobre-nuestros-hombros-es/",
+   "state": "espera",
+   "checks": {
+    "passed": 11,
+    "total": 11
+   },
+   "exempt": [],
+   "failures": [],
+   "approved_by_principal": false,
+   "sealed_by_paegr": false,
+   "grandfathered": false,
+   "manifest_sha256": "6af57d0da98135e8220914caf7baccf6634a07e3ab14cb769e487f8670205e9b"
   },
   {
    "id": "osw-02-duplica-un-space-es",

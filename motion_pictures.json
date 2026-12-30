@@ -160,6 +160,29 @@
    "offline": true
   },
   {
+   "slug": "empieza-sobre-nuestros-hombros-es",
+   "series": "OSW",
+   "special": "Agent Connect",
+   "address": "æ://motion_pictures/empieza-sobre-nuestros-hombros-es",
+   "kind": "live-html",
+   "title": "Empieza sobre nuestros hombros · Agent Connect",
+   "subtitle": "Para quien recién empieza con la computadora, desde el celular: zacapa.ai, Agent Connect, el pedido ya escrito, los cinco pasos del HANDOFF y la regla. Software bifurcable para que nadie empiece desde cero. Enseñar pronto lo que aprendimos tarde.",
+   "duration": 60.5,
+   "language": "es-419",
+   "cast": [
+    "wætz",
+    "Asimov"
+   ],
+   "manifest": "films/empieza-sobre-nuestros-hombros-es/manifest.json",
+   "page": "films/empieza-sobre-nuestros-hombros-es/",
+   "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5) · película en HTML vivo",
+   "poster": "films/empieza-sobre-nuestros-hombros-es/poster.jpg",
+   "sha256": "137f680d739685804fa062a1b0feeba8738d1f446c1b9bd8100c1435399fbfa9",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0",
+   "offline": true
+  },
+  {
    "slug": "osw-02-duplica-un-space-es",
    "series": "OSW",
    "episode": 2,
