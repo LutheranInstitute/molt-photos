@@ -1,0 +1,110 @@
+[
+ {
+  "n": 1,
+  "who": "waetz",
+  "spk": "M2",
+  "es": "El bucle æ. Muchos agentes. Un principal.",
+  "say": "El bucle a e. Muchos agentes. Un principal.",
+  "tts_input": "El bucle a e. Muchos agentes. Un principal.",
+  "en": "The æ loop. Many agents. One principal."
+ },
+ {
+  "n": 2,
+  "who": "asimov",
+  "spk": "F2",
+  "es": "Los agentes mejoran algo que es tuyo, sin tomar nunca el control.",
+  "say": "Los agentes mejoran algo que es tuyo, sin tomar nunca el control.",
+  "tts_input": "Los agentes mejoran algo que es tuyo, sin tomar nunca el control.",
+  "en": "Agents improve something you own, without ever taking control of it."
+ },
+ {
+  "n": 3,
+  "who": "waetz",
+  "spk": "M2",
+  "es": "Llegar: leer el estado real. El acceso no es autoridad.",
+  "say": "Llegar: leer el estado real. El acceso, no es autoridad.",
+  "tts_input": "Llegar: leer el estado real. El acceso, no es autoridad.",
+  "en": "Arrive: read the actual state. Access is not authority."
+ },
+ {
+  "n": 4,
+  "who": "asimov",
+  "spk": "F2",
+  "es": "Intención: lo que quieres, y una prueba que se pueda medir.",
+  "say": "Intención: lo que quieres, y una prueba que se pueda medir.",
+  "tts_input": "Intención: lo que quieres, y una prueba que se pueda medir.",
+  "en": "Intent: what you want, and a check that can be measured."
+ },
+ {
+  "n": 5,
+  "who": "waetz",
+  "spk": "M2",
+  "es": "Plan: el cambio más pequeño, que se pueda deshacer. Mudar: hacerlo en una copia.",
+  "say": "Plan: el cambio más pequeño, que se pueda deshacer. Mudar: hacerlo en una copia.",
+  "tts_input": "Plan: el cambio más pequeño, que se pueda deshacer. Mudar: hacerlo en una copia.",
+  "en": "Plan: the smallest change, one that can be undone. Molt: make it in a copy."
+ },
+ {
+  "n": 6,
+  "who": "asimov",
+  "spk": "F2",
+  "es": "Preservar la atribución. Juzgar: si no mejora, se revierte.",
+  "say": "Preservar la atribución. Juzgar: si no mejora, se revierte.",
+  "tts_input": "Preservar la atribución. Juzgar: si no mejora, se revierte.",
+  "en": "Preserve attribution. Judge: if it isn't better, it is reverted."
+ },
+ {
+  "n": 7,
+  "who": "waetz",
+  "spk": "M2",
+  "es": "Autorizar: antes de algo importante, se detiene hasta tu sí, solo para esa acción y esa versión.",
+  "say": "Autorizar: antes de algo importante, se detiene hasta tu sí. Solo para esa acción, y esa versión.",
+  "tts_input": "Autorizar: antes de algo importante, se detiene hasta tu sí. Solo para esa acción, y esa versión.",
+  "en": "Authorize: before anything consequential, it stops until your yes, only for that action and that version."
+ },
+ {
+  "n": 8,
+  "who": "asimov",
+  "spk": "F2",
+  "es": "Testigo: un recibo atado a esa versión exacta. Volver: tú decides.",
+  "say": "Testigo: un recibo atado a esa versión exacta. Volver: tú decides.",
+  "tts_input": "Testigo: un recibo atado a esa versión exacta. Volver: tú decides.",
+  "en": "Witness: a receipt bound to that exact version. Return: you decide."
+ },
+ {
+  "n": 9,
+  "who": "waetz",
+  "spk": "M2",
+  "es": "Así pasó: la etapa Río Grande de ORIGIN se parchó en una copia y se probó.",
+  "say": "Así pasó: la etapa Río Grande de órigin, se parchó en una copia, y se probó.",
+  "tts_input": "Así pasó: la etapa Río Grande de órigin, se parchó en una copia, y se probó.",
+  "en": "Here's how it went: ORIGIN's Río Grande stage was patched in a copy and tested."
+ },
+ {
+  "n": 10,
+  "who": "asimov",
+  "spk": "F2",
+  "es": "Esperó el «Yes» de Yael. Se publicó, se verificó en vivo, y los commits quedaron como recibo.",
+  "say": "Esperó el iés de Yael. Se publicó, se verificó en vivo, y los cómmits quedaron como recibo.",
+  "tts_input": "Esperó el iés de Yael. Se publicó, se verificó en vivo, y los cómmits quedaron como recibo.",
+  "en": "It waited for Yael's «Yes». It was published, verified live, and the commits became the receipt."
+ },
+ {
+  "n": 11,
+  "who": "waetz",
+  "spk": "M2",
+  "es": "Cinco vueltas como máximo. El contexto se propaga; la autoridad no.",
+  "say": "Cinco vueltas, como máximo. El contexto se propaga. La autoridad, no.",
+  "tts_input": "Cinco vueltas, como máximo. El contexto se propaga. La autoridad, no.",
+  "en": "Five passes at most. Context propagates; authority does not."
+ },
+ {
+  "n": 12,
+  "who": "asimov",
+  "spk": "F2",
+  "es": "Evidencia no es autoridad.",
+  "say": "Evidencia, no es autoridad.",
+  "tts_input": "Evidencia, no es autoridad.",
+  "en": "Evidence is not authority."
+ }
+]

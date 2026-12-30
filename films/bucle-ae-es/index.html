@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob:; media-src 'self' blob:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>EL BUCLE æ · Muchos agentes. Un principal. · æ://motion_pictures</title>
+<meta name="description" content="El bucle æ en palabras simples: los agentes mejoran algo que es tuyo sin tomar nunca el control. Un cambio pequeño y reversible en una copia, una prueba, tu sí explícito y un recibo atado a esa versión. Evidencia ≠ Autoridad.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="film.css">
+<script src="film.js" defer></script>
+</head>
+<body>
+<header class="top">
+<a class="back" href="../../index.html">← sala</a>
+<span class="addr">&gt;_ æ://motion_pictures/<wbr>bucle-ae-es</span>
+</header>
+
+<main>
+<div class="player">
+<div id="stage" class="stage" role="img" aria-label="EL BUCLE æ · Muchos agentes. Un principal. · película en vivo; tocá para pausar">
+<canvas id="cv" width="1080" height="1920"></canvas>
+<div id="bar" class="bar" aria-hidden="true"></div>
+</div>
+<p id="cues" class="sr" aria-live="polite"></p>
+<div class="ctl" role="toolbar" aria-label="controles">
+<button type="button" id="b-play" aria-label="reproducir">▶</button>
+<button type="button" id="b-sound">♪ sonido: no</button>
+<span class="seg"><button type="button" id="b-es" aria-pressed="true">ES</button><button type="button" id="b-en" aria-pressed="false">EN</button></span>
+<button type="button" id="b-src">{ } fuente</button>
+<button type="button" id="b-rec">● grabar</button>
+<button type="button" id="b-basic">modo básico</button>
+</div>
+<p class="dl"><a id="dl" hidden>⬇</a> <span id="note" hidden></span></p>
+<p class="dl"><a href="video.mp4" download>⬇ video.mp4</a> · <a href="captions.es.vtt">es.vtt</a> · <a href="captions.en.vtt">en.vtt</a> · <a href="manifest.json">manifest.json</a></p>
+<section id="src" class="src" hidden>
+<h2>{ } fuente</h2>
+<p>Esta página es la película. Descarga los archivos, cambia las tablas <code>SCENES</code>, <code>ST</code> y <code>CUES</code> en <code>film.js</code> y tienes tu propia película. · <a href="index.html" download>index.html</a> · <a href="film.js" download>film.js</a> · <a href="film.css" download>film.css</a> · <a href="https://github.com/LutheranInstitute/molt-photos/tree/main/films/bucle-ae-es">haz fork en GitHub</a></p>
+<pre id="srctext"></pre>
+</section>
+</div>
+
+<article id="basic" class="basic">
+<p class="kick">Modo básico · la película completa en texto (sin JavaScript, sin GPU)</p>
+<h1>EL BUCLE æ · Muchos agentes. Un principal.</h1>
+<p class="lede">El bucle æ en palabras simples. 60,5 s · 9:16 · es-419 (EN con el botón). Voces: wætz y Asimov. Texto fuente: <a href="https://github.com/LutheranInstitute/mendez-lab/blob/main/LOOPS.md">LOOPS.md</a> (Yæl Méndez, 2026-12-30).</p>
+<ol class="chapters">
+<li><h2>Inicio</h2><p><b>wætz:</b> El bucle æ. Muchos agentes. Un principal.</p><p class="pic">Una línea dorada dibuja un bucle. Debajo, los glifos del ciclo: 🛬 🫵 &gt;_ 🦞 🧶 🗳️ 🔐 📟 🫵′ ↺.</p></li>
+<li><h2>00 / LA PROMESA</h2><p><b>Asimov:</b> Los agentes mejoran algo que es tuyo, sin tomar nunca el control.</p><p class="pic">Una casa en una sola línea («lo tuyo»). Ocho agentes giran alrededor y solo llegan hasta un borde punteado. Abajo, la persona principal (HUMAN://ROOT) con el candado: conserva el control.</p></li>
+<li><h2>01 / EL BUCLE · 9 estaciones</h2>
+<p><b>wætz:</b> Llegar: leer el estado real. El acceso no es autoridad.</p>
+<p><b>Asimov:</b> Intención: lo que quieres, y una prueba que se pueda medir.</p>
+<p><b>wætz:</b> Plan: el cambio más pequeño, que se pueda deshacer. Mudar: hacerlo en una copia.</p>
+<p><b>Asimov:</b> Preservar la atribución. Juzgar: si no mejora, se revierte.</p>
+<p><b>wætz:</b> Autorizar: antes de algo importante, se detiene hasta tu sí, solo para esa acción y esa versión.</p>
+<p><b>Asimov:</b> Testigo: un recibo atado a esa versión exacta. Volver: tú decides.</p>
+<ol>
+<li>🛬 <b>LLEGAR</b>: leer el entorno real: revisión, estado en vivo, último recibo, lo desconocido y el alcance concedido (æ0 público, æ1 publicado, æ2 operador, æ3 custodia). Nunca inferir autoridad del acceso.</li>
+<li>🫵 <b>INTENCIÓN</b>: repetir el resultado que quiere la persona principal; definir una prueba de aceptación medible, una línea base y los invariantes que deben sobrevivir.</li>
+<li>&gt;_ <b>PLAN</b>: elegir el cambio reversible más pequeño; predecir su efecto, lo que no debe cambiar y cuándo hacer rollback.</li>
+<li>🦞 <b>MUDAR</b>: hacer el cambio en una copia, sandbox o rama aislada. El original se conserva.</li>
+<li>🧶 <b>PRESERVAR</b>: procedencia, contexto, licencias, atribución y continuidad. Un fork hereda el conocimiento, no la autoridad.</li>
+<li>🗳️ <b>JUZGAR</b>: repetir la prueba. La candidata se queda solo si mejora la base y cumple cada invariante; si no, se revierte y se anota por qué.</li>
+<li>🔐 <b>AUTORIZAR</b>: antes de toda acción importante, presentar a HUMAN://ROOT la candidata exacta, el alcance, la evidencia y la consecuencia. Detenerse hasta la aprobación explícita. La aprobación vale solo para esa acción y esa versión.</li>
+<li>📟 <b>TESTIGO</b>: registrar intención, base, predicción, acción, evidencia, resultado, estado de la autorización y motivo de parada, atado a la revisión o artefacto exacto.</li>
+<li>🫵′ <b>VOLVER</b> ↺: devolver el estado verificado, las dudas que quedan y un siguiente paso propuesto. La persona principal decide la siguiente intención.</li>
+</ol></li>
+<li><h2>02 / EL CASO · 29 DIC 2026</h2><p><b>wætz:</b> Así pasó: la etapa Río Grande de ORIGIN se parchó en una copia y se probó.</p><p><b>Asimov:</b> Esperó el «Yes» de Yael. Se publicó, se verificó en vivo, y los commits quedaron como recibo.</p><p class="pic">ORIGIN · etapa 2 · Río Grande → Golfo. <code>flight.html</code> en vivo queda intacto; <code>patch.py</code> se aplica a la copia <code>rio/flight.html</code>. Pruebas <code>t.py</code> ✓ <code>t2.py</code> ✓. 🔐 esperando a Yael → «Yes». Publicar → verificado en vivo (captura del juego). 📟 recibo: æl.net <a href="https://github.com/MYaelMendez/redirect-ael-net/commit/c6ea74e73d94eb0ea121b7abc1deb35dff85d8f8">c6ea74e</a> · origin/flight <a href="https://github.com/MYaelMendez/MYaelMendez.github.io/commit/fc7cba4c4da2c8fe025e362ff5b3d5c26e05e8dd">fc7cba4</a> · 29 dic 2026, 13:24 CST.</p></li>
+<li><h2>03 / CONTROL E INVARIANTES</h2><p><b>wætz:</b> Cinco vueltas como máximo. El contexto se propaga; la autoridad no.</p><p class="pic">Se detiene cuando: la prueba pasa · falla una predicción o un invariante · ya no hay progreso medible · se llega al límite de vueltas · falta autoridad.</p><p>Invariantes: <b>El contexto se propaga; la autoridad no.</b> Ninguna capacidad sin procedencia. Haz fork libremente, conserva la atribución. Evidencia ≠ Autoridad.</p></li>
+<li><h2>Póster</h2><p><b>Asimov:</b> Evidencia no es autoridad.</p><p class="pic">El póster dorado OSW de Yael Méndez, «THE æ LOOP · Many agents. One principal.»: un PÆGR que muestra EVIDENCE y un bucle dorado hacia un sello de cera con candado. «Evidence ≠ Authority.» HUMAN://ROOT · #OpenSourceWare.</p></li>
+<li><h2>Cierre</h2><p class="pic">Fondo negro, el sello en línea dorada y <b>&gt;_æ</b>.</p><p><b>Human://sourceware · æ:/// · #OpenSourceWare</b></p></li>
+<li><h2>Final</h2><p>æ dude: la æ trazada en una línea, después el neón. Luego la tarjeta Biblia del Oso con el emblema L:// del Instituto Luterano Latinoamericano, como marcas separadas.</p><p><b>#OpenSourceWare</b> · LUTHERAN INSTITUTE · <i>æ://motion_pictures</i></p></li>
+</ol>
+<details>
+<summary>English</summary>
+<p>THE æ LOOP · Many agents. One principal. Agents improve something you own without ever taking control of it. Arrive: read the actual state; access is not authority. Intent: what you want, and a check that can be measured. Plan: the smallest change, one that can be undone. Molt: make it in a copy. Preserve attribution. Judge: if it isn't better, it is reverted. Authorize: before anything consequential, it stops until your yes, only for that action and that version. Witness: a receipt bound to that exact version. Return: you decide. Here's how it went: ORIGIN's Río Grande stage was patched in a copy and tested. It waited for Yael's «Yes». It was published, verified live, and the commits (æl.net c6ea74e, origin/flight fc7cba4) became the receipt. Five passes at most; it stops when the check passes, a prediction fails or an invariant breaks, progress ceases, the pass limit is reached, or authority is not granted. Context may propagate; authority does not. No capability without provenance. Fork freely; preserve attribution. Evidence ≠ Authority. Human://sourceware · æ:/// · #OpenSourceWare. (English translation by Hark, pending Yael's review.)</p>
+</details>
+<h2>Fuentes</h2>
+<ul class="credits">
+<li><a href="https://github.com/LutheranInstitute/mendez-lab/blob/main/LOOPS.md">LutheranInstitute/<wbr>mendez-lab · LOOPS.md</a> (commits aa233c6 y 57192a3, 2026-12-30): THE æ LOOP de Yæl Méndez (HUMAN://ROOT), texto canónico. La película lo cuenta en español con palabras simples.</li>
+<li>ORIGIN, etapa 2 Río Grande (2026-12-29): parche aplicado a copias y probado, publicado tras el «Yes» de Yael, verificado en vivo. Commits <a href="https://github.com/MYaelMendez/redirect-ael-net/commit/c6ea74e73d94eb0ea121b7abc1deb35dff85d8f8">MYaelMendez/<wbr>redirect-ael-net c6ea74e</a> y <a href="https://github.com/MYaelMendez/MYaelMendez.github.io/commit/fc7cba4c4da2c8fe025e362ff5b3d5c26e05e8dd">MYaelMendez/<wbr>MYaelMendez.github.io fc7cba4</a> («ORIGIN stage 2: Río Grande → Gulf»).</li>
+<li>Inspiración de patrón: Loop Library de Forward Future (MIT), <a href="https://signals.forwardfuture.com/loop-library">signals.forwardfuture.com/<wbr>loop-library</a>: world-state accountability, self-improving champion, quality streak.</li>
+</ul>
+<h2>Créditos y licencias</h2>
+<ul class="credits">
+<li>Dirección: Yael Méndez (principal); el bucle y su texto son suyos. Corte sin aprobar: <code>approved_by_principal: false</code> — Evidence ≠ Authority.</li>
+<li>Póster «THE æ LOOP» (OSW dorado): Yael Méndez.</li>
+<li>Voces: wætz (tiny-voca-latam M2, +2 semitonos) y Asimov (F2, −1,5 semitonos), voces sintéticas, generadas en CPU. Sin clonar voces.</li>
+<li>Construcción: Hark (agente) para Yael Méndez · Canvas 2D + WebAudio · $0, sin GPU ni servicios pagos.</li>
+<li>Contenido: CC BY 4.0 · Código (film.js, film.css, index.html): GPL-3.0-or-later, como el repositorio.</li>
+<li>æ dude (neón) © Yael Méndez · Lutheran Institute (CC BY 4.0). Tarjeta final estilo Biblia del Oso con el emblema L:// · Instituto Luterano Latinoamericano.</li>
+<li>Glifos 🛬 🫵 🦞 🧶 🗳️ 🔐 📟: Noto Color Emoji (Google, SIL OFL 1.1), dibujados como imagen en assets/glyphs.png.</li>
+<li>Captura del juego ORIGIN (etapa 2, en vivo): Hark, 2026-12-29. ORIGIN deriva de LOWLIGHT de Kevin Ngo (MIT).</li>
+<li>Tipografías incluidas (SIL OFL 1.1): EB Garamond (The EB Garamond Project Authors), JetBrains Mono (The JetBrains Mono Project Authors) · <a href="assets/fonts/OFL-EBGaramond.txt">OFL EB Garamond</a> · <a href="assets/fonts/OFL-JetBrainsMono.txt">OFL JetBrains Mono</a>.</li>
+<li>Música: sintetizada en el navegador (WebAudio). La voz es un archivo de esta carpeta (assets/voz.m4a).</li>
+<li>Funciona sin conexión: todos los archivos están en esta carpeta; ningún CDN.</li>
+</ul>
+</article>
+</main>
+</body>
+</html>

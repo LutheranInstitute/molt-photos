@@ -1,0 +1,568 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "kind": "live-html",
+ "slug": "bucle-ae-es",
+ "address": "æ://motion_pictures/bucle-ae-es",
+ "public_view": "https://lutheraninstitute.github.io/molt-photos/films/bucle-ae-es/",
+ "public_view_note": "molt.photos todavía no apunta a la sala (DNS sin configurar); la vista pública es GitHub Pages.",
+ "title": "EL BUCLE æ · Muchos agentes. Un principal.",
+ "subtitle": "El bucle æ en palabras simples: los agentes mejoran algo que es tuyo sin tomar nunca el control. Un cambio pequeño y reversible en una copia, una prueba, tu sí explícito y un recibo atado a esa versión. El caso real: la etapa Río Grande de ORIGIN.",
+ "duration": 60.5,
+ "language": "es-419",
+ "languages_live": [
+  "es",
+  "en"
+ ],
+ "live": {
+  "page": "index.html",
+  "code": [
+   "film.js",
+   "film.css"
+  ],
+  "clock": "determinista, T = 60,5 s, frame(t) dibuja cualquier instante desde t",
+  "prng": "mulberry32 (semilla 42)",
+  "stage": "9:16, unidad --u = ancho/100, devicePixelRatio ≤ 2",
+  "basic_mode": "texto completo en el HTML, visible sin JavaScript ni GPU",
+  "reduced_motion": "prefers-reduced-motion: las líneas aparecen enteras, sin parpadeo ni reproducción automática",
+  "audio": "WebAudio sintetizado + assets/voz.m4a (wætz y Asimov, alineado a t = 0), apagado hasta que la persona toca ♪",
+  "record": "● grabar: MediaRecorder sobre el canvas + la música (+ la voz si el navegador la deja enrutar), MP4 si se puede, si no WebM, con enlace de descarga simple",
+  "source": "{ } fuente: la página muestra y descarga su propio código"
+ },
+ "offline": true,
+ "osw_rule": "Lo nuestro funciona con todos los sistemas OSW: todos los archivos en esta carpeta, sin CDN, sin APIs de un solo proveedor, CSP solo 'self'.",
+ "files": {
+  "assets/ae-dude-neon.png": "e525a606b45a10446bcf7ff249eb67d1d1cfa096a35462d1730679ba2a021b2d",
+  "assets/ae-loop.jpg": "f3234fdfb6fff72a54c7a6d14a7548a6f970c8f7be5101642a053cfd85d1b01a",
+  "assets/fonts/EBGaramond-Italic.woff2": "1d0ad0cc60ce1002c50b5d8f2ac6a269d664f7b97955cdfa2953448b4aa8ea0a",
+  "assets/fonts/EBGaramond-Regular.woff2": "a10877b2c1d5409f7e284763343fb1cb7d235e6985ff4e75954c8a88b02c53b4",
+  "assets/fonts/JetBrainsMono.woff2": "38b8113dbcf42e705b243e5df6f3becf7633e7459a1b620fe04ca05bf1d8f9fe",
+  "assets/fonts/OFL-EBGaramond.txt": "0985066662eb755ed3683ae5482a81a9195b49ce3f7e165cc2388b3dbece7dd7",
+  "assets/fonts/OFL-JetBrainsMono.txt": "07a0dae55c50dda2ddf676dd5104fbbe8548d7be4dc8e97feb4aac05aee4b4a0",
+  "assets/glyphs.png": "89a89a93db3df589c4f2a85e3c7ce53ef434263314d89c519fa20244b2d3ea43",
+  "assets/icon.svg": "c053fd8caf0a6c1198882489cdac5606ecc4d00261834748b991769d51f55fc6",
+  "assets/origin-rio.jpg": "56af3c8f52d5a2791b4074bcb92426e65b21c0887078fa2c98399924e3990015",
+  "assets/oso-card.jpg": "166c40a74bb9c43b6cac5d68c1f435a29b935875321cc83e2c5d2655ddc4938f",
+  "assets/voz.m4a": "b6b2f6546fc310f7698d7191f5833a91910780d756c690440e593bd87430f6f1",
+  "captions.en.vtt": "06101954bc86fd701518ff129f7a1241603027e417cf620bf2984d7d8546ba92",
+  "captions.es.vtt": "b3327fe5a6e9f783ed18fb8faac8f9c4a4de4df0066c25592a6bc03732a91ade",
+  "film.css": "f70dd25c4ef0f7f403df27c87f71bc888fd643e514f358afa91b0c9e5a13bfee",
+  "film.js": "9c656f3cfe4328e70261aed296dbfd2ebf366332618536753eaa475bea6e01ef",
+  "index.html": "995d3f82bcb2b1be655046a3e7e77cb2b9beb1222d1043b8ad7a0506bf9e45fb",
+  "poster.jpg": "af2a3ceea10a3c924c717b21dab7aea409ed10f405ad706c756969923fbe4095",
+  "poster.png": "b00bbb8d0939efb551fa8dff3d8e3c9862b81e0a7e8b8870e601969dd068bdd4",
+  "script.json": "4976e73060a09009ec0701ee3e3bfa273983c40ebf4b0342685ace07fbb27c59",
+  "video.mp4": "6a1d2267d6552cd34dce3b30a4d1e18a531d51d4da365af31b54446bdd958ab6"
+ },
+ "video": {
+  "file": "video.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "bytes": 2914966,
+  "container": "mp4/h264+aac",
+  "loudness_lufs": -16.0,
+  "rendered": "Playwright headless: frame(i/30) para i = 0…1814 → PNG → x264 2 pasadas 280 kbps (tools/encode.sh); audio OfflineAudioContext 48 kHz × 0.8 + voces → +4.0 dB + alimiter 0.84 = −16.0 LUFS (ebur128 del MP4)"
+ },
+ "poster": "poster.jpg",
+ "poster_png": "poster.png",
+ "poster_from": "frame(2.6)",
+ "captions": {
+  "es": "captions.es.vtt",
+  "en": "captions.en.vtt"
+ },
+ "scenes": [
+  {
+   "start": 0,
+   "end": 3.6,
+   "id": "title",
+   "chapter": {
+    "es": "",
+    "en": ""
+   }
+  },
+  {
+   "start": 3.45,
+   "end": 7.1,
+   "id": "promise",
+   "chapter": {
+    "es": "00 / LA PROMESA",
+    "en": "00 / THE PROMISE"
+   }
+  },
+  {
+   "start": 6.95,
+   "end": 36.75,
+   "id": "loop",
+   "chapter": {
+    "es": "01 / EL BUCLE · n/9",
+    "en": "01 / THE LOOP · n/9"
+   }
+  },
+  {
+   "start": 36.6,
+   "end": 47.4,
+   "id": "rio",
+   "chapter": {
+    "es": "02 / EL CASO · 29 DIC 2026",
+    "en": "02 / THE CASE · 29 DEC 2026"
+   }
+  },
+  {
+   "start": 47.25,
+   "end": 52.5,
+   "id": "control",
+   "chapter": {
+    "es": "03 / CONTROL E INVARIANTES",
+    "en": "03 / CONTROL AND INVARIANTS"
+   }
+  },
+  {
+   "start": 52.35,
+   "end": 55.1,
+   "id": "poster",
+   "chapter": {
+    "es": "",
+    "en": ""
+   }
+  },
+  {
+   "start": 54.95,
+   "end": 56.8,
+   "id": "close",
+   "chapter": {
+    "es": "",
+    "en": ""
+   }
+  },
+  {
+   "start": 56.65,
+   "end": 58.6,
+   "id": "aedude",
+   "chapter": {
+    "es": "",
+    "en": ""
+   }
+  },
+  {
+   "start": 58.45,
+   "end": 60.5,
+   "id": "card",
+   "chapter": {
+    "es": "",
+    "en": ""
+   }
+  }
+ ],
+ "stations": [
+  {
+   "glyph": "🛬",
+   "es": "LLEGAR",
+   "en": "ARRIVE",
+   "t": 7.0
+  },
+  {
+   "glyph": "🫵",
+   "es": "INTENCIÓN",
+   "en": "INTENT",
+   "t": 11.3
+  },
+  {
+   "glyph": ">_",
+   "es": "PLAN",
+   "en": "PLAN",
+   "t": 14.75
+  },
+  {
+   "glyph": "🦞",
+   "es": "MUDAR",
+   "en": "MOLT",
+   "t": 18.1
+  },
+  {
+   "glyph": "🧶",
+   "es": "PRESERVAR",
+   "en": "PRESERVE",
+   "t": 20.3
+  },
+  {
+   "glyph": "🗳️",
+   "es": "JUZGAR",
+   "en": "JUDGE",
+   "t": 22.1
+  },
+  {
+   "glyph": "🔐",
+   "es": "AUTORIZAR",
+   "en": "AUTHORIZE",
+   "t": 25.2
+  },
+  {
+   "glyph": "📟",
+   "es": "TESTIGO",
+   "en": "WITNESS",
+   "t": 31.45
+  },
+  {
+   "glyph": "🫵′",
+   "es": "VOLVER ↺",
+   "en": "RETURN ↺",
+   "t": 34.85
+  }
+ ],
+ "script": [
+  {
+   "n": 1,
+   "speaker": "waetz",
+   "voice": "M2",
+   "start": 0.4,
+   "vo_seconds": 2.97,
+   "cue": [
+    0.3,
+    3.51
+   ],
+   "text": {
+    "es": "El bucle æ. Muchos agentes. Un principal.",
+    "en": "The æ loop. Many agents. One principal."
+   },
+   "tts_input": "El bucle a e. Muchos agentes. Un principal."
+  },
+  {
+   "n": 2,
+   "speaker": "asimov",
+   "voice": "F2",
+   "start": 3.59,
+   "vo_seconds": 3.22,
+   "cue": [
+    3.49,
+    6.94
+   ],
+   "text": {
+    "es": "Los agentes mejoran algo que es tuyo, sin tomar nunca el control.",
+    "en": "Agents improve something you own, without ever taking control of it."
+   },
+   "tts_input": "Los agentes mejoran algo que es tuyo, sin tomar nunca el control."
+  },
+  {
+   "n": 3,
+   "speaker": "waetz",
+   "voice": "M2",
+   "start": 7.02,
+   "vo_seconds": 4.1,
+   "cue": [
+    6.92,
+    11.27
+   ],
+   "text": {
+    "es": "Llegar: leer el estado real. El acceso no es autoridad.",
+    "en": "Arrive: read the actual state. Access is not authority."
+   },
+   "tts_input": "Llegar: leer el estado real. El acceso, no es autoridad."
+  },
+  {
+   "n": 4,
+   "speaker": "asimov",
+   "voice": "F2",
+   "start": 11.35,
+   "vo_seconds": 3.2,
+   "cue": [
+    11.25,
+    14.69
+   ],
+   "text": {
+    "es": "Intención: lo que quieres, y una prueba que se pueda medir.",
+    "en": "Intent: what you want, and a check that can be measured."
+   },
+   "tts_input": "Intención: lo que quieres, y una prueba que se pueda medir."
+  },
+  {
+   "n": 5,
+   "speaker": "waetz",
+   "voice": "M2",
+   "start": 14.77,
+   "vo_seconds": 5.46,
+   "cue": [
+    14.67,
+    20.29
+   ],
+   "text": {
+    "es": "Plan: el cambio más pequeño, que se pueda deshacer. Mudar: hacerlo en una copia.",
+    "en": "Plan: the smallest change, one that can be undone. Molt: make it in a copy."
+   },
+   "tts_input": "Plan: el cambio más pequeño, que se pueda deshacer. Mudar: hacerlo en una copia."
+  },
+  {
+   "n": 6,
+   "speaker": "asimov",
+   "voice": "F2",
+   "start": 20.37,
+   "vo_seconds": 4.65,
+   "cue": [
+    20.27,
+    25.08
+   ],
+   "text": {
+    "es": "Preservar la atribución. Juzgar: si no mejora, se revierte.",
+    "en": "Preserve attribution. Judge: if it isn't better, it is reverted."
+   },
+   "tts_input": "Preservar la atribución. Juzgar: si no mejora, se revierte."
+  },
+  {
+   "n": 7,
+   "speaker": "waetz",
+   "voice": "M2",
+   "start": 25.16,
+   "vo_seconds": 6.18,
+   "cue": [
+    25.06,
+    31.4
+   ],
+   "text": {
+    "es": "Autorizar: antes de algo importante, se detiene hasta tu sí, solo para esa acción y esa versión.",
+    "en": "Authorize: before anything consequential, it stops until your yes, only for that action and that version."
+   },
+   "tts_input": "Autorizar: antes de algo importante, se detiene hasta tu sí. Solo para esa acción, y esa versión."
+  },
+  {
+   "n": 8,
+   "speaker": "asimov",
+   "voice": "F2",
+   "start": 31.48,
+   "vo_seconds": 5.01,
+   "cue": [
+    31.38,
+    36.72
+   ],
+   "text": {
+    "es": "Testigo: un recibo atado a esa versión exacta. Volver: tú decides.",
+    "en": "Witness: a receipt bound to that exact version. Return: you decide."
+   },
+   "tts_input": "Testigo: un recibo atado a esa versión exacta. Volver: tú decides."
+  },
+  {
+   "n": 9,
+   "speaker": "waetz",
+   "voice": "M2",
+   "start": 36.8,
+   "vo_seconds": 4.39,
+   "cue": [
+    36.7,
+    41.34
+   ],
+   "text": {
+    "es": "Así pasó: la etapa Río Grande de ORIGIN se parchó en una copia y se probó.",
+    "en": "Here's how it went: ORIGIN's Río Grande stage was patched in a copy and tested."
+   },
+   "tts_input": "Así pasó: la etapa Río Grande de órigin, se parchó en una copia, y se probó."
+  },
+  {
+   "n": 10,
+   "speaker": "asimov",
+   "voice": "F2",
+   "start": 41.42,
+   "vo_seconds": 5.81,
+   "cue": [
+    41.32,
+    47.36
+   ],
+   "text": {
+    "es": "Esperó el «Yes» de Yael. Se publicó, se verificó en vivo, y los commits quedaron como recibo.",
+    "en": "It waited for Yael's «Yes». It was published, verified live, and the commits became the receipt."
+   },
+   "tts_input": "Esperó el iés de Yael. Se publicó, se verificó en vivo, y los cómmits quedaron como recibo."
+  },
+  {
+   "n": 11,
+   "speaker": "waetz",
+   "voice": "M2",
+   "start": 47.44,
+   "vo_seconds": 4.83,
+   "cue": [
+    47.34,
+    52.44
+   ],
+   "text": {
+    "es": "Cinco vueltas como máximo. El contexto se propaga; la autoridad no.",
+    "en": "Five passes at most. Context propagates; authority does not."
+   },
+   "tts_input": "Cinco vueltas, como máximo. El contexto se propaga. La autoridad, no."
+  },
+  {
+   "n": 12,
+   "speaker": "asimov",
+   "voice": "F2",
+   "start": 52.52,
+   "vo_seconds": 1.73,
+   "cue": [
+    52.42,
+    54.55
+   ],
+   "text": {
+    "es": "Evidencia no es autoridad.",
+    "en": "Evidence is not authority."
+   },
+   "tts_input": "Evidencia, no es autoridad."
+  }
+ ],
+ "script_file": "script.json",
+ "script_note": "Guion en español (tú, es-419) a partir de LOOPS.md (THE æ LOOP, Yæl Méndez, 2026-12-30), contado en palabras simples; los subtítulos quemados son las líneas habladas. Las nueve estaciones, el control del bucle y los invariantes van completos en pantalla y en el modo básico. La traducción EN es de Hark, pendiente de revisión de Yael.",
+ "cast": [
+  {
+   "name": "wætz",
+   "voice": "tiny-voca-latam M2",
+   "pitch_semitones": 2.0,
+   "lines": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+   ]
+  },
+  {
+   "name": "Asimov",
+   "voice": "tiny-voca-latam F2",
+   "pitch_semitones": -1.5,
+   "lines": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12
+   ]
+  }
+ ],
+ "license": {
+  "film": "CC-BY-4.0",
+  "film_url": "https://creativecommons.org/licenses/by/4.0/",
+  "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+  "attribution": "EL BUCLE æ · Muchos agentes. Un principal. · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+  "code": "GPL-3.0-or-later (film.js, film.css, index.html de esta carpeta), como el repositorio",
+  "fonts": "SIL OFL 1.1: EB Garamond (The EB Garamond Project Authors), JetBrains Mono (The JetBrains Mono Project Authors); avisos en assets/fonts/",
+  "glyphs": "assets/glyphs.png: 🛬 🫵 🦞 🧶 🗳️ 🔐 📟 dibujados desde Noto Color Emoji (Google, SIL OFL 1.1) como imagen; no se incluye la fuente",
+  "poster_beat": "assets/ae-loop.jpg: póster «THE æ LOOP» de Yael Méndez (reducido a 860 px), con crédito en pantalla",
+  "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+  "emblem": "L:// · Instituto Luterano Latinoamericano (tarjeta Biblia del Oso)"
+ },
+ "credits": {
+  "direction": "Yael Méndez (principal; el bucle æ y su texto son suyos; corte sin aprobar)",
+  "poster": "«THE æ LOOP» (OSW dorado) · Yael Méndez",
+  "build": "Hark (agente), $0: Canvas 2D + WebAudio + tiny-voca-latam en CPU, sin GPU ni servicios pagos",
+  "voices": "wætz = M2 +2.0 · Asimov = F2 −1.5 (tiny-voca-latam es-419)",
+  "ae_dude": "æ dude © Yael Méndez · Lutheran Institute (CC BY 4.0)",
+  "emblem": "L:// Instituto Luterano Latinoamericano (tarjeta Biblia del Oso)",
+  "fonts": "EB Garamond, JetBrains Mono (SIL OFL 1.1)",
+  "glyphs": "Noto Color Emoji (Google, SIL OFL 1.1), como imagen",
+  "score": "sintetizada en film.js (WebAudio)",
+  "pattern_inspiration": "Forward Future · Loop Library (MIT)"
+ },
+ "sha256": "6a1d2267d6552cd34dce3b30a4d1e18a531d51d4da365af31b54446bdd958ab6",
+ "approved_by_principal": false,
+ "checks": {
+  "check_film": "PASS 1080x1920 · 30 fps · 60.5 s · 2.91 MB · −16.0 LUFS · not silent · 13+13 cues",
+  "contact_sheet": "sin desbordes; acentos «æ ñ ó í ≠ ′ « »» bien",
+  "asr": "faster-whisper small lee el guion completo; «a e» sale «hay», «Yes» sale «ies», «Yael» sale «Yahel», «commits» sale «cómics» (bajo la música; la voz sola sí da «commits»), y agrega «Subtítulos por la comunidad de Amara.org» sobre la música del final (alucinación del reconocedor)"
+ },
+ "receipt": {
+  "emoji": "📟",
+  "sources": [
+   {
+    "what": "THE æ LOOP: «Many agents. One principal.»; ciclo 🫵 → >_ → 🦞 → 🧶 → 🗳️ → 🔐 → 📟 → 🫵′ ↺ con 🛬 ARRIVE antes; protocolo de 9 pasos (ARRIVE, INTENT, PLAN, MOLT, PRESERVE, JUDGE, AUTHORIZE, WITNESS, RETURN); alcance æ0 public · æ1 published · æ2 operator · æ3 custody; «Never infer authority from access»; «Approval applies only to that action and version»; control: máximo 5 vueltas y 5 condiciones de parada; invariantes; cierre «Human://sourceware · æ:/// · #OpenSourceWare». La película lo cuenta en español con palabras simples.",
+    "credit": "Yæl Méndez (HUMAN://ROOT), 2026-12-30",
+    "url": "https://github.com/LutheranInstitute/mendez-lab/blob/main/LOOPS.md",
+    "raw": "https://raw.githubusercontent.com/LutheranInstitute/mendez-lab/main/LOOPS.md",
+    "commits": [
+     "aa233c67f1cb86d451c854daac6066626c95df66",
+     "57192a3f7c2accc1ee7732a28c0ae04b2a09ac26"
+    ],
+    "read": "2026-12-30 (CST), idéntico a la copia local"
+   },
+   {
+    "what": "Póster «THE æ LOOP · Many agents. One principal.» (OSW dorado: PÆGR con EVIDENCE en bucle hacia un sello de cera con candado; «Evidence ≠ Authority.» HUMAN://ROOT · #OpenSourceWare)",
+    "credit": "Yael Méndez",
+    "url": "https://github.com/LutheranInstitute/mendez-lab/blob/main/assets/ae-loop.jpg",
+    "commit": "57192a3f7c2accc1ee7732a28c0ae04b2a09ac26"
+   },
+   {
+    "what": "Caso real (2026-12-29): ORIGIN etapa 2 «Río Grande → Golfo». patch.py se aplicó a copias (rio/flight.html, rio/ael.html), las pruebas t.py y t2.py salieron limpias, se esperó el «Yes» de Yael, se publicó y se verificó en vivo. Commits = recibo: MYaelMendez/redirect-ael-net c6ea74e (index.html) y MYaelMendez/MYaelMendez.github.io gh-pages fc7cba4 (origin/flight/index.html), ambos «ORIGIN stage 2: Río Grande → Gulf», 2026-12-29 13:24 CST.",
+    "credit": "Yael Méndez (principal) · Hark (agente)",
+    "urls": [
+     "https://github.com/MYaelMendez/redirect-ael-net/commit/c6ea74e73d94eb0ea121b7abc1deb35dff85d8f8",
+     "https://github.com/MYaelMendez/MYaelMendez.github.io/commit/fc7cba4c4da2c8fe025e362ff5b3d5c26e05e8dd"
+    ],
+    "evidence_of_process": "notas de trabajo de Hark del 2026-12-29 (parche en copias, pruebas t.py/t2.py limpias, «Yes» de Yael, verificación en vivo); los commits se comprobaron en la API pública de GitHub el 2026-12-30"
+   },
+   {
+    "what": "captura de ORIGIN en vivo (assets/origin-rio.jpg): fotograma del recorrido en piloto automático de la etapa 2 que grabó Hark el 2026-12-29, después de la mejora con datos reales (USGS NHD + AWS Terrain Tiles; æl.net fa2dbdb, flight 39b06ec)",
+    "credit": "ORIGIN · Yael Méndez (deriva de LOWLIGHT de Kevin Ngo, MIT)",
+    "url": "https://myaelmendez.github.io/origin/flight/"
+   },
+   {
+    "what": "inspiración de patrón (citada en LOOPS.md): world-state accountability, self-improving champion, quality streak",
+    "credit": "Forward Future · Loop Library (formato Forward-Future/loopy, MIT)",
+    "url": "https://signals.forwardfuture.com/loop-library",
+    "license": "MIT",
+    "note": "El bucle æ se envió como sugerencia a la Loop Library el 2026-12-30; está en revisión privada y NO está publicado allí."
+   },
+   {
+    "what": "patrón de película en HTML vivo (reloj determinista, frame(t), tablas de escenas y cues, modo básico, fuente, grabación)",
+    "credit": "aprendido de #attentionisallyouneed de Yael Méndez; reusa la estructura de empieza-sobre-nuestros-hombros-es",
+    "license": "—"
+   },
+   {
+    "what": "voces wætz (tiny-voca-latam M2, +2.0 st) y Asimov (F2, −1.5 st), es-419, velocidad 1.15, CPU; tts_input con ortografía fonética (a e, órigin, iés, cómmits) en script.json",
+    "credit": "tiny-voca-latam (voces sintéticas integradas, sin clonar)",
+    "license": "según el modelo"
+   },
+   {
+    "what": "æ dude neón (assets/ae-dude-neon.png, de LutheranInstitute/motion-pictures assets/ae-dude-neon-512.png), precedido por la æ trazada en una línea en canvas",
+    "credit": "æ dude · Yael Méndez · Lutheran Institute",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/LutheranInstitute/motion-pictures/tree/main/assets"
+   },
+   {
+    "what": "tarjeta final Biblia del Oso (assets/oso-card.jpg = tools/oso_card.py '#OpenSourceWare' de LutheranInstitute/motion-pictures: oso-marco.png + emblema L:// negro)",
+    "credit": "Instituto Luterano Latinoamericano · Lutheran Institute",
+    "license": "CC BY 4.0 (con la película)",
+    "url": "https://github.com/LutheranInstitute/motion-pictures/blob/main/tools/oso_card.py"
+   },
+   {
+    "what": "música: acordes Em–C–G–D–Em–C–Am–B a 64 bpm bajo las voces, una campana por estación del bucle, toques en los dos «sí», en vivo y recibo, zumbido neón; sintetizada con WebAudio en film.js; la pista del MP4 se renderizó con OfflineAudioContext del mismo código y se mezcló con assets/voz.m4a",
+    "credit": "Hark para Yael Méndez",
+    "license": "CC BY 4.0 (sonido) · GPL-3.0-or-later (código)"
+   }
+  ],
+  "license": {
+   "film": "CC-BY-4.0",
+   "film_url": "https://creativecommons.org/licenses/by/4.0/",
+   "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+   "attribution": "EL BUCLE æ · Muchos agentes. Un principal. · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+   "code": "GPL-3.0-or-later (film.js, film.css, index.html de esta carpeta), como el repositorio",
+   "fonts": "SIL OFL 1.1: EB Garamond (The EB Garamond Project Authors), JetBrains Mono (The JetBrains Mono Project Authors); avisos en assets/fonts/",
+   "glyphs": "assets/glyphs.png: 🛬 🫵 🦞 🧶 🗳️ 🔐 📟 dibujados desde Noto Color Emoji (Google, SIL OFL 1.1) como imagen; no se incluye la fuente",
+   "poster_beat": "assets/ae-loop.jpg: póster «THE æ LOOP» de Yael Méndez (reducido a 860 px), con crédito en pantalla",
+   "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+   "emblem": "L:// · Instituto Luterano Latinoamericano (tarjeta Biblia del Oso)"
+  },
+  "sha256": "6a1d2267d6552cd34dce3b30a4d1e18a531d51d4da365af31b54446bdd958ab6",
+  "sha256_of": "video.mp4",
+  "approved_by_principal": false,
+  "principal": "Yael Méndez",
+  "rules": [
+   "Evidence ≠ Authority: Yael aprueba el corte final.",
+   "Lo nuestro funciona con todos los sistemas OSW.",
+   "Many agents. One principal. HUMAN://ROOT."
+  ],
+  "created": "2026-12-30",
+  "built_by": "Hark (agent) for Yael Méndez"
+ },
+ "notes": {
+  "simplified": "La voz resume las nueve estaciones en 6 líneas (PLAN y MUDAR, PRESERVAR y JUZGAR, TESTIGO y VOLVER comparten línea); el texto completo de cada estación está en pantalla y en el modo básico. «Reversible» se dice «que se pueda deshacer» porque el reconocedor oía «y reversible» como «irreversible».",
+  "case": "El caso Río Grande se cuenta con lo que muestran las notas de trabajo y los dos commits públicos (c6ea74e, fc7cba4). Los nombres de archivo en pantalla (flight.html, rio/flight.html, patch.py, t.py, t2.py) son los del trabajo; el parche también se aplicó a rio/ael.html (no se muestra). La hora 13:24 CST es la del commit. La captura «en vivo» es de la versión con datos reales (fa2dbdb / 39b06ec) grabada más tarde ese día, no del instante del push.",
+  "loop_library": "La Loop Library de Forward Future se cita solo como inspiración de patrón. El envío del bucle æ (2026-12-30) está en revisión privada; la película no dice que esté publicado allí.",
+  "receipt_drawing": "El PÆGR de TESTIGO dice «RECIBO · versión exacta» (genérico, sin un hash inventado). El sello de cera y el PÆGR están dibujados en línea a partir del póster de Yael.",
+  "finale": "æ trazada en una línea crema → æ dude neón (parpadeo en canvas) → tarjeta Biblia del Oso con L:// y #OpenSourceWare; marcas separadas.",
+  "signature": "approved_by_principal: false hasta que Yael apruebe el corte."
+ }
+}
