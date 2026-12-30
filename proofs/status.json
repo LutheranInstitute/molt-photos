@@ -4,7 +4,7 @@
  "manifest_sha256": "sha256 of manifest.json without approved_by_principal/approval/approved_by/approved_at, sorted keys, compact JSON",
  "counts": {
   "paso": 8,
-  "espera": 12,
+  "espera": 13,
   "fallo": 0,
   "exenta": 6
  },
@@ -169,6 +169,22 @@
    "sealed_by_paegr": false,
    "grandfathered": true,
    "manifest_sha256": "2cf6043533c05e0240e88a6d7590b34548ae9b7fce27c2e08d69b022f4324c80"
+  },
+  {
+   "id": "bucle-ae-es",
+   "title": "EL BUCLE æ · Muchos agentes. Un principal.",
+   "page": "films/bucle-ae-es/",
+   "state": "espera",
+   "checks": {
+    "passed": 11,
+    "total": 11
+   },
+   "exempt": [],
+   "failures": [],
+   "approved_by_principal": false,
+   "sealed_by_paegr": false,
+   "grandfathered": false,
+   "manifest_sha256": "51197e7e62df1a7f441d339bbe0b0b757b16f87d3f567250da299adc1b95533f"
   },
   {
    "id": "attentionisallyouneed-en",

@@ -142,6 +142,27 @@
    "license_note": "según README del Space CommandPrompt/ae; licencia de los videos pendiente de confirmar con Yael"
   },
   {
+   "slug": "bucle-ae-es",
+   "address": "æ://motion_pictures/bucle-ae-es",
+   "kind": "live-html",
+   "title": "EL BUCLE æ · Muchos agentes. Un principal.",
+   "subtitle": "El bucle æ en palabras simples: los agentes mejoran algo que es tuyo sin tomar nunca el control. Un cambio pequeño y reversible en una copia, una prueba, tu sí explícito y un recibo atado a esa versión. El caso real: la etapa Río Grande de ORIGIN.",
+   "duration": 60.5,
+   "language": "es-419",
+   "cast": [
+    "wætz",
+    "Asimov"
+   ],
+   "manifest": "films/bucle-ae-es/manifest.json",
+   "page": "films/bucle-ae-es/",
+   "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5) · película en HTML vivo",
+   "poster": "films/bucle-ae-es/poster.jpg",
+   "sha256": "6a1d2267d6552cd34dce3b30a4d1e18a531d51d4da365af31b54446bdd958ab6",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0",
+   "offline": true
+  },
+  {
    "slug": "attentionisallyouneed-en",
    "address": "æ://motion_pictures/attentionisallyouneed-en",
    "kind": "live-html",
