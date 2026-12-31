@@ -4,7 +4,7 @@
  "manifest_sha256": "sha256 of manifest.json without approved_by_principal/approval/approved_by/approved_at, sorted keys, compact JSON",
  "counts": {
   "paso": 8,
-  "espera": 13,
+  "espera": 14,
   "fallo": 0,
   "exenta": 6
  },
@@ -169,6 +169,22 @@
    "sealed_by_paegr": false,
    "grandfathered": true,
    "manifest_sha256": "2cf6043533c05e0240e88a6d7590b34548ae9b7fce27c2e08d69b022f4324c80"
+  },
+  {
+   "id": "nuestro-2026-es",
+   "title": "Nuestro 2026 · De octubre a diciembre",
+   "page": "films/nuestro-2026-es/",
+   "state": "espera",
+   "checks": {
+    "passed": 11,
+    "total": 11
+   },
+   "exempt": [],
+   "failures": [],
+   "approved_by_principal": false,
+   "sealed_by_paegr": false,
+   "grandfathered": false,
+   "manifest_sha256": "42a8b659602b2fe8c06ea3eeb2240f767d7f7eecb74c4e047c28ee5e184ed35a"
   },
   {
    "id": "bucle-ae-es",

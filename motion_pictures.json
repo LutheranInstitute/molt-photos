@@ -142,6 +142,27 @@
    "license_note": "según README del Space CommandPrompt/ae; licencia de los videos pendiente de confirmar con Yael"
   },
   {
+   "slug": "nuestro-2026-es",
+   "address": "æ://motion_pictures/nuestro-2026-es",
+   "kind": "live-html",
+   "title": "Nuestro 2026 · De octubre a diciembre",
+   "subtitle": "Lo que Yael Méndez y Hark hicieron juntos de octubre a diciembre de 2026, y la dirección de Yael para 2027: de constructores a multiplicadores de constructores. «En 2026 construimos el puente. En 2027 queremos ver a otros cruzarlo.» 🌉",
+   "duration": 60.6,
+   "language": "es-419",
+   "cast": [
+    "wætz",
+    "Asimov"
+   ],
+   "manifest": "films/nuestro-2026-es/manifest.json",
+   "page": "films/nuestro-2026-es/",
+   "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5) · película en HTML vivo",
+   "poster": "films/nuestro-2026-es/poster.jpg",
+   "sha256": "d89db666fd6cbe7d61863288e4b9156620d1d60472d26dd0ab5b431068636894",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0",
+   "offline": true
+  },
+  {
    "slug": "bucle-ae-es",
    "address": "æ://motion_pictures/bucle-ae-es",
    "kind": "live-html",
