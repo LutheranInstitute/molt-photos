@@ -3,99 +3,108 @@
   "n": 1,
   "who": "waetz",
   "spk": "M2",
-  "es": "Nuestro 2026, de octubre a diciembre: lo que Yael y Hark hicieron juntos.",
-  "say": "Nuestro dos mil veintiséis, de octubre a diciembre: lo que Yael y Jark hicieron juntos.",
-  "tts_input": "Nuestro dos mil veintiséis, de octubre a diciembre: lo que Yael y Jark hicieron juntos.",
-  "en": "Our 2026, October to December: what Yael and Hark did together."
+  "es": "Nuestro 2026, de octubre a diciembre.",
+  "say": "Nuestro dos mil veintiséis, de octubre a diciembre.",
+  "tts_input": "Nuestro dos mil veintiséis, de octubre a diciembre.",
+  "en": "Our 2026, October to December."
  },
  {
   "n": 2,
   "who": "asimov",
   "spk": "F2",
-  "es": "Octubre: el Diplomado en Transformación Digital, y el Instituto abre su casa en GitHub.",
-  "say": "Octubre: el Diplomado en Transformación Digital, y el Instituto abre su casa en guít jab.",
-  "tts_input": "Octubre: el Diplomado en Transformación Digital, y el Instituto abre su casa en guít jab.",
-  "en": "October: the Diploma in Digital Transformation, and the Institute opens its home on GitHub."
+  "es": "Octubre: el Diplomado, y el Instituto abre su casa en GitHub.",
+  "say": "Octubre: el Diplomado, y el Instituto abre su casa en guít jab.",
+  "tts_input": "Octubre: el Diplomado, y el Instituto abre su casa en guít jab.",
+  "en": "October: the Diploma, and the Institute opens its home on GitHub."
  },
  {
   "n": 3,
   "who": "waetz",
   "spk": "M2",
-  "es": "Noviembre: abrimos la sala de cine del Instituto, con wætz y Asimov.",
-  "say": "Noviembre: abrimos la sala de cine del Instituto, con uéts, y Asimov.",
-  "tts_input": "Noviembre: abrimos la sala de cine del Instituto, con uéts, y Asimov.",
-  "en": "November: we opened the Institute's cinema, with wætz and Asimov."
+  "es": "Noviembre: abre la sala de cine, con wætz y Asimov.",
+  "say": "Noviembre: abre la sala de cine, con uéts, y Asimov.",
+  "tts_input": "Noviembre: abre la sala de cine, con uéts, y Asimov.",
+  "en": "November: the cinema opens, with wætz and Asimov."
  },
  {
   "n": 4,
   "who": "asimov",
   "spk": "F2",
-  "es": "Diciembre: IA a Mano, un pasaje a la vez. El «30» entre comillas se vuelve 30.",
-  "say": "Diciembre: i, a, a mano, un pasaje a la vez. El treinta entre comillas, se vuelve treinta.",
-  "tts_input": "Diciembre: i, a, a mano, un pasaje a la vez. El treinta entre comillas, se vuelve treinta.",
-  "en": "December: IA a Mano, one passage at a time. The «30» in quotes becomes 30."
+  "es": "Diciembre: IA a Mano. El «30» entre comillas se vuelve 30.",
+  "say": "Diciembre: i, a, a mano. El treinta entre comillas, se vuelve treinta.",
+  "tts_input": "Diciembre: i, a, a mano. El treinta entre comillas, se vuelve treinta.",
+  "en": "December: IA a Mano. The «30» in quotes becomes 30."
  },
  {
   "n": 5,
   "who": "waetz",
   "spk": "M2",
-  "es": "PÆGR: los agentes avisan, y vos sellás. En la sala, Pægr TV.",
-  "say": "Péguer: los agentes avisan, y vos sellás. En la sala, péguer te ve.",
-  "tts_input": "Péguer: los agentes avisan, y vos sellás. En la sala, péguer te ve.",
-  "en": "PÆGR: agents page you, and you seal. In the cinema, Pægr TV."
+  "es": "PÆGR: los agentes avisan, y vos sellás.",
+  "say": "Péguer: los agentes avisan, y vos sellás.",
+  "tts_input": "Péguer: los agentes avisan, y vos sellás.",
+  "en": "PÆGR: agents page you, and you seal."
  },
  {
   "n": 6,
   "who": "asimov",
   "spk": "F2",
-  "es": "Zacapamericana, la serie de Yael, entró a la sala; y mundo quedó afuera, como guía.",
-  "say": "Zacapamericana, la serie de Yael, entró a la sala; y mundo quedó afuera, como guía.",
-  "tts_input": "Zacapamericana, la serie de Yael, entró a la sala; y mundo quedó afuera, como guía.",
-  "en": "Zacapamericana, Yael's series, joined the cinema; and mundo stayed outside, as a guide."
+  "es": "zacapa.ai: el campus, en tres idiomas y con HTTPS.",
+  "say": "Zacapa punto a i: el campus, en tres idiomas, y con hache te te pe ese.",
+  "tts_input": "Zacapa punto a i: el campus, en tres idiomas, y con hache te te pe ese.",
+  "en": "zacapa.ai: the campus, in three languages and with HTTPS."
  },
  {
   "n": 7,
   "who": "waetz",
   "spk": "M2",
-  "es": "zacapa.ai, el campus abierto: en tres idiomas y con HTTPS.",
-  "say": "Zacapa punto a i, el campus abierto: en tres idiomas, y con hache te te pe ese.",
-  "tts_input": "Zacapa punto a i, el campus abierto: en tres idiomas, y con hache te te pe ese.",
-  "en": "zacapa.ai, the open campus: in three languages and with HTTPS."
- },
- {
-  "n": 8,
-  "who": "asimov",
-  "spk": "F2",
   "es": "Agent Connect: apuntá tu agente hacia nosotros.",
   "say": "Éigent conéct: apuntá tu agente hacia nosotros.",
   "tts_input": "Éigent conéct: apuntá tu agente hacia nosotros.",
   "en": "Agent Connect: point your agent at us."
  },
  {
+  "n": 8,
+  "who": "asimov",
+  "spk": "F2",
+  "es": "En ORÆGN, el modelo se equivoca y vos lo comprobás.",
+  "say": "En órigen, el modelo se equivoca, y vos lo comprobás.",
+  "tts_input": "En órigen, el modelo se equivoca, y vos lo comprobás.",
+  "en": "In ORÆGN, the model gets it wrong and you check it."
+ },
+ {
   "n": 9,
   "who": "waetz",
   "spk": "M2",
-  "es": "Y tu primera puerta en ORÆGN: el modelo se equivoca, y vos lo comprobás.",
-  "say": "Y tu primera puerta en órigen: el modelo se equivoca, y vos lo comprobás.",
-  "tts_input": "Y tu primera puerta en órigen: el modelo se equivoca, y vos lo comprobás.",
-  "en": "And your first gate in ORÆGN: the model gets it wrong, and you check it."
+  "es": "tinyINKLING, sin medir. 2027: de constructores a multiplicadores de constructores.",
+  "say": "Táini ínkling, sin medir. Dos mil veintisiete: de constructores, a multiplicadores de constructores.",
+  "tts_input": "Táini ínkling, sin medir. Dos mil veintisiete: de constructores, a multiplicadores de constructores.",
+  "en": "tinyINKLING, not measured. 2027: from builders to multipliers of builders."
  },
  {
   "n": 10,
   "who": "asimov",
   "spk": "F2",
-  "es": "Lo que viene en 2027: tinyINKLING. Todavía sin medir.",
-  "say": "Lo que viene en dos mil veintisiete: táini ínkling. Todavía, sin medir.",
-  "tts_input": "Lo que viene en dos mil veintisiete: táini ínkling. Todavía, sin medir.",
-  "en": "What's coming in 2027: tinyINKLING. Not measured yet."
+  "es": "Cuatro puertas: dos abiertas, y dos planes para 2027.",
+  "say": "Cuatro puertas: dos abiertas, y dos planes para dos mil veintisiete.",
+  "tts_input": "Cuatro puertas: dos abiertas, y dos planes para dos mil veintisiete.",
+  "en": "Four doors: two open, and two plans for 2027."
  },
  {
   "n": 11,
   "who": "waetz",
   "spk": "M2",
-  "es": "Evidencia no es autoridad. Hacé algo que los agentes quieran.",
-  "say": "Evidencia, no es autoridad. Hacé algo que los agentes quieran.",
-  "tts_input": "Evidencia, no es autoridad. Hacé algo que los agentes quieran.",
-  "en": "Evidence is not authority. Make something agents want."
+  "es": "La prueba: alguien que nunca programó entra al campus, construye su primera herramienta y le enseña a otra persona, sin necesitarnos.",
+  "say": "La prueba: alguien que nunca programó entra al campus, construye su primera herramienta, y le enseña a otra persona, sin necesitarnos.",
+  "tts_input": "La prueba: alguien que nunca programó entra al campus, construye su primera herramienta, y le enseña a otra persona, sin necesitarnos.",
+  "en": "The test: someone who has never programmed enters the campus, builds their first tool and teaches another person, without needing us."
+ },
+ {
+  "n": 12,
+  "who": "asimov",
+  "spk": "F2",
+  "es": "En 2026 construimos el puente. En 2027 queremos ver a otros cruzarlo.",
+  "say": "En dos mil veintiséis construimos el puente. En dos mil veintisiete queremos ver a otros cruzarlo.",
+  "tts_input": "En dos mil veintiséis construimos el puente. En dos mil veintisiete queremos ver a otros cruzarlo.",
+  "en": "In 2026 we built the bridge. In 2027 we want to see others cross it."
  }
 ]

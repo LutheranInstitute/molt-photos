@@ -6,8 +6,8 @@
  "public_view": "https://lutheraninstitute.github.io/molt-photos/films/nuestro-2026-es/",
  "public_view_note": "molt.photos todavía no apunta a la sala (DNS sin configurar); la vista pública es GitHub Pages.",
  "title": "Nuestro 2026 · De octubre a diciembre",
- "subtitle": "Lo que Yael Méndez y Hark hicieron juntos en 2026, de octubre a diciembre (el registro de Hark empieza el 7 de octubre): el Diplomado, la sala, IA a Mano, PÆGR, Zacapamericana, zacapa.ai, Agent Connect, ORÆGN y lo que viene: tinyINKLING, todavía sin medir.",
- "duration": 60.0,
+ "subtitle": "Lo que Yael Méndez y Hark hicieron juntos de octubre a diciembre de 2026, y la dirección de Yael para 2027: de constructores a multiplicadores de constructores. «En 2026 construimos el puente. En 2027 queremos ver a otros cruzarlo.» 🌉",
+ "duration": 60.6,
  "language": "es-419",
  "languages_live": [
   "es",
@@ -24,7 +24,7 @@
    "film.js",
    "film.css"
   ],
-  "clock": "determinista, T = 60 s, frame(t) dibuja cualquier instante desde t",
+  "clock": "determinista, T = 60,6 s, frame(t) dibuja cualquier instante desde t",
   "prng": "mulberry32 (semilla 42)",
   "stage": "9:16, unidad --u = ancho/100, devicePixelRatio ≤ 2",
   "basic_mode": "texto completo en el HTML, visible sin JavaScript ni GPU",
@@ -42,32 +42,33 @@
   "assets/fonts/JetBrainsMono.woff2": "38b8113dbcf42e705b243e5df6f3becf7633e7459a1b620fe04ca05bf1d8f9fe",
   "assets/fonts/OFL-EBGaramond.txt": "0985066662eb755ed3683ae5482a81a9195b49ce3f7e165cc2388b3dbece7dd7",
   "assets/fonts/OFL-JetBrainsMono.txt": "07a0dae55c50dda2ddf676dd5104fbbe8548d7be4dc8e97feb4aac05aee4b4a0",
+  "assets/glyphs.png": "bbcd07bcf6192881ecc39cb7d040bb1b71f59ec3729fefa3afaad72f50e3020d",
   "assets/icon.svg": "c053fd8caf0a6c1198882489cdac5606ecc4d00261834748b991769d51f55fc6",
   "assets/oso-card.jpg": "19c87071b1a67a018ed5d31b5fdf5326b33183233782aebc87f088707daf268f",
-  "assets/voz.m4a": "f7fc9ea62c0891f9204f19f6c8f99392fff8e791729dde27722d809e0edad83e",
-  "captions.en.vtt": "53ebc5540bd8bad34cfaaed18fde68831c5d9cf38390798f443e599824867965",
-  "captions.es.vtt": "90e42dc9246c195503df40e04ecaaa292837f334af5b50373f36ec5e6f0ab542",
+  "assets/voz.m4a": "96b62fc509a35b6b5e9fddd2af4093184049cc822b51da63b7ad9a69b79f3a75",
+  "captions.en.vtt": "caad4199126a4525c33de9f5b16c37744d3845e05acba8961c9871418c634002",
+  "captions.es.vtt": "9fef85276c11e7d01b18f68e3a581400192d61d3a7cc3a70b4363d5c40a80d53",
   "film.css": "b48053cc07668a07dd0e3213e48099be7e4bbcbe0f7080b7f12fefde92090af1",
-  "film.js": "9074c4f47e98bad95df17b71816d526ecc568e15e00be013ae068c4557f0dbd0",
-  "index.html": "a62d7503229d4f6a17ecbc016d334ada08f39f4c9be2956e86e1b465bb36e947",
-  "poster.jpg": "01ca758069f7d5b561e395e7e161e396bcfba1f826c70a9d9f7028f729c93993",
-  "poster.png": "2ece97189d92ff94294d24dd3810acc1addd7caac5acd0d6c9bbbe8093580243",
-  "script.json": "074f94f93635c2bd03e467ad9cb59f0c3cf164f2c2ad835a689619d2beec6f81",
-  "video.mp4": "444f608f6ca6b51f564e700d90f80015e0b54eb4fb797a431b3515251c39e911"
+  "film.js": "339bf4bb74297450ee1d27fc2b7168890f3c5d4742385cc652967de755cac7f7",
+  "index.html": "4fbc09bf2c163db5291984c1792fcf90bee98dfbf7fc92021d452c7132fd1f72",
+  "poster.jpg": "8e7a352ec587fa5be183a6d5eb00c005e8b4980ca349997b59da1692f1f9fd94",
+  "poster.png": "b7061284dbfc8cc86f59dce8be7737c551fa09c7ea016c52a913acbc253d9037",
+  "script.json": "72fb821ee134e9dedaa8309778a5f1056399d4f3363312021efd5a619015c9b1",
+  "video.mp4": "d89db666fd6cbe7d61863288e4b9156620d1d60472d26dd0ab5b431068636894"
  },
  "video": {
   "file": "video.mp4",
   "width": 1080,
   "height": 1920,
   "fps": 30,
-  "bytes": 2920862,
+  "bytes": 2941645,
   "container": "mp4/h264+aac",
   "loudness_lufs": -16.0,
-  "rendered": "Playwright headless: frame(i/30) para i = 0…1799 → PNG → x264 2 pasadas 280 kbps (tools/encode.sh); audio OfflineAudioContext 48 kHz × 0.8 + voces → +0.4 dB + alimiter 0.84 = −16.0 LUFS (ebur128 del MP4)"
+  "rendered": "Playwright headless: frame(i/30) para i = 0…1817 → PNG → x264 2 pasadas 280 kbps (tools/encode.sh); audio OfflineAudioContext 48 kHz × 0.8 + voces → +0.6 dB + alimiter 0.84 = −16.0 LUFS (ebur128 del MP4)"
  },
  "poster": "poster.jpg",
  "poster_png": "poster.png",
- "poster_from": "frame(3.2)",
+ "poster_from": "frame(2.6)",
  "captions": {
   "es": "captions.es.vtt",
   "en": "captions.en.vtt"
@@ -75,7 +76,7 @@
  "scenes": [
   {
    "start": 0,
-   "end": 6.1,
+   "end": 3.4,
    "id": "title",
    "chapter": {
     "es": "",
@@ -83,8 +84,8 @@
    }
   },
   {
-   "start": 5.95,
-   "end": 11.65,
+   "start": 3.25,
+   "end": 7.6,
    "id": "oct",
    "chapter": {
     "es": "01 / OCTUBRE",
@@ -92,8 +93,8 @@
    }
   },
   {
-   "start": 11.5,
-   "end": 16.45,
+   "start": 7.45,
+   "end": 11.5,
    "id": "sala",
    "chapter": {
     "es": "02 / NOVIEMBRE",
@@ -101,8 +102,8 @@
    }
   },
   {
-   "start": 16.3,
-   "end": 22.55,
+   "start": 11.35,
+   "end": 16.65,
    "id": "pasaje",
    "chapter": {
     "es": "03 / DICIEMBRE · 28",
@@ -110,8 +111,8 @@
    }
   },
   {
-   "start": 22.4,
-   "end": 27.5,
+   "start": 16.5,
+   "end": 19.7,
    "id": "paegr",
    "chapter": {
     "es": "04 / DICIEMBRE · 28–29",
@@ -119,53 +120,62 @@
    }
   },
   {
-   "start": 27.35,
-   "end": 33.1,
-   "id": "serie",
-   "chapter": {
-    "es": "05 / DICIEMBRE · 28–29",
-    "en": "05 / DECEMBER · 28–29"
-   }
-  },
-  {
-   "start": 32.95,
-   "end": 38.15,
+   "start": 19.55,
+   "end": 24.4,
    "id": "zacapa",
    "chapter": {
-    "es": "06 / DICIEMBRE · 29",
-    "en": "06 / DECEMBER · 29"
+    "es": "05 / DICIEMBRE · 29",
+    "en": "05 / DECEMBER · 29"
    }
   },
   {
-   "start": 38.0,
-   "end": 41.15,
+   "start": 24.25,
+   "end": 27.05,
    "id": "agent",
+   "chapter": {
+    "es": "06 / DICIEMBRE · 30",
+    "en": "06 / DECEMBER · 30"
+   }
+  },
+  {
+   "start": 26.9,
+   "end": 30.6,
+   "id": "oraegn",
    "chapter": {
     "es": "07 / DICIEMBRE · 30",
     "en": "07 / DECEMBER · 30"
    }
   },
   {
-   "start": 41.0,
-   "end": 45.95,
-   "id": "oraegn",
+   "start": 30.45,
+   "end": 37.2,
+   "id": "y2027",
    "chapter": {
-    "es": "08 / DICIEMBRE · 30",
-    "en": "08 / DECEMBER · 30"
+    "es": "08 / 2027",
+    "en": "08 / 2027"
    }
   },
   {
-   "start": 45.8,
-   "end": 50.45,
-   "id": "tiny",
+   "start": 37.05,
+   "end": 41.7,
+   "id": "doors",
    "chapter": {
-    "es": "09 / LO QUE VIENE · 2027",
-    "en": "09 / WHAT’S NEXT · 2027"
+    "es": "09 / CUATRO PUERTAS",
+    "en": "09 / FOUR DOORS"
    }
   },
   {
-   "start": 50.3,
-   "end": 54.75,
+   "start": 41.55,
+   "end": 49.6,
+   "id": "test",
+   "chapter": {
+    "es": "10 / LA PRUEBA",
+    "en": "10 / THE TEST"
+   }
+  },
+  {
+   "start": 49.45,
+   "end": 55.65,
    "id": "close",
    "chapter": {
     "es": "",
@@ -173,8 +183,8 @@
    }
   },
   {
-   "start": 54.6,
-   "end": 57.3,
+   "start": 55.5,
+   "end": 58.2,
    "id": "aedude",
    "chapter": {
     "es": "",
@@ -182,8 +192,8 @@
    }
   },
   {
-   "start": 57.15,
-   "end": 60.0,
+   "start": 58.05,
+   "end": 60.6,
    "id": "card",
    "chapter": {
     "es": "",
@@ -196,123 +206,107 @@
    "n": 1,
    "speaker": "waetz",
    "voice": "M2",
-   "start": 0.5,
-   "vo_seconds": 5.37,
+   "start": 0.35,
+   "vo_seconds": 2.85,
    "cue": [
     0.3,
-    6.21
+    3.37
    ],
    "text": {
-    "es": "Nuestro 2026, de octubre a diciembre: lo que Yael y Hark hicieron juntos.",
-    "en": "Our 2026, October to December: what Yael and Hark did together."
+    "es": "Nuestro 2026, de octubre a diciembre.",
+    "en": "Our 2026, October to December."
    },
-   "tts_input": "Nuestro dos mil veintiséis, de octubre a diciembre: lo que Yael y Jark hicieron juntos."
+   "tts_input": "Nuestro dos mil veintiséis, de octubre a diciembre."
   },
   {
    "n": 2,
    "speaker": "asimov",
    "voice": "F2",
-   "start": 6.29,
-   "vo_seconds": 5.11,
+   "start": 3.45,
+   "vo_seconds": 3.98,
    "cue": [
-    6.19,
-    11.73
+    3.35,
+    7.6
    ],
    "text": {
-    "es": "Octubre: el Diplomado en Transformación Digital, y el Instituto abre su casa en GitHub.",
-    "en": "October: the Diploma in Digital Transformation, and the Institute opens its home on GitHub."
+    "es": "Octubre: el Diplomado, y el Instituto abre su casa en GitHub.",
+    "en": "October: the Diploma, and the Institute opens its home on GitHub."
    },
-   "tts_input": "Octubre: el Diplomado en Transformación Digital, y el Instituto abre su casa en guít jab."
+   "tts_input": "Octubre: el Diplomado, y el Instituto abre su casa en guít jab."
   },
   {
    "n": 3,
    "speaker": "waetz",
    "voice": "M2",
-   "start": 11.81,
-   "vo_seconds": 4.41,
+   "start": 7.68,
+   "vo_seconds": 3.63,
    "cue": [
-    11.71,
-    16.57
+    7.58,
+    11.47
    ],
    "text": {
-    "es": "Noviembre: abrimos la sala de cine del Instituto, con wætz y Asimov.",
-    "en": "November: we opened the Institute's cinema, with wætz and Asimov."
+    "es": "Noviembre: abre la sala de cine, con wætz y Asimov.",
+    "en": "November: the cinema opens, with wætz and Asimov."
    },
-   "tts_input": "Noviembre: abrimos la sala de cine del Instituto, con uéts, y Asimov."
+   "tts_input": "Noviembre: abre la sala de cine, con uéts, y Asimov."
   },
   {
    "n": 4,
    "speaker": "asimov",
    "voice": "F2",
-   "start": 16.65,
-   "vo_seconds": 5.66,
+   "start": 11.55,
+   "vo_seconds": 4.94,
    "cue": [
-    16.55,
-    22.64
+    11.45,
+    16.66
    ],
    "text": {
-    "es": "Diciembre: IA a Mano, un pasaje a la vez. El «30» entre comillas se vuelve 30.",
-    "en": "December: IA a Mano, one passage at a time. The «30» in quotes becomes 30."
+    "es": "Diciembre: IA a Mano. El «30» entre comillas se vuelve 30.",
+    "en": "December: IA a Mano. The «30» in quotes becomes 30."
    },
-   "tts_input": "Diciembre: i, a, a mano, un pasaje a la vez. El treinta entre comillas, se vuelve treinta."
+   "tts_input": "Diciembre: i, a, a mano. El treinta entre comillas, se vuelve treinta."
   },
   {
    "n": 5,
    "speaker": "waetz",
    "voice": "M2",
-   "start": 22.72,
-   "vo_seconds": 4.52,
+   "start": 16.74,
+   "vo_seconds": 2.76,
    "cue": [
-    22.62,
-    27.58
+    16.64,
+    19.68
    ],
    "text": {
-    "es": "PÆGR: los agentes avisan, y vos sellás. En la sala, Pægr TV.",
-    "en": "PÆGR: agents page you, and you seal. In the cinema, Pægr TV."
+    "es": "PÆGR: los agentes avisan, y vos sellás.",
+    "en": "PÆGR: agents page you, and you seal."
    },
-   "tts_input": "Péguer: los agentes avisan, y vos sellás. En la sala, péguer te ve."
+   "tts_input": "Péguer: los agentes avisan, y vos sellás."
   },
   {
    "n": 6,
    "speaker": "asimov",
    "voice": "F2",
-   "start": 27.66,
-   "vo_seconds": 5.19,
+   "start": 19.76,
+   "vo_seconds": 4.48,
    "cue": [
-    27.56,
-    33.19
+    19.66,
+    24.41
    ],
    "text": {
-    "es": "Zacapamericana, la serie de Yael, entró a la sala; y mundo quedó afuera, como guía.",
-    "en": "Zacapamericana, Yael's series, joined the cinema; and mundo stayed outside, as a guide."
+    "es": "zacapa.ai: el campus, en tres idiomas y con HTTPS.",
+    "en": "zacapa.ai: the campus, in three languages and with HTTPS."
    },
-   "tts_input": "Zacapamericana, la serie de Yael, entró a la sala; y mundo quedó afuera, como guía."
+   "tts_input": "Zacapa punto a i: el campus, en tres idiomas, y con hache te te pe ese."
   },
   {
    "n": 7,
    "speaker": "waetz",
    "voice": "M2",
-   "start": 33.27,
-   "vo_seconds": 4.64,
+   "start": 24.49,
+   "vo_seconds": 2.4,
    "cue": [
-    33.17,
-    38.25
-   ],
-   "text": {
-    "es": "zacapa.ai, el campus abierto: en tres idiomas y con HTTPS.",
-    "en": "zacapa.ai, the open campus: in three languages and with HTTPS."
-   },
-   "tts_input": "Zacapa punto a i, el campus abierto: en tres idiomas, y con hache te te pe ese."
-  },
-  {
-   "n": 8,
-   "speaker": "asimov",
-   "voice": "F2",
-   "start": 38.33,
-   "vo_seconds": 2.6,
-   "cue": [
-    38.23,
-    41.28
+    24.39,
+    27.06
    ],
    "text": {
     "es": "Agent Connect: apuntá tu agente hacia nosotros.",
@@ -321,56 +315,88 @@
    "tts_input": "Éigent conéct: apuntá tu agente hacia nosotros."
   },
   {
+   "n": 8,
+   "speaker": "asimov",
+   "voice": "F2",
+   "start": 27.14,
+   "vo_seconds": 3.31,
+   "cue": [
+    27.04,
+    30.62
+   ],
+   "text": {
+    "es": "En ORÆGN, el modelo se equivoca y vos lo comprobás.",
+    "en": "In ORÆGN, the model gets it wrong and you check it."
+   },
+   "tts_input": "En órigen, el modelo se equivoca, y vos lo comprobás."
+  },
+  {
    "n": 9,
    "speaker": "waetz",
    "voice": "M2",
-   "start": 41.36,
-   "vo_seconds": 4.32,
+   "start": 30.7,
+   "vo_seconds": 6.33,
    "cue": [
-    41.26,
-    46.01
+    30.6,
+    37.2
    ],
    "text": {
-    "es": "Y tu primera puerta en ORÆGN: el modelo se equivoca, y vos lo comprobás.",
-    "en": "And your first gate in ORÆGN: the model gets it wrong, and you check it."
+    "es": "tinyINKLING, sin medir. 2027: de constructores a multiplicadores de constructores.",
+    "en": "tinyINKLING, not measured. 2027: from builders to multipliers of builders."
    },
-   "tts_input": "Y tu primera puerta en órigen: el modelo se equivoca, y vos lo comprobás."
+   "tts_input": "Táini ínkling, sin medir. Dos mil veintisiete: de constructores, a multiplicadores de constructores."
   },
   {
    "n": 10,
    "speaker": "asimov",
    "voice": "F2",
-   "start": 46.09,
-   "vo_seconds": 4.12,
+   "start": 37.28,
+   "vo_seconds": 4.25,
    "cue": [
-    45.99,
-    50.55
+    37.18,
+    41.7
    ],
    "text": {
-    "es": "Lo que viene en 2027: tinyINKLING. Todavía sin medir.",
-    "en": "What's coming in 2027: tinyINKLING. Not measured yet."
+    "es": "Cuatro puertas: dos abiertas, y dos planes para 2027.",
+    "en": "Four doors: two open, and two plans for 2027."
    },
-   "tts_input": "Lo que viene en dos mil veintisiete: táini ínkling. Todavía, sin medir."
+   "tts_input": "Cuatro puertas: dos abiertas, y dos planes para dos mil veintisiete."
   },
   {
    "n": 11,
    "speaker": "waetz",
    "voice": "M2",
-   "start": 50.63,
-   "vo_seconds": 3.68,
+   "start": 41.78,
+   "vo_seconds": 7.65,
    "cue": [
-    50.53,
-    54.61
+    41.68,
+    49.61
    ],
    "text": {
-    "es": "Evidencia no es autoridad. Hacé algo que los agentes quieran.",
-    "en": "Evidence is not authority. Make something agents want."
+    "es": "La prueba: alguien que nunca programó entra al campus, construye su primera herramienta y le enseña a otra persona, sin necesitarnos.",
+    "en": "The test: someone who has never programmed enters the campus, builds their first tool and teaches another person, without needing us."
    },
-   "tts_input": "Evidencia, no es autoridad. Hacé algo que los agentes quieran."
+   "tts_input": "La prueba: alguien que nunca programó entra al campus, construye su primera herramienta, y le enseña a otra persona, sin necesitarnos."
+  },
+  {
+   "n": 12,
+   "speaker": "asimov",
+   "voice": "F2",
+   "start": 49.69,
+   "vo_seconds": 5.17,
+   "cue": [
+    49.59,
+    55.16
+   ],
+   "text": {
+    "es": "En 2026 construimos el puente. En 2027 queremos ver a otros cruzarlo.",
+    "en": "In 2026 we built the bridge. In 2027 we want to see others cross it."
+   },
+   "tts_input": "En dos mil veintiséis construimos el puente. En dos mil veintisiete queremos ver a otros cruzarlo."
   }
  ],
  "script_file": "script.json",
- "script_note": "Guion en español (voseo, es-419). Cada línea es un capítulo del año con la fecha de su fuente. La traducción EN es de Hark, pendiente de revisión de Yael.",
+ "script_note": "Guion en español (voseo, es-419). Líneas 1–8: capítulos del año con la fecha de su fuente. Líneas 9–12: la dirección 2027 de Yael (mensaje del 2026-12-31 11:21 CST); la prueba y la frase final van con sus palabras. La traducción EN es de Hark, pendiente de revisión de Yael.",
  "cast": [
   {
    "name": "wætz",
@@ -394,7 +420,8 @@
     4,
     6,
     8,
-    10
+    10,
+    12
    ]
   }
  ],
@@ -417,12 +444,12 @@
   "fonts": "EB Garamond, JetBrains Mono (SIL OFL 1.1)",
   "score": "sintetizada en film.js (WebAudio)"
  },
- "sha256": "444f608f6ca6b51f564e700d90f80015e0b54eb4fb797a431b3515251c39e911",
+ "sha256": "d89db666fd6cbe7d61863288e4b9156620d1d60472d26dd0ab5b431068636894",
  "approved_by_principal": false,
  "checks": {
-  "check_film": "PASS 1080x1920 · 30 fps · 60.0 s · 2.92 MB · −16.0 LUFS · not silent · 12+12 cues",
-  "contact_sheet": "sin desbordes; acentos Æ «» ≠ í ó á bien",
-  "asr": "faster-whisper small lee el guion completo (ver notes.asr)"
+  "check_film": "PASS 1080x1920 · 30 fps · 60.6 s · 2.94 MB · −16.0 LUFS · not silent · 13+13 cues",
+  "contact_sheet": "sin desbordes; acentos Æ «» ≠ í ó á ú bien; 🌉 🆓 como imagen",
+  "asr": "faster-whisper small lee el guion completo y la frase final textual (ver notes.asr)"
  },
  "receipt": {
   "emoji": "📟",
@@ -464,7 +491,7 @@
    },
    {
     "beat": 5,
-    "what": "28 dic 2026: PÆGR 0.1.0 (paegr.js): los agentes le avisan a la persona; la firma v| espera; cadena de recibos SHA-256. 29 dic 2026: Pægr TV en la sala (/paegr/), con estados pasa / espera el sello / falla; fusionado con el sí de Yael.",
+    "what": "28 dic 2026: PÆGR 0.1.0 (paegr.js): los agentes le avisan a la persona; la firma v| espera; cadena de recibos SHA-256. 29 dic 2026: Pægr TV en la sala (/paegr/), fusionado con el sí de Yael. En pantalla, también: la serie de Yael «Zacapamericana · Zacapa.ai» (6 cortos) entró a la sala el 28 dic, aprobada por Yael («Ambos»).",
     "date": "2026-12-28 / 2026-12-29",
     "credit": "notas de trabajo de Hark con Yael Méndez (memoria privada de Hark: registros diarios y archivos de proyecto)",
     "urls": [
@@ -474,15 +501,6 @@
    },
    {
     "beat": 6,
-    "what": "28 dic 2026: la serie de Yael «Zacapamericana · Zacapa.ai» (6 cortos) entra a la sala, aprobada por Yael («Ambos»). 29 dic 2026: «mundo», guía de canales fuera de la sala (/mundo/), fusionada con el «Si» de Yael.",
-    "date": "2026-12-28 / 2026-12-29",
-    "credit": "notas de trabajo de Hark con Yael Méndez (memoria privada de Hark: registros diarios y archivos de proyecto)",
-    "urls": [
-     "https://lutheraninstitute.github.io/molt-photos/mundo/"
-    ]
-   },
-   {
-    "beat": 7,
     "what": "zacapa.ai (Nurturing Little Lives A.C., Zacapa, Guatemala): en vivo desde el 30 nov 2026; el 29 dic 2026 queda en tres idiomas (es-419, en, pt-BR) y con «Enforce HTTPS» activado.",
     "date": "2026-11-30 / 2026-12-29",
     "credit": "notas de trabajo de Hark con Yael Méndez (memoria privada de Hark: registros diarios y archivos de proyecto)",
@@ -491,7 +509,7 @@
     ]
    },
    {
-    "beat": 8,
+    "beat": 7,
     "what": "30 dic 2026: Agent Connect en zacapa.ai: píldora dorada «Agent Connect» y «Point your agents at us» (es/en/pt) sobre llms.txt, agent.json y osw.json; HANDOFF.md para quien llega con un agente.",
     "date": "2026-12-30",
     "credit": "notas de trabajo de Hark con Yael Méndez (memoria privada de Hark: registros diarios y archivos de proyecto)",
@@ -500,24 +518,31 @@
     ]
    },
    {
-    "beat": 9,
+    "beat": 8,
     "what": "30 dic 2026: pasaje «Tu primera puerta en ORÆGN · con un modelo de lenguaje»: el modelo olvida `p.cruzada = true;` y cada puerta cuenta de más; el validador comprobar.js da FALLA +7/−7, con la línea agregada da PASA +1/−1. Publicado en el Classroom DIPLOMADO💻 con el «Publícalo» de Yael. ORIGIN pasó a llamarse ORÆGN ese día.",
     "date": "2026-12-30",
     "credit": "notas de trabajo de Hark con Yael Méndez (memoria privada de Hark: registros diarios y archivos de proyecto)"
    },
    {
-    "beat": 10,
-    "what": "tinyINKLING: repo LutheranInstitute/tinyinkling (desde el 1 dic 2026) para correr Inkling 2 Mini en la RTX 3050 de 6 GB de Yael, sin nube. Nada medido todavía: el benchmark en la laptop sigue pendiente (31 dic 2026). Póster de Hark del 31 dic: «medido, no prometido».",
+    "beat": 9,
+    "what": "tinyINKLING: repo LutheranInstitute/tinyinkling (desde el 1 dic 2026) para correr Inkling 2 Mini en la RTX 3050 de 6 GB de Yael, sin nube. Nada medido todavía (benchmark en la laptop pendiente al 31 dic 2026). Mención breve, «sin medir».",
     "date": "2026-12-01 / 2026-12-31",
     "credit": "notas de trabajo de Hark con Yael Méndez (memoria privada de Hark: registros diarios y archivos de proyecto)",
     "urls": [
      "https://github.com/LutheranInstitute/tinyinkling"
     ],
-    "status": "propuesta / plan, sin medir"
+    "status": "plan, sin medir"
    },
    {
-    "beat": 11,
-    "what": "Principio de Yael: «Evidence ≠ Authority: supervision informs, the human decides»; lema «Make something agents want.» (firmado por Yael el 2026-10-15); hashtag #opensourceware (Yael, 2026-11-29). La voz lo dice en español (traducción de Hark); la pantalla muestra las palabras originales de Yael.",
+    "beat": "9–12",
+    "what": "Dirección 2027 de Yael, en sus palabras: «de constructores a multiplicadores de constructores». Cuatro puertas: Zacapa.ai (campus para aprender, construir y enseñar en tu idioma); 🆓PC:// (una computadora que podés comprender, modificar y usar sin depender de nadie); Agent Connect (fábrica de aplicaciones bifurcables, cualquier agente, una autoridad humana); æ:///DAO (repetir el modelo entre organizaciones independientes). La prueba: alguien que nunca programó entra al campus, construye su primera herramienta y le enseña a otra persona, sin necesitarnos. Frase final, textual en pantalla y en voz: «En 2026 construimos el puente. En 2027 queremos ver a otros cruzarlo.» 🌉",
+    "date": "2026-12-31 11:21 CST",
+    "credit": "Yael Méndez (principal), mensaje a Hark del 2026-12-31 11:21 CST",
+    "status": "🆓PC:// y æ:///DAO son planes para 2027, no construidos; la película los marca «PLAN · 2027» con contorno punteado. Zacapa.ai y Agent Connect se muestran «ABIERTA» porque existen (ver beats 6 y 7)."
+   },
+   {
+    "beat": 12,
+    "what": "Al pie del cierre, en pequeño: «Evidence ≠ Authority» (principio de Yael: «Evidence ≠ Authority: supervision informs, the human decides») y #opensourceware (hashtag de Yael, 2026-11-29).",
     "credit": "Yael Méndez"
    },
    {
@@ -525,7 +550,7 @@
     "credit": "aprendido de #attentionisallyouneed de Yael Méndez; reusa la estructura de bucle-ae-es"
    },
    {
-    "what": "voces wætz (tiny-voca-latam M2, +2.0 st) y Asimov (F2, −1.5 st), es-419, velocidad 1.15, CPU; tts_input con ortografía fonética (Jark, guít jab, uéts, péguer, Éigent conéct, órigen, táini ínkling, hache te te pe ese) en script.json",
+    "what": "voces wætz (tiny-voca-latam M2, +2.0 st) y Asimov (F2, −1.5 st), es-419, velocidad 1.15, CPU; tts_input con ortografía fonética (guít jab, uéts, i a, péguer, hache te te pe ese, Éigent conéct, órigen, táini ínkling, dos mil veintiséis/veintisiete) en script.json",
     "credit": "tiny-voca-latam (voces sintéticas integradas, sin clonar)"
    },
    {
@@ -540,7 +565,12 @@
     "url": "https://github.com/LutheranInstitute/motion-pictures/blob/main/tools/oso_card.py"
    },
    {
-    "what": "música: acordes Em–C–G–D–Em–C–Am–B a 64 bpm bajo las voces, una campana por capítulo del año, toques en «30», el sello, HTTPS, PASA y «sin medir», zumbido neón; WebAudio en film.js; el MP4 usa OfflineAudioContext del mismo código mezclado con assets/voz.m4a",
+    "what": "glifos 🌉 🆓 (assets/glyphs.png) dibujados desde Noto Color Emoji como imagen; no se incluye la fuente",
+    "credit": "Noto Color Emoji · Google",
+    "license": "SIL OFL 1.1"
+   },
+   {
+    "what": "música: acordes Em–C–G–D–Em–C–Am–B a 64 bpm bajo las voces, una campana por capítulo, toques en «30», el sello, HTTPS, PASA, «sin medir», el puente y 🌉, zumbido neón; WebAudio en film.js; el MP4 usa OfflineAudioContext del mismo código mezclado con assets/voz.m4a",
     "credit": "Hark para Yael Méndez"
    }
   ],
@@ -554,7 +584,7 @@
    "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
    "emblem": "L:// · Instituto Luterano Latinoamericano (tarjeta Biblia del Oso)"
   },
-  "sha256": "444f608f6ca6b51f564e700d90f80015e0b54eb4fb797a431b3515251c39e911",
+  "sha256": "d89db666fd6cbe7d61863288e4b9156620d1d60472d26dd0ab5b431068636894",
   "sha256_of": "video.mp4",
   "approved_by_principal": false,
   "principal": "Yael Méndez",
@@ -567,12 +597,13 @@
   "built_by": "Hark (agent) for Yael Méndez"
  },
  "notes": {
-  "scope": "Solo octubre a diciembre de 2026: lo anterior al 2026-10-07 no está en el registro de Hark y no se cuenta.",
-  "softened": "tinyINKLING se presenta como «lo que viene» y «todavía sin medir» (es un plan; no hay medición). zacapa.ai estaba en vivo desde el 30 nov; la película lo pone el 29 dic, cuando quedó en tres idiomas y con HTTPS. «mundo» se dice «guía», sin el número de canales. La sala tenía 27 entradas antes de esta película, pero la película no da números de la sala.",
-  "dropped": "Fuera a propósito: dinero, socios comerciales y referidos, asuntos de gobierno de la Misión/Sínodo, datos de alumnos, cuentas privadas. También quedaron fuera por tiempo: la Biblia del Oso, HANS, PÆGR en Rust/WASM, æ TV, el paquete OSW .æ/.llm.",
-  "voice_vs_screen": "La voz dice en español «Evidencia no es autoridad. Hacé algo que los agentes quieran.»; la pantalla muestra las palabras originales en inglés de Yael.",
-  "asr": "faster-whisper small: «Hark» sale «jarg», «wætz» sale «wets», «vos sellás» sale «vos ellas», ORÆGN sale «origen» (se pronuncia así a propósito: órigen), «hacé» sale «hace»; y agrega «Subtítulos realizados por la comunidad de Amara.org» sobre la música del final (alucinación del reconocedor).",
-  "finale": "æ trazada en una línea crema → æ dude neón (parpadeo en canvas) → tarjeta Biblia del Oso con L:// y #NUESTRO2026; marcas separadas.",
+  "scope": "Solo octubre a diciembre de 2026: lo anterior al 2026-10-07 no está en el registro de Hark y no se cuenta. El final mira a 2027 con la dirección que Yael mandó el 2026-12-31 11:21 CST.",
+  "revision": "Primera versión subida el 2026-12-31 (commit 5f478b4, cierre con tinyINKLING y «Evidence ≠ Authority / Make something agents want»), reemplazada el mismo día antes de entrar a la cartelera por esta versión con la dirección 2027 de Yael.",
+  "softened": "tinyINKLING queda como mención breve, «sin medir» (plan, sin medición). 🆓PC:// y æ:///DAO van marcados «PLAN · 2027»: no están construidos. zacapa.ai estaba en vivo desde el 30 nov; la película lo pone el 29 dic, cuando quedó en tres idiomas y con HTTPS. Para que entre en ~60 s la voz acorta algunas líneas (p. ej. «el Diplomado» por «el Diplomado en Transformación Digital»); el nombre completo y los detalles van en pantalla.",
+  "dropped": "Fuera por tiempo: «mundo» (guía de canales, 29 dic), Zacapamericana en la voz (queda en pantalla), el lema «Make something agents want.» (el cierre ahora es la frase de Yael para 2027). Fuera a propósito: dinero, socios comerciales y referidos, gobierno de la Misión/Sínodo, datos de alumnos, cuentas privadas.",
+  "asr": "faster-whisper small lee el guion completo y la frase final textual. Errores esperados: «wætz» → «Wetz», «IA» → «y, a», «vos sellás» → «vos sellas», «zacapa.ai» → «Sacapa punto ahí», «Agent Connect» → «Agen conecta», ORÆGN → «origen» (se pronuncia órigen a propósito); agrega «¡Suscríbete!» sobre la música del final (alucinación del reconocedor).",
+  "glyphs": "🆓 y 🌉 se dibujan como imagen (Noto Color Emoji) porque la tipografía no los tiene.",
+  "finale": "puente en una línea + 🌉 → æ trazada en una línea crema → æ dude neón → tarjeta Biblia del Oso con L:// y #NUESTRO2026; marcas separadas.",
   "signature": "approved_by_principal: false hasta que Yael apruebe el corte."
  }
 }
