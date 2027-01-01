@@ -1,0 +1,55 @@
+WEBVTT
+
+NOTE æ.store · agency://intention · æ://motion_pictures/ae-store-pt · EN · translation by Hark, pending Yael’s review · CC BY 4.0
+
+1
+00:00:00.300 --> 00:00:03.980
+agency://intention: every action starts with a human intention.
+
+2
+00:00:03.980 --> 00:00:07.350
+You bring the intention. Agents propose and assist.
+
+3
+00:00:07.350 --> 00:00:11.680
+The root is kept in a .æ: a ZIP package whose root file is root.json.
+
+4
+00:00:11.680 --> 00:00:16.200
+It names the human by reference, never a credential, and grants no authority.
+
+5
+00:00:16.200 --> 00:00:20.680
+On a phone, the æ.store inspector opens the sample: the digests match.
+
+6
+00:00:20.680 --> 00:00:24.980
+A broken package stops at HOLD. Read-only: nothing is uploaded, nothing runs.
+
+7
+00:00:24.980 --> 00:00:29.100
+Download the sample, open it again: the same SHA-256.
+
+8
+00:00:29.100 --> 00:00:34.550
+The reference kit agrees: twenty-six tests pass. A proposal, not a deployed standard.
+
+9
+00:00:34.550 --> 00:00:39.270
+A shelf of .æ packages at æ.store is potential. Not wired yet.
+
+10
+00:00:39.270 --> 00:00:44.980
+llm.store carries intelligence. æ.store keeps the root. Two stores. One human.
+
+11
+00:00:44.980 --> 00:00:49.920
+You start with an intention and end with something you can check, keep and teach.
+
+12
+00:00:49.920 --> 00:00:53.800
+Authority never leaves HUMAN://ROOT. Evidence is not authority.
+
+13
+00:00:55.700 --> 00:00:57.900
+#aestore · #opensourceware · HUMAN://ROOT

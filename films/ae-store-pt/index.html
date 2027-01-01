@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob:; media-src 'self' blob:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>æ.store · agency://intention · æ://motion_pictures</title>
+<meta name="description" content="æ.store · agency://intention: toda ação começa com uma intenção humana. Os agentes propõem e auxiliam; o pacote .æ preserva a raiz (root.json); você termina com algo que pode comprovar, guardar e ensinar. Captura real no celular do inspetor da æ.store (só leitura); uma prateleira de pacotes .æ é potencial, não conectada. Evidência ≠ Autoridade.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="film.css">
+<script src="film.js" defer></script>
+</head>
+<body>
+<header class="top">
+<a class="back" href="../../index.html">← sala</a>
+<span class="addr">&gt;_ æ://motion_pictures/<wbr>ae-store-pt</span>
+</header>
+
+<main>
+<div class="player">
+<div id="stage" class="stage" role="img" aria-label="æ.store · agency://intention · filme ao vivo; toque para pausar">
+<canvas id="cv" width="1080" height="1920"></canvas>
+<div id="bar" class="bar" aria-hidden="true"></div>
+</div>
+<p id="cues" class="sr" aria-live="polite"></p>
+<div class="ctl" role="toolbar" aria-label="controles">
+<button type="button" id="b-play" aria-label="play">▶</button>
+<button type="button" id="b-sound">♪</button>
+<span class="seg"><button type="button" id="b-l1" aria-pressed="true">PT</button><button type="button" id="b-l2" aria-pressed="false">EN</button></span>
+<button type="button" id="b-src">{ } código</button>
+<button type="button" id="b-rec">● gravar</button>
+<button type="button" id="b-basic">modo básico</button>
+</div>
+<p class="dl"><a id="dl" hidden>⬇</a> <span id="note" hidden></span></p>
+<p class="dl"><a href="video.mp4" download>⬇ video.mp4</a> · <a href="captions.pt.vtt">pt.vtt</a> · <a href="captions.en.vtt">en.vtt</a> · <a href="captions.es.vtt">es.vtt</a> · <a href="manifest.json">manifest.json</a></p>
+<section id="src" class="src" hidden>
+<h2>{ } código</h2>
+<p>Esta página é o filme. Baixe os arquivos, mude as tabelas <code>SCENES</code> e <code>CUES</code> em <code>film.js</code> e você tem o seu próprio filme. · <a href="index.html" download>index.html</a> · <a href="film.js" download>film.js</a> · <a href="film.css" download>film.css</a> · <a href="https://github.com/LutheranInstitute/molt-photos/tree/main/films/ae-store-pt">faça fork no GitHub</a></p>
+<pre id="srctext"></pre>
+</section>
+</div>
+
+<article id="basic" class="basic">
+<p class="kick">Modo básico · o filme inteiro em texto (sem JavaScript, sem GPU)</p>
+<h1>æ.store · agency://intention</h1>
+<p class="lede">60,5 s · 9:16 · pt-BR (EN no botão). Vozes: wætz e Asimov (vozes sintéticas Kokoro pt-BR). Também em <a href="../ae-store-en/">English</a> · <a href="../ae-store-es/">Español</a>. Companheiro de <a href="../llm-store-pt/">llm.store</a>.</p>
+<ol class="chapters">
+<li><p><b>wætz:</b> agency://intention: toda ação começa com uma intenção humana.</p><p class="pic">æ.store em serifa, agency://intention em mono dourado (frase de Yael Méndez). Uma pessoa desenhada numa linha levanta a mão; uma faísca dourada: HUMANO · origem da intenção.</p></li>
+<li><p><b>Asimov:</b> Você traz a intenção. Os agentes propõem e auxiliam.</p><p class="pic">Cinco agentes desenhados como pequenos discos voadores ao redor da pessoa, com linhas douradas tracejadas. AGENTES · propõem e auxiliam. HUMANO · intenção e autoridade. Muitos agentes. Um principal.</p></li>
+<li><p><b>wætz:</b> A raiz fica num .æ: um pacote ZIP cujo arquivo raiz é root.json.</p><p class="pic">Um pacote com zíper: .æ = ZIP. Sua árvore (OSW Package Spec v0.2, proposta): root.json · policy/ · license/ · receipts/. schema osw.ae/0.2. .æ preserva a raiz.</p></li>
+<li><p><b>Asimov:</b> Ele nomeia a pessoa por referência, nunca por credencial, e não concede autoridade.</p><p class="pic">O root.json real do sample.æ do inspetor: schema osw.ae/0.2, id demo:two-stores, principal.ref demo:human (referência de identidade, nunca credencial), scope inspect, publication review, grants_authority false. «Educational sample; no real principal or authority.» A pessoa com um cadeado: HUMAN://ROOT.</p></li>
+<li><p><b>wætz:</b> No celular, o inspetor da æ.store abre o exemplo: os digests conferem.</p><p class="pic">Captura real a 390 px do Space inspetor da æ.store (31 dez 2026): «Duas lojas. Um ser humano.», depois Testar exemplo .æ → «Root and payload digests match». SÓ LEITURA · visualização.</p></li>
+<li><p><b>Asimov:</b> Um pacote quebrado para em HOLD. Só leitura: nada é enviado, nada é executado.</p><p class="pic">Captura real: pasaje-30.æ → «HOLD · Invalid payload inventory entry», assinatura UNVERIFIED, autoridade humana NONE · 0. Carimbo: HOLD.</p></li>
+<li><p><b>wætz:</b> Baixe o exemplo, abra de novo: o mesmo SHA-256.</p><p class="pic">Captura real: Baixar exemplo, reabrir a cópia → o mesmo SHA-256 94243d47…05e2c2d8, também conferido com osw_pkg.py.</p></li>
+<li><p><b>Asimov:</b> O kit de referência confere: vinte e seis testes passam. É uma proposta, não um padrão implantado.</p><p class="pic">Um terminal: $ python tests/test_acceptance.py → Ran 26 tests → OK; $ python osw_pkg.py inspect copy.æ → valid true, executed false, authority_granted none (medido em 31 dez 2026, osw-package commit b9a3d66). Carimbo: PROPOSTA · NÃO É UM PADRÃO.</p></li>
+<li><p><b>wætz:</b> Uma prateleira de pacotes .æ na æ.store é potencial. Ainda não conectada.</p><p class="pic">Uma prateleira de pacotes .æ sob æ.store. Carimbo: POTENCIAL · NÃO CONECTADO. Hoje æ.store redireciona para myaelmendez.github.io; o inspetor é uma visualização só de leitura.</p></li>
+<li><p><b>Asimov:</b> A llm.store transporta inteligência. A æ.store guarda a raiz. Duas lojas. Um ser humano.</p><p class="pic">Dois pacotes: llm.store (.llm, inteligência) e æ.store (.æ, a raiz). Duas linhas se encontram numa pessoa. Duas lojas. Um ser humano.</p></li>
+<li><p><b>wætz:</b> Você começa com uma intenção e termina com algo que pode comprovar, guardar e ensinar.</p><p class="pic">Um fio dourado da intenção a três resultados: COMPROVAR (um visto), GUARDAR (um pacote .æ), ENSINAR (um livro aberto). Você · Seus arquivos · Seus assistentes (Yael Méndez, «Computación eficaz · æ:///», tradução de Hark).</p></li>
+<li><p><b>Asimov:</b> A autoridade nunca sai de HUMAN://ROOT. Evidência não é autoridade.</p><p class="pic">Fundo preto, um selo em linha dourada, &gt;_æ. Evidência ≠ Autoridade · #aestore · #llmstore · #opensourceware.</p></li>
+<li><p class="pic">æ dude: o æ traçado numa linha, depois o neon. Depois o cartão Biblia del Oso com o emblema L:// do Instituto Luterano Latinoamericano, como marcas separadas.</p><p><b>#aestore</b> · LUTHERAN INSTITUTE · <i>æ://motion_pictures</i></p></li>
+</ol>
+<details>
+<summary>English</summary>
+<p>agency://intention: every action starts with a human intention. You bring the intention. Agents propose and assist. The root is kept in a .æ: a ZIP package whose root file is root.json. It names the human by reference, never a credential, and grants no authority. On a phone, the æ.store inspector opens the sample: the digests match. A broken package stops at HOLD. Read-only: nothing is uploaded, nothing runs. Download the sample, open it again: the same SHA-256. The reference kit agrees: twenty-six tests pass. A proposal, not a deployed standard. A shelf of .æ packages at æ.store is potential. Not wired yet. llm.store carries intelligence. æ.store keeps the root. Two stores. One human. You start with an intention and end with something you can check, keep and teach. Authority never leaves HUMAN://ROOT. Evidence is not authority. (Tradução para o português e o inglês feita por Hark, pendente de revisão de Yael.)</p>
+</details>
+<h2>Fontes</h2>
+<ul class="credits">
+<li><a href="https://github.com/LutheranInstitute/osw-package/blob/b9a3d661fbd07575735d1b3c71c17c5559c8dc8b/SPEC.md">LutheranInstitute/<wbr>osw-package · SPEC.md v0.2 (proposed)</a>: .æ = root.json (osw.ae/0.2), principal.ref «identity reference, never a credential», grants_authority absent or false, lifecycle, «.æ preserves the root. .llm transports intelligence.», §6 «llm.store, æ.store: resolution to pinned, verifiable artifacts». Commit b9a3d66.</li>
+<li><a href="https://github.com/LutheranInstitute/osw-package/blob/b9a3d661fbd07575735d1b3c71c17c5559c8dc8b/README.md">osw-package · README.md</a>: «Portable intelligence, non-transferable authority. Proposed normalization, not a deployed standard.» · tests/test_acceptance.py: 26 tests, run by Hark on 2026-12-31 → OK.</li>
+<li><a href="https://commandprompt-ae-package.static.hf.space/">æ.store inspector (commandprompt-<wbr>ae-package.<wbr>static.hf.space)</a>: «Two stores. One human.» Read-only browser preview (no upload, no execution, no authority). Captured at 390 px on 2026-12-31 in EN, ES and PT: Try sample → digests match; pasaje-30.æ → HOLD; pasaje-ok.æ → digests match; Download sample → reopen, same SHA-256 94243d47…05e2c2d8.</li>
+</ul>
+<h2>Créditos e licenças</h2>
+<ul class="credits">
+<li>Yael Méndez (principal): story from Yael's brief; cut not approved · <code>approved_by_principal: false</code> — Evidence ≠ Authority.</li>
+<li>Voices / voces / vozes: Kokoro-82M v1.0 (hexgrad, Apache-2.0) pm_alex +2 st / pf_dora −1.5 st, pt-BR, via kokoro-onnx · synthetic, CPU, no cloning.</li>
+<li>Build: Hark (agent) for Yael Méndez · Canvas 2D + WebAudio · $0. Tradução para o português e o inglês feita por Hark, pendente de revisão de Yael.</li>
+<li>Content CC BY 4.0 · Code (film.js, film.css, index.html) GPL-3.0-or-later.</li>
+<li>æ dude (neon) © Yael Méndez · Lutheran Institute (CC BY 4.0). Biblia del Oso card with L:// · Instituto Luterano Latinoamericano.</li>
+<li>Phone footage: the æ.store inspector Space (CommandPrompt on Hugging Face), captured by Hark with Playwright at 390 px.</li>
+<li>Fonts (SIL OFL 1.1): EB Garamond, JetBrains Mono · <a href="assets/fonts/OFL-EBGaramond.txt">OFL EB Garamond</a> · <a href="assets/fonts/OFL-JetBrainsMono.txt">OFL JetBrains Mono</a>.</li>
+<li>Music synthesized in the browser (WebAudio); voice track assets/voz.m4a. Works offline: every file is in this folder, no CDN.</li>
+</ul>
+</article>
+</main>
+</body>
+</html>
