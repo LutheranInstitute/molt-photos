@@ -56,7 +56,7 @@
   "captions.en.vtt": "252a51be605915d0f9a1ff7c375584558fd640d33d7b14d8ffd88d4f7a43d591",
   "captions.es.vtt": "83e4ea5618db462d8a28c2224d6aebc270dd5dec7a8d75d477b9bb42cffbb0bd",
   "film.css": "da60ea379bea1de0d5fb24812af7e40c349c33844a94ad60b466e836d138fedf",
-  "film.js": "c70046a14dec122aac3c9d0d69eceb6cdffe148e5407be14316766ca1b1ca8b7",
+  "film.js": "66926dcb7094daa0f1b43e396e8bf48189cd8fe88e15ab5e9fdef68e1f3618a3",
   "index.html": "9a4598ffa1dbaadc04107dbf268fea9662974cd4c5bdc54d9fdc718a61621732",
   "poster.jpg": "8bd94cedb1bd61ab9ef2986d3c1058eebfa800acab641780169a2dcf1a35024b",
   "poster.png": "4905d6473f66597f15c2a51571717c3b71dd879b54e865dc5d0562e223f4ebd1",
@@ -452,6 +452,15 @@
   "softened": "«The kick drops out in the chorus» is presented as the study's model («Lo modelamos como un resorte»), because the sources confirm tempo, keys and chords but not the drum arrangement. «First soundtrack» = the first film cue made with scoræ (ae_store_es.py); the published ae-store-es page still uses its WebAudio music. Line 1's «Un éxito mundial» rests on Wikipedia (UK number one, top 10 in many markets). «Mono sub and a Reese bass that a phone can hear» is shown on screen, not spoken (cut for time). Orbit Score is labelled a draft (0.1) and «NO ES BRAILLE MUSICAL PARA MÚSICOS CIEGOS» is stamped on screen and spoken.",
   "translations": "Script written by Hark from Yael's brief, es-419 (tú). The EN subtitles are Hark's translation, reviewed and approved by Yael Méndez (2027-01-01, «Todo»).",
   "tts_fixes": "tts_input: «Taitéiniom», «Deivid Guéta con Sía», «ciento veintiséis be pe eme», «Alói», «Nampái», «pédalbord», «éfe éfe empég», «Órbit escór», «a e punto estór», «Escór e».",
-  "signature": "approved_by_principal: true · Yael Méndez, «Todo», 2027-01-01 13:54 CST (UTC-06:00), in Hark chat (no Pægr seal). EN translation reviewed."
- }
+  "signature": "approved_by_principal: true · Yael Méndez, «Todo», 2027-01-01 13:54 CST (UTC-06:00), in Hark chat (no Pægr seal). EN translation reviewed.",
+  "player_fix": "player fix 2027-01-01, media unchanged: film.js only. The live page now follows the voice element as its clock (score nudged only when drift > 0.25 s, no per-frame seeking) and plays plain <audio> (WebAudio routing only while recording). Cause: on iOS Safari the old loop re-seeked both tracks whenever they drifted 0.12 s from the animation clock, which Yael heard as «El sonido está corrompido» (2027-01-01). video.mp4, voz.m4a, score.m4a, captions and picture are byte-identical, so Yael's approval of the cut («Todo», 2027-01-01 13:54 CST) stands."
+ },
+ "changes": [
+  {
+   "date": "2027-01-01",
+   "what": "player fix 2027-01-01, media unchanged: film.js only. The live page now follows the voice element as its clock (score nudged only when drift > 0.25 s, no per-frame seeking) and plays plain <audio> (WebAudio routing only while recording). Cause: on iOS Safari the old loop re-seeked both tracks whenever they drifted 0.12 s from the animation clock, which Yael heard as «El sonido está corrompido» (2027-01-01). video.mp4, voz.m4a, score.m4a, captions and picture are byte-identical, so Yael's approval of the cut («Todo», 2027-01-01 13:54 CST) stands.",
+   "previous_film_js_sha256": "c70046a14dec122aac3c9d0d69eceb6cdffe148e5407be14316766ca1b1ca8b7",
+   "asked_by": "Yael Méndez reported «El sonido está corrompido» (2027-01-01, Hark chat)"
+  }
+ ]
 }

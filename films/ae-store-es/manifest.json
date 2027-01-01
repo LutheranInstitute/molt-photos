@@ -58,7 +58,7 @@
   "captions.en.vtt": "4c156339320743d28e275a889e4b0240b2fb1aff09d00033b9d25f4d8fdf56cc",
   "captions.es.vtt": "c3ed1c7ede7aeb6cfd089679708fc5053c2f3b1ef478a75020853cbc31907a5a",
   "film.css": "0e78adb1ba672d5108a2751581193583149cd180a5f16209f99407df85cff8ba",
-  "film.js": "323ce60ca08b3272754a851f119136350413f08f12ed93c3191f6c935722211c",
+  "film.js": "c5a7b0f1b7a5c019975c28c8f558e1de5c9808bf99de774d3a114d9dc3124a43",
   "index.html": "a6c41659fbbe5cffc0f397e449dc2bf318ca368ae214fb0c0c09c7b68bcbab89",
   "poster.jpg": "bc4582c4d80b8669d8d057cc15a8a625074fed77e8f7915ae13d61d5b4b57e0f",
   "poster.png": "0e5346c16d0b707358ff8b605a993585d34304ef7958a6b6e40b2f183b5cf59e",
@@ -476,7 +476,8 @@
   "translations": "Script written by Hark from Yael's brief. ES is es-419 (tú), except line 11, which is Yael's own sentence verbatim (voseo). EN and PT texts are Hark's translations, reviewed and approved by Yael Méndez (2027-01-01, «I saw all 6 approved»).",
   "tts_fixes": "Phonetic inputs (tts_input in script.json): EN «Agency, intention», «dot A E», «root dot jason», «shah two fifty six», «human root»; ES «éiyensi, intenshon», «punto a e», «rut punto yéison», «dáiyests», «jold», «jiúman rut»; PT «êidjensi, intênchon», «ponto a é», «rut ponto djêison», «dáidjests», «rôld», «iúman rut».",
   "languages": "The sala's spec says Spanish es-419; English and Portuguese versions were requested explicitly by the principal. Same cut: every version is 60.5 s with the same scenes and finale times; scene lengths follow each language's voice.",
-  "signature": "approved_by_principal: true · Yael Méndez, «Todo», 2027-01-01 13:54 CST (UTC-06:00), in Hark chat (no Pægr seal), covering the new cut with the scoræ score. Before it: «I saw all 6 approved», 2027-01-01 02:47 CST, covering the cut with the WebAudio score (kept as previous_approval). EN translation review stands (captions unchanged)."
+  "signature": "approved_by_principal: true · Yael Méndez, «Todo», 2027-01-01 13:54 CST (UTC-06:00), in Hark chat (no Pægr seal), covering the new cut with the scoræ score. Before it: «I saw all 6 approved», 2027-01-01 02:47 CST, covering the cut with the WebAudio score (kept as previous_approval). EN translation review stands (captions unchanged).",
+  "player_fix": "player fix 2027-01-01, media unchanged: film.js only. The live page now follows the voice element as its clock (score nudged only when drift > 0.25 s, no per-frame seeking) and plays plain <audio> (WebAudio routing only while recording). Cause: on iOS Safari the old loop re-seeked both tracks whenever they drifted 0.12 s from the animation clock, which Yael heard as «El sonido está corrompido» (2027-01-01). video.mp4, voz.m4a, score.m4a, captions and picture are byte-identical, so Yael's approval of the cut («Todo», 2027-01-01 13:54 CST) stands."
  },
  "score": {
   "credit": "scoræ · Yæl Méndez · #opensourceware (numpy, Pedalboard GPLv3, ffmpeg)",
@@ -497,6 +498,12 @@
    "what": "ES score changed: the WebAudio score in film.js was replaced by the scoræ score (assets/score.m4a, played in step with assets/voz.m4a); video.mp4 re-mixed with the same picture. Voices, captions, scenes and timing unchanged. ae-store-en and ae-store-pt keep the WebAudio score.",
    "previous_video_sha256": "4b5e2d0b3feeaf55c2dab878ddfb4884960252dde83474fc23143c004bec9e42",
    "asked_by": "Yael Méndez said yes to wiring the new score into ae-store-es (2027-01-01, Hark chat)"
+  },
+  {
+   "date": "2027-01-01",
+   "what": "player fix 2027-01-01, media unchanged: film.js only. The live page now follows the voice element as its clock (score nudged only when drift > 0.25 s, no per-frame seeking) and plays plain <audio> (WebAudio routing only while recording). Cause: on iOS Safari the old loop re-seeked both tracks whenever they drifted 0.12 s from the animation clock, which Yael heard as «El sonido está corrompido» (2027-01-01). video.mp4, voz.m4a, score.m4a, captions and picture are byte-identical, so Yael's approval of the cut («Todo», 2027-01-01 13:54 CST) stands.",
+   "previous_film_js_sha256": "323ce60ca08b3272754a851f119136350413f08f12ed93c3191f6c935722211c",
+   "asked_by": "Yael Méndez reported «El sonido está corrompido» (2027-01-01, Hark chat)"
   }
  ],
  "previous_approval": {

@@ -431,12 +431,32 @@
   var t = 0, playing = false, last = 0, ac = null, bus = null, soundOn = false, live = null;
   var params = new URLSearchParams(location.search), EXPORT = params.has('export');
   var voice = null, music = null;  // wætz + Asimov (assets/voz.m4a) and the score (assets/score.m4a), both aligned to t = 0
+  // Sync (player fix 2027-01-01): while sound plays, the VOICE element is the master clock and t follows it
+  // (fallback: score, then rAF). Media are seeked only on play / pause-resume / sound toggle, never per frame;
+  // the score is nudged to the voice only when they drift > 0.25 s, and the master is never seeked.
+  // (iOS Safari: rAF and media clocks drift and seeks are slow and audible, so the old "seek when |drift| > 0.12 s"
+  // loop seeked constantly → choppy sound.)
+  var DRIFT = 0.25, lastFix = 0, hold = 0;
   function stopSound() { [voice, music].forEach(function (m) { if (m) m.pause(); }); }
-  function startSound() { stopSound(); if (!soundOn || !playing) return; [voice, music].forEach(function (m) { if (!m) return; try { m.currentTime = t; } catch (e) {} var p = m.play(); if (p && p.catch) p.catch(function () {}); }); }
-  function resync() { if (!soundOn || !playing) return; [voice, music].forEach(function (m) { if (m && !m.paused && Math.abs(m.currentTime - t) > 0.12) try { m.currentTime = t; } catch (e) {} }); }
+  function seekTo(m, x) { try { if (Math.abs(m.currentTime - x) > 0.04) m.currentTime = x; } catch (e) {} }
+  function startSound() { stopSound(); if (!soundOn || !playing) return; hold = 0; [voice, music].forEach(function (m) { if (!m) return; seekTo(m, Math.min(t, T - 0.05)); var p = m.play(); if (p && p.catch) p.catch(function () {}); }); }
+  function isOn(m) { return m && !m.paused && !m.ended; }
+  function master() { return !soundOn ? null : isOn(voice) ? voice : isOn(music) ? music : null; }
+  function resync(now) {          // score follows the voice, rarely
+    if (!soundOn || !playing || !isOn(voice) || !isOn(music) || voice.seeking || music.seeking || now - lastFix < 1000) return;
+    if (Math.abs(music.currentTime - voice.currentTime) > DRIFT) { lastFix = now; try { music.currentTime = voice.currentTime; } catch (e) {} }
+  }
   function tick(now) {
-    if (playing) { t += (now - last) / 1000; if (t >= T) { t = T; playing = false; stopSound(); ui(); } }
-    last = now; frame(t); syncLive(); resync(); if (bar) bar.style.setProperty('--p', (t / T).toFixed(4));
+    if (playing) {
+      var dt = Math.min(Math.max((now - last) / 1000, 0), 0.25), m = master();
+      if (m && (m.seeking || m.readyState < 3) && hold < 1.5) hold += dt;        // media loading/seeking: picture waits (≤ 1.5 s)
+      else if (m && !m.seeking && m.readyState >= 2) {
+        var mt = m.currentTime, pr = t + dt;                                     // follow the media clock, smoothed
+        t = Math.abs(mt - pr) > 0.05 ? mt : pr + (mt - pr) * 0.2; hold = 0;
+      } else t += dt;
+      if (t >= T) { t = T; playing = false; stopSound(); ui(); }
+    }
+    last = now; frame(t); syncLive(); resync(now); if (bar) bar.style.setProperty('--p', (t / T).toFixed(4));
     if (!EXPORT) requestAnimationFrame(tick);
   }
   function play() { if (t >= T) t = 0; playing = true; last = performance.now(); startSound(); ui(); }
@@ -479,10 +499,12 @@
       a.href = url; a.download = SLUG + '.' + ext; a.textContent = U('dlrec') + ext + ')'; a.hidden = false;
       rec = null; btn.rec.textContent = U('rec');
     };
-    t = 0; rec.start(1000); srcs.forEach(function (x) { x.connect(dest); }); soundOn = true; play(); btn.rec.textContent = U('stop');
+    if (ac.resume) ac.resume(); t = 0; rec.start(1000); srcs.forEach(function (x) { x.connect(dest); }); soundOn = true; play(); btn.rec.textContent = U('stop');
     setTimeout(function () { if (rec) rec.stop(); }, T * 1000 + 400);
   }
   var srcs = [];
+  // WebAudio only for record(): the <audio> elements are routed through the graph lazily when a recording starts,
+  // so normal playback (iOS especially) uses the plain media elements.
   function initAudio() { var A = window.AudioContext || window.webkitAudioContext; ac = new A(); bus = ac.createGain(); bus.connect(ac.destination);
     if (location.protocol !== 'file:') [voice, music].forEach(function (m) { if (!m) return; try { var x = ac.createMediaElementSource(m); x.connect(ac.destination); srcs.push(x); } catch (e) {} }); }
   function note(s) { var n = document.getElementById('note'); n.textContent = s; n.hidden = false; }
@@ -531,7 +553,7 @@
     window.OSW.ready.then(fit);
     document.getElementById('stage').addEventListener('click', function () { playing ? pause() : play(); });
     btn.play.addEventListener('click', function () { playing ? pause() : play(); });
-    btn.sound.addEventListener('click', function () { soundOn = !soundOn; if (soundOn && !ac) initAudio(); if (ac && ac.resume) ac.resume(); soundOn ? startSound() : stopSound(); ui(); });
+    btn.sound.addEventListener('click', function () { soundOn = !soundOn; if (ac && ac.resume) ac.resume(); soundOn ? startSound() : stopSound(); ui(); });
     btn.l1.addEventListener('click', function () { lang = PRIMARY; document.documentElement.lang = HTMLLANG[PRIMARY]; ui(); frame(t); });
     btn.l2.addEventListener('click', function () { lang = ALTL; document.documentElement.lang = HTMLLANG[ALTL]; ui(); frame(t); });
     btn.src.addEventListener('click', source);

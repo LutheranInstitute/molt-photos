@@ -189,7 +189,7 @@
    "approved_by_principal": true,
    "sealed_by_paegr": false,
    "grandfathered": false,
-   "manifest_sha256": "7803e897225b26ecd8381a450b69e99311f93968c8e18420b0fe02f8ec78e334"
+   "manifest_sha256": "2e4bd8180076741d608b27fe23e49800dcc8f9ec6bcf84b2871cd8bd72682131"
   },
   {
    "id": "privateclient-ai-es",
@@ -354,7 +354,7 @@
    "approved_by_principal": true,
    "sealed_by_paegr": false,
    "grandfathered": false,
-   "manifest_sha256": "aa97b7f89b3018491ffd5d717c8901046eb8530b02468263cf60cd22a545af17"
+   "manifest_sha256": "4d046264d6797336f0bb9048b1b11f2ac65882cb1394c350e97385eb21cdbea0"
   },
   {
    "id": "ae-store-en",
