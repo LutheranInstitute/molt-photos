@@ -142,6 +142,22 @@
    "license_note": "según README del Space CommandPrompt/ae; licencia de los videos pendiente de confirmar con Yael"
   },
   {
+   "slug": "sixteen-dots",
+   "address": "æ://motion_pictures/sixteen-dots",
+   "title": "Sixteen Dots",
+   "subtitle": "Tema original de scoræ, sin voces: 36 compases a 128 BPM escritos en Orbit Score, donde una celda braille es una semicorchea. Verso en do mayor, coro y drop en la menor; el bucle Am–F–Dm–Em suma cero (−4 −3 +2 +5) y comparte notas 2-2-0-1.",
+   "duration": 70.0,
+   "language": "zxx",
+   "cast": [],
+   "manifest": "films/sixteen-dots/manifest.json",
+   "page": "films/sixteen-dots/",
+   "cast_note": "instrumental · sin voces · música scoræ",
+   "poster": "films/sixteen-dots/poster.jpg",
+   "sha256": "1f11dea909e4bc0de182b2a36b15640b7e2b07d2c7dfd7141694bbb2f5bc2b85",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0"
+  },
+  {
    "slug": "scorae-es",
    "address": "æ://motion_pictures/scorae-es",
    "kind": "live-html",

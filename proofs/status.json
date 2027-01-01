@@ -4,7 +4,7 @@
  "manifest_sha256": "sha256 of manifest.json without approved_by_principal/approval/approved_by/approved_at, sorted keys, compact JSON",
  "counts": {
   "paso": 8,
-  "espera": 24,
+  "espera": 25,
   "fallo": 0,
   "exenta": 14
  },
@@ -169,6 +169,22 @@
    "sealed_by_paegr": false,
    "grandfathered": true,
    "manifest_sha256": "2cf6043533c05e0240e88a6d7590b34548ae9b7fce27c2e08d69b022f4324c80"
+  },
+  {
+   "id": "sixteen-dots",
+   "title": "Sixteen Dots",
+   "page": "films/sixteen-dots/",
+   "state": "espera",
+   "checks": {
+    "passed": 9,
+    "total": 9
+   },
+   "exempt": [],
+   "failures": [],
+   "approved_by_principal": false,
+   "sealed_by_paegr": false,
+   "grandfathered": false,
+   "manifest_sha256": "3262e7de71411dc581f48142e61472ebfeef8c308aff4265b831644cdf6e5703"
   },
   {
    "id": "scorae-es",
