@@ -54,12 +54,12 @@
   "assets/icon.svg": "c053fd8caf0a6c1198882489cdac5606ecc4d00261834748b991769d51f55fc6",
   "assets/oso-card.jpg": "166e1db22342aef51774af787eff1d158482e25f9dcf3cf19587a408c7f869c0",
   "assets/voz.m4a": "54299f4a9a8d3642023220a25dbd966039ee3d31944ddcbb69589b403f1954b9",
-  "captions.en.vtt": "87546dc27f751a806f25a7ff13cce4db96e4a5a9c28028b280f39d265cefc903",
+  "captions.en.vtt": "f3969b68721f017488817dfd00715687b620d6d84a27b694017db167ebe38d57",
   "captions.es.vtt": "6c2585a15581825d232113a9def56f4cd0585e41f258c4e41632e4321d493037",
-  "captions.pt.vtt": "0216f613ddc7bc4f20214d673e3c8ddd5ec994782be76108386c894cba942147",
+  "captions.pt.vtt": "eca961031d3a3a9213d1a450a6dbfcf88a0b84c1bc4463b18300f7cfb50a7324",
   "film.css": "0e78adb1ba672d5108a2751581193583149cd180a5f16209f99407df85cff8ba",
   "film.js": "c26783991d91e9f861e2acb5a863a7b0e9d8c3106320027efdeded7648a155a3",
-  "index.html": "768457deec87ca73ca96dbf7f76143a4b116a5cfa9646933e0583ba44e45e916",
+  "index.html": "e4a2700d68a7bd6ea3acf24a5174654d3762cbdc24ae29026bcad5319f9a05ed",
   "poster.jpg": "e603ce229ec8660c5ca5241dc6ecc9135be182b6b14387842282d4ca90dad3d8",
   "poster.png": "fbada5034ca2b167f1524461b914adf3b1582da9835e1ea2146f0bf14f8d250c",
   "script.json": "b57ea79d4991cc3ca0735af20985b0a8b30ed1c008a96bcbe7c05cf17aa34261",
@@ -337,17 +337,36 @@
   "emblem": "L:// · Instituto Luterano Latinoamericano (Biblia del Oso card)"
  },
  "credits": {
-  "direction": "Yael Méndez (principal; story from Yael's brief, cut not approved)",
+  "direction": "Yael Méndez (principal; story from Yael's brief, cut approved «I saw all 6 approved», 2027-01-01)",
   "build": "Hark (agent), $0: Canvas 2D + WebAudio + CPU TTS, no GPU, no paid or cloud services",
   "voices": "Kokoro-82M v1.0 (hexgrad, Apache-2.0) via kokoro-onnx, int8 ONNX, lang pt-br, CPU",
-  "translation": "EN and PT by Hark, pending Yael's review",
+  "translation": "EN and PT by Hark, reviewed and approved by Yael Méndez (2027-01-01)",
   "ae_dude": "æ dude © Yael Méndez · Lutheran Institute (CC BY 4.0)",
   "emblem": "L:// Instituto Luterano Latinoamericano (Biblia del Oso card)",
   "fonts": "EB Garamond, JetBrains Mono (SIL OFL 1.1)",
   "score": "synthesized in film.js (WebAudio)"
  },
  "sha256": "c0c87b03b779d6bb370020153181626a90302f38963e896f25824ca2c30d7172",
- "approved_by_principal": false,
+ "approved_by_principal": true,
+ "approved_by": "Yael Méndez",
+ "approved_at": "2027-01-01 02:47 CST (UTC-06:00)",
+ "approval": {
+  "by": "Yael Méndez",
+  "role": "principal",
+  "words": "I saw all 6 approved",
+  "date": "2027-01-01",
+  "at": "2027-01-01 02:47 CST (UTC-06:00)",
+  "timestamp": "2027-01-01T02:47:00-06:00",
+  "channel": "Hark chat",
+  "paegr": null,
+  "paegr_note": "No Pægr seal: approved in chat. Yael can seal it in /paegr/ (v| 2 s); then approvals/ae-store-pt.json is added and the OSW-14 exemption is removed.",
+  "scope": "final cut of all six store films (llm-store-es/-en/-pt, ae-store-es/-en/-pt): video, live page and captions, including Hark's EN/PT translations.",
+  "translations_reviewed": {
+   "en": true,
+   "pt": true
+  },
+  "translations_note": "EN and PT translations by Hark, reviewed and approved by Yael Méndez (2027-01-01, same message)."
+ },
  "checks": {
   "check_film": "PASS 1080x1920 · 30 fps · 60.5 s · 2.93 MB · -16.0 LUFS · not silent · VTT en+es+pt 13 cues each",
   "contact_sheet": "no overflow; æ « » ≠ → ç ã õ ê í ó á ú ñ render; inspector footage legible at 580 px",
@@ -420,7 +439,7 @@
   },
   "sha256": "c0c87b03b779d6bb370020153181626a90302f38963e896f25824ca2c30d7172",
   "sha256_of": "video.mp4",
-  "approved_by_principal": false,
+  "approved_by_principal": true,
   "principal": "Yael Méndez",
   "rules": [
    "Evidence ≠ Authority: Yael approves the final cut.",
@@ -428,14 +447,21 @@
    "Potential is labelled potential; not wired is labelled not wired."
   ],
   "created": "2027-01-01",
-  "built_by": "Hark (agent) for Yael Méndez"
+  "built_by": "Hark (agent) for Yael Méndez",
+  "approval": {
+   "by": "Yael Méndez",
+   "words": "I saw all 6 approved",
+   "date": "2027-01-01",
+   "at": "2027-01-01 02:47 CST (UTC-06:00)",
+   "channel": "Hark chat"
+  }
  },
  "notes": {
   "potential": "Only the inspector is shown as real (a read-only browser preview). A shelf or store of .æ packages at æ.store is drawn and stamped POTENTIAL / NOT WIRED: æ.store forwards to myaelmendez.github.io today. Signatures are not mentioned as working: the osw-package README lists signature verification against a trusted key and the browser validator as not yet built, and the inspector shows signature ABSENT / UNVERIFIED.",
   "softened": "The spec's term is «.æ preserves the root» / «Human intent … root.json»; «human-root» does not appear in osw-package, so the film says «the root» and HUMAN://ROOT. «Grants no authority» paraphrases grants_authority absent-or-false. No users, sales, partners or store numbers. agency://intention is presented as Yael's phrase, not a standard, and no coinage is claimed. The inspector's HOLD reason and digest lines are in English inside the ES/PT UI, shown as captured.",
-  "translations": "Script written by Hark from Yael's brief. ES is es-419 (tú), except line 11, which is Yael's own sentence verbatim (voseo). EN and PT texts are Hark's translations and need Yael's review.",
+  "translations": "Script written by Hark from Yael's brief. ES is es-419 (tú), except line 11, which is Yael's own sentence verbatim (voseo). EN and PT texts are Hark's translations, reviewed and approved by Yael Méndez (2027-01-01, «I saw all 6 approved»).",
   "tts_fixes": "Phonetic inputs (tts_input in script.json): EN «Agency, intention», «dot A E», «root dot jason», «shah two fifty six», «human root»; ES «éiyensi, intenshon», «punto a e», «rut punto yéison», «dáiyests», «jold», «jiúman rut»; PT «êidjensi, intênchon», «ponto a é», «rut ponto djêison», «dáidjests», «rôld», «iúman rut».",
   "languages": "The sala's spec says Spanish es-419; English and Portuguese versions were requested explicitly by the principal. Same cut: every version is 60.5 s with the same scenes and finale times; scene lengths follow each language's voice.",
-  "signature": "approved_by_principal: false until Yael approves the cut."
+  "signature": "approved_by_principal: true · Yael Méndez, «I saw all 6 approved», 2027-01-01 02:47 CST (UTC-06:00), in Hark chat (no Pægr seal). EN/PT translations reviewed."
  }
 }

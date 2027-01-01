@@ -4,9 +4,9 @@
  "manifest_sha256": "sha256 of manifest.json without approved_by_principal/approval/approved_by/approved_at, sorted keys, compact JSON",
  "counts": {
   "paso": 8,
-  "espera": 21,
+  "espera": 15,
   "fallo": 0,
-  "exenta": 7
+  "exenta": 13
  },
  "sala": {
   "passed": 9,
@@ -174,97 +174,127 @@
    "id": "ae-store-es",
    "title": "æ.store · agency://intention",
    "page": "films/ae-store-es/",
-   "state": "espera",
+   "state": "exenta",
    "checks": {
-    "passed": 11,
+    "passed": 10,
     "total": 11
    },
-   "exempt": [],
+   "exempt": [
+    {
+     "check": "OSW-14 approval sealed by Pægr",
+     "reason": "aprobada por chat, sin sello Pægr · Yael Méndez, «I saw all 6 approved», 2027-01-01 02:47 CST (las seis películas de las tiendas y sus traducciones EN/PT). Registrada por Hark a pedido de Yael; Yael decide si la exención se queda o si la sella en /paegr/ (entonces se agrega approvals/ae-store-es.json y se quita esta línea)."
+    }
+   ],
    "failures": [],
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "sealed_by_paegr": false,
    "grandfathered": false,
-   "manifest_sha256": "745458e7aec7482865f7238fb9950077fe74b9334f3f9f5944b4d82e6f8706ef"
+   "manifest_sha256": "314595637c5a7c434909e8a9c9c52c5a8f23cabdaa73786bc9d3badc74bf9768"
   },
   {
    "id": "ae-store-en",
    "title": "æ.store · agency://intention",
    "page": "films/ae-store-en/",
-   "state": "espera",
+   "state": "exenta",
    "checks": {
-    "passed": 11,
+    "passed": 10,
     "total": 11
    },
-   "exempt": [],
+   "exempt": [
+    {
+     "check": "OSW-14 approval sealed by Pægr",
+     "reason": "aprobada por chat, sin sello Pægr · Yael Méndez, «I saw all 6 approved», 2027-01-01 02:47 CST (las seis películas de las tiendas y sus traducciones EN/PT). Registrada por Hark a pedido de Yael; Yael decide si la exención se queda o si la sella en /paegr/ (entonces se agrega approvals/ae-store-en.json y se quita esta línea)."
+    }
+   ],
    "failures": [],
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "sealed_by_paegr": false,
    "grandfathered": false,
-   "manifest_sha256": "ed00bff31d50424b2b2e4e9fa3bde33e72f33406598574827a48b4353413caa6"
+   "manifest_sha256": "e19a9a98fd7241ffabd29d8ee3cc692d1397fc4eb6654115297321e0080c06a4"
   },
   {
    "id": "ae-store-pt",
    "title": "æ.store · agency://intention",
    "page": "films/ae-store-pt/",
-   "state": "espera",
+   "state": "exenta",
    "checks": {
-    "passed": 11,
+    "passed": 10,
     "total": 11
    },
-   "exempt": [],
+   "exempt": [
+    {
+     "check": "OSW-14 approval sealed by Pægr",
+     "reason": "aprobada por chat, sin sello Pægr · Yael Méndez, «I saw all 6 approved», 2027-01-01 02:47 CST (las seis películas de las tiendas y sus traducciones EN/PT). Registrada por Hark a pedido de Yael; Yael decide si la exención se queda o si la sella en /paegr/ (entonces se agrega approvals/ae-store-pt.json y se quita esta línea)."
+    }
+   ],
    "failures": [],
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "sealed_by_paegr": false,
    "grandfathered": false,
-   "manifest_sha256": "cd831489df8f4d9a01775ed41a69b6cf40f5de837747c701480bee61e65a1436"
+   "manifest_sha256": "c4f1f1658cae4bf6bf27095dd790c2671df339805ac7fbbced9a9616a666ca4a"
   },
   {
    "id": "llm-store-es",
    "title": "llm.store · la tienda para .llm",
    "page": "films/llm-store-es/",
-   "state": "espera",
+   "state": "exenta",
    "checks": {
-    "passed": 11,
+    "passed": 10,
     "total": 11
    },
-   "exempt": [],
+   "exempt": [
+    {
+     "check": "OSW-14 approval sealed by Pægr",
+     "reason": "aprobada por chat, sin sello Pægr · Yael Méndez, «I saw all 6 approved», 2027-01-01 02:47 CST (las seis películas de las tiendas y sus traducciones EN/PT). Registrada por Hark a pedido de Yael; Yael decide si la exención se queda o si la sella en /paegr/ (entonces se agrega approvals/llm-store-es.json y se quita esta línea)."
+    }
+   ],
    "failures": [],
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "sealed_by_paegr": false,
    "grandfathered": false,
-   "manifest_sha256": "d18c620dc75e149f6f07956970e9612829ed5030145ae5acec39352673947a7a"
+   "manifest_sha256": "655262a18da54fdb7c752b2dcae0eac7963b951e9054c207b27a9fcb4ebfadf2"
   },
   {
    "id": "llm-store-en",
    "title": "llm.store · the store for .llm",
    "page": "films/llm-store-en/",
-   "state": "espera",
+   "state": "exenta",
    "checks": {
-    "passed": 11,
+    "passed": 10,
     "total": 11
    },
-   "exempt": [],
+   "exempt": [
+    {
+     "check": "OSW-14 approval sealed by Pægr",
+     "reason": "aprobada por chat, sin sello Pægr · Yael Méndez, «I saw all 6 approved», 2027-01-01 02:47 CST (las seis películas de las tiendas y sus traducciones EN/PT). Registrada por Hark a pedido de Yael; Yael decide si la exención se queda o si la sella en /paegr/ (entonces se agrega approvals/llm-store-en.json y se quita esta línea)."
+    }
+   ],
    "failures": [],
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "sealed_by_paegr": false,
    "grandfathered": false,
-   "manifest_sha256": "4fbe85df264b8903daed16466fd858b73bbcb52db9eb16c64bbe07498efe8587"
+   "manifest_sha256": "925a8570acdd621fb3f2bef3200ea0fa84e246c0793f1eef462736a2d6e351a3"
   },
   {
    "id": "llm-store-pt",
    "title": "llm.store · a loja para .llm",
    "page": "films/llm-store-pt/",
-   "state": "espera",
+   "state": "exenta",
    "checks": {
-    "passed": 11,
+    "passed": 10,
     "total": 11
    },
-   "exempt": [],
+   "exempt": [
+    {
+     "check": "OSW-14 approval sealed by Pægr",
+     "reason": "aprobada por chat, sin sello Pægr · Yael Méndez, «I saw all 6 approved», 2027-01-01 02:47 CST (las seis películas de las tiendas y sus traducciones EN/PT). Registrada por Hark a pedido de Yael; Yael decide si la exención se queda o si la sella en /paegr/ (entonces se agrega approvals/llm-store-pt.json y se quita esta línea)."
+    }
+   ],
    "failures": [],
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "sealed_by_paegr": false,
    "grandfathered": false,
-   "manifest_sha256": "26cbc3f4444de0d53753a0c336dd4fc077255b4216e5bc41af15d8a9ec08aa94"
+   "manifest_sha256": "cc1dbafdd806d876d04302b682e2cf163f850070c29603766bb281c102baed96"
   },
   {
    "id": "nuestro-2026-es",

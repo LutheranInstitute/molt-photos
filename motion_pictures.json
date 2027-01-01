@@ -158,10 +158,20 @@
    "cast_note": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca-latam es-419 · HTML vivo",
    "poster": "films/ae-store-es/poster.jpg",
    "sha256": "4b5e2d0b3feeaf55c2dab878ddfb4884960252dde83474fc23143c004bec9e42",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "license": "CC-BY-4.0",
    "offline": true,
-   "series": "æ.store"
+   "series": "æ.store",
+   "approval": {
+    "by": "Yael Méndez",
+    "words": "I saw all 6 approved",
+    "date": "2027-01-01",
+    "at": "2027-01-01 02:47 CST (UTC-06:00)",
+    "channel": "Hark chat",
+    "translations_reviewed": {
+     "en": true
+    }
+   }
   },
   {
    "slug": "ae-store-en",
@@ -180,10 +190,20 @@
    "cast_note": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca · HTML vivo",
    "poster": "films/ae-store-en/poster.jpg",
    "sha256": "3d4c7b1b586098bed3e74cb7bcc0a007c45909303e09b67a01f8712b1dbe32fb",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "license": "CC-BY-4.0",
    "offline": true,
-   "series": "æ.store"
+   "series": "æ.store",
+   "approval": {
+    "by": "Yael Méndez",
+    "words": "I saw all 6 approved",
+    "date": "2027-01-01",
+    "at": "2027-01-01 02:47 CST (UTC-06:00)",
+    "channel": "Hark chat",
+    "translations_reviewed": {
+     "en": true
+    }
+   }
   },
   {
    "slug": "ae-store-pt",
@@ -202,10 +222,21 @@
    "cast_note": "wætz (pm_alex +2.0 st) y Asimov (pf_dora −1.5 st) · Kokoro-82M v1.0 · HTML vivo",
    "poster": "films/ae-store-pt/poster.jpg",
    "sha256": "c0c87b03b779d6bb370020153181626a90302f38963e896f25824ca2c30d7172",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "license": "CC-BY-4.0",
    "offline": true,
-   "series": "æ.store"
+   "series": "æ.store",
+   "approval": {
+    "by": "Yael Méndez",
+    "words": "I saw all 6 approved",
+    "date": "2027-01-01",
+    "at": "2027-01-01 02:47 CST (UTC-06:00)",
+    "channel": "Hark chat",
+    "translations_reviewed": {
+     "en": true,
+     "pt": true
+    }
+   }
   },
   {
    "slug": "llm-store-es",
@@ -224,10 +255,20 @@
    "cast_note": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca-latam es-419 · HTML vivo",
    "poster": "films/llm-store-es/poster.jpg",
    "sha256": "b1e09bb5c83ae3e52fa612d8a1ee7c41b0a8389ce409f24a0ad10787260a79bb",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "license": "CC-BY-4.0",
    "offline": true,
-   "series": "llm.store"
+   "series": "llm.store",
+   "approval": {
+    "by": "Yael Méndez",
+    "words": "I saw all 6 approved",
+    "date": "2027-01-01",
+    "at": "2027-01-01 02:47 CST (UTC-06:00)",
+    "channel": "Hark chat",
+    "translations_reviewed": {
+     "en": true
+    }
+   }
   },
   {
    "slug": "llm-store-en",
@@ -246,10 +287,20 @@
    "cast_note": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca · HTML vivo",
    "poster": "films/llm-store-en/poster.jpg",
    "sha256": "18f45ed158fa5d13bbd038079e1eb62b37beab9e34349d1aec8669e29f5a3a86",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "license": "CC-BY-4.0",
    "offline": true,
-   "series": "llm.store"
+   "series": "llm.store",
+   "approval": {
+    "by": "Yael Méndez",
+    "words": "I saw all 6 approved",
+    "date": "2027-01-01",
+    "at": "2027-01-01 02:47 CST (UTC-06:00)",
+    "channel": "Hark chat",
+    "translations_reviewed": {
+     "en": true
+    }
+   }
   },
   {
    "slug": "llm-store-pt",
@@ -268,10 +319,21 @@
    "cast_note": "wætz (pm_alex +2.0 st) y Asimov (pf_dora −1.5 st) · Kokoro-82M v1.0 · HTML vivo",
    "poster": "films/llm-store-pt/poster.jpg",
    "sha256": "6390c4eb7e2a3d1997c70ac5a95b41b03dedf7011eea48511e86184b5a8989ad",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "license": "CC-BY-4.0",
    "offline": true,
-   "series": "llm.store"
+   "series": "llm.store",
+   "approval": {
+    "by": "Yael Méndez",
+    "words": "I saw all 6 approved",
+    "date": "2027-01-01",
+    "at": "2027-01-01 02:47 CST (UTC-06:00)",
+    "channel": "Hark chat",
+    "translations_reviewed": {
+     "en": true,
+     "pt": true
+    }
+   }
   },
   {
    "slug": "nuestro-2026-es",
