@@ -1,0 +1,105 @@
+orbit 0.2-draft
+// El Danubio azul · Orbit — Johann Strauss II, Op. 314 (1867), public domain · edition: Spina 1867 via Noctave
+// arr. Yæl Méndez · #opensourceware · accompaniment layer; the melody is the real Strauss bars on top
+// PROPOSAL syntax (docs/orbit-score-0.2-draft.md): tempo/meter/swing apply to the bars after them
+// player map: kick=timpani hat=string tremolo guitar=harp bell=celesta stab=string chords bass=pizz anvil=cymbal
+offset 0
+
+// DELTA · Andantino, 6/8 A major · Strauss mm. 1–4
+meter 6/8
+tempo 84
+groove dawn   = ⡄⠄⠄⠄⠄⠄⠄⠄⠄⠄⠄⠄
+groove dawnh  = ⡌⠄⠌⠄⠌⠄⠌⠄⠌⠄⠌⠄
+A  dawn
+A  dawn
+A  dawnh
+A  dawnh
+
+// Tempo di Valse, 3/4
+meter 3/4
+tempo 168
+groove waltz  = ⡀⠀⠀⠀⠠⠀⠀⠀⠠⠀⠀⠀
+groove waltzt = ⡁⠀⠀⠀⠠⠀⠀⠀⠠⠀⠀⠀
+groove gate   = ⡈⠀⠈⠀⠨⠀⠈⠀⠨⠀⠈⠀
+groove lively = ⡐⠀⠀⠀⠠⠀⠀⠀⠠⠀⠀⠀
+groove night  = ⡀⠀⠀⠀⠠⠀⠀⠀⠠⠀⠀⠀
+groove nightt = ⡁⠀⠀⠀⠠⠀⠀⠀⠠⠀⠀⠀
+groove viena  = ⡈⠀⠈⠀⠨⠀⠈⠀⠨⠀⠈⠀
+groove vienat = ⡉⠀⠈⠀⠨⠀⠈⠀⠨⠀⠈⠀
+groove climax = ⡍⠄⠌⠄⠬⠄⠌⠄⠬⠄⠌⠄
+groove crash  = ⣍⠄⠌⠄⠬⠄⠌⠄⠬⠄⠌⠄
+groove rest   = ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+groove spring = ⠘⠀⠈⠀⠈⠀⠈⠀⠈⠀⠈⠀
+groove fin    = ⡑⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+// DELTA · vamp, Strauss mm. 42–44
+A  waltz
+A  waltz
+A  waltz
+
+// W1 · Strauss mm. 45–52
+swing viennese
+D  waltz
+D  waltz
+D  waltz
+D  waltz
+D  waltz
+A  waltz
+A  waltz
+A  waltzt
+
+// PUERTAS DE HIERRO · Strauss mm. 116–123
+Bb gate
+Bb gate
+Eb gate
+Eb gate
+F  gate
+F  gate
+Bb gate
+F  gate
+
+// BELGRADO–BUDAPEST · Strauss mm. 149–156
+G  lively
+G  lively
+G  lively
+G  lively
+G  lively
+G  lively
+D  lively
+D  lively
+
+// BRATISLAVA · Strauss mm. 187–194
+F  night
+F  night
+C  night
+C  night
+C  night
+C  night
+F  night
+F  nightt
+
+// VIENA · Strauss mm. 381–396
+D  viena
+D  vienat
+D  viena
+D  viena
+D  viena
+Em viena
+Em viena
+Em viena
+Em viena
+A  climax
+A  climax
+D  crash
+D  climax
+Em climax
+A  climax
+A  rest
+
+// MANANTIAL · Strauss mm. 430–436
+D  spring
+D  spring
+D  spring
+D  spring
+D  spring
+D  spring
+D  fin

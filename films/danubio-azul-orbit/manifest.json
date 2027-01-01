@@ -1,0 +1,153 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "slug": "danubio-azul-orbit",
+ "address": "æ://motion_pictures/danubio-azul-orbit",
+ "public_view": "https://molt.photos/danubio-azul-orbit",
+ "title": "El Danubio azul · Orbit",
+ "subtitle": "Johann Strauss II, Op. 314 (1867), de dominio público, arreglado por Yæl Méndez · #opensourceware para orquesta de cámara con samples reales: el río en siete estaciones, del delta al manantial. El acompañamiento es texto Orbit Score (una celda braille = una semicorchea) y el mismo texto mueve el cuadro.",
+ "subtitle_en": "Johann Strauss II, Op. 314 (1867), public domain, arranged by Yæl Méndez · #opensourceware for chamber orchestra on real samples: the river in seven stations, delta to source. The accompaniment is Orbit Score text (one braille cell = one 16th note) and the same text drives the picture.",
+ "kind": "music-reel",
+ "duration": 73.7,
+ "video": {
+  "file": "video.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "bytes": 3046135,
+  "container": "mp4/h264+aac",
+  "loudness": "−16 LUFS integrated (master from the 24-bit WAV at −16.0 LUFS, true peak −1.34 dBTP, no limiter)"
+ },
+ "poster": "poster.jpg",
+ "poster_png": "poster.png",
+ "poster_frame": "frame 1500 (50.0 s), VIENA · D, Strauss m. 384",
+ "derived_from": {
+  "what": "danubio-orbit-reel.mp4, the reel rendered with the track (sala-ready, 3.05 MB)",
+  "source": "https://github.com/LutheranInstitute/scorae/tree/main/tracks/danubio-azul"
+ },
+ "language": "zxx",
+ "language_note": "sin voces (instrumental); cues ES y EN por estación",
+ "cast": [],
+ "cast_note": "sin voces · instrumental",
+ "voices": [],
+ "captions": {
+  "es": "captions.es.vtt",
+  "en": "captions.en.vtt"
+ },
+ "captions_note": "No hay habla: los VTT llevan la estación, los compases de Strauss y la tonalidad como cues [música]/[music]. EN de Hark, pendiente de revisión de Yæl.",
+ "music": {
+  "title": "El Danubio azul · Orbit",
+  "composer": "Johann Strauss II",
+  "work": "An der schönen blauen Donau, Op. 314 (1867)",
+  "public_domain": true,
+  "edition": "Spina 1867 via Noctave (CC0 1.0)",
+  "arranger": "Yæl Méndez · #opensourceware",
+  "bars": 62,
+  "measures": {
+   "DELTA": "1–4 + 42–44",
+   "W1": "45–52",
+   "PUERTAS DE HIERRO": "116–123",
+   "BELGRADO–BUDAPEST": "149–156",
+   "BRATISLAVA": "187–194",
+   "VIENA": "381–396",
+   "MANANTIAL": "430–436"
+  },
+  "meters": "6/8 ♩=84 (DELTA) → 3/4 ♩=168, swing viennese",
+  "rms_dbfs": {
+   "DELTA": -28.64,
+   "W1": -20.81,
+   "PUERTAS DE HIERRO": -22.49,
+   "BELGRADO–BUDAPEST": -20.22,
+   "BRATISLAVA": -24.22,
+   "VIENA": -18.24,
+   "MANANTIAL": -26.59
+  },
+  "samples": "VS Chamber Orchestra 2: Community Edition (Versilian Studios, CC0 1.0), commit 6dd651d, not included",
+  "notation": "Orbit Score 0.2-draft (proposal, not adopted)",
+  "vocals": false,
+  "score_file": "danubio.orbit",
+  "source": "https://github.com/LutheranInstitute/scorae/tree/main/tracks/danubio-azul"
+ },
+ "molt": [
+  "🛬 brief: Yæl, «También se agrega al instituto» a publicar «El Danubio azul · Orbit» en la sala, en scoræ y en el sitio del Instituto (2027-01-01)",
+  "🎵 partitura: danubio.orbit (Orbit Score 0.2-draft) → orbit.events() + los compases reales de Strauss → scorae/sampler.py sobre VSCO 2 CE",
+  "🦞 muda: reel braille 1080×1920 30 fps; cada cuadro = f(t) del reloj del audio; siete estaciones del delta al manantial",
+  "🧶 tejido: sala de concierto ~25 % wet, −16 LUFS, sin limitador",
+  "📟 recibo: este manifiesto; la firma del principal queda pendiente"
+ ],
+ "festival": {
+  "intended_for": null,
+  "submitted": false,
+  "note": "No se envió a ningún lado; enviar es decisión de Yæl."
+ },
+ "license": {
+  "film": "CC-BY-4.0",
+  "film_url": "https://creativecommons.org/licenses/by/4.0/",
+  "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+  "scope": "Nuestro arreglo, el .orbit y el reel son CC BY 4.0. Las notas de Strauss son de dominio público; los samples VSCO 2 CE son CC0 1.0.",
+  "attribution": "El Danubio azul · Orbit · Johann Strauss II, arr. Yæl Méndez · #opensourceware · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+  "code": "GPL-3.0 (scoræ)"
+ },
+ "credits": {
+  "direction": "Yæl Méndez (principal; publicación aprobada con «También se agrega al instituto», 2027-01-01; corte sin aprobar)",
+  "composer": "Johann Strauss II · An der schönen blauen Donau, Op. 314 (1867) · dominio público",
+  "edition": "versión para piano de Strauss (Viena: C. A. Spina, 1867) en la edición Noctave (CC0 1.0) · https://noctavepiano.com/en/sheet-music/strauss-beau-danube-bleu/",
+  "arrangement": "Yæl Méndez · #opensourceware · arreglo y acompañamiento en Orbit Score, producido por Hark para Yæl con scoræ (scorae/sampler.py, numpy + Spotify Pedalboard + ffmpeg/LAME)",
+  "samples": "VS Chamber Orchestra 2: Community Edition, Versilian Studios (Sam Gossner, Simon Dalzell), CC0 1.0 · github.com/sgossner/VSCO-2-CE commit 6dd651d (no se incluyen; lista en scorae tracks/danubio-azul/samples/files.txt)",
+  "notation": "Orbit Score de Yæl Méndez (una celda braille U+2800–28FF = una semicorchea; 8 puntos = kick, snare, hat, guitar, bell, stab, bass, anvil), con la propuesta 0.2-draft (no adoptada: 6/8 y 3/4 de 12 celdas, swing vienés) · no es braille musical para personas ciegas",
+  "voice_mapping": "kick→timbales · hat→trémolo de violines · guitar→arpa · bell→glockenspiel · stab→acordes de cuerdas · bass→contrabajo + chelos pizz · anvil→platillo · melodía de Strauss en violines, chelos y trompa",
+  "picture": "reel braille: cada cuadro es función pura del reloj del audio (tracks/danubio-azul/reel.py, PIL + ffmpeg en CPU)",
+  "fonts": [
+   "JetBrains Mono · JetBrains · OFL-1.1",
+   "EB Garamond Italic · Georg Duffner y Octavio Pardo · OFL-1.1"
+  ],
+  "code": "GPL-3.0 (scoræ) · https://github.com/LutheranInstitute/scorae",
+  "voices": "ninguna (instrumental)"
+ },
+ "sources": [
+  {
+   "what": "Obra y fecha: Johann Strauss II, An der schönen blauen Donau, Op. 314, 1867; dominio público",
+   "who": "edición Noctave de la versión para piano (C. A. Spina, Viena, 1867)",
+   "license": "CC0 1.0",
+   "url": "https://noctavepiano.com/en/sheet-music/strauss-beau-danube-bleu/"
+  },
+  {
+   "what": "Notas de los compases 1–4, 42–52, 116–123, 149–156, 187–194, 381–396 y 430–436, leídas de esa edición (danube/measures.json); la MusicXML no se redistribuye",
+   "who": "scoræ · danube/mx.py",
+   "license": "dominio público (notas) · GPL-3.0 (código)",
+   "url": "https://github.com/LutheranInstitute/scorae/tree/main/danube"
+  },
+  {
+   "what": "Samples de orquesta de cámara (commit fijado 6dd651d55dde97fd4028699be9d4481f26917891)",
+   "who": "Versilian Studios (Sam Gossner, Simon Dalzell) · VS Chamber Orchestra 2: Community Edition",
+   "license": "CC0 1.0",
+   "url": "https://github.com/sgossner/VSCO-2-CE"
+  },
+  {
+   "what": "Arreglo, plan de estaciones, mapa de voces, tonalidades por sección y medidas de energía (RMS por sección): nuestro propio trabajo, calculado desde danubio.orbit y el render",
+   "who": "Hark para Yæl Méndez · scoræ",
+   "license": "CC BY 4.0",
+   "url": "https://github.com/LutheranInstitute/scorae/tree/main/tracks/danubio-azul"
+  }
+ ],
+ "files": {
+  "poster.png": "3d416d6bf0180526c2877ee53f72087ce5f21c0d69166fe9c910addac285764d",
+  "poster.jpg": "8985f9f7e5219fcd2436669f4478bf43a6664cccb9912a4d77889df1dd4e7fde",
+  "captions.es.vtt": "ceea0d51887d7e52900ae012bce7ba267b4e2b5f23e89dcf657c7306a2e6be02",
+  "captions.en.vtt": "1b5b2fc47e8f72bb95f67a241f0dbde67e1d48542917431844655a96209a7c5e",
+  "danubio.orbit": "9bb0d8f9529ff09ced560a2473b5032fdca7fe82d78cdbe88f221fb46669f2d2"
+ },
+ "sha256": "c2992815bc2147ac6640636a7f4a4e74fdc14208b1e6e6b6c99bded62f55c30f",
+ "approved_by_principal": false,
+ "approval_note": "Yæl aprobó publicar en la sala, en scoræ y en el sitio del Instituto («También se agrega al instituto», 2027-01-01), no el corte final. Evidence ≠ Authority.",
+ "receipt": {
+  "emoji": "📟",
+  "checks": {
+   "contact_sheet": "14 cuadros revisados (título, las siete estaciones, tarjeta de créditos)",
+   "audio": "no silencioso; RMS por sección en la mezcla: VIENA la más fuerte (−18.2 dBFS), DELTA la más suave (−28.6)",
+   "sync": "audio del MP4 vs WAV: 0 muestras de desfase en W1, BRATISLAVA y VIENA; pulso del video − partitura 0 a 0,57 cuadros",
+   "render": "render repetido desde el layout del repo scoræ: WAV, MIDI y JSON idénticos bit a bit",
+   "asr": "no aplica (sin voces)"
+  },
+  "approved_by_principal": false
+ }
+}
