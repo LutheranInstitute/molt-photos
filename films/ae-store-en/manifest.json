@@ -1,0 +1,438 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "kind": "live-html",
+ "slug": "ae-store-en",
+ "address": "æ://motion_pictures/ae-store-en",
+ "public_view": "https://lutheraninstitute.github.io/molt-photos/films/ae-store-en/",
+ "public_view_note": "molt.photos does not point to the sala yet (DNS not set); the public view is GitHub Pages.",
+ "title": "æ.store · agency://intention",
+ "subtitle": "Every action starts with a human intention. Agents propose and assist; the .æ package preserves the root (root.json); you end with something you can check, keep and teach. Companion to llm.store. Phone footage of the æ.store inspector is real; a shelf of .æ packages is potential (not wired).",
+ "duration": 60.5,
+ "language": "en",
+ "languages_live": [
+  "en",
+  "es"
+ ],
+ "series": {
+  "name": "æ.store",
+  "versions": {
+   "es": "ae-store-es",
+   "en": "ae-store-en",
+   "pt": "ae-store-pt"
+  },
+  "companion": {
+   "es": "llm-store-es",
+   "en": "llm-store-en",
+   "pt": "llm-store-pt"
+  }
+ },
+ "live": {
+  "page": "index.html",
+  "code": [
+   "film.js",
+   "film.css"
+  ],
+  "clock": "deterministic, T = 60.5 s; frame(t) draws any moment from t",
+  "prng": "mulberry32 (seed 42)",
+  "basic_mode": "full text in the HTML, visible without JavaScript or GPU",
+  "reduced_motion": "prefers-reduced-motion: lines appear whole, no autoplay",
+  "audio": "WebAudio score + assets/voz.m4a (wætz and Asimov, aligned to t = 0), off until the viewer taps ♪",
+  "source": "{ } button shows and downloads the page's own code"
+ },
+ "offline": true,
+ "files": {
+  "assets/ae-dude-neon.png": "e525a606b45a10446bcf7ff249eb67d1d1cfa096a35462d1730679ba2a021b2d",
+  "assets/cap-bad.jpg": "fb27825b2f51114f4dfa70025481375eb26b503b9e669b416663763c3800e76b",
+  "assets/cap-demo.jpg": "3187f535ed53e432d8b6153c7ee986cfd64bed94984b9c2df37f217fb4682885",
+  "assets/cap-hero.jpg": "741c6af5a033495a4daa74b565c20fc7f0132bd320f3cee91166c6e081088467",
+  "assets/cap-mine.jpg": "5c214cd2b0bbf7ae0b4d9f707bff2e167fc72b46b8dc7f13ccf11af103e29435",
+  "assets/fonts/EBGaramond-Italic.woff2": "1d0ad0cc60ce1002c50b5d8f2ac6a269d664f7b97955cdfa2953448b4aa8ea0a",
+  "assets/fonts/EBGaramond-Regular.woff2": "a10877b2c1d5409f7e284763343fb1cb7d235e6985ff4e75954c8a88b02c53b4",
+  "assets/fonts/JetBrainsMono.woff2": "38b8113dbcf42e705b243e5df6f3becf7633e7459a1b620fe04ca05bf1d8f9fe",
+  "assets/fonts/OFL-EBGaramond.txt": "0985066662eb755ed3683ae5482a81a9195b49ce3f7e165cc2388b3dbece7dd7",
+  "assets/fonts/OFL-JetBrainsMono.txt": "07a0dae55c50dda2ddf676dd5104fbbe8548d7be4dc8e97feb4aac05aee4b4a0",
+  "assets/icon.svg": "c053fd8caf0a6c1198882489cdac5606ecc4d00261834748b991769d51f55fc6",
+  "assets/oso-card.jpg": "166e1db22342aef51774af787eff1d158482e25f9dcf3cf19587a408c7f869c0",
+  "assets/voz.m4a": "40e3b5026c1db3e9ad7453abbb9c4e6deee4bfd64bb03726ddf11067742e3731",
+  "captions.en.vtt": "a168c3389ca9e9ea6eb8626cfc30cddba29be61774a5c51fc6b944a5d9b32e5e",
+  "captions.es.vtt": "4d074dfda9d009a51e68af5f6f45b920d2847dc2e962beec2362e7991b4314b6",
+  "film.css": "0e78adb1ba672d5108a2751581193583149cd180a5f16209f99407df85cff8ba",
+  "film.js": "6bbdb6326e4526842138cda7119f6ea974bf70fd932686bf63d0eaacac2a4135",
+  "index.html": "12cfa643f6fbc3702e9bcfa410241526be83202b794d937cba773b7191aa3a5a",
+  "poster.jpg": "dbf9febd4410578220be35b2b3314606ba30c4a42c2623ceaaa89379b097b3e1",
+  "poster.png": "27a77c168f7c8607120721766b93d14f6fdff80b622ba2703ad73c97281c10f2",
+  "script.json": "10b06eee6a50ef3677bf89daf3905c4a357ce1bb2435f30fed26ef9cece2d7a6",
+  "video.mp4": "3d4c7b1b586098bed3e74cb7bcc0a007c45909303e09b67a01f8712b1dbe32fb"
+ },
+ "video": {
+  "file": "video.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "bytes": 2930763,
+  "container": "mp4/h264+aac",
+  "loudness_lufs": -16.0,
+  "rendered": "Playwright headless: frame(i/30) for i = 0…1814 → PNG → x264 2-pass (tools/encode.sh); audio OfflineAudioContext 48 kHz × 0.8 + voices → +1.9 dB + alimiter 0.84 → -16.0 LUFS (ebur128 of this MP4)"
+ },
+ "poster": "poster.jpg",
+ "poster_png": "poster.png",
+ "poster_from": "frame(2.9)",
+ "captions": {
+  "en": "captions.en.vtt",
+  "es": "captions.es.vtt"
+ },
+ "script_file": "script.json",
+ "script": [
+  {
+   "n": 1,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 0.35,
+   "vo_seconds": 3.567,
+   "cue": [
+    0.3,
+    4.26
+   ],
+   "text": {
+    "en": "agency://intention: every action starts with a human intention.",
+    "es": "agency://intention: toda acción empieza con una intención humana.",
+    "pt": "agency://intention: toda ação começa com uma intenção humana."
+   },
+   "tts_input": "Agency, intention. Every action starts with a human intention."
+  },
+  {
+   "n": 2,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 4.343,
+   "vo_seconds": 2.772,
+   "cue": [
+    4.24,
+    7.46
+   ],
+   "text": {
+    "en": "You bring the intention. Agents propose and assist.",
+    "es": "Tú traes la intención. Los agentes proponen y asisten.",
+    "pt": "Você traz a intenção. Os agentes propõem e auxiliam."
+   },
+   "tts_input": "You bring the intention. Agents propose and assist."
+  },
+  {
+   "n": 3,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 7.541,
+   "vo_seconds": 4.29,
+   "cue": [
+    7.44,
+    12.18
+   ],
+   "text": {
+    "en": "The root is kept in a .æ: a ZIP package whose root file is root.json.",
+    "es": "La raíz se guarda en un .æ: un paquete ZIP cuyo archivo raíz es root.json.",
+    "pt": "A raiz fica num .æ: um pacote ZIP cujo arquivo raiz é root.json."
+   },
+   "tts_input": "The root is kept in a dot A E. A zip package, whose root file is root dot jason."
+  },
+  {
+   "n": 4,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 12.257,
+   "vo_seconds": 4.251,
+   "cue": [
+    12.16,
+    16.85
+   ],
+   "text": {
+    "en": "It names the human by reference, never a credential, and grants no authority.",
+    "es": "Nombra a la persona por referencia, nunca con una credencial, y no otorga autoridad.",
+    "pt": "Ele nomeia a pessoa por referência, nunca por credencial, e não concede autoridade."
+   },
+   "tts_input": "It names the human by reference, never a credential, and grants no authority."
+  },
+  {
+   "n": 5,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 16.934,
+   "vo_seconds": 4.025,
+   "cue": [
+    16.83,
+    21.31
+   ],
+   "text": {
+    "en": "On a phone, the æ.store inspector opens the sample: the digests match.",
+    "es": "En el teléfono, el inspector de æ.store abre el ejemplo: los digests coinciden.",
+    "pt": "No celular, o inspetor da æ.store abre o exemplo: os digests conferem."
+   },
+   "tts_input": "On a phone, the A E store inspector opens the sample. The digests match."
+  },
+  {
+   "n": 6,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 21.385,
+   "vo_seconds": 4.31,
+   "cue": [
+    21.29,
+    26.04
+   ],
+   "text": {
+    "en": "A broken package stops at HOLD. Read-only: nothing is uploaded, nothing runs.",
+    "es": "Un paquete roto se detiene en HOLD. Solo lectura: nada se sube, nada se ejecuta.",
+    "pt": "Um pacote quebrado para em HOLD. Só leitura: nada é enviado, nada é executado."
+   },
+   "tts_input": "A broken package stops at hold. Read only. Nothing is uploaded, nothing runs."
+  },
+  {
+   "n": 7,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 26.121,
+   "vo_seconds": 3.674,
+   "cue": [
+    26.02,
+    30.14
+   ],
+   "text": {
+    "en": "Download the sample, open it again: the same SHA-256.",
+    "es": "Descarga el ejemplo, ábrelo de nuevo: el mismo SHA-256.",
+    "pt": "Baixe o exemplo, abra de novo: o mesmo SHA-256."
+   },
+   "tts_input": "Download the sample, open it again. The same shah two fifty six."
+  },
+  {
+   "n": 8,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 30.221,
+   "vo_seconds": 4.982,
+   "cue": [
+    30.12,
+    35.55
+   ],
+   "text": {
+    "en": "The reference kit agrees: twenty-six tests pass. A proposal, not a deployed standard.",
+    "es": "El kit de referencia coincide: pasan veintiséis pruebas. Es una propuesta, no un estándar desplegado.",
+    "pt": "O kit de referência confere: vinte e seis testes passam. É uma proposta, não um padrão implantado."
+   },
+   "tts_input": "The reference kit agrees. Twenty six tests pass. A proposal, not a deployed standard."
+  },
+  {
+   "n": 9,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 35.629,
+   "vo_seconds": 3.782,
+   "cue": [
+    35.53,
+    39.76
+   ],
+   "text": {
+    "en": "A shelf of .æ packages at æ.store is potential. Not wired yet.",
+    "es": "Un estante de paquetes .æ en æ.store es potencial, aún sin conectar.",
+    "pt": "Uma prateleira de pacotes .æ na æ.store é potencial. Ainda não conectada."
+   },
+   "tts_input": "A shelf of dot A E packages at A E store is potential. Not wired yet."
+  },
+  {
+   "n": 10,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 39.837,
+   "vo_seconds": 5.814,
+   "cue": [
+    39.74,
+    46.0
+   ],
+   "text": {
+    "en": "llm.store carries intelligence. æ.store keeps the root. Two stores. One human.",
+    "es": "llm.store transporta inteligencia. æ.store conserva la raíz. Dos tiendas. Un ser humano.",
+    "pt": "A llm.store transporta inteligência. A æ.store guarda a raiz. Duas lojas. Um ser humano."
+   },
+   "tts_input": "L L M dot store carries intelligence. A E dot store keeps the root. Two stores. One human."
+  },
+  {
+   "n": 11,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 46.077,
+   "vo_seconds": 3.553,
+   "cue": [
+    45.98,
+    49.98
+   ],
+   "text": {
+    "en": "You start with an intention and end with something you can check, keep and teach.",
+    "es": "Empezás con una intención y terminás con algo que podés comprobar, conservar y enseñar.",
+    "pt": "Você começa com uma intenção e termina com algo que pode comprovar, guardar e ensinar."
+   },
+   "tts_input": "You start with an intention, and end with something you can check, keep, and teach."
+  },
+  {
+   "n": 12,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 50.056,
+   "vo_seconds": 3.444,
+   "cue": [
+    49.96,
+    53.8
+   ],
+   "text": {
+    "en": "Authority never leaves HUMAN://ROOT. Evidence is not authority.",
+    "es": "La autoridad nunca sale de HUMAN://ROOT. Evidencia no es autoridad.",
+    "pt": "A autoridade nunca sai de HUMAN://ROOT. Evidência não é autoridade."
+   },
+   "tts_input": "Authority never leaves human root. Evidence is not authority."
+  }
+ ],
+ "cast": [
+  {
+   "name": "wætz",
+   "voice": "M2 +2.0 st",
+   "lines": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+   ]
+  },
+  {
+   "name": "Asimov",
+   "voice": "F2 −1.5 st",
+   "lines": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12
+   ]
+  }
+ ],
+ "voices": {
+  "en": {
+   "engine": "tiny-voca (n4ze3m/tiny-voca, Apache-2.0, ONNX, dizione phonemizer)",
+   "waetz": "M2 +2.0 st",
+   "asimov": "F2 −1.5 st",
+   "speed": 1.08
+  }
+ },
+ "license": {
+  "film": "CC-BY-4.0",
+  "film_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "æ.store · agency://intention · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+  "code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+  "fonts": "SIL OFL 1.1: EB Garamond, JetBrains Mono; notices in assets/fonts/",
+  "footage": "assets/cap-*.jpg: screenshots of the æ.store inspector Space (commandprompt-ae-package.static.hf.space), captured by Hark",
+  "voices": "tiny-voca (n4ze3m/tiny-voca, Apache-2.0, ONNX, dizione phonemizer)",
+  "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+  "emblem": "L:// · Instituto Luterano Latinoamericano (Biblia del Oso card)"
+ },
+ "credits": {
+  "direction": "Yael Méndez (principal; story from Yael's brief, cut not approved)",
+  "build": "Hark (agent), $0: Canvas 2D + WebAudio + CPU TTS, no GPU, no paid or cloud services",
+  "voices": "tiny-voca (n4ze3m/tiny-voca, Apache-2.0, ONNX, dizione phonemizer)",
+  "translation": "EN and PT by Hark, pending Yael's review",
+  "ae_dude": "æ dude © Yael Méndez · Lutheran Institute (CC BY 4.0)",
+  "emblem": "L:// Instituto Luterano Latinoamericano (Biblia del Oso card)",
+  "fonts": "EB Garamond, JetBrains Mono (SIL OFL 1.1)",
+  "score": "synthesized in film.js (WebAudio)"
+ },
+ "sha256": "3d4c7b1b586098bed3e74cb7bcc0a007c45909303e09b67a01f8712b1dbe32fb",
+ "approved_by_principal": false,
+ "checks": {
+  "check_film": "PASS 1080x1920 · 30 fps · 60.5 s · 2.93 MB · -16.0 LUFS · not silent · VTT en+es 13 cues each",
+  "contact_sheet": "no overflow; æ « » ≠ → ç ã õ ê í ó á ú ñ render; inspector footage legible at 580 px",
+  "asr": "faster-whisper small (en) reads the whole script; «.æ» heard as «.ie», «æ.store» as «A.E. Store», «SHA-256» as «shot to 56», two statements heard as questions; adds a stray copyright line over the finale music (recognizer hallucination)."
+ },
+ "receipt": {
+  "emoji": "📟",
+  "sources": [
+   {
+    "what": ".æ = OSW Package Spec v0.2 root package: standard ZIP, UTF-8 JSON root root.json, schema osw.ae/0.2; dirs root.json · policy/ · license/ · receipts/; purpose «Human intent, project identity, governance, artifact references, evidence»; principal.ref = «identity reference, never a credential»; grants_authority «must be absent or false»; «.æ preserves the root. .llm transports intelligence.»; lifecycle OPEN → INSPECT → VERIFY → PROPOSE → HUMAN APPROVAL → EXECUTE → RECEIPT; «inspection never executes · importing grants no authority»; §6 «llm.store, æ.store: resolution to pinned, verifiable artifacts».",
+    "url": "https://github.com/LutheranInstitute/osw-package/blob/b9a3d661fbd07575735d1b3c71c17c5559c8dc8b/SPEC.md",
+    "commit": "b9a3d661fbd07575735d1b3c71c17c5559c8dc8b",
+    "read": "2026-12-31 (CST)"
+   },
+   {
+    "what": "«Portable intelligence, non-transferable authority. Proposed normalization, not a deployed standard.» «tests/test_acceptance.py: the acceptance gate (26 tests)». «Not yet built: signature verification against an independently trusted key, and the browser validator.»",
+    "url": "https://github.com/LutheranInstitute/osw-package/blob/b9a3d661fbd07575735d1b3c71c17c5559c8dc8b/README.md",
+    "commit": "b9a3d661fbd07575735d1b3c71c17c5559c8dc8b"
+   },
+   {
+    "what": "26 acceptance tests pass: `python3 tests/test_acceptance.py` → «Ran 26 tests in 0.078s · OK», run by Hark on a fresh clone (Python 3.12, stdlib). `python3 osw_pkg.py inspect` on the downloaded sample → valid true, signature absent, executed false, authority_granted none, archive_sha256 94243d475a2796871f4160bec481debfc740f2850ec1b1e9267697c405e2c2d8.",
+    "measured": "2026-12-31 ~23:50 CST",
+    "repo": "https://github.com/LutheranInstitute/osw-package",
+    "commit": "b9a3d661fbd07575735d1b3c71c17c5559c8dc8b"
+   },
+   {
+    "what": "æ.store inspector Space (Hugging Face, CommandPrompt): title «æ.store · Two stores. One human.»; «Read a local .æ or .llm without uploading, executing or granting authority. This browser preview is not the full canonical validator.»; EN/ES/PT UI. Captured with Playwright Chromium headless, 390×844 @2x, mobile, on 2026-12-31 ~23:50 CST, in the film's own language: Try sample .æ → «sample.æ · osw.ae/0.2», «Root and payload digests match; full schema/secret scan requires CLI», signature ABSENT, human authority NONE · 0, SHA-256 94243d47…05e2c2d8; pasaje-30.æ → «HOLD · Invalid payload inventory entry», signature UNVERIFIED; pasaje-ok.æ → digests match; Download sample (sample.æ) → reopen the saved copy → same SHA-256. The status strings stay in English in every UI language. The sample's root.json (shown in scene 03) is read from that download: id demo:two-stores, principal.ref demo:human, scope [inspect], publication review, grants_authority false, purpose «Educational sample; no real principal or authority.».",
+    "url": "https://commandprompt-ae-package.static.hf.space/"
+   },
+   {
+    "what": "æ.store (xn--6ca.store) answers 301 → https://myaelmendez.github.io/?d=xn--6ca.store (Hostinger forward). No æ.store storefront is claimed; a shelf of .æ packages is drawn and stamped POTENTIAL / NOT WIRED.",
+    "checked": "2026-12-31 ~23:50 CST",
+    "url": "http://xn--6ca.store/"
+   },
+   {
+    "what": "agency://intention is Yael Méndez's phrase for this film's subject (brief of 2026-12-31). The film does not present it as a standard or claim who coined it.",
+    "source": "Yael Méndez (principal)"
+   },
+   {
+    "what": "«Vos · Tus archivos · Tus asistentes. Empezás con una intención y terminás con algo que podés comprobar, conservar y enseñar.» (Yael Méndez, «Computación eficaz · æ:///», 2026-12-28). Used verbatim in the es version (line 11, voseo); EN and PT are Hark's translations. Ontology (Yael): Human is origin of intention and authority; Agent proposes and assists; «Many agents. One principal. Evidence ≠ Authority.»",
+    "source": "Yael Méndez (principal)"
+   },
+   {
+    "what": "æ dude neon (assets/ae-dude-neon.png), preceded by the æ traced in one line on canvas",
+    "credit": "æ dude · Yael Méndez · Lutheran Institute",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/LutheranInstitute/motion-pictures/tree/main/assets"
+   },
+   {
+    "what": "Biblia del Oso final card (assets/oso-card.jpg = tools/oso_card.py '#aestore': oso-marco.png + L:// black emblem)",
+    "credit": "Instituto Luterano Latinoamericano · Lutheran Institute",
+    "url": "https://github.com/LutheranInstitute/motion-pictures/blob/main/tools/oso_card.py"
+   },
+   {
+    "what": "music synthesized in WebAudio in film.js (Em–C–G–D pad, a bell per chapter, neon hum, final chord); the MP4 track is the same code through OfflineAudioContext ×0.8 + assets/voz.m4a",
+    "credit": "Hark for Yael Méndez",
+    "license": "CC BY 4.0 (sound) · GPL-3.0-or-later (code)"
+   }
+  ],
+  "license": {
+   "film": "CC-BY-4.0",
+   "film_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "æ.store · agency://intention · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+   "code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+   "fonts": "SIL OFL 1.1: EB Garamond, JetBrains Mono; notices in assets/fonts/",
+   "footage": "assets/cap-*.jpg: screenshots of the æ.store inspector Space (commandprompt-ae-package.static.hf.space), captured by Hark",
+   "voices": "tiny-voca (n4ze3m/tiny-voca, Apache-2.0, ONNX, dizione phonemizer)",
+   "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+   "emblem": "L:// · Instituto Luterano Latinoamericano (Biblia del Oso card)"
+  },
+  "sha256": "3d4c7b1b586098bed3e74cb7bcc0a007c45909303e09b67a01f8712b1dbe32fb",
+  "sha256_of": "video.mp4",
+  "approved_by_principal": false,
+  "principal": "Yael Méndez",
+  "rules": [
+   "Evidence ≠ Authority: Yael approves the final cut.",
+   "Lo nuestro funciona con todos los sistemas OSW.",
+   "Potential is labelled potential; not wired is labelled not wired."
+  ],
+  "created": "2027-01-01",
+  "built_by": "Hark (agent) for Yael Méndez"
+ },
+ "notes": {
+  "potential": "Only the inspector is shown as real (a read-only browser preview). A shelf or store of .æ packages at æ.store is drawn and stamped POTENTIAL / NOT WIRED: æ.store forwards to myaelmendez.github.io today. Signatures are not mentioned as working: the osw-package README lists signature verification against a trusted key and the browser validator as not yet built, and the inspector shows signature ABSENT / UNVERIFIED.",
+  "softened": "The spec's term is «.æ preserves the root» / «Human intent … root.json»; «human-root» does not appear in osw-package, so the film says «the root» and HUMAN://ROOT. «Grants no authority» paraphrases grants_authority absent-or-false. No users, sales, partners or store numbers. agency://intention is presented as Yael's phrase, not a standard, and no coinage is claimed. The inspector's HOLD reason and digest lines are in English inside the ES/PT UI, shown as captured.",
+  "translations": "Script written by Hark from Yael's brief. ES is es-419 (tú), except line 11, which is Yael's own sentence verbatim (voseo). EN and PT texts are Hark's translations and need Yael's review.",
+  "tts_fixes": "Phonetic inputs (tts_input in script.json): EN «Agency, intention», «dot A E», «root dot jason», «shah two fifty six», «human root»; ES «éiyensi, intenshon», «punto a e», «rut punto yéison», «dáiyests», «jold», «jiúman rut»; PT «êidjensi, intênchon», «ponto a é», «rut ponto djêison», «dáidjests», «rôld», «iúman rut».",
+  "languages": "The sala's spec says Spanish es-419; English and Portuguese versions were requested explicitly by the principal. Same cut: every version is 60.5 s with the same scenes and finale times; scene lengths follow each language's voice.",
+  "signature": "approved_by_principal: false until Yael approves the cut."
+ }
+}
