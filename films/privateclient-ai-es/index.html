@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es-419">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob:; media-src 'self' blob:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>PrivateClient.ai · pc:// · æ://motion_pictures</title>
+<meta name="description" content="PrivateClient.ai · pc://: los agentes avisan a la persona; la persona mantiene v| para firmar; cada resultado deja un recibo. PrivateClient.ai es la cabina donde el cliente privado agéntico entra al protocolo æ:///. Captura real de PÆGR (paegr.js, MIT) en el teléfono. pc://mail es un diseño (solo en TEST); pc://key es potencial, sin conectar. Muchos agentes. Un principal.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="film.css">
+<script src="film.js" defer></script>
+</head>
+<body>
+<header class="top">
+<a class="back" href="../../index.html">← sala</a>
+<span class="addr">&gt;_ æ://motion_pictures/<wbr>privateclient-ai-es</span>
+</header>
+
+<main>
+<div class="player">
+<div id="stage" class="stage" role="img" aria-label="PrivateClient.ai · pc:// · película en vivo; toca para pausar">
+<canvas id="cv" width="1080" height="1920"></canvas>
+<div id="bar" class="bar" aria-hidden="true"></div>
+</div>
+<p id="cues" class="sr" aria-live="polite"></p>
+<div class="ctl" role="toolbar" aria-label="controles">
+<button type="button" id="b-play" aria-label="play">▶</button>
+<button type="button" id="b-sound">♪</button>
+<span class="seg"><button type="button" id="b-l1" aria-pressed="true">ES</button><button type="button" id="b-l2" aria-pressed="false">EN</button></span>
+<button type="button" id="b-src">{ } fuente</button>
+<button type="button" id="b-rec">● grabar</button>
+<button type="button" id="b-basic">modo básico</button>
+</div>
+<p class="dl"><a id="dl" hidden>⬇</a> <span id="note" hidden></span></p>
+<p class="dl"><a href="video.mp4" download>⬇ video.mp4</a> · <a href="captions.es.vtt">es.vtt</a> · <a href="captions.en.vtt">en.vtt</a> · <a href="manifest.json">manifest.json</a></p>
+<section id="src" class="src" hidden>
+<h2>{ } fuente</h2>
+<p>Esta página es la película. Descarga los archivos, cambia las tablas <code>SCENES</code> y <code>CUES</code> en <code>film.js</code> y tienes tu propia película. · <a href="index.html" download>index.html</a> · <a href="film.js" download>film.js</a> · <a href="film.css" download>film.css</a> · <a href="https://github.com/LutheranInstitute/molt-photos/tree/main/films/privateclient-ai-es">haz fork en GitHub</a></p>
+<pre id="srctext"></pre>
+</section>
+</div>
+
+<article id="basic" class="basic">
+<p class="kick">Modo básico · la película completa en texto (sin JavaScript, sin GPU)</p>
+<h1>PrivateClient.ai · pc://</h1>
+<p class="lede">60,5 s · 9:16 · es-419 (EN con el botón). Voces: wætz y Asimov. También en <a href="../privateclient-ai-en/">English</a> · <a href="../privateclient-ai-pt/">Português</a>. La puerta que sigue a <a href="../llm-store-es/">llm.store</a> y <a href="../ae-store-es/">æ.store</a>.</p>
+<ol class="chapters">
+<li><p><b>wætz:</b> privateclient.ai: la cabina donde el cliente privado agéntico entra al protocolo æ:///.</p><p class="pic">PrivateClient.ai en serif, «el protocolo æ:/// · pc://» en mono dorado. Una cabina dibujada en una línea sobre una persona; tres agentes como platillos. CLIENTE PRIVADO AGÉNTICO.</p></li>
+<li><p><b>Asimov:</b> Los agentes no deciden: le avisan a la persona.</p><p class="pic">Cinco agentes alrededor de la persona, flechas doradas punteadas hacia un pager: agente → PERSONA. AGENTES · avisan. PERSONA · decide. Muchos agentes. Un principal.</p></li>
+<li><p><b>wætz:</b> PÆGR es un pager para agentes en un solo archivo, paegr.js, con licencia MIT.</p><p class="pic">PÆGR: un pager para agentes, un archivo, sin dependencias. Una ventana en github.com/LutheranInstitute/paegr con la API real: &lt;script src=&quot;paegr.js&quot;&gt;, PAEGR.create(), p.page(…), p.receipt({ tier: &quot;æ2&quot; }). MIT.</p></li>
+<li><p><b>Asimov:</b> Una acción æ2 espera una firma. La persona mantiene v| para firmar.</p><p class="pic">Captura real a 390 px del Space PÆGR (Hugging Face CommandPrompt/paegr, paegr.js 0.4.0, 1 ene 2027): «pedir firma æ2» → un aviso cian «HUMAN://ROOT · firma requerida · mantén v|», luego la barra v| llenándose. æ2 · ESPERA UNA FIRMA.</p></li>
+<li><p><b>wætz:</b> Firmado. Cada resultado deja un recibo, encadenado con SHA-256.</p><p class="pic">Captura real: «📟:///receipts/002 · v| firmado · tú decides». El recibo 002 lleva prev = el SHA-256 del recibo 001: una cadena.</p></li>
+<li><p><b>Asimov:</b> Desde la 0.2, cada recibo lleva su nivel, su espacio y una dirección æ:///.</p><p class="pic">La dirección desarmada: æ:/// (protocolo) · paegr (espacio) · /receipts/002 (recibo) · #2720f3c1b30d (hash12). Los dos recibos reales de la captura, æ1 y æ2, el segundo apunta al primero. Niveles: æ0 público · æ1 publicado · æ2 firmado por ti · æ3 custodia.</p></li>
+<li><p><b>wætz:</b> Yael: en PrivateClient.ai, PÆGR se vuelve un cliente privado agéntico. La parte .ai.</p><p class="pic">La cabina otra vez, con PÆGR en la consola y un anillo dorado: æ:///. «PÆGR se vuelve un cliente privado agéntico: la parte .ai.» (Yael Méndez, principal; traducido por Hark.)</p></li>
+<li><p><b>Asimov:</b> Los carriles de correo, pc://mail, son un diseño. Una primera prueba: solo en TEST.</p><p class="pic">Tres carriles de correo punteados con sobres que fluyen hacia un pager marcado pc://mail. Sello: DISEÑO · SOLO EN TEST — un diseño, no un servicio en marcha.</p></li>
+<li><p><b>wætz:</b> Ningún mensaje entrante puede autorizar una respuesta, un envío ni una ejecución.</p><p class="pic">Un sobre entrante se detiene en un candado. responder, enviar, ejecutar: cada uno tachado en rojo. Ningún mensaje entrante autoriza.</p></li>
+<li><p><b>Asimov:</b> La firma con passkey, pc://key, es potencial, aún sin conectar.</p><p class="pic">Una llave dibujada en una línea: pc://key, firma con passkey. Sello: POTENCIAL · SIN CONECTAR. Hoy la firma es mantener v| en el navegador.</p></li>
+<li><p><b>wætz:</b> La edición Private Client de PÆGR está empaquetada. Desplegarla lo decide Yael.</p><p class="pic">Un paquete «paegr · Private Client edition» con una flecha punteada hacia privateclient.ai/cli/paegr/. Sello: EMPAQUETADA · SIN DESPLEGAR (comprobado el 1 ene 2027: 404). Una barra v|: desplegar = decisión de Yael.</p></li>
+<li><p><b>Asimov:</b> Muchos agentes. Un principal. La persona mantiene v|.</p><p class="pic">Fondo negro, un sello en línea dorada, v|æ. Muchos agentes. Un principal. #privateclient · #opensourceware · pc:// · PÆGR · æ:/// · Evidence ≠ Authority.</p></li>
+<li><p class="pic">æ dude: la æ trazada en una línea, después el neón. Luego la tarjeta Biblia del Oso con el emblema L:// del Instituto Luterano Latinoamericano, como marcas separadas.</p><p><b>#privateclient</b> · LUTHERAN INSTITUTE · <i>æ://motion_pictures</i></p></li>
+</ol>
+<details>
+<summary>English</summary>
+<p>privateclient.ai: the cockpit where the agentic private client enters the æ:/// protocol. Agents do not decide. They page the human. PÆGR is a pager for agents in one file, paegr.js, under MIT. An æ2 action waits for a signature. The human holds v| to sign. Signed. Every result leaves a receipt, chained with SHA-256. Since 0.2, each receipt carries its tier, its space and an æ:/// address. Yael: on PrivateClient.ai, PÆGR becomes an agentic private client. The .ai part. The mail lanes, pc://mail, are a design. A first test: in TEST only. No inbound message can authorize a reply, a send, or an execution. Passkey signing, pc://key, is potential. Not wired yet. The Private Client edition of PÆGR is packaged. Deploying it is Yael&#x27;s call. Many agents. One principal. The human holds v|. (Traducción al inglés de Hark, pendiente de revisión de Yael.)</p>
+</details>
+<h2>Fuentes</h2>
+<ul class="credits">
+<li><a href="https://github.com/LutheranInstitute/paegr">LutheranInstitute/<wbr>paegr · README (MIT)</a>: PÆGR: single-file pager for agents (paegr.js, no dependencies); æ2 actions wait for your signature (hold v|); SHA-256 receipt chain; 0.2: every receipt carries its æ:/// address (æ:///&lt;space&gt;/receipts/NNN#hash12) and tier æ0–æ3. Read 2027-01-01 at commit d30f2b0.</li>
+<li><a href="https://huggingface.co/spaces/CommandPrompt/paegr">HF Space CommandPrompt/<wbr>paegr (distribution)</a>: Captured by Hark at 390 px on 2027-01-01 (commandprompt-&lt;wbr&gt;paegr.&lt;wbr&gt;static.hf.space, paegr.js 0.4.0): info page → receipt 001 (æ1); «pedir firma æ2» → hold v| → «📟:///receipts/002 · v| firmado · tú decides», receipt æ:///paegr/receipts/002#2720f3c1b30d with prev = receipt 001&#x27;s hash.</li>
+<li><a href="https://privateclient.ai/cli/paegr/">privateclient.ai/<wbr>cli/<wbr>paegr/</a>: Checked 2027-01-01: answers 404. The Private Client PÆGR edition is packaged for this path; deploying it is Yael&#x27;s decision, so the film says «packaged · not deployed».</li>
+</ul>
+<h2>Créditos y licencias</h2>
+<ul class="credits">
+<li>Yael Méndez (principal): story from Yael's brief; cut not approved · <code>approved_by_principal: false</code> — Evidence ≠ Authority.</li>
+<li>Voices / voces / vozes: tiny-voca-latam es-419 M2 +2 st / F2 −1.5 st · synthetic, CPU, no cloning.</li>
+<li>Build: Hark (agent) for Yael Méndez · Canvas 2D + WebAudio · $0. Traducción al inglés de Hark, pendiente de revisión de Yael.</li>
+<li>Content CC BY 4.0 · Code (film.js, film.css, index.html) GPL-3.0-or-later.</li>
+<li>æ dude (neon) © Yael Méndez · Lutheran Institute (CC BY 4.0). Biblia del Oso card with L:// · Instituto Luterano Latinoamericano.</li>
+<li>Phone footage: the PÆGR Space (CommandPrompt/paegr on Hugging Face, MIT), captured by Hark with Playwright at 390 px on 1 Jan 2027.</li>
+<li>Fonts (SIL OFL 1.1): EB Garamond, JetBrains Mono · <a href="assets/fonts/OFL-EBGaramond.txt">OFL EB Garamond</a> · <a href="assets/fonts/OFL-JetBrainsMono.txt">OFL JetBrains Mono</a>.</li>
+<li>Music synthesized in the browser (WebAudio); voice track assets/voz.m4a. Works offline: every file is in this folder, no CDN.</li>
+</ul>
+</article>
+</main>
+</body>
+</html>
