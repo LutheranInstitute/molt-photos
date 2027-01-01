@@ -142,6 +142,72 @@
    "license_note": "según README del Space CommandPrompt/ae; licencia de los videos pendiente de confirmar con Yael"
   },
   {
+   "slug": "ael-net-es",
+   "address": "æ://motion_pictures/ael-net-es",
+   "kind": "live-html",
+   "title": "æl.net · la puerta de entrada común",
+   "subtitle": "Llegas con una intención. Hoy la puerta se abre a ORÆGN (captura real del sitio en vivo): cada puerta enciende un nodo y escribe un recibo; en la puerta del candado la autoridad sigue siendo tuya. Centro educativo y puerta del correo: pc://mail es un diseño, potencial, sin conectar. Nada que llega puede autorizar nada; decide el ser humano.",
+   "duration": 60.5,
+   "language": "es-419",
+   "cast": [
+    "wætz",
+    "Asimov"
+   ],
+   "manifest": "films/ael-net-es/manifest.json",
+   "page": "films/ael-net-es/",
+   "cast_note": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca-latam es-419 · HTML vivo",
+   "poster": "films/ael-net-es/poster.jpg",
+   "sha256": "010c5f62088708142a0600a5cf214e8b3df88eccfa524604870a153f9cce831a",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0",
+   "offline": true,
+   "series": "door series · æl.net"
+  },
+  {
+   "slug": "ael-net-en",
+   "address": "æ://motion_pictures/ael-net-en",
+   "kind": "live-html",
+   "title": "æl.net · the common front door",
+   "subtitle": "You arrive with an intention. Today the door opens onto ORÆGN (real capture of the live site): gates light nodes and write receipts; at the lock gate authority stays yours. The education hub and the mail front door: pc://mail is a design, potential, not wired. Nothing that arrives can authorize anything; the human decides.",
+   "duration": 60.5,
+   "language": "en",
+   "cast": [
+    "wætz",
+    "Asimov"
+   ],
+   "manifest": "films/ael-net-en/manifest.json",
+   "page": "films/ael-net-en/",
+   "cast_note": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca · HTML vivo",
+   "poster": "films/ael-net-en/poster.jpg",
+   "sha256": "eea196225ae45662b86f99379dedd064f7ed3a819b25e739f97c9c5abc5160ea",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0",
+   "offline": true,
+   "series": "door series · æl.net"
+  },
+  {
+   "slug": "ael-net-pt",
+   "address": "æ://motion_pictures/ael-net-pt",
+   "kind": "live-html",
+   "title": "æl.net · a porta de entrada comum",
+   "subtitle": "Você chega com uma intenção. Hoje a porta se abre para o ORÆGN (captura real do site ao vivo): cada portal acende um nó e escreve um recibo; no portal do cadeado a autoridade continua sua. Centro educativo e porta do correio: pc://mail é um desenho, potencial, não conectado. Nada que chega pode autorizar nada; quem decide é o ser humano.",
+   "duration": 60.5,
+   "language": "pt-BR",
+   "cast": [
+    "wætz",
+    "Asimov"
+   ],
+   "manifest": "films/ael-net-pt/manifest.json",
+   "page": "films/ael-net-pt/",
+   "cast_note": "wætz (pm_alex +2.0 st) y Asimov (pf_dora −1.5 st) · Kokoro-82M v1.0 · HTML vivo",
+   "poster": "films/ael-net-pt/poster.jpg",
+   "sha256": "6cfb08a55525ef42db866b5ac49e596d04534b2d4611f8fc84be81c22f8cc799",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0",
+   "offline": true,
+   "series": "door series · æl.net"
+  },
+  {
    "slug": "iaamano-com-es",
    "address": "æ://motion_pictures/iaamano-com-es",
    "kind": "live-html",
