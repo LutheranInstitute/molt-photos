@@ -46,7 +46,7 @@
   "captions.es.vtt": "94ee109b5586cbde01fec7219a4354c2acf59f7c1be76a0bd26a2eab11f2e05a",
   "film.css": "b48053cc07668a07dd0e3213e48099be7e4bbcbe0f7080b7f12fefde92090af1",
   "film.js": "4fb4c096e843fef8d85466bab01c52f0bc1f395c48d59e1279131b5ab7240ab0",
-  "index.html": "5c68f2e0b720507cec9e1acb4c5f7cfe76652ac7ca1fba736a28326ea216c72a",
+  "index.html": "328070a16812fb6b0d0536833154594996b7c57560cc5c5f8938ea4df5d2f5fd",
   "poster.jpg": "0b278eb8abe0466c8ba26dd5ab06ca9775bd4cd15d97c453af0d8a147ada4195",
   "poster.png": "c07466e06279ada452fa974e393c151f32932f21d87fd7684ca17db3d850d0a4",
   "script.json": "7430d99300ea8d9e19e7aab1750d888ec9df8b81b05ea3fdd52eb23bf38d24c4",
@@ -424,7 +424,7 @@
   "trademarks": "GitHub y Fork son nombres de GitHub, Inc.; la interfaz está dibujada para enseñar, no es una captura."
  },
  "credits": {
-  "direction": "Yael Méndez (principal; corte sin aprobar)",
+  "direction": "Yael Méndez (principal; corte aprobado «Listo para distribuir.», 2026-12-31)",
   "build": "Hark (agente), $0: Canvas 2D + WebAudio + tiny-voca-latam en CPU, sin GPU ni servicios pagos",
   "voices": "wætz = M2 +2.0 · Asimov = F2 −1.5 (tiny-voca-latam es-419)",
   "ae_dude": "æ dude © Yael Méndez · Lutheran Institute (CC BY 4.0)",
@@ -433,7 +433,19 @@
   "score": "sintetizada en film.js (WebAudio)"
  },
  "sha256": "a950a4792f1b80e4a36badc9619c3b6982dc77bfffff031847ed6dd6774a9ffe",
- "approved_by_principal": false,
+ "approved_by_principal": true,
+ "approved_by": "Yael Méndez",
+ "approved_at": "2026-12-31 23:57 CST (UTC-06:00)",
+ "approval": {
+  "by": "Yael Méndez",
+  "words": "Listo para distribuir.",
+  "date": "2026-12-31",
+  "at": "2026-12-31 23:57 CST (UTC-06:00)",
+  "channel": "chat con Hark (respuesta al episodio 03)",
+  "paegr": null,
+  "paegr_note": "Sin sello Pægr: aprobada por chat. Yael puede sellarla en /paegr/ (v| 2 s); entonces se agrega approvals/osw-03-forkea-en-github-es.json y se quita la exención.",
+  "scope": "corte final del film (video, página en vivo y subtítulos ES). Los subtítulos EN siguen siendo traducción de Hark."
+ },
  "checks": {
   "check_film": "PASS 1080x1920 · 30 fps · 60.0 s · 2.76 MB · −16.1 LUFS · not silent (peak −1.4 dB) · 13+13 cues",
   "contact_sheet": "20 cuadros del MP4: sin desbordes; acentos á é í ó ú Ñ Æ «» ≠ bien; UI marcada ILUSTRATIVO en cada pantalla de GitHub",
@@ -560,7 +572,7 @@
   },
   "sha256": "a950a4792f1b80e4a36badc9619c3b6982dc77bfffff031847ed6dd6774a9ffe",
   "sha256_of": "video.mp4",
-  "approved_by_principal": false,
+  "approved_by_principal": true,
   "principal": "Yael Méndez",
   "rules": [
    "Evidence ≠ Authority: Yael aprueba el corte final.",
@@ -568,13 +580,19 @@
    "Many agents. One principal. HUMAN://ROOT."
   ],
   "created": "2026-12-31",
-  "built_by": "Hark (agent) for Yael Méndez"
+  "built_by": "Hark (agent) for Yael Méndez",
+  "approval": {
+   "by": "Yael Méndez",
+   "words": "Listo para distribuir.",
+   "date": "2026-12-31",
+   "at": "2026-12-31 23:57 CST (UTC-06:00)"
+  }
  },
  "notes": {
   "softened": "La regla de HANDOFF.md está escrita para agentes («Espera a una persona»); la voz dice «publicar en el Classroom, hacer merge y calificar son del docente» y la pantalla cita el texto y agrega, de CURRICULUM.md, que cada alumno decide cuándo publicar su propia copia. GitHub Pages («Deploy from a branch») no se muestra: zacapa-ai trae un archivo CNAME (zacapa.ai), así que publicar un fork con Pages pide quitarlo primero; eso queda para el episodio de la sala propia (módulo 5). El botón «Commit changes» se muestra con «Commit directly to the main branch»: en tu propio fork se puede; la doc recomienda rama + pull request cuando el cambio va al proyecto de otro.",
   "illustrative": "Toda la interfaz de GitHub (página del repo, Watch/Fork/Star, «Create a new fork», editor, «Commit changes», «forked from…») está dibujada en línea, no es captura; cada pantalla lo dice («ILUSTRATIVO · dibujo, no captura»).",
   "asr": "faster-whisper small lee el guion completo y la frase final textual. Errores esperados: «forkeá» → «Forky…/porque A» (palabra nueva), «zacapa-ai» → «sacapa ahí», «Commit changes» → «Cometchains», «merge» → «merch» (se pronuncia mérch a propósito), «OSW» → «OOS, Double U». Sobre el final sin voz agrega una frase de subtítulos que no existe (alucinación del reconocedor).",
   "finale": "puente en una línea; quienes cruzan llevan un fork → æ trazada en una línea crema → æ dude neón → tarjeta Biblia del Oso con L:// y #FORKEA; marcas separadas.",
-  "signature": "approved_by_principal: false hasta que Yael apruebe el corte."
+  "signature": "approved_by_principal: true · Yael Méndez, «Listo para distribuir.», 2026-12-31 23:57 CST, por chat (sin sello Pægr). Los subtítulos EN siguen siendo traducción de Hark."
  }
 }

@@ -286,9 +286,14 @@
    "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5) · película en HTML vivo",
    "poster": "films/osw-03-forkea-en-github-es/poster.jpg",
    "sha256": "a950a4792f1b80e4a36badc9619c3b6982dc77bfffff031847ed6dd6774a9ffe",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "license": "CC-BY-4.0",
-   "offline": true
+   "offline": true,
+   "approval": {
+    "by": "Yael Méndez",
+    "words": "Listo para distribuir.",
+    "date": "2026-12-31"
+   }
   },
   {
    "slug": "empieza-sobre-nuestros-hombros-es",
