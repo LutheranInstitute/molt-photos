@@ -1,0 +1,110 @@
+[
+ {
+  "n": 1,
+  "who": "waetz",
+  "spk": "M2",
+  "es": "OSW, episodio cuatro: conversá.",
+  "say": "O, ese, doble u. Episodio cuatro: conversá.",
+  "tts_input": "O, ese, doble u. Episodio cuatro: conversá.",
+  "en": "OSW, episode four: talk."
+ },
+ {
+  "n": 2,
+  "who": "asimov",
+  "spk": "F2",
+  "es": "Ya tenés tu copia del campus. Ahora conversá con un agente sobre ella.",
+  "say": "Ya tenés tu copia del campus. Ahora, conversá con un agente sobre ella.",
+  "tts_input": "Ya tenés tu copia del campus. Ahora, conversá con un agente sobre ella.",
+  "en": "You already have your copy of the campus. Now talk with an agent about it."
+ },
+ {
+  "n": 3,
+  "who": "waetz",
+  "spk": "M2",
+  "es": "En zacapa.ai, abajo, en Agent Connect, hay tres botones.",
+  "say": "En zacapa punto a i, abajo, en éiyent conéct, hay tres botones.",
+  "tts_input": "En zacapa punto a i, abajo, en éiyent conéct, hay tres botones.",
+  "en": "On zacapa.ai, at the bottom, in Agent Connect, there are three buttons."
+ },
+ {
+  "n": 4,
+  "who": "asimov",
+  "spk": "F2",
+  "es": "Solo probamos Abrir en ChatGPT. Claude y WhatsApp, todavía no.",
+  "say": "Solo probamos: abrir en chat yi pi tí. Clod y guatsap, todavía no.",
+  "tts_input": "Solo probamos: abrir en chat yi pi tí. Clod y guatsap, todavía no.",
+  "en": "We only tested Open in ChatGPT. Claude and WhatsApp, not yet."
+ },
+ {
+  "n": 5,
+  "who": "waetz",
+  "spk": "M2",
+  "es": "El pedido ya viene escrito: que lea HANDOFF.md y te guíe paso a paso.",
+  "say": "El pedido ya viene escrito: que lea jándof punto eme de, y te guíe paso a paso.",
+  "tts_input": "El pedido ya viene escrito: que lea jándof punto eme de, y te guíe paso a paso.",
+  "en": "The request comes already written: read HANDOFF.md and guide you step by step."
+ },
+ {
+  "n": 6,
+  "who": "asimov",
+  "spk": "F2",
+  "es": "Ahora, tu pregunta: explicame el README de mi copia y proponé un cambio chico.",
+  "say": "Ahora, tu pregunta: explicame el rid mi de mi copia, y proponé un cambio chico.",
+  "tts_input": "Ahora, tu pregunta: explicame el rid mi de mi copia, y proponé un cambio chico.",
+  "en": "Now, your question: explain the README of my copy and propose one small change."
+ },
+ {
+  "n": 7,
+  "who": "waetz",
+  "spk": "M2",
+  "es": "El agente explica y propone. Su respuesta informa; no autoriza nada.",
+  "say": "El agente explica, y propone. Su respuesta informa; no autoriza nada.",
+  "tts_input": "El agente explica, y propone. Su respuesta informa; no autoriza nada.",
+  "en": "The agent explains and proposes. Its answer informs; it authorizes nothing."
+ },
+ {
+  "n": 8,
+  "who": "asimov",
+  "spk": "F2",
+  "es": "Vos decidís: hacés el cambio, lo dejás, o preguntás otra vez.",
+  "say": "Vos decidís: hacés el cambio, lo dejás, o preguntás otra vez.",
+  "tts_input": "Vos decidís: hacés el cambio, lo dejás, o preguntás otra vez.",
+  "en": "You decide: make the change, leave it, or ask again."
+ },
+ {
+  "n": 9,
+  "who": "waetz",
+  "spk": "M2",
+  "es": "Regla de la clase: publicar, hacer merge y calificar son del docente.",
+  "say": "Regla de la clase: publicar, hacer mérch, y calificar, son del docente.",
+  "tts_input": "Regla de la clase: publicar, hacer mérch, y calificar, son del docente.",
+  "en": "Class rule: publishing, merging and grading belong to the teacher."
+ },
+ {
+  "n": 10,
+  "who": "asimov",
+  "spk": "F2",
+  "es": "Reto de quince minutos: observá, preguntá, decidí y enseñá lo que entendiste.",
+  "say": "Reto de quince minutos: observá, preguntá, decidí, y enseñá lo que entendiste.",
+  "tts_input": "Reto de quince minutos: observá, preguntá, decidí, y enseñá lo que entendiste.",
+  "en": "Fifteen-minute challenge: observe, ask, decide and teach what you understood."
+ },
+ {
+  "n": 11,
+  "who": "waetz",
+  "spk": "M2",
+  "es": "Lo que sigue: inspeccioná.",
+  "say": "Lo que sigue: inspeccioná.",
+  "tts_input": "Lo que sigue: inspeccioná.",
+  "en": "What comes next: inspect."
+ },
+ {
+  "n": 12,
+  "who": "asimov",
+  "spk": "F2",
+  "es": "El agente propone. Vos decidís.",
+  "say": "El agente propone. Vos decidís.",
+  "tts_input": "El agente propone. Vos decidís.",
+  "en": "The agent proposes. You decide."
+ }
+]

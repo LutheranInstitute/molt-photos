@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob:; media-src 'self' blob:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>OSW · 04 · Conversá · æ://motion_pictures</title>
+<meta name="description" content="Serie OSW · 04. Conversá: con Agent Connect de zacapa.ai, hablá con un agente sobre tu propia copia del campus. El agente explica y propone; vos decidís. Reto de 15 minutos.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="film.css">
+<script src="film.js" defer></script>
+</head>
+<body>
+<header class="top">
+<a class="back" href="../../index.html">← sala</a>
+<span class="addr">&gt;_ æ://motion_pictures/<wbr>osw-04-<wbr>conversa-es</span>
+</header>
+
+<main>
+<div class="player">
+<div id="stage" class="stage" role="img" aria-label="OSW · 04 · Conversá · película en vivo; tocá para pausar">
+<canvas id="cv" width="1080" height="1920"></canvas>
+<div id="bar" class="bar" aria-hidden="true"></div>
+</div>
+<p id="cues" class="sr" aria-live="polite"></p>
+<div class="ctl" role="toolbar" aria-label="controles">
+<button type="button" id="b-play" aria-label="reproducir">▶</button>
+<button type="button" id="b-sound">♪ sonido: no</button>
+<span class="seg"><button type="button" id="b-es" aria-pressed="true">ES</button><button type="button" id="b-en" aria-pressed="false">EN</button></span>
+<button type="button" id="b-src">{ } fuente</button>
+<button type="button" id="b-rec">● grabar</button>
+<button type="button" id="b-basic">modo básico</button>
+</div>
+<p class="dl"><a id="dl" hidden>⬇</a> <span id="note" hidden></span></p>
+<p class="dl"><a href="video.mp4" download>⬇ video.mp4</a> · <a href="captions.es.vtt">es.vtt</a> · <a href="captions.en.vtt">en.vtt</a> · <a href="manifest.json">manifest.json</a></p>
+<section id="src" class="src" hidden>
+<h2>{ } fuente</h2>
+<p>Esta página es la película. Descargá los archivos, cambiá las tablas <code>SCENES</code> y <code>CUES</code> en <code>film.js</code> y tenés tu propio episodio. · <a href="index.html" download>index.html</a> · <a href="film.js" download>film.js</a> · <a href="film.css" download>film.css</a> · <a href="https://github.com/LutheranInstitute/molt-photos/tree/main/films/osw-04-conversa-es">hacé fork en GitHub</a></p>
+<pre id="srctext"></pre>
+</section>
+</div>
+
+<article id="basic" class="basic">
+<p class="kick">Modo básico · la película completa en texto (sin JavaScript, sin GPU)</p>
+<h1>OSW · 04 · Conversá</h1>
+<p class="lede">Serie · OSW, paso 3 de 5: duplicá, forkeá, <b>conversá</b>, inspeccioná, enseñá. Después de forkear el campus de la clase (<a href="../osw-03-forkea-en-github-es/">episodio 03</a>), conversás con un agente sobre tu propia copia. 60 s · 9:16 · es-419 (EN con el botón). Voces: wætz y Asimov. La página de zacapa.ai y el chat están dibujados: el chat y la respuesta del agente son ilustrativos, no capturas.</p>
+<ol class="chapters">
+<li><h2>Inicio</h2><p><b>wætz:</b> OSW, episodio cuatro: conversá.</p><p class="pic">Dos globos de diálogo trazados en una sola línea; a la derecha, un agente dibujado.</p></li>
+<li><h2>01 / TU COPIA, TU PREGUNTA</h2><p><b>Asimov:</b> Ya tenés tu copia del campus. Ahora conversá con un agente sobre ella.</p><p class="pic">El original <code>LutheranInstitute/zacapa-ai</code> sigue derecho; tu copia <code>tu-usuario/zacapa-ai</code> se abre al costado (episodio 03). De tu copia baja una conversación: vos preguntás, un agente responde.</p></li>
+<li><h2>02 / AGENT CONNECT</h2><p><b>wætz:</b> En zacapa.ai, abajo, en Agent Connect, hay tres botones.</p><p><b>Asimov:</b> Solo probamos Abrir en ChatGPT. Claude y WhatsApp, todavía no.</p><p class="pic">El pie de <a href="https://zacapa.ai/#agent-connect">zacapa.ai</a>: «⛓ Agent Connect · Apunta tus agentes hacia nosotros» y tres botones: «Abrir en ChatGPT» (probado), «Abrir en Claude» y «Compartir por WhatsApp» (sin probar aún). ChatGPT y Claude llevan el mismo pedido; WhatsApp comparte el enlace del campus. Botones agregados en <a href="https://github.com/LutheranInstitute/zacapa-ai/commit/6531381">zacapa-ai 6531381</a>.</p></li>
+<li><h2>03 / EL PEDIDO YA ESCRITO</h2><p><b>wætz:</b> El pedido ya viene escrito: que lea HANDOFF.md y te guíe paso a paso.</p><p class="pic">El chat se abre con este texto, tal cual lo escribe el botón: «Lee https://zacapa.ai/HANDOFF.md y guíame paso a paso. Soy nuevo en la computadora; mis contraseñas y códigos los escribo yo.» De <a href="https://zacapa.ai/HANDOFF.md">HANDOFF.md</a>: «Acompaña a la persona, a su ritmo… Un paso a la vez.» «Contraseñas y códigos: los escribe la persona, nunca en el chat.»</p></li>
+<li><h2>04 / UNA BUENA PREGUNTA</h2><p><b>Asimov:</b> Ahora, tu pregunta: explicame el README de mi copia y proponé un cambio chico.</p><p class="pic">Tu mensaje: «Mi copia: github.com/tu-usuario/zacapa-ai. Explicame su README en 3 líneas y proponé un cambio chico. Yo decido.» Una buena pregunta: un archivo, un cambio chico, vos decidís. <a href="https://github.com/LutheranInstitute/zacapa-ai/blob/main/CURRICULUM.md">CURRICULUM.md</a>, módulo 2 · Estudiar: «Tu asistente traduce y explica.» Muestra: «explica en 3 líneas qué hace el repositorio y qué te permite la licencia».</p></li>
+<li><h2>05 / EL AGENTE INFORMA</h2><p><b>wætz:</b> El agente explica y propone. Su respuesta informa; no autoriza nada.</p><p class="pic">Respuesta de ejemplo (ilustrativa, escrita a partir del README real): «1 · Es la página de Nurturing Little Lives A.C., en Zacapa. 2 · Explica cómo inscribirte en el Diplomado. 3 · Código MIT; contenido CC BY 4.0. Propuesta: agregá una línea con tu nombre y tu ciudad.» El agente no tocó nada. Sello: INFORMA · NO AUTORIZA. HANDOFF.md: «Evidence ≠ Authority. La supervisión informa; la persona decide.»</p></li>
+<li><h2>06 / VOS DECIDÍS</h2><p><b>Asimov:</b> Vos decidís: hacés el cambio, lo dejás, o preguntás otra vez.</p><p class="pic">Tres caminos, todos tuyos. El ciclo de HANDOFF.md: «El agente propone → la persona comprueba → la persona decide → la comunidad aprende.»</p></li>
+<li><h2>07 / REGLA DE LA CLASE</h2><p><b>wætz:</b> Regla de la clase: publicar, hacer merge y calificar son del docente.</p><p class="pic">De <a href="https://zacapa.ai/HANDOFF.md">HANDOFF.md</a>, «Espera a una persona»: «Publicar, hacer merge, o escribir en el Classroom: solo el docente.» «Calificar: nadie más que el docente.» Y «Puedes hacer solo»: «Explicar, traducir, dar ejemplos, practicar con la persona.» Tres papeles: el docente (publica, merge, califica), el agente (explica, propone), vos (decidís en tu copia).</p></li>
+<li><h2>08 / RETO · 15 MIN</h2><p><b>Asimov:</b> Reto de quince minutos: observá, preguntá, decidí y enseñá lo que entendiste.</p>
+<ol>
+<li><b>0–3 · observar:</b> abrí tu copia, <code>tu-usuario/zacapa-ai</code>, y leé el README.</li>
+<li><b>3–10 · practicar:</b> en zacapa.ai → Agent Connect → «Abrir en ChatGPT». Pedí: explicá un archivo de mi copia y proponé un cambio chico. Decidí vos.</li>
+<li><b>10–15 · enseñar:</b> contale a alguien qué entendiste y qué decidiste.</li>
+</ol><p class="pic">Desde el celular, sin costo. (Abrir el chat requiere conexión y tu propia cuenta en ese servicio.)</p></li>
+<li><h2>LO QUE SIGUE</h2><p><b>wætz:</b> Lo que sigue: inspeccioná.</p><p class="pic">La serie: 02 duplicá ✓ · 03 forkeá ✓ · 04 conversá ✓ · inspeccioná · enseñá. Una lupa. Próximamente.</p></li>
+<li><h2>Cierre</h2><p><b>Asimov:</b> El agente propone. Vos decidís.</p><p class="pic">Los dos globos otra vez, en una línea. #CONVERSA · #opensourceware · Evidence ≠ Authority.</p></li>
+<li><h2>Final</h2><p>æ dude: la æ trazada en una línea, después el neón. Luego la tarjeta Biblia del Oso con el emblema L:// del Instituto Luterano Latinoamericano, como marcas separadas.</p><p><b>#CONVERSA</b> · LUTHERAN INSTITUTE · <i>æ://motion_pictures</i></p></li>
+</ol>
+<details>
+<summary>English</summary>
+<p>OSW, episode four: talk. You already have your copy of the campus; now talk with an agent about it. On zacapa.ai, at the bottom, in Agent Connect, there are three buttons: Open in ChatGPT, Open in Claude, Share on WhatsApp. We only tested Open in ChatGPT; Claude and WhatsApp, not yet. The request comes already written: read https://zacapa.ai/HANDOFF.md and guide you step by step («I'm new to computers; I type my own passwords and codes»). Now, your question: explain the README of my copy and propose one small change. The agent explains and proposes; its answer informs, it authorizes nothing. You decide: make the change, leave it, or ask again. Class rule (HANDOFF.md): publishing, merging and grading belong to the teacher. Fifteen-minute challenge: observe, ask, decide and teach what you understood (0–3 observe · 3–10 practice · 10–15 teach). What comes next: inspect. The agent proposes. You decide. (English translation by Hark, pending Yael's review. The zacapa.ai page and the chat are drawn: the chat and the agent's answer are illustrative.)</p>
+</details>
+<h2>Fuentes</h2>
+<ul class="credits">
+<li>Agent Connect en <a href="https://zacapa.ai/#agent-connect">zacapa.ai</a> (leído en vivo el 2026-12-31): botones y pedido de <a href="https://github.com/LutheranInstitute/zacapa-ai/commit/6531381">LutheranInstitute/<wbr>zacapa-ai 6531381</a> (<code>i18n.json</code>: <code>ac_chatgpt</code>, <code>ac_claude</code>, <code>ac_whatsapp</code>, <code>ac_prompt</code>, <code>ac_share</code>). Probado: solo «Abrir en ChatGPT».</li>
+<li><a href="https://zacapa.ai/HANDOFF.md">HANDOFF.md</a> (Tu trabajo · Puedes hacer solo · Espera a una persona · Principio) y <a href="https://github.com/LutheranInstitute/zacapa-ai/blob/main/CURRICULUM.md">CURRICULUM.md</a> (módulo 2 · Estudiar; Cómo: 0–3 · 3–10 · 10–15), commit 130ec72.</li>
+<li><a href="https://github.com/LutheranInstitute/zacapa-ai/blob/main/README.md">README.md</a> de zacapa-ai: base de la respuesta de ejemplo del agente.</li>
+<li>Serie · OSW: <a href="../osw-01-hombros-de-gigantes-es/">01</a> · <a href="../osw-02-duplica-un-space-es/">02 · Duplicá un Space</a> · <a href="../osw-03-forkea-en-github-es/">03 · Forkeá en GitHub</a> (termina con el teaser de este episodio).</li>
+<li>Detalle por escena en <a href="manifest.json">manifest.json</a> (receipt.sources).</li>
+</ul>
+<h2>Créditos y licencias</h2>
+<ul class="credits">
+<li>Dirección: Yael Méndez (principal). Corte sin aprobar: <code>approved_by_principal: false</code> — Evidence ≠ Authority.</li>
+<li>Voces: wætz (tiny-voca-latam M2, +2 semitonos) y Asimov (F2, −1,5 semitonos), voces sintéticas, generadas en CPU. Sin clonar voces.</li>
+<li>Construcción: Hark (agente) para Yael Méndez · Canvas 2D + WebAudio · $0, sin GPU ni servicios pagos.</li>
+<li>Contenido: CC BY 4.0 · Código (film.js, film.css, index.html): GPL-3.0-or-later, como el repositorio.</li>
+<li>ChatGPT es de OpenAI, Claude de Anthropic y WhatsApp de Meta; la página y el chat están dibujados a mano para enseñar, no son capturas. Ningún servicio patrocina esta clase.</li>
+<li>æ dude (neón) © Yael Méndez · Lutheran Institute (CC BY 4.0). Tarjeta final estilo Biblia del Oso con el emblema L:// · Instituto Luterano Latinoamericano.</li>
+<li>Tipografías incluidas (SIL OFL 1.1): EB Garamond (The EB Garamond Project Authors), JetBrains Mono (The JetBrains Mono Project Authors) · <a href="assets/fonts/OFL-EBGaramond.txt">OFL EB Garamond</a> · <a href="assets/fonts/OFL-JetBrainsMono.txt">OFL JetBrains Mono</a>.</li>
+<li>Música: sintetizada en el navegador (WebAudio). La voz es un archivo de esta carpeta (assets/voz.m4a).</li>
+<li>Funciona sin conexión: todos los archivos están en esta carpeta; ningún CDN.</li>
+</ul>
+</article>
+</main>
+</body>
+</html>

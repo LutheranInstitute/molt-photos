@@ -1,0 +1,599 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "kind": "live-html",
+ "slug": "osw-04-conversa-es",
+ "address": "æ://motion_pictures/osw-04-conversa-es",
+ "public_view": "https://lutheraninstitute.github.io/molt-photos/films/osw-04-conversa-es/",
+ "public_view_note": "molt.photos todavía no apunta a la sala (DNS sin configurar); la vista pública es GitHub Pages.",
+ "series": "OSW",
+ "episode": 4,
+ "title": "OSW · 04 · Conversá",
+ "subtitle": "Serie OSW · 04. Conversá: con Agent Connect de zacapa.ai, hablá con un agente sobre tu propia copia del campus. El agente explica y propone; vos decidís. Reto de 15 minutos.",
+ "duration": 60.0,
+ "language": "es-419",
+ "languages_live": [
+  "es",
+  "en"
+ ],
+ "live": {
+  "page": "index.html",
+  "code": [
+   "film.js",
+   "film.css"
+  ],
+  "clock": "determinista, T = 60 s, frame(t) dibuja cualquier instante desde t",
+  "prng": "mulberry32 (semilla 42)",
+  "stage": "9:16, unidad --u = ancho/100, devicePixelRatio ≤ 2",
+  "basic_mode": "texto completo en el HTML, visible sin JavaScript ni GPU",
+  "reduced_motion": "prefers-reduced-motion: las líneas aparecen enteras, sin parpadeo ni reproducción automática",
+  "audio": "WebAudio sintetizado + assets/voz.m4a (wætz y Asimov, alineado a t = 0), apagado hasta que la persona toca ♪",
+  "record": "● grabar: MediaRecorder sobre el canvas, MP4 si se puede, si no WebM",
+  "source": "{ } fuente: la página muestra y descarga su propio código"
+ },
+ "offline": true,
+ "osw_rule": "Lo nuestro funciona con todos los sistemas OSW: todos los archivos en esta carpeta, sin CDN, sin APIs de un solo proveedor, CSP solo 'self'.",
+ "files": {
+  "assets/ae-dude-neon.png": "e525a606b45a10446bcf7ff249eb67d1d1cfa096a35462d1730679ba2a021b2d",
+  "assets/fonts/EBGaramond-Italic.woff2": "1d0ad0cc60ce1002c50b5d8f2ac6a269d664f7b97955cdfa2953448b4aa8ea0a",
+  "assets/fonts/EBGaramond-Regular.woff2": "a10877b2c1d5409f7e284763343fb1cb7d235e6985ff4e75954c8a88b02c53b4",
+  "assets/fonts/JetBrainsMono.woff2": "38b8113dbcf42e705b243e5df6f3becf7633e7459a1b620fe04ca05bf1d8f9fe",
+  "assets/fonts/OFL-EBGaramond.txt": "0985066662eb755ed3683ae5482a81a9195b49ce3f7e165cc2388b3dbece7dd7",
+  "assets/fonts/OFL-JetBrainsMono.txt": "07a0dae55c50dda2ddf676dd5104fbbe8548d7be4dc8e97feb4aac05aee4b4a0",
+  "assets/icon.svg": "c053fd8caf0a6c1198882489cdac5606ecc4d00261834748b991769d51f55fc6",
+  "assets/oso-card.jpg": "fdd2949d80bfc525a4d33fcb7abee41820579c6e3d932331a23f5f0337908fbd",
+  "assets/voz.m4a": "3e479c001b78c0240a599465b8667fc9b4a4a6d961a36ac6a75722c88484f1b8",
+  "captions.en.vtt": "7ad0a4a566a49b5d79e92122485cbedd799e23e3969d55189c6871bcda7e0e5f",
+  "captions.es.vtt": "f1597803c58c292c982b228d0e9aa5f257d1297e582e2ca6bb061afee66226c4",
+  "film.css": "b48053cc07668a07dd0e3213e48099be7e4bbcbe0f7080b7f12fefde92090af1",
+  "film.js": "d4e1b291142a06633dabf0874677ff7a25866cc2c4272ec60c1af628b524cd3d",
+  "index.html": "39dd24f9339cfc847556ec27c79a6422329a2de4a28589785d1af0396a24b66a",
+  "poster.jpg": "48ae235949b15e20c6005df2a04d2f93221e2bd4a61280d3d5647bb3edbe2c82",
+  "poster.png": "ca56ec0832e9b4d972bbe86ea742a9068e7bd964f8360678fbb20ddc277d3770",
+  "script.json": "31f35a5cc3f24357e95526accda8d0de8e80628d946cb9523f896e7d5471fc4a",
+  "video.mp4": "9df598002d424da76a61ac6467f6dc5e1bb0e0008748fe45456161e2e3233474"
+ },
+ "video": {
+  "file": "video.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "bytes": 2877462,
+  "container": "mp4/h264+aac",
+  "loudness_lufs": -16.0,
+  "rendered": "Playwright headless: frame(i/30) para i = 0…1799 → PNG → x264 crf 28 -tune animation; audio OfflineAudioContext 48 kHz × 0.8 + voces → +0.6 dB + alimiter 0.84 (tools/loudness.sh)"
+ },
+ "poster": "poster.jpg",
+ "poster_png": "poster.png",
+ "poster_from": "frame(3.6)",
+ "captions": {
+  "es": "captions.es.vtt",
+  "en": "captions.en.vtt"
+ },
+ "scenes": [
+  {
+   "start": 0,
+   "end": 4.0,
+   "id": "title",
+   "chapter": {
+    "es": "",
+    "en": ""
+   }
+  },
+  {
+   "start": 3.85,
+   "end": 8.45,
+   "id": "why",
+   "chapter": {
+    "es": "01 / TU COPIA, TU PREGUNTA",
+    "en": "01 / YOUR COPY, YOUR QUESTION"
+   }
+  },
+  {
+   "start": 8.3,
+   "end": 17.1,
+   "id": "ac",
+   "chapter": {
+    "es": "02 / AGENT CONNECT",
+    "en": "02 / AGENT CONNECT"
+   }
+  },
+  {
+   "start": 16.95,
+   "end": 22.3,
+   "id": "prompt",
+   "chapter": {
+    "es": "03 / EL PEDIDO YA ESCRITO",
+    "en": "03 / THE REQUEST, ALREADY WRITTEN"
+   }
+  },
+  {
+   "start": 22.15,
+   "end": 28.2,
+   "id": "ask",
+   "chapter": {
+    "es": "04 / UNA BUENA PREGUNTA",
+    "en": "04 / A GOOD QUESTION"
+   }
+  },
+  {
+   "start": 28.05,
+   "end": 33.5,
+   "id": "answer",
+   "chapter": {
+    "es": "05 / EL AGENTE INFORMA",
+    "en": "05 / THE AGENT INFORMS"
+   }
+  },
+  {
+   "start": 33.35,
+   "end": 37.9,
+   "id": "decide",
+   "chapter": {
+    "es": "06 / VOS DECIDÍS",
+    "en": "06 / YOU DECIDE"
+   }
+  },
+  {
+   "start": 37.75,
+   "end": 43.0,
+   "id": "rule",
+   "chapter": {
+    "es": "07 / REGLA DE LA CLASE",
+    "en": "07 / CLASS RULE"
+   }
+  },
+  {
+   "start": 42.85,
+   "end": 48.6,
+   "id": "reto",
+   "chapter": {
+    "es": "08 / RETO · 15 MIN",
+    "en": "08 / CHALLENGE · 15 MIN"
+   }
+  },
+  {
+   "start": 48.45,
+   "end": 50.8,
+   "id": "next",
+   "chapter": {
+    "es": "LO QUE SIGUE",
+    "en": "WHAT COMES NEXT"
+   }
+  },
+  {
+   "start": 50.65,
+   "end": 53.45,
+   "id": "close",
+   "chapter": {
+    "es": "",
+    "en": ""
+   }
+  },
+  {
+   "start": 53.3,
+   "end": 56.6,
+   "id": "aedude",
+   "chapter": {
+    "es": "",
+    "en": ""
+   }
+  },
+  {
+   "start": 56.45,
+   "end": 60.0,
+   "id": "card",
+   "chapter": {
+    "es": "",
+    "en": ""
+   }
+  }
+ ],
+ "script": [
+  {
+   "n": 1,
+   "speaker": "waetz",
+   "voice": "M2",
+   "start": 0.35,
+   "vo_seconds": 3.21,
+   "cue": [
+    0.3,
+    3.98
+   ],
+   "text": {
+    "es": "OSW, episodio cuatro: conversá.",
+    "en": "OSW, episode four: talk."
+   },
+   "tts_input": "O, ese, doble u. Episodio cuatro: conversá."
+  },
+  {
+   "n": 2,
+   "speaker": "asimov",
+   "voice": "F2",
+   "start": 4.06,
+   "vo_seconds": 4.22,
+   "cue": [
+    3.96,
+    8.49
+   ],
+   "text": {
+    "es": "Ya tenés tu copia del campus. Ahora conversá con un agente sobre ella.",
+    "en": "You already have your copy of the campus. Now talk with an agent about it."
+   },
+   "tts_input": "Ya tenés tu copia del campus. Ahora, conversá con un agente sobre ella."
+  },
+  {
+   "n": 3,
+   "speaker": "waetz",
+   "voice": "M2",
+   "start": 8.57,
+   "vo_seconds": 3.89,
+   "cue": [
+    8.47,
+    12.68
+   ],
+   "text": {
+    "es": "En zacapa.ai, abajo, en Agent Connect, hay tres botones.",
+    "en": "On zacapa.ai, at the bottom, in Agent Connect, there are three buttons."
+   },
+   "tts_input": "En zacapa punto a i, abajo, en éiyent conéct, hay tres botones."
+  },
+  {
+   "n": 4,
+   "speaker": "asimov",
+   "voice": "F2",
+   "start": 12.76,
+   "vo_seconds": 4.1,
+   "cue": [
+    12.66,
+    17.23
+   ],
+   "text": {
+    "es": "Solo probamos Abrir en ChatGPT. Claude y WhatsApp, todavía no.",
+    "en": "We only tested Open in ChatGPT. Claude and WhatsApp, not yet."
+   },
+   "tts_input": "Solo probamos: abrir en chat yi pi tí. Clod y guatsap, todavía no."
+  },
+  {
+   "n": 5,
+   "speaker": "waetz",
+   "voice": "M2",
+   "start": 17.31,
+   "vo_seconds": 4.79,
+   "cue": [
+    17.21,
+    22.37
+   ],
+   "text": {
+    "es": "El pedido ya viene escrito: que lea HANDOFF.md y te guíe paso a paso.",
+    "en": "The request comes already written: read HANDOFF.md and guide you step by step."
+   },
+   "tts_input": "El pedido ya viene escrito: que lea jándof punto eme de, y te guíe paso a paso."
+  },
+  {
+   "n": 6,
+   "speaker": "asimov",
+   "voice": "F2",
+   "start": 22.45,
+   "vo_seconds": 5.12,
+   "cue": [
+    22.35,
+    28.29
+   ],
+   "text": {
+    "es": "Ahora, tu pregunta: explicame el README de mi copia y proponé un cambio chico.",
+    "en": "Now, your question: explain the README of my copy and propose one small change."
+   },
+   "tts_input": "Ahora, tu pregunta: explicame el rid mi de mi copia, y proponé un cambio chico."
+  },
+  {
+   "n": 7,
+   "speaker": "waetz",
+   "voice": "M2",
+   "start": 28.37,
+   "vo_seconds": 4.88,
+   "cue": [
+    28.27,
+    33.57
+   ],
+   "text": {
+    "es": "El agente explica y propone. Su respuesta informa; no autoriza nada.",
+    "en": "The agent explains and proposes. Its answer informs; it authorizes nothing."
+   },
+   "tts_input": "El agente explica, y propone. Su respuesta informa; no autoriza nada."
+  },
+  {
+   "n": 8,
+   "speaker": "asimov",
+   "voice": "F2",
+   "start": 33.65,
+   "vo_seconds": 4.03,
+   "cue": [
+    33.55,
+    37.95
+   ],
+   "text": {
+    "es": "Vos decidís: hacés el cambio, lo dejás, o preguntás otra vez.",
+    "en": "You decide: make the change, leave it, or ask again."
+   },
+   "tts_input": "Vos decidís: hacés el cambio, lo dejás, o preguntás otra vez."
+  },
+  {
+   "n": 9,
+   "speaker": "waetz",
+   "voice": "M2",
+   "start": 38.03,
+   "vo_seconds": 4.81,
+   "cue": [
+    37.93,
+    43.11
+   ],
+   "text": {
+    "es": "Regla de la clase: publicar, hacer merge y calificar son del docente.",
+    "en": "Class rule: publishing, merging and grading belong to the teacher."
+   },
+   "tts_input": "Regla de la clase: publicar, hacer mérch, y calificar, son del docente."
+  },
+  {
+   "n": 10,
+   "speaker": "asimov",
+   "voice": "F2",
+   "start": 43.19,
+   "vo_seconds": 5.04,
+   "cue": [
+    43.09,
+    48.7
+   ],
+   "text": {
+    "es": "Reto de quince minutos: observá, preguntá, decidí y enseñá lo que entendiste.",
+    "en": "Fifteen-minute challenge: observe, ask, decide and teach what you understood."
+   },
+   "tts_input": "Reto de quince minutos: observá, preguntá, decidí, y enseñá lo que entendiste."
+  },
+  {
+   "n": 11,
+   "speaker": "waetz",
+   "voice": "M2",
+   "start": 48.78,
+   "vo_seconds": 1.75,
+   "cue": [
+    48.68,
+    50.85
+   ],
+   "text": {
+    "es": "Lo que sigue: inspeccioná.",
+    "en": "What comes next: inspect."
+   },
+   "tts_input": "Lo que sigue: inspeccioná."
+  },
+  {
+   "n": 12,
+   "speaker": "asimov",
+   "voice": "F2",
+   "start": 50.93,
+   "vo_seconds": 2.09,
+   "cue": [
+    50.83,
+    53.32
+   ],
+   "text": {
+    "es": "El agente propone. Vos decidís.",
+    "en": "The agent proposes. You decide."
+   },
+   "tts_input": "El agente propone. Vos decidís."
+  }
+ ],
+ "script_file": "script.json",
+ "script_note": "Guion en español (voseo, es-419). Botones y pedido de Agent Connect tal como están en zacapa.ai (6531381); la página y el chat están dibujados y la respuesta del agente es ilustrativa. Solo «Abrir en ChatGPT» fue probado. La traducción EN es de Hark, pendiente de revisión de Yael.",
+ "agent_connect": {
+  "page": "https://zacapa.ai/#agent-connect",
+  "repo": "LutheranInstitute/zacapa-ai",
+  "commit": "653138141c797c1458a47239f0e8ecaeef16a203",
+  "buttons": {
+   "Abrir en ChatGPT": "probado",
+   "Abrir en Claude": "sin probar",
+   "Compartir por WhatsApp": "sin probar"
+  },
+  "prompt_es": "Lee https://zacapa.ai/HANDOFF.md y guíame paso a paso. Soy nuevo en la computadora; mis contraseñas y códigos los escribo yo.",
+  "curriculum": "CURRICULUM.md módulo 2 · Estudiar (y módulo 0 · Entrada: conecta tu asistente con Agent Connect)"
+ },
+ "cast": [
+  {
+   "name": "wætz",
+   "voice": "tiny-voca-latam M2",
+   "pitch_semitones": 2.0,
+   "lines": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+   ]
+  },
+  {
+   "name": "Asimov",
+   "voice": "tiny-voca-latam F2",
+   "pitch_semitones": -1.5,
+   "lines": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12
+   ]
+  }
+ ],
+ "license": {
+  "film": "CC-BY-4.0",
+  "film_url": "https://creativecommons.org/licenses/by/4.0/",
+  "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+  "attribution": "OSW · 04 · Conversá · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+  "code": "GPL-3.0-or-later (film.js, film.css, index.html de esta carpeta), como el repositorio",
+  "fonts": "SIL OFL 1.1: EB Garamond (The EB Garamond Project Authors), JetBrains Mono (The JetBrains Mono Project Authors); avisos en assets/fonts/",
+  "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+  "emblem": "L:// · Instituto Luterano Latinoamericano (tarjeta Biblia del Oso)",
+  "trademarks": "ChatGPT es de OpenAI, Claude de Anthropic, WhatsApp de Meta; la página de zacapa.ai y el chat están dibujados para enseñar, no son capturas. Ningún servicio patrocina la clase."
+ },
+ "credits": {
+  "direction": "Yael Méndez (principal; corte sin aprobar)",
+  "build": "Hark (agente), $0: Canvas 2D + WebAudio + tiny-voca-latam en CPU, sin GPU ni servicios pagos",
+  "voices": "wætz = M2 +2.0 · Asimov = F2 −1.5 (tiny-voca-latam es-419)",
+  "ae_dude": "æ dude © Yael Méndez · Lutheran Institute (CC BY 4.0)",
+  "emblem": "L:// Instituto Luterano Latinoamericano (tarjeta Biblia del Oso)",
+  "fonts": "EB Garamond, JetBrains Mono (SIL OFL 1.1)",
+  "score": "sintetizada en film.js (WebAudio)"
+ },
+ "sha256": "9df598002d424da76a61ac6467f6dc5e1bb0e0008748fe45456161e2e3233474",
+ "approved_by_principal": false,
+ "checks": {
+  "check_film": "PASS 1080x1920 · 30 fps · 60.0 s · 2.88 MB · −16.0 LUFS · not silent (peak −1.4 dB) · 13+13 cues",
+  "contact_sheet": "20 cuadros del MP4: sin desbordes; acentos á é í ó ú ñ Æ «» ≠ → bien; página de zacapa.ai y chat marcados ILUSTRATIVO",
+  "asr": "faster-whisper small lee las 12 líneas en orden (ver notes.asr)",
+  "reduced_motion": "prefers-reduced-motion: sin autoplay; líneas enteras"
+ },
+ "receipt": {
+  "emoji": "📟",
+  "sources": [
+   {
+    "beat": 1,
+    "what": "Serie · OSW, un episodio por paso: duplicá, forkeá, conversá, inspeccioná, enseñá. El episodio 03 «Forkeá en GitHub» terminó con el teaser «Próximo episodio: cuatro, conversá».",
+    "credit": "Yael Méndez (pedido del episodio, 2026-12-31); cues de osw-03-forkea-en-github-es",
+    "urls": [
+     "https://lutheraninstitute.github.io/molt-photos/films/osw-03-forkea-en-github-es/"
+    ]
+   },
+   {
+    "beat": 2,
+    "what": "Punto de partida: tu fork tu-usuario/zacapa-ai (episodio 03; CURRICULUM.md módulo 1 · Copiar).",
+    "credit": "osw-03-forkea-en-github-es; zacapa-ai CURRICULUM.md",
+    "urls": [
+     "https://github.com/LutheranInstitute/zacapa-ai/blob/130ec72a9c7f87cf82273625a46edc00fd4d5452/CURRICULUM.md"
+    ]
+   },
+   {
+    "beat": "3–4",
+    "what": "Pie de zacapa.ai: «⛓ Agent Connect» + «Apunta tus agentes hacia nosotros» y tres botones con estos textos: «Abrir en ChatGPT» (chatgpt.com/?q=…), «Abrir en Claude» (claude.ai/new?q=…), «Compartir por WhatsApp» (wa.me/?text=…). ChatGPT y Claude llevan el mismo pedido (ac_prompt); WhatsApp comparte ac_share (enlace del campus + HANDOFF.md). Leído en vivo en https://zacapa.ai/ el 2026-12-31 (HTTP 200) y en el commit 6531381. Probado por el equipo: solo «Abrir en ChatGPT»; Claude y WhatsApp sin probar (la película lo dice).",
+    "date": "2026-12-31",
+    "credit": "zacapa.ai (en vivo); LutheranInstitute/zacapa-ai 6531381 (i18n.json, scripts/build.py, index.html)",
+    "urls": [
+     "https://zacapa.ai/#agent-connect",
+     "https://github.com/LutheranInstitute/zacapa-ai/commit/653138141c797c1458a47239f0e8ecaeef16a203"
+    ]
+   },
+   {
+    "beat": 5,
+    "what": "Pedido que escribe el botón (ac_prompt, es): «Lee https://zacapa.ai/HANDOFF.md y guíame paso a paso. Soy nuevo en la computadora; mis contraseñas y códigos los escribo yo.» HANDOFF.md, Tu trabajo: «Acompaña a la persona, a su ritmo… Un paso a la vez.»; Espera a una persona: «Contraseñas y códigos: los escribe la persona, nunca en el chat.» El chat está dibujado (ilustrativo); la película no afirma cómo responde ChatGPT.",
+    "credit": "zacapa-ai i18n.json (6531381); HANDOFF.md (leído en vivo en https://zacapa.ai/HANDOFF.md el 2026-12-31)",
+    "urls": [
+     "https://github.com/LutheranInstitute/zacapa-ai/commit/653138141c797c1458a47239f0e8ecaeef16a203",
+     "https://zacapa.ai/HANDOFF.md"
+    ]
+   },
+   {
+    "beat": 6,
+    "what": "Buena pregunta: un archivo de tu copia (README) en 3 líneas + un cambio chico; vos decidís. CURRICULUM.md módulo 2 · Estudiar: «Leer antes de tocar: README, licencia (MIT para el código, CC BY 4.0 para el contenido), AGENTS.md, llms.txt. Tu asistente traduce y explica.» Muestra: «explica en 3 líneas qué hace el repositorio y qué te permite la licencia.» (También módulo 0 · Entrada: «conecta tu asistente con Agent Connect».)",
+    "credit": "zacapa-ai CURRICULUM.md (commit 130ec72)",
+    "urls": [
+     "https://github.com/LutheranInstitute/zacapa-ai/blob/130ec72a9c7f87cf82273625a46edc00fd4d5452/CURRICULUM.md"
+    ]
+   },
+   {
+    "beat": 7,
+    "what": "Respuesta de ejemplo del agente, escrita por Hark a partir del README real de zacapa-ai (Nurturing Little Lives A.C., Zacapa; inscripción al Diplomado; código MIT, contenido CC BY 4.0) y una propuesta de ejemplo («agregá una línea con tu nombre y tu ciudad»). Ilustrativa: no es una respuesta grabada de ningún servicio. Principio de HANDOFF.md: «Evidence ≠ Authority. La supervisión informa; la persona decide.» La respuesta que llega no autoriza ninguna acción.",
+    "credit": "zacapa-ai README.md y HANDOFF.md (Principio)",
+    "urls": [
+     "https://github.com/LutheranInstitute/zacapa-ai/blob/130ec72a9c7f87cf82273625a46edc00fd4d5452/README.md",
+     "https://zacapa.ai/HANDOFF.md"
+    ]
+   },
+   {
+    "beat": 8,
+    "what": "Vos decidís: hacés el cambio, lo dejás, o preguntás otra vez. HANDOFF.md, Tu trabajo, paso 5 · El ciclo: «El agente propone → la persona comprueba → la persona decide → la comunidad aprende.» CURRICULUM.md (Reglas): «El agente lee, explica, traduce y propone; la persona decide y firma.»",
+    "credit": "zacapa-ai HANDOFF.md y CURRICULUM.md",
+    "urls": [
+     "https://zacapa.ai/HANDOFF.md",
+     "https://github.com/LutheranInstitute/zacapa-ai/blob/130ec72a9c7f87cf82273625a46edc00fd4d5452/CURRICULUM.md"
+    ]
+   },
+   {
+    "beat": 9,
+    "what": "Regla de la clase, HANDOFF.md («Espera a una persona»): «Publicar, hacer merge, o escribir en el Classroom: solo el docente.» «Calificar: nadie más que el docente.» «Puedes hacer solo»: «Explicar, traducir, dar ejemplos, practicar con la persona.»",
+    "credit": "zacapa-ai HANDOFF.md",
+    "urls": [
+     "https://zacapa.ai/HANDOFF.md"
+    ]
+   },
+   {
+    "beat": 10,
+    "what": "Reto de 15 minutos con la forma de la clase: 0–3 observar · 3–10 practicar · 10–15 enseñar (CURRICULUM.md, Cómo). Pasos: leer el README de tu copia; Agent Connect → Abrir en ChatGPT; pedir explicación de 1 archivo + 1 cambio chico; decidir; enseñarlo a alguien.",
+    "credit": "zacapa-ai CURRICULUM.md (Cómo; módulo 2)",
+    "urls": [
+     "https://github.com/LutheranInstitute/zacapa-ai/blob/130ec72a9c7f87cf82273625a46edc00fd4d5452/CURRICULUM.md"
+    ]
+   },
+   {
+    "beat": 11,
+    "what": "Lo que sigue: «Inspeccioná» (pedido de Yael, 2026-12-31), sin número de episodio.",
+    "credit": "Yael Méndez"
+   },
+   {
+    "beat": 12,
+    "what": "Cierre «El agente propone. Vos decidís.», resumen de HANDOFF.md (El ciclo; Principio). No se usó la frase del puente (ya cerró el episodio 03); se usó #opensourceware.",
+    "credit": "zacapa-ai HANDOFF.md"
+   },
+   {
+    "what": "patrón de película en HTML vivo (reloj determinista, frame(t), tablas de escenas y cues, modo básico, fuente, grabación)",
+    "credit": "aprendido de #attentionisallyouneed de Yael Méndez; estructura de nuestro-2026-es y osw-02"
+   },
+   {
+    "what": "voces wætz (tiny-voca-latam M2, +2.0 st) y Asimov (F2, −1.5 st), es-419, velocidad 1.15, CPU; tts_input con ortografía fonética (zacapa punto a i, éiyent conéct, chat yi pi tí, Clod, guatsap, jándof punto eme de, rid mi, mérch) en script.json",
+    "credit": "tiny-voca-latam (voces sintéticas integradas, sin clonar)"
+   },
+   {
+    "what": "æ dude neón (assets/ae-dude-neon.png), precedido por la æ trazada en una línea en canvas",
+    "credit": "æ dude · Yael Méndez · Lutheran Institute",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/LutheranInstitute/motion-pictures/tree/main/assets"
+   },
+   {
+    "what": "tarjeta final Biblia del Oso (assets/oso-card.jpg = tools/oso_card.py '#CONVERSA': oso-marco.png + emblema L:// negro)",
+    "credit": "Instituto Luterano Latinoamericano · Lutheran Institute",
+    "url": "https://github.com/LutheranInstitute/motion-pictures/blob/main/tools/oso_card.py"
+   },
+   {
+    "what": "música: acordes Em–C–G–D–Em–C–Am–B a 64 bpm bajo las voces, una campana por capítulo, toques en Abrir en ChatGPT, el pedido, INFORMA / NO AUTORIZA, las tres decisiones, la lupa y «Vos decidís», zumbido neón; WebAudio en film.js; el MP4 usa OfflineAudioContext del mismo código mezclado con assets/voz.m4a",
+    "credit": "Hark para Yael Méndez"
+   }
+  ],
+  "license": {
+   "film": "CC-BY-4.0",
+   "film_url": "https://creativecommons.org/licenses/by/4.0/",
+   "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+   "attribution": "OSW · 04 · Conversá · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+   "code": "GPL-3.0-or-later (film.js, film.css, index.html de esta carpeta), como el repositorio",
+   "fonts": "SIL OFL 1.1: EB Garamond (The EB Garamond Project Authors), JetBrains Mono (The JetBrains Mono Project Authors); avisos en assets/fonts/",
+   "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+   "emblem": "L:// · Instituto Luterano Latinoamericano (tarjeta Biblia del Oso)",
+   "trademarks": "ChatGPT es de OpenAI, Claude de Anthropic, WhatsApp de Meta; la página de zacapa.ai y el chat están dibujados para enseñar, no son capturas. Ningún servicio patrocina la clase."
+  },
+  "sha256": "9df598002d424da76a61ac6467f6dc5e1bb0e0008748fe45456161e2e3233474",
+  "sha256_of": "video.mp4",
+  "approved_by_principal": false,
+  "principal": "Yael Méndez",
+  "rules": [
+   "Evidence ≠ Authority: Yael aprueba el corte final.",
+   "Lo nuestro funciona con todos los sistemas OSW.",
+   "Many agents. One principal. HUMAN://ROOT."
+  ],
+  "created": "2026-12-31",
+  "built_by": "Hark (agent) for Yael Méndez"
+ },
+ "notes": {
+  "softened": "Solo «Abrir en ChatGPT» fue probado: la voz y la pantalla dicen que Claude y WhatsApp no están probados aún. La película no muestra cómo responde ChatGPT en realidad: el chat está dibujado, el pedido del botón es textual y la respuesta del agente es un ejemplo escrito por Hark a partir del README real. El botón abre el chat con el pedido a HANDOFF.md; la pregunta sobre tu copia la escribe la persona después (en la película, pegando la dirección de su fork). No se afirma que el agente pueda leer un repositorio de GitHub por sí mismo. WhatsApp comparte el enlace del campus, no abre un chat con un agente. La regla de HANDOFF.md está escrita para agentes («Espera a una persona»); la voz la resume como «publicar, hacer merge y calificar son del docente». Cierre con #opensourceware, sin la frase del puente (ya la usó el episodio 03).",
+  "illustrative": "La página de zacapa.ai (pie con Agent Connect) y el chat están dibujados en línea, no son capturas; cada pantalla lo dice («ILUSTRATIVO · dibujo…»). Los textos de los botones y el pedido son los reales.",
+  "asr": "faster-whisper small (sobre el MP4 final) lee las 12 líneas en orden. Errores esperados: «zacapa.ai» → «esa capa punto ahí», «Claude» → «clodi», «README» → «ritmi» (se pronuncia rid mi), «merge» → «merch» (mérch a propósito), «OSW» → «O O S, doble U», «ya viene escrito» → «ya bien escrito». Sobre el final sin voz agrega una frase de subtítulos que no existe (alucinación del reconocedor).",
+  "finale": "los dos globos en una línea + «El agente propone. Vos decidís.» → æ trazada en una línea crema → æ dude neón → tarjeta Biblia del Oso con L:// y #CONVERSA; marcas separadas.",
+  "signature": "approved_by_principal: false hasta que Yael apruebe el corte."
+ }
+}
