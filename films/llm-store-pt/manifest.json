@@ -1,0 +1,418 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "kind": "live-html",
+ "slug": "llm-store-pt",
+ "address": "æ://motion_pictures/llm-store-pt",
+ "public_view": "https://lutheraninstitute.github.io/molt-photos/films/llm-store-pt/",
+ "public_view_note": "molt.photos does not point to the sala yet (DNS not set); the public view is GitHub Pages.",
+ "title": "llm.store · a loja para .llm",
+ "subtitle": "O potencial da llm.store: um pacote .llm viaja da prateleira até a sua máquina, roda localmente com seus recibos e a autoridade nunca sai de HUMAN://ROOT. Prateleira → máquina é potencial (não conectado); o LAB é real.",
+ "duration": 60.5,
+ "language": "pt-BR",
+ "languages_live": [
+  "pt",
+  "en"
+ ],
+ "series": {
+  "name": "llm.store",
+  "versions": {
+   "es": "llm-store-es",
+   "en": "llm-store-en",
+   "pt": "llm-store-pt"
+  }
+ },
+ "live": {
+  "page": "index.html",
+  "code": [
+   "film.js",
+   "film.css"
+  ],
+  "clock": "deterministic, T = 60.5 s; frame(t) draws any moment from t",
+  "prng": "mulberry32 (seed 42)",
+  "basic_mode": "full text in the HTML, visible without JavaScript or GPU",
+  "reduced_motion": "prefers-reduced-motion: lines appear whole, no autoplay",
+  "audio": "WebAudio score + assets/voz.m4a (wætz and Asimov, aligned to t = 0), off until the viewer taps ♪",
+  "source": "{ } button shows and downloads the page's own code"
+ },
+ "offline": true,
+ "files": {
+  "assets/ae-dude-neon.png": "e525a606b45a10446bcf7ff249eb67d1d1cfa096a35462d1730679ba2a021b2d",
+  "assets/fonts/EBGaramond-Italic.woff2": "1d0ad0cc60ce1002c50b5d8f2ac6a269d664f7b97955cdfa2953448b4aa8ea0a",
+  "assets/fonts/EBGaramond-Regular.woff2": "a10877b2c1d5409f7e284763343fb1cb7d235e6985ff4e75954c8a88b02c53b4",
+  "assets/fonts/JetBrainsMono.woff2": "38b8113dbcf42e705b243e5df6f3becf7633e7459a1b620fe04ca05bf1d8f9fe",
+  "assets/fonts/OFL-EBGaramond.txt": "0985066662eb755ed3683ae5482a81a9195b49ce3f7e165cc2388b3dbece7dd7",
+  "assets/fonts/OFL-JetBrainsMono.txt": "07a0dae55c50dda2ddf676dd5104fbbe8548d7be4dc8e97feb4aac05aee4b4a0",
+  "assets/icon.svg": "c053fd8caf0a6c1198882489cdac5606ecc4d00261834748b991769d51f55fc6",
+  "assets/lab-cat.jpg": "f55a76c849e1fe3369bc70a305ffed25440f1e23329907c7fb633badcf9f9805",
+  "assets/lab-hero.jpg": "e4da84aae47d623766ebf41e00030a64bd6640194b587e064a007642d98d93ef",
+  "assets/lab-rec.jpg": "b9b9afc9a728e98cf2266e41ad53669737a6d1de7dc4b56d8f5ad4789b457b9b",
+  "assets/lab-run.jpg": "a1dd6ee2d8b0e5fe6ee81aba886927a09539bc7a756462382f271106ddc53122",
+  "assets/oso-card.jpg": "ab5d55e30cf823898ccdbb15dc3dc99ec5adba6bd59db1c93829726d0c638478",
+  "assets/voz.m4a": "6d163c3017b1c908345bd2c8d17925f0c43b66a9538df95acec54360f884a6ad",
+  "captions.en.vtt": "dc11e23ea3636a72f0481e88b7f4f33b649d243910b90a9ae0889ceedd89364e",
+  "captions.es.vtt": "b6ad0c0def0f42c156c02645b04666aef6ba65681000215da395020e0688a476",
+  "captions.pt.vtt": "5fa382c2f990ec59decda4594aa708ab80630d2ba6ec78bcf448f71fd7e1d3ca",
+  "film.css": "2d4f027df028c92a7862ba16857d15e2d609b089041616f241212857b7387042",
+  "film.js": "306545514ea9f8839dce08363e0ed824945981e1adc192b34fbeb6794085177e",
+  "index.html": "95c462d4a7b0d5d5591313c7fb212681dcec8eabca50c70e4fa5254038dac02a",
+  "poster.jpg": "358d600f6a7aa7e4babd6a102a14e8203e23688461d9e8d1f9c5da3a7df2ea5c",
+  "poster.png": "78b9e9fb06069a90c6c3e60228d6bac07f2eb3d44f9a0df3006232ba415f08a4",
+  "script.json": "8637c7bd957f3484bbe815da9c0caf9848a367c1606348cbe608e92528d50cf2",
+  "video.mp4": "6390c4eb7e2a3d1997c70ac5a95b41b03dedf7011eea48511e86184b5a8989ad"
+ },
+ "video": {
+  "file": "video.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "bytes": 2915188,
+  "container": "mp4/h264+aac",
+  "loudness_lufs": -16.1,
+  "rendered": "Playwright headless: frame(i/30) for i = 0…1814 → PNG → x264 2-pass (tools/encode.sh); audio OfflineAudioContext 48 kHz × 0.8 + voices → +5.7 dB + alimiter 0.84 → -16.1 LUFS (ebur128 of this MP4)"
+ },
+ "poster": "poster.jpg",
+ "poster_png": "poster.png",
+ "poster_from": "frame(2.6)",
+ "captions": {
+  "en": "captions.en.vtt",
+  "es": "captions.es.vtt",
+  "pt": "captions.pt.vtt"
+ },
+ "script_file": "script.json",
+ "script": [
+  {
+   "n": 1,
+   "speaker": "waetz",
+   "voice": "pm_alex +2.0 st",
+   "start": 0.35,
+   "vo_seconds": 2.667,
+   "cue": [
+    0.3,
+    3.47
+   ],
+   "text": {
+    "en": "llm.store: the store for .llm.",
+    "es": "llm.store: la tienda para .llm.",
+    "pt": "llm.store: a loja para .llm."
+   },
+   "tts_input": "éle éle eme ponto stór. A loja para ponto éle éle eme."
+  },
+  {
+   "n": 2,
+   "speaker": "asimov",
+   "voice": "pf_dora −1.5 st",
+   "start": 3.554,
+   "vo_seconds": 4.8,
+   "cue": [
+    3.45,
+    8.81
+   ],
+   "text": {
+    "en": "A .llm is a package: a ZIP with its manifest.json. Portable intelligence.",
+    "es": "Un .llm es un paquete: un ZIP con manifest.json. Inteligencia portátil.",
+    "pt": "Um .llm é um pacote: um ZIP com seu manifest.json. Inteligência portátil."
+   },
+   "tts_input": "Um ponto éle éle eme é um pacote: um zip, com seu mánifest ponto djêison. Inteligência portátil."
+  },
+  {
+   "n": 3,
+   "speaker": "waetz",
+   "voice": "pm_alex +2.0 st",
+   "start": 8.892,
+   "vo_seconds": 3.179,
+   "cue": [
+    8.79,
+    12.53
+   ],
+   "text": {
+    "en": "Its authority does not travel: the root stays in a .æ, with the human.",
+    "es": "Su autoridad no viaja: la raíz queda en un .æ, con la persona.",
+    "pt": "Sua autoridade não viaja: a raiz fica num .æ, com a pessoa."
+   },
+   "tts_input": "Sua autoridade não viaja. A raiz fica num ponto a é, com a pessoa."
+  },
+  {
+   "n": 4,
+   "speaker": "asimov",
+   "voice": "pf_dora −1.5 st",
+   "start": 12.608,
+   "vo_seconds": 5.952,
+   "cue": [
+    12.51,
+    19.02
+   ],
+   "text": {
+    "en": "Picture it on the shelf at llm.store: every file declared, each with its SHA-256.",
+    "es": "Imagínalo en el estante de llm.store: cada archivo declarado, cada uno con su SHA-256.",
+    "pt": "Imagine na prateleira da llm.store: cada arquivo declarado, cada um com seu SHA-256."
+   },
+   "tts_input": "Imagine na prateleira da éle éle eme ponto stór. Cada arquivo declarado, cada um com seu shá duzentos e cinquenta e seis."
+  },
+  {
+   "n": 5,
+   "speaker": "waetz",
+   "voice": "pm_alex +2.0 st",
+   "start": 19.097,
+   "vo_seconds": 2.949,
+   "cue": [
+    19.0,
+    22.5
+   ],
+   "text": {
+    "en": "It travels to your own machine. Opening it never runs anything.",
+    "es": "Viaja a tu propia máquina. Abrirlo nunca ejecuta nada.",
+    "pt": "Ele viaja até a sua própria máquina. Abrir nunca executa nada."
+   },
+   "tts_input": "Ele viaja até a sua própria máquina. Abrir nunca executa nada."
+  },
+  {
+   "n": 6,
+   "speaker": "asimov",
+   "voice": "pf_dora −1.5 st",
+   "start": 22.583,
+   "vo_seconds": 4.748,
+   "cue": [
+    22.48,
+    27.79
+   ],
+   "text": {
+    "en": "Today the LAB already runs small open models in your browser with WebGPU, or on your own Ollama node.",
+    "es": "Hoy el LAB ya corre modelos abiertos pequeños en tu navegador con WebGPU, o en tu nodo Ollama.",
+    "pt": "Hoje o LAB já roda modelos abertos pequenos no seu navegador com WebGPU, ou no seu nó Ollama."
+   },
+   "tts_input": "Hoje, o láb já roda modelos abertos pequenos no seu navegador com web gê pê u, ou no seu nó olama."
+  },
+  {
+   "n": 7,
+   "speaker": "waetz",
+   "voice": "pm_alex +2.0 st",
+   "start": 27.869,
+   "vo_seconds": 5.424,
+   "cue": [
+    27.77,
+    33.75
+   ],
+   "text": {
+    "en": "Every run writes a SHA-256 receipt, chained to the one before. Prompts are kept as hashes.",
+    "es": "Cada ejecución escribe un recibo SHA-256, encadenado al anterior. Los prompts se guardan como hash.",
+    "pt": "Toda execução grava um recibo SHA-256, encadeado ao anterior. Os prompts ficam como hash."
+   },
+   "tts_input": "Toda execução grava um recibo shá duzentos e cinquenta e seis, encadeado ao anterior. Os prômpts ficam como résh."
+  },
+  {
+   "n": 8,
+   "speaker": "asimov",
+   "voice": "pf_dora −1.5 st",
+   "start": 33.83,
+   "vo_seconds": 4.709,
+   "cue": [
+    33.73,
+    39.0
+   ],
+   "text": {
+    "en": "No keys, no cloud rent. Cloud inference is not wired, on purpose.",
+    "es": "Sin llaves ni renta de nube. La inferencia en la nube no está conectada, a propósito.",
+    "pt": "Nada de chaves, nada de aluguel de nuvem. A inferência na nuvem não está conectada, de propósito."
+   },
+   "tts_input": "Nada de chaves, nada de aluguel de nuvem. A inferência na nuvem não está conectada, de propósito."
+  },
+  {
+   "n": 9,
+   "speaker": "waetz",
+   "voice": "pm_alex +2.0 st",
+   "start": 39.076,
+   "vo_seconds": 5.124,
+   "cue": [
+    38.98,
+    44.66
+   ],
+   "text": {
+    "en": "The reference kit checks it: twenty-six acceptance tests pass. Still a proposal, not a deployed standard.",
+    "es": "El kit de referencia lo comprueba: pasan veintiséis pruebas. Aún es una propuesta, no un estándar desplegado.",
+    "pt": "O kit de referência confere: vinte e seis testes passam. Ainda é uma proposta, não um padrão implantado."
+   },
+   "tts_input": "O kit de referência confere. Vinte e seis testes passam. Ainda é uma proposta, não um padrão implantado."
+  },
+  {
+   "n": 10,
+   "speaker": "asimov",
+   "voice": "pf_dora −1.5 st",
+   "start": 44.738,
+   "vo_seconds": 6.027,
+   "cue": [
+    44.64,
+    51.22
+   ],
+   "text": {
+    "en": "The potential: shelf to machine, pinned and verifiable. Intelligence travels; authority never leaves HUMAN://ROOT.",
+    "es": "El potencial: del estante a tu máquina, fijado y verificable. La inteligencia viaja; la autoridad nunca sale de HUMAN://ROOT.",
+    "pt": "O potencial: da prateleira à sua máquina, fixado e verificável. A inteligência viaja; a autoridade nunca sai de HUMAN://ROOT."
+   },
+   "tts_input": "O potencial: da prateleira à sua máquina, fixado e verificável. A inteligência viaja. A autoridade nunca sai de iúman rut."
+  },
+  {
+   "n": 11,
+   "speaker": "waetz",
+   "voice": "pm_alex +2.0 st",
+   "start": 51.303,
+   "vo_seconds": 2.197,
+   "cue": [
+    51.2,
+    53.8
+   ],
+   "text": {
+    "en": "Evidence is not authority. You decide.",
+    "es": "Evidencia no es autoridad. Tú decides.",
+    "pt": "Evidência não é autoridade. Você decide."
+   },
+   "tts_input": "Evidência não é autoridade. Você decide."
+  }
+ ],
+ "cast": [
+  {
+   "name": "wætz",
+   "voice": "pm_alex +2.0 st",
+   "lines": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+   ]
+  },
+  {
+   "name": "Asimov",
+   "voice": "pf_dora −1.5 st",
+   "lines": [
+    2,
+    4,
+    6,
+    8,
+    10
+   ]
+  }
+ ],
+ "voices": {
+  "pt": {
+   "engine": "Kokoro-82M v1.0 (hexgrad, Apache-2.0) via kokoro-onnx, int8 ONNX, lang pt-br, CPU",
+   "waetz": "pm_alex +2.0 st",
+   "asimov": "pf_dora −1.5 st",
+   "speed": 1.3,
+   "note": "tiny-voca has no pt-BR voice; Kokoro's built-in pt-BR speakers (pm_alex male, pf_dora female) are synthetic voices shipped with the open model. Hark cloned no one and recorded no one. Provenance of the Kokoro voices is as stated on its model card (hexgrad/Kokoro-82M); Hark did not audit its training data. Same semitone shifts as the Spanish cast."
+  }
+ },
+ "license": {
+  "film": "CC-BY-4.0",
+  "film_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "llm.store · a loja para .llm · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+  "code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+  "fonts": "SIL OFL 1.1: EB Garamond, JetBrains Mono; notices in assets/fonts/",
+  "footage": "assets/lab-*.jpg: screenshots of the llm.store LAB page (design Yael Méndez; Asimov 1 sprites © Menlo Research, CERN-OHL-S-2.0)",
+  "voices": "Kokoro-82M v1.0 (hexgrad, Apache-2.0) via kokoro-onnx, int8 ONNX, lang pt-br, CPU",
+  "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+  "emblem": "L:// · Instituto Luterano Latinoamericano (Biblia del Oso card)"
+ },
+ "credits": {
+  "direction": "Yael Méndez (principal; story approved, cut not approved)",
+  "build": "Hark (agent), $0: Canvas 2D + WebAudio + CPU TTS, no GPU, no paid or cloud services",
+  "voices": "Kokoro-82M v1.0 (hexgrad, Apache-2.0) via kokoro-onnx, int8 ONNX, lang pt-br, CPU",
+  "translation": "EN and PT by Hark, pending Yael's review",
+  "ae_dude": "æ dude © Yael Méndez · Lutheran Institute (CC BY 4.0)",
+  "emblem": "L:// Instituto Luterano Latinoamericano (Biblia del Oso card)",
+  "fonts": "EB Garamond, JetBrains Mono (SIL OFL 1.1)",
+  "score": "synthesized in film.js (WebAudio)"
+ },
+ "sha256": "6390c4eb7e2a3d1997c70ac5a95b41b03dedf7011eea48511e86184b5a8989ad",
+ "approved_by_principal": false,
+ "checks": {
+  "check_film": "PASS 1080x1920 · 30 fps · 60.5 s · 2.92 MB · -16.1 LUFS · not silent · VTT en+es+pt 12 cues each",
+  "contact_sheet": "no overflow; accents æ ≠ → « » ç ã õ ê í ó á ú ñ render; footage legible at 580 px",
+  "asr": "faster-whisper small (pt) reads the whole script; «SHA-256» heard as «x256», «recibo» as «recebo», «Sua» as «Tu», «Nada» as «Hada», «.æ» as «ponto aí», «root» as «route», «nó Ollama» as «na olama»."
+ },
+ "receipt": {
+  "emoji": "📟",
+  "sources": [
+   {
+    "what": ".llm = OSW Package Spec v0.2 intelligence package (ZIP, UTF-8 JSON root manifest.json, schema osw.llm/0.2; dirs manifest.json · prompts/ · models/ · recipes/ · evals/ · assets/ · receipts/); .æ = root.json (osw.ae/0.2, principal.ref = identity reference never a credential, grants_authority absent or false); files[] path/bytes/media_type/sha256; «Opening never runs a model or recipe»; lifecycle OPEN → INSPECT → VERIFY → PROPOSE → HUMAN APPROVAL → EXECUTE → RECEIPT; «inspection never executes · importing grants no authority»; §6 «llm.store, æ.store: resolution to pinned, verifiable artifacts».",
+    "url": "https://github.com/LutheranInstitute/osw-package/blob/b9a3d661fbd07575735d1b3c71c17c5559c8dc8b/SPEC.md",
+    "commit": "b9a3d661fbd07575735d1b3c71c17c5559c8dc8b",
+    "read": "2026-12-31 (CST)"
+   },
+   {
+    "what": "«Portable intelligence, non-transferable authority. Proposed normalization, not a deployed standard.» «tests/test_acceptance.py: the acceptance gate (26 tests)».",
+    "url": "https://github.com/LutheranInstitute/osw-package/blob/b9a3d661fbd07575735d1b3c71c17c5559c8dc8b/README.md",
+    "commit": "b9a3d661fbd07575735d1b3c71c17c5559c8dc8b"
+   },
+   {
+    "what": "26 acceptance tests pass: `python3 tests/test_acceptance.py` → «Ran 26 tests in 0.076s · OK», run by Hark on a fresh clone (Python 3.12, stdlib).",
+    "measured": "2026-12-31 ~20:50 CST",
+    "repo": "https://github.com/LutheranInstitute/osw-package",
+    "commit": "b9a3d661fbd07575735d1b3c71c17c5559c8dc8b"
+   },
+   {
+    "what": "llm.store and www.llm.store redirect to the LAB build (meta refresh + location.replace; www → 301 llm.store).",
+    "url": "https://llm.store/",
+    "checked": "2026-12-31 20:46 CST",
+    "target": "https://lutheraninstitute.github.io/aeee-lab/lab/llm-store/"
+   },
+   {
+    "what": "LAB status (README + llms.txt): LAB · DEMO — not production; live OpenRouter public models API, snapshot fallback; WebLLM 0.2.89 on WebGPU, default Qwen3-0.6B-q4f16_1-MLC; optional own Ollama node at localhost:11434; ae.receipt/0.1 SHA-256 chain (prev → sha256), localStorage only, prompts stored as hashes; cloud inference not wired on purpose, no keys, no cloud rent; no prices, payments or checkout; llms.txt + ae.json; lang en|es.",
+    "url": "https://github.com/LutheranInstitute/aeee-lab/tree/lab/lab/llm-store",
+    "branch": "lab",
+    "commit_of_branch_read": "a9652218f6f57f4dfb6631283a6e79c3e814b062",
+    "last_commit_touching_lab_llm_store": "1ee461f (2026-12-01)"
+   },
+   {
+    "what": "LAB footage (assets/lab-*.jpg): Playwright Chromium headless, 390×844 @2x, 2026-12-31 20:47–20:49 CST. hero; «02 · RUN IN YOUR BROWSER» (this headless browser had no WebGPU adapter, so no model was loaded or run in the capture); «05 · RECEIPTS» after the built-in guide tour wrote walk.step receipts (EN capture 3, ES capture 2); «01 · CATALOG» LIVE from OpenRouter (the on-screen counts are the page's own live values at capture time; the film never speaks them). The pt film uses the EN capture (the LAB page has no PT UI).",
+    "url": "https://lutheraninstitute.github.io/aeee-lab/lab/llm-store/"
+   },
+   {
+    "what": "æ dude neon (assets/ae-dude-neon.png), preceded by the æ traced in one line on canvas",
+    "credit": "æ dude · Yael Méndez · Lutheran Institute",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/LutheranInstitute/motion-pictures/tree/main/assets"
+   },
+   {
+    "what": "Biblia del Oso final card (assets/oso-card.jpg = tools/oso_card.py '#llmstore': oso-marco.png + L:// black emblem)",
+    "credit": "Instituto Luterano Latinoamericano · Lutheran Institute",
+    "url": "https://github.com/LutheranInstitute/motion-pictures/blob/main/tools/oso_card.py"
+   },
+   {
+    "what": "music synthesized in WebAudio in film.js (Em–C–G–D pad, a bell per chapter, neon hum, final chord); the MP4 track is the same code through OfflineAudioContext ×0.8 + assets/voz.m4a",
+    "credit": "Hark for Yael Méndez",
+    "license": "CC BY 4.0 (sound) · GPL-3.0-or-later (code)"
+   }
+  ],
+  "license": {
+   "film": "CC-BY-4.0",
+   "film_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "llm.store · a loja para .llm · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+   "code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+   "fonts": "SIL OFL 1.1: EB Garamond, JetBrains Mono; notices in assets/fonts/",
+   "footage": "assets/lab-*.jpg: screenshots of the llm.store LAB page (design Yael Méndez; Asimov 1 sprites © Menlo Research, CERN-OHL-S-2.0)",
+   "voices": "Kokoro-82M v1.0 (hexgrad, Apache-2.0) via kokoro-onnx, int8 ONNX, lang pt-br, CPU",
+   "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+   "emblem": "L:// · Instituto Luterano Latinoamericano (Biblia del Oso card)"
+  },
+  "sha256": "6390c4eb7e2a3d1997c70ac5a95b41b03dedf7011eea48511e86184b5a8989ad",
+  "sha256_of": "video.mp4",
+  "approved_by_principal": false,
+  "principal": "Yael Méndez",
+  "rules": [
+   "Evidence ≠ Authority: Yael approves the final cut.",
+   "Lo nuestro funciona con todos los sistemas OSW.",
+   "Potential is labelled potential; not wired is labelled not wired."
+  ],
+  "created": "2026-12-31",
+  "built_by": "Hark (agent) for Yael Méndez"
+ },
+ "notes": {
+  "potential": "Only the LAB is shown as real. The .llm shelf at llm.store, the package travelling to your machine and the pinned resolution are drawn and stamped POTENTIAL / NOT WIRED: today the LAB lists models from OpenRouter and runs them locally; it does not list or serve .llm packages. SPEC §6 names llm.store as a future resolver of pinned, verifiable artifacts; the spec itself is a proposal, not a deployed standard.",
+  "softened": "Left out on purpose: the live catalog counts are visible in the footage but never spoken (they change); no tok/s, no users, no sales, no partners. «Small open models» = the LAB's WebLLM list (Qwen3-0.6B default, Qwen3.5-0.8B, Llama-3.2-1B, Qwen2.5-0.5B, Qwen3-1.7B); OpenRouter's HF link is only an open-weights hint. Signature verification and the browser validator are «not yet built» per the osw-package README, so the film does not mention signatures. The receipts chain on screen (GENESIS → #0 → #1 …) comes from this capture's guide-tour steps, not from a model run (no GPU in the capture). «Evidence is not authority» / «Evidence ≠ Authority» is Yael's principle.",
+  "translations": "Script written by Hark from the approved story; ES is es-419 (tú). EN and PT texts are Hark's translations and need Yael's review. PT (pt-BR) text and voice: see voices.pt.",
+  "tts_fixes": "Phonetic inputs (tts_input in script.json): «dot L L M», «shah two fifty six», «oh-llama», «human root»; ES «éle éle éme punto estór», «sha dos cincuenta y seis», «jiúman rut»; PT «shá duzentos e cinquenta e seis», «iúman rut», «Hoje, o láb». PT line 7 says «Toda execução» and line 8 «Nada de chaves» because Kokoro clipped «Cada» and «Sem» at the onset.",
+  "languages": "The sala's spec says Spanish es-419; English and Portuguese versions were requested explicitly by the principal (story approved by Yael, 2026-12-31). Same cut: every version is 60.5 s with the same scenes and finale times; scene lengths follow each language's voice.",
+  "signature": "approved_by_principal: false until Yael approves the cut."
+ }
+}

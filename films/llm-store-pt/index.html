@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob:; media-src 'self' blob:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>llm.store · a loja para .llm · æ://motion_pictures</title>
+<meta name="description" content="llm.store, a loja para .llm: um pacote .llm viaja da prateleira até a sua própria máquina, roda localmente com seus recibos e a autoridade nunca sai de HUMAN://ROOT. O caminho prateleira → máquina é potencial, não conectado; o LAB é real. Evidência ≠ Autoridade.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="film.css">
+<script src="film.js" defer></script>
+</head>
+<body>
+<header class="top">
+<a class="back" href="../../index.html">← sala</a>
+<span class="addr">&gt;_ æ://motion_pictures/<wbr>llm-store-pt</span>
+</header>
+
+<main>
+<div class="player">
+<div id="stage" class="stage" role="img" aria-label="llm.store · a loja para .llm · filme ao vivo; toque para pausar">
+<canvas id="cv" width="1080" height="1920"></canvas>
+<div id="bar" class="bar" aria-hidden="true"></div>
+</div>
+<p id="cues" class="sr" aria-live="polite"></p>
+<div class="ctl" role="toolbar" aria-label="controles">
+<button type="button" id="b-play" aria-label="play">▶</button>
+<button type="button" id="b-sound">♪</button>
+<span class="seg"><button type="button" id="b-l1" aria-pressed="true">PT</button><button type="button" id="b-l2" aria-pressed="false">EN</button></span>
+<button type="button" id="b-src">{ } código</button>
+<button type="button" id="b-rec">● gravar</button>
+<button type="button" id="b-basic">modo básico</button>
+</div>
+<p class="dl"><a id="dl" hidden>⬇</a> <span id="note" hidden></span></p>
+<p class="dl"><a href="video.mp4" download>⬇ video.mp4</a> · <a href="captions.pt.vtt">pt.vtt</a> · <a href="captions.en.vtt">en.vtt</a> · <a href="captions.es.vtt">es.vtt</a> · <a href="manifest.json">manifest.json</a></p>
+<section id="src" class="src" hidden>
+<h2>{ } código</h2>
+<p>Esta página é o filme. Baixe os arquivos, mude as tabelas <code>SCENES</code> e <code>CUES</code> em <code>film.js</code> e você tem o seu próprio filme. · <a href="index.html" download>index.html</a> · <a href="film.js" download>film.js</a> · <a href="film.css" download>film.css</a> · <a href="https://github.com/LutheranInstitute/molt-photos/tree/main/films/llm-store-pt">faça fork no GitHub</a></p>
+<pre id="srctext"></pre>
+</section>
+</div>
+
+<article id="basic" class="basic">
+<p class="kick">Modo básico · o filme inteiro em texto (sem JavaScript, sem GPU)</p>
+<h1>llm.store · a loja para .llm</h1>
+<p class="lede">60,5 s · 9:16 · pt-BR (EN no botão). Vozes: wætz e Asimov (vozes sintéticas Kokoro pt-BR). Também em <a href="../llm-store-en/">English</a> · <a href="../llm-store-es/">Español</a>.</p>
+<ol class="chapters">
+<li><p><b>wætz:</b> llm.store: a loja para .llm.</p><p class="pic">Uma prateleira desenhada numa só linha; cinco pacotes, o do meio em ouro: .llm. æææ:///llm.store &gt;_</p></li>
+<li><p><b>Asimov:</b> Um .llm é um pacote: um ZIP com seu manifest.json. Inteligência portátil.</p><p class="pic">Um pacote com zíper: .llm = ZIP. Sua árvore (OSW Package Spec v0.2, proposta): manifest.json · prompts/ · models/ · recipes/ · evals/ · assets/ · receipts/.</p></li>
+<li><p><b>wætz:</b> Sua autoridade não viaja: a raiz fica num .æ, com a pessoa.</p><p class="pic">.æ · root.json: &quot;schema&quot;: &quot;osw.ae/0.2&quot;, &quot;principal&quot;: {&quot;ref&quot;: …} (referência de identidade, nunca uma credencial), &quot;grants_authority&quot;: false. A pessoa numa linha e um cadeado: HUMAN://ROOT. Inteligência portátil, autoridade intransferível.</p></li>
+<li><p><b>Asimov:</b> Imagine na prateleira da llm.store: cada arquivo declarado, cada um com seu SHA-256.</p><p class="pic">O pacote de ouro sobe da prateleira. files[]: path · bytes · media_type · sha256 (nenhum hash é impresso). Carimbo: POTENCIAL · NÃO CONECTADO. Hoje a prateleira do LAB lista modelos, não pacotes .llm.</p></li>
+<li><p><b>wætz:</b> Ele viaja até a sua própria máquina. Abrir nunca executa nada.</p><p class="pic">O pacote viaja por uma linha de ouro até um laptop desenhado em linha. OPEN · INSPECT · VERIFY, e depois APROVAÇÃO HUMANA. Abrir nunca executa um modelo nem uma receita (SPEC §2, §4).</p></li>
+<li><p><b>Asimov:</b> Hoje o LAB já roda modelos abertos pequenos no seu navegador com WebGPU, ou no seu nó Ollama.</p><p class="pic">Captura real do LAB da llm.store a 390 px (31 dez 2026, interface em inglês): a página inicial e depois «02 · RUN IN YOUR BROWSER» (WebLLM, Qwen3 0.6B). LAB · DEMO, não produção. O navegador da captura não tinha GPU: nenhum modelo foi carregado.</p></li>
+<li><p><b>wætz:</b> Toda execução grava um recibo SHA-256, encadeado ao anterior. Os prompts ficam como hash.</p><p class="pic">Captura real de «05 · RECEIPTS»: três recibos walk.step escritos pelo guia, cada um encadeado prev → sha256. GENESIS → #0 → #1 → #2. Só no navegador.</p></li>
+<li><p><b>Asimov:</b> Nada de chaves, nada de aluguel de nuvem. A inferência na nuvem não está conectada, de propósito.</p><p class="pic">Captura real de «01 · CATALOG» (ao vivo pela API pública da OpenRouter, sem chave). Carimbo: NUVEM: NÃO CONECTADA. Sem chaves · $0 de nuvem.</p></li>
+<li><p><b>wætz:</b> O kit de referência confere: vinte e seis testes passam. Ainda é uma proposta, não um padrão implantado.</p><p class="pic">Um terminal: $ python tests/test_acceptance.py → Ran 26 tests → OK (medido em 31 dez 2026, osw-package commit b9a3d66). Carimbo: PROPOSTA · NÃO É UM PADRÃO. Inspecionar nunca executa · importar não dá autoridade.</p></li>
+<li><p><b>Asimov:</b> O potencial: da prateleira à sua máquina, fixado e verificável. A inteligência viaja; a autoridade nunca sai de HUMAN://ROOT.</p><p class="pic">Carimbo: POTENCIAL. A prateleira, uma linha de ouro até a sua máquina: fixado · verificável. A pessoa com o cadeado: HUMAN://ROOT.</p></li>
+<li><p><b>wætz:</b> Evidência não é autoridade. Você decide.</p><p class="pic">Fundo preto, um selo em linha dourada, &gt;_æ. Evidência ≠ Autoridade · #llmstore · #opensourceware.</p></li>
+<li><p class="pic">æ dude: o æ traçado numa linha, depois o neon. Depois o cartão Biblia del Oso com o emblema L:// do Instituto Luterano Latinoamericano, como marcas separadas.</p><p><b>#llmstore</b> · LUTHERAN INSTITUTE · <i>æ://motion_pictures</i></p></li>
+</ol>
+<details>
+<summary>English</summary>
+<p>llm.store: the store for .llm. A .llm is a package: a ZIP with its manifest.json. Portable intelligence. Its authority does not travel: the root stays in a .æ, with the human. Picture it on the shelf at llm.store: every file declared, each with its SHA-256. It travels to your own machine. Opening it never runs anything. Today the LAB already runs small open models in your browser with WebGPU, or on your own Ollama node. Every run writes a SHA-256 receipt, chained to the one before. Prompts are kept as hashes. No keys, no cloud rent. Cloud inference is not wired, on purpose. The reference kit checks it: twenty-six acceptance tests pass. Still a proposal, not a deployed standard. The potential: shelf to machine, pinned and verifiable. Intelligence travels; authority never leaves HUMAN://ROOT. Evidence is not authority. You decide. (Tradução para o português e o inglês feita por Hark, pendente de revisão de Yael.)</p>
+</details>
+<h2>Fontes</h2>
+<ul class="credits">
+<li><a href="https://github.com/LutheranInstitute/osw-package/blob/b9a3d661fbd07575735d1b3c71c17c5559c8dc8b/SPEC.md">LutheranInstitute/<wbr>osw-package · SPEC.md v0.2 (proposed)</a>: .llm / .æ, files[] + sha256, «Opening never runs a model or recipe», lifecycle, «llm.store, æ.store: resolution to pinned, verifiable artifacts» (§6). Commit b9a3d66.</li>
+<li><a href="https://github.com/LutheranInstitute/osw-package/blob/b9a3d661fbd07575735d1b3c71c17c5559c8dc8b/README.md">osw-package · README.md</a>: «Portable intelligence, non-transferable authority. Proposed normalization, not a deployed standard.» · tests/test_acceptance.py: 26 tests, run by Hark on 2026-12-31 → OK.</li>
+<li><a href="https://lutheraninstitute.github.io/aeee-lab/lab/llm-store/">llm.store · LAB (lutheraninstitute.github.io/<wbr>aeee-lab/<wbr>lab/<wbr>llm-store/)</a>: llm.store and www.llm.store redirect here. Captured at 390 px on 2026-12-31 (20:47 CST). README + llms.txt: live OpenRouter catalog (snapshot fallback), WebLLM on WebGPU (default Qwen3-0.6B), optional Ollama node, ae.receipt/0.1 SHA-256 chain, cloud inference not wired on purpose, no prices or payments.</li>
+</ul>
+<h2>Créditos e licenças</h2>
+<ul class="credits">
+<li>Yael Méndez (principal): story approved; cut not approved · <code>approved_by_principal: false</code> — Evidence ≠ Authority.</li>
+<li>Voices / voces / vozes: Kokoro-82M v1.0 (hexgrad, Apache-2.0) pm_alex +2 st / pf_dora −1.5 st, pt-BR, via kokoro-onnx · synthetic, CPU, no cloning.</li>
+<li>Build: Hark (agent) for Yael Méndez · Canvas 2D + WebAudio · $0. Tradução para o português e o inglês feita por Hark, pendente de revisão de Yael.</li>
+<li>Content CC BY 4.0 · Code (film.js, film.css, index.html) GPL-3.0-or-later.</li>
+<li>æ dude (neon) © Yael Méndez · Lutheran Institute (CC BY 4.0). Biblia del Oso card with L:// · Instituto Luterano Latinoamericano.</li>
+<li>LAB footage: llm.store LAB page (design Yael Méndez; Asimov 1 sprites © Menlo Research, CERN-OHL-S-2.0), captured by Hark with Playwright.</li>
+<li>Fonts (SIL OFL 1.1): EB Garamond, JetBrains Mono · <a href="assets/fonts/OFL-EBGaramond.txt">OFL EB Garamond</a> · <a href="assets/fonts/OFL-JetBrainsMono.txt">OFL JetBrains Mono</a>.</li>
+<li>Music synthesized in the browser (WebAudio); voice track assets/voz.m4a. Works offline: every file is in this folder, no CDN.</li>
+</ul>
+</article>
+</main>
+</body>
+</html>
