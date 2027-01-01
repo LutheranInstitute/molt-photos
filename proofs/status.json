@@ -4,7 +4,7 @@
  "manifest_sha256": "sha256 of manifest.json without approved_by_principal/approval/approved_by/approved_at, sorted keys, compact JSON",
  "counts": {
   "paso": 8,
-  "espera": 18,
+  "espera": 21,
   "fallo": 0,
   "exenta": 7
  },
@@ -169,6 +169,54 @@
    "sealed_by_paegr": false,
    "grandfathered": true,
    "manifest_sha256": "2cf6043533c05e0240e88a6d7590b34548ae9b7fce27c2e08d69b022f4324c80"
+  },
+  {
+   "id": "ae-store-es",
+   "title": "æ.store · agency://intention",
+   "page": "films/ae-store-es/",
+   "state": "espera",
+   "checks": {
+    "passed": 11,
+    "total": 11
+   },
+   "exempt": [],
+   "failures": [],
+   "approved_by_principal": false,
+   "sealed_by_paegr": false,
+   "grandfathered": false,
+   "manifest_sha256": "745458e7aec7482865f7238fb9950077fe74b9334f3f9f5944b4d82e6f8706ef"
+  },
+  {
+   "id": "ae-store-en",
+   "title": "æ.store · agency://intention",
+   "page": "films/ae-store-en/",
+   "state": "espera",
+   "checks": {
+    "passed": 11,
+    "total": 11
+   },
+   "exempt": [],
+   "failures": [],
+   "approved_by_principal": false,
+   "sealed_by_paegr": false,
+   "grandfathered": false,
+   "manifest_sha256": "ed00bff31d50424b2b2e4e9fa3bde33e72f33406598574827a48b4353413caa6"
+  },
+  {
+   "id": "ae-store-pt",
+   "title": "æ.store · agency://intention",
+   "page": "films/ae-store-pt/",
+   "state": "espera",
+   "checks": {
+    "passed": 11,
+    "total": 11
+   },
+   "exempt": [],
+   "failures": [],
+   "approved_by_principal": false,
+   "sealed_by_paegr": false,
+   "grandfathered": false,
+   "manifest_sha256": "cd831489df8f4d9a01775ed41a69b6cf40f5de837747c701480bee61e65a1436"
   },
   {
    "id": "llm-store-es",

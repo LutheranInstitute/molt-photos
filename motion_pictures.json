@@ -142,6 +142,72 @@
    "license_note": "según README del Space CommandPrompt/ae; licencia de los videos pendiente de confirmar con Yael"
   },
   {
+   "slug": "ae-store-es",
+   "address": "æ://motion_pictures/ae-store-es",
+   "kind": "live-html",
+   "title": "æ.store · agency://intention",
+   "subtitle": "Toda acción empieza con una intención humana. Los agentes proponen y asisten; el paquete .æ preserva la raíz (root.json); terminas con algo que puedes comprobar, conservar y enseñar. Compañera de llm.store. La captura del inspector de æ.store es real; un estante de paquetes .æ es potencial (sin conectar).",
+   "duration": 60.5,
+   "language": "es-419",
+   "cast": [
+    "wætz",
+    "Asimov"
+   ],
+   "manifest": "films/ae-store-es/manifest.json",
+   "page": "films/ae-store-es/",
+   "cast_note": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca-latam es-419 · HTML vivo",
+   "poster": "films/ae-store-es/poster.jpg",
+   "sha256": "4b5e2d0b3feeaf55c2dab878ddfb4884960252dde83474fc23143c004bec9e42",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0",
+   "offline": true,
+   "series": "æ.store"
+  },
+  {
+   "slug": "ae-store-en",
+   "address": "æ://motion_pictures/ae-store-en",
+   "kind": "live-html",
+   "title": "æ.store · agency://intention",
+   "subtitle": "Every action starts with a human intention. Agents propose and assist; the .æ package preserves the root (root.json); you end with something you can check, keep and teach. Companion to llm.store. Phone footage of the æ.store inspector is real; a shelf of .æ packages is potential (not wired).",
+   "duration": 60.5,
+   "language": "en",
+   "cast": [
+    "wætz",
+    "Asimov"
+   ],
+   "manifest": "films/ae-store-en/manifest.json",
+   "page": "films/ae-store-en/",
+   "cast_note": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca · HTML vivo",
+   "poster": "films/ae-store-en/poster.jpg",
+   "sha256": "3d4c7b1b586098bed3e74cb7bcc0a007c45909303e09b67a01f8712b1dbe32fb",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0",
+   "offline": true,
+   "series": "æ.store"
+  },
+  {
+   "slug": "ae-store-pt",
+   "address": "æ://motion_pictures/ae-store-pt",
+   "kind": "live-html",
+   "title": "æ.store · agency://intention",
+   "subtitle": "Toda ação começa com uma intenção humana. Os agentes propõem e auxiliam; o pacote .æ preserva a raiz (root.json); você termina com algo que pode comprovar, guardar e ensinar. Companheiro de llm.store. A captura do inspetor da æ.store é real; uma prateleira de pacotes .æ é potencial (não conectada).",
+   "duration": 60.5,
+   "language": "pt-BR",
+   "cast": [
+    "wætz",
+    "Asimov"
+   ],
+   "manifest": "films/ae-store-pt/manifest.json",
+   "page": "films/ae-store-pt/",
+   "cast_note": "wætz (pm_alex +2.0 st) y Asimov (pf_dora −1.5 st) · Kokoro-82M v1.0 · HTML vivo",
+   "poster": "films/ae-store-pt/poster.jpg",
+   "sha256": "c0c87b03b779d6bb370020153181626a90302f38963e896f25824ca2c30d7172",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0",
+   "offline": true,
+   "series": "æ.store"
+  },
+  {
    "slug": "llm-store-es",
    "address": "æ://motion_pictures/llm-store-es",
    "kind": "live-html",
