@@ -1,0 +1,210 @@
+{
+ "slug": "ae-store-es",
+ "language": "es-419",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 0.35,
+   "vo_seconds": 3.519,
+   "cue": [
+    0.3,
+    3.98
+   ],
+   "text": {
+    "en": "agency://intention: every action starts with a human intention.",
+    "es": "agency://intention: toda acción empieza con una intención humana.",
+    "pt": "agency://intention: toda ação começa com uma intenção humana."
+   },
+   "tts_input": "éiyensi, intenshon. Toda acción empieza con una intención humana."
+  },
+  {
+   "n": 2,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 4.058,
+   "vo_seconds": 2.762,
+   "cue": [
+    3.96,
+    6.93
+   ],
+   "text": {
+    "en": "You bring the intention. Agents propose and assist.",
+    "es": "Tú traes la intención. Los agentes proponen y asisten.",
+    "pt": "Você traz a intenção. Os agentes propõem e auxiliam."
+   },
+   "tts_input": "Tú traes la intención. Los agentes proponen y asisten."
+  },
+  {
+   "n": 3,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 7.01,
+   "vo_seconds": 4.461,
+   "cue": [
+    6.91,
+    11.58
+   ],
+   "text": {
+    "en": "The root is kept in a .æ: a ZIP package whose root file is root.json.",
+    "es": "La raíz se guarda en un .æ: un paquete ZIP cuyo archivo raíz es root.json.",
+    "pt": "A raiz fica num .æ: um pacote ZIP cujo arquivo raiz é root.json."
+   },
+   "tts_input": "La raíz se guarda en un punto a e. Un paquete sip, cuyo archivo raíz es rut punto yéison."
+  },
+  {
+   "n": 4,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 11.661,
+   "vo_seconds": 4.096,
+   "cue": [
+    11.56,
+    15.87
+   ],
+   "text": {
+    "en": "It names the human by reference, never a credential, and grants no authority.",
+    "es": "Nombra a la persona por referencia, nunca con una credencial, y no otorga autoridad.",
+    "pt": "Ele nomeia a pessoa por referência, nunca por credencial, e não concede autoridade."
+   },
+   "tts_input": "Nombra a la persona por referencia, nunca con una credencial, y no otorga autoridad."
+  },
+  {
+   "n": 5,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 15.948,
+   "vo_seconds": 4.049,
+   "cue": [
+    15.85,
+    20.11
+   ],
+   "text": {
+    "en": "On a phone, the æ.store inspector opens the sample: the digests match.",
+    "es": "En el teléfono, el inspector de æ.store abre el ejemplo: los digests coinciden.",
+    "pt": "No celular, o inspetor da æ.store abre o exemplo: os digests conferem."
+   },
+   "tts_input": "En el teléfono, el inspector de a e punto estór abre el ejemplo. Los dáiyests coinciden."
+  },
+  {
+   "n": 6,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 20.187,
+   "vo_seconds": 4.939,
+   "cue": [
+    20.09,
+    25.24
+   ],
+   "text": {
+    "en": "A broken package stops at HOLD. Read-only: nothing is uploaded, nothing runs.",
+    "es": "Un paquete roto se detiene en HOLD. Solo lectura: nada se sube, nada se ejecuta.",
+    "pt": "Um pacote quebrado para em HOLD. Só leitura: nada é enviado, nada é executado."
+   },
+   "tts_input": "Un paquete roto se detiene en jold. Solo lectura. Nada se sube, nada se ejecuta."
+  },
+  {
+   "n": 7,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 25.315,
+   "vo_seconds": 3.83,
+   "cue": [
+    25.21,
+    29.26
+   ],
+   "text": {
+    "en": "Download the sample, open it again: the same SHA-256.",
+    "es": "Descarga el ejemplo, ábrelo de nuevo: el mismo SHA-256.",
+    "pt": "Baixe o exemplo, abra de novo: o mesmo SHA-256."
+   },
+   "tts_input": "Descarga el ejemplo, ábrelo de nuevo. El mismo sha dos cincuenta y seis."
+  },
+  {
+   "n": 8,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 29.335,
+   "vo_seconds": 5.598,
+   "cue": [
+    29.23,
+    35.04
+   ],
+   "text": {
+    "en": "The reference kit agrees: twenty-six tests pass. A proposal, not a deployed standard.",
+    "es": "El kit de referencia coincide: pasan veintiséis pruebas. Es una propuesta, no un estándar desplegado.",
+    "pt": "O kit de referência confere: vinte e seis testes passam. É uma proposta, não um padrão implantado."
+   },
+   "tts_input": "El kit de referencia coincide. Pasan veintiséis pruebas. Es una propuesta, no un estándar desplegado."
+  },
+  {
+   "n": 9,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 35.123,
+   "vo_seconds": 4.119,
+   "cue": [
+    35.02,
+    39.35
+   ],
+   "text": {
+    "en": "A shelf of .æ packages at æ.store is potential. Not wired yet.",
+    "es": "Un estante de paquetes .æ en æ.store es potencial, aún sin conectar.",
+    "pt": "Uma prateleira de pacotes .æ na æ.store é potencial. Ainda não conectada."
+   },
+   "tts_input": "Un estante de paquetes punto a e, en a e punto estór, es potencial, aún sin conectar."
+  },
+  {
+   "n": 10,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 39.432,
+   "vo_seconds": 5.903,
+   "cue": [
+    39.33,
+    45.45
+   ],
+   "text": {
+    "en": "llm.store carries intelligence. æ.store keeps the root. Two stores. One human.",
+    "es": "llm.store transporta inteligencia. æ.store conserva la raíz. Dos tiendas. Un ser humano.",
+    "pt": "A llm.store transporta inteligência. A æ.store guarda a raiz. Duas lojas. Um ser humano."
+   },
+   "tts_input": "éle éle éme punto estór transporta inteligencia. a e punto estór conserva la raíz. Dos tiendas. Un ser humano."
+  },
+  {
+   "n": 11,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 45.525,
+   "vo_seconds": 4.274,
+   "cue": [
+    45.42,
+    49.91
+   ],
+   "text": {
+    "en": "You start with an intention and end with something you can check, keep and teach.",
+    "es": "Empezás con una intención y terminás con algo que podés comprobar, conservar y enseñar.",
+    "pt": "Você começa com uma intenção e termina com algo que pode comprovar, guardar e ensinar."
+   },
+   "tts_input": "Empezás con una intención, y terminás con algo que podés comprobar, conservar y enseñar."
+  },
+  {
+   "n": 12,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 49.989,
+   "vo_seconds": 3.511,
+   "cue": [
+    49.89,
+    53.8
+   ],
+   "text": {
+    "en": "Authority never leaves HUMAN://ROOT. Evidence is not authority.",
+    "es": "La autoridad nunca sale de HUMAN://ROOT. Evidencia no es autoridad.",
+    "pt": "A autoridade nunca sai de HUMAN://ROOT. Evidência não é autoridade."
+   },
+   "tts_input": "La autoridad nunca sale de jiúman rut. Evidencia, no es autoridad."
+  }
+ ]
+}
