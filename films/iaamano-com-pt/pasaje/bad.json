@@ -1,0 +1,19 @@
+{
+  "file": "pasaje-1.æ",
+  "valid": false,
+  "signature": "absent",
+  "human_approval": "not given (inspection never approves)",
+  "errors": [
+    "files[].bytes must be a non-negative integer: policy/publication.md",
+    "byte length mismatch: policy/publication.md"
+  ],
+  "warnings": [],
+  "executed": false,
+  "archive_sha256": "d69c3262acb8fa7f99f1511f8afec936e89484bfa3a13b67b6a46deca6ab9401",
+  "detected": "zip",
+  "format": ".æ",
+  "id": "ae://iaamano/pasaje-1",
+  "kind": "project",
+  "version": "0.2.0",
+  "authority_granted": "none"
+}

@@ -1,0 +1,441 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "kind": "live-html",
+ "slug": "iaamano-com-pt",
+ "address": "æ://motion_pictures/iaamano-com-pt",
+ "public_view": "https://lutheraninstitute.github.io/molt-photos/films/iaamano-com-pt/",
+ "public_view_note": "molt.photos does not point to the sala yet (DNS not set); the public view is GitHub Pages.",
+ "title": "iaamano.com · IA a Mano",
+ "subtitle": "O filme da porta iaamano.com: aprender computação à mão, uma dificuldade de cada vez. Práticas de 15 minutos, nunca do zero, e toda aula termina com a sua própria cópia, um teste e algo que você pode ensinar. Passagem 1 real (\"30\" → 30) e captura real do Space da oficina; um site próprio em iaamano.com é potencial.",
+ "duration": 60.5,
+ "language": "pt-BR",
+ "languages_live": [
+  "pt",
+  "en"
+ ],
+ "series": {
+  "name": "doors · iaamano.com",
+  "versions": {
+   "es": "iaamano-com-es",
+   "en": "iaamano-com-en",
+   "pt": "iaamano-com-pt"
+  },
+  "after": [
+   "llm-store-*",
+   "ae-store-*"
+  ],
+  "not_to_confuse_with": "iaamano-es (class film, 2026-12-28)"
+ },
+ "tags": [
+  "#IAaMano",
+  "#opensourceware"
+ ],
+ "live": {
+  "page": "index.html",
+  "code": [
+   "film.js",
+   "film.css"
+  ],
+  "clock": "deterministic, T = 60.5 s; frame(t) draws any moment from t",
+  "prng": "mulberry32 (seed 42)",
+  "basic_mode": "full text in the HTML, visible without JavaScript or GPU",
+  "reduced_motion": "prefers-reduced-motion: lines appear whole, no autoplay",
+  "audio": "WebAudio score + assets/voz.m4a (wætz and Asimov, aligned to t = 0), off until the viewer taps ♪",
+  "source": "{ } button shows and downloads the page's own code"
+ },
+ "offline": true,
+ "files": {
+  "assets/ae-dude-neon.png": "e525a606b45a10446bcf7ff249eb67d1d1cfa096a35462d1730679ba2a021b2d",
+  "assets/cap-bad.jpg": "7b7b7100555718ea0533ac9c9eed1978f98c32f855d119ce634b74dca1f235d1",
+  "assets/cap-copy.jpg": "694e9bb19d9a6433bb4214d1a4450385cc9b20d3f5a969e307791226962b4c8c",
+  "assets/cap-ok.jpg": "1cf28c110e7de8d648026670fac8dd4fa155778427bc4898d45060835ac81c8a",
+  "assets/fonts/EBGaramond-Italic.woff2": "1d0ad0cc60ce1002c50b5d8f2ac6a269d664f7b97955cdfa2953448b4aa8ea0a",
+  "assets/fonts/EBGaramond-Regular.woff2": "a10877b2c1d5409f7e284763343fb1cb7d235e6985ff4e75954c8a88b02c53b4",
+  "assets/fonts/JetBrainsMono.woff2": "38b8113dbcf42e705b243e5df6f3becf7633e7459a1b620fe04ca05bf1d8f9fe",
+  "assets/fonts/OFL-EBGaramond.txt": "0985066662eb755ed3683ae5482a81a9195b49ce3f7e165cc2388b3dbece7dd7",
+  "assets/fonts/OFL-JetBrainsMono.txt": "07a0dae55c50dda2ddf676dd5104fbbe8548d7be4dc8e97feb4aac05aee4b4a0",
+  "assets/icon.svg": "c053fd8caf0a6c1198882489cdac5606ecc4d00261834748b991769d51f55fc6",
+  "assets/oso-card.jpg": "d397b2a47ef6020f2e2eedbff6c9b5f0567b5fe38ecca8382fe643b0e022a8fd",
+  "assets/voz.m4a": "191ee7aeed39e993a1eb9e413b27dbca5ec69a76721c37dd1b1039665495819b",
+  "captions.en.vtt": "d7b57fc662f82f57ec8bcf4ac1614243402a34de30d57c691ce3457cf97a3123",
+  "captions.es.vtt": "1d3b10ab5e9a200092839bd758c962bda53c6df648598d11201d64cb7fb562c7",
+  "captions.pt.vtt": "9dc222a01815a2abc948c26c8a6c7ee6b5c1faaf28f2d74e0a4ae95938c50d0d",
+  "film.css": "f9ee1cdd2bf809034f022ce61b8e50eb1e9a5050ade6c8bfa5bc08a731c3054b",
+  "film.js": "d13c81cd752db9dd165ed06a0380017aee68f734b4bc5f9c73dcd788f77a2666",
+  "index.html": "a64560a106cdc64248b2a4f570a0603cb74d17c7de422285267e37717913fcd4",
+  "pasaje/bad.json": "1140da989e414bceb2a804d1e253811e548f4d454ca791b581418aeebb872ed6",
+  "pasaje/ok.json": "e9395443dc0c570c866c7c251206ba77538889af756baf3926b1db8b435e536f",
+  "pasaje/pasaje-1-ok.æ": "9dbf8516ddae77da84fe17a0e4a221d023bb27b662631c71967d9c0cf67b5836",
+  "pasaje/pasaje-1.æ": "d69c3262acb8fa7f99f1511f8afec936e89484bfa3a13b67b6a46deca6ab9401",
+  "poster.jpg": "046ff7b08280cac529dccff5a3d18e0e62ad5383f158e5804017493a4fd7f96f",
+  "poster.png": "68e7d0902f9fbb4b15bd7c31b35f933cf60c65837bb00d2901c5ab6e9efe7b30",
+  "script.json": "82e019c5a8444987b7e903536206cac52f4dea01c14148fbd77ae011b7f0ffe8",
+  "video.mp4": "6ef213361380da032b84e40e0de3878d5f4f084d9e363a11922e5435299efc11"
+ },
+ "video": {
+  "file": "video.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "bytes": 2934297,
+  "container": "mp4/h264+aac",
+  "loudness_lufs": -16.1,
+  "rendered": "Playwright headless: frame(i/30) for i = 0…1814 → PNG → x264 2-pass (tools/encode.sh); audio OfflineAudioContext 48 kHz × 0.8 + voices → +5.4 dB + alimiter 0.84 → -16.1 LUFS (ebur128 of this MP4)"
+ },
+ "poster": "poster.jpg",
+ "poster_png": "poster.png",
+ "poster_from": "frame(3.2)",
+ "captions": {
+  "en": "captions.en.vtt",
+  "es": "captions.es.vtt",
+  "pt": "captions.pt.vtt"
+ },
+ "script_file": "script.json",
+ "script": [
+  {
+   "n": 1,
+   "speaker": "waetz",
+   "voice": "pm_alex +2.0 st",
+   "start": 0.35,
+   "vo_seconds": 3.733,
+   "cue": [
+    0.3,
+    4.65
+   ],
+   "text": {
+    "en": "IA a Mano: learning computing by hand, one difficulty at a time.",
+    "es": "IA a Mano: aprender computación a mano, una dificultad a la vez.",
+    "pt": "IA a Mano: aprender computação à mão, uma dificuldade de cada vez."
+   },
+   "tts_input": "I, a. A mano. Aprender computação à mão, uma dificuldade de cada vez."
+  },
+  {
+   "n": 2,
+   "speaker": "asimov",
+   "voice": "pf_dora −1.5 st",
+   "start": 4.732,
+   "vo_seconds": 4.288,
+   "cue": [
+    4.63,
+    9.59
+   ],
+   "text": {
+    "en": "Fifteen-minute practices, for ages 3 to 103, in Spanish, English and Portuguese.",
+    "es": "Prácticas de quince minutos, de 3 a 103 años, en español, inglés y portugués.",
+    "pt": "Práticas de quinze minutos, de 3 a 103 anos, em espanhol, inglês e português."
+   },
+   "tts_input": "Práticas de quinze minutos, de três a cento e três anos, em espanhol, inglês e português."
+  },
+  {
+   "n": 3,
+   "speaker": "waetz",
+   "voice": "pm_alex +2.0 st",
+   "start": 9.668,
+   "vo_seconds": 3.675,
+   "cue": [
+    9.57,
+    13.91
+   ],
+   "text": {
+    "en": "Never start from zero: duplicate a Space on Hugging Face, fork on GitHub.",
+    "es": "Nunca empezás de cero: duplicá un Space en Hugging Face, forkeá en GitHub.",
+    "pt": "Nunca comece do zero: duplique um Space no Hugging Face, faça fork no GitHub."
+   },
+   "tts_input": "Nunca comece do zero. Duplique um spêis no râguin fêis. Faça fórk no guít râb."
+  },
+  {
+   "n": 4,
+   "speaker": "asimov",
+   "voice": "pf_dora −1.5 st",
+   "start": 13.992,
+   "vo_seconds": 3.896,
+   "cue": [
+    13.89,
+    18.46
+   ],
+   "text": {
+    "en": "Talk with a model about one small change. Inspect before you run.",
+    "es": "Conversá con un modelo sobre un cambio pequeño. Inspeccioná antes de ejecutar.",
+    "pt": "Converse com um modelo sobre uma pequena mudança. Inspecione antes de executar."
+   },
+   "tts_input": "Converse com um modelo sobre uma pequena mudança. Inspecione antes de executar."
+  },
+  {
+   "n": 5,
+   "speaker": "waetz",
+   "voice": "pm_alex +2.0 st",
+   "start": 18.537,
+   "vo_seconds": 4.373,
+   "cue": [
+    18.44,
+    23.48
+   ],
+   "text": {
+    "en": "Passage one: in root.json, bytes says \"30\", in quotes. The validator: not valid.",
+    "es": "Pasaje uno: en root.json, bytes dice \"30\", entre comillas. El validador: no es válido.",
+    "pt": "Passagem um: no root.json, bytes diz \"30\", entre aspas. O validador: inválido."
+   },
+   "tts_input": "Passagem um. No rut ponto djêison, báits diz trinta, entre aspas. O validador: inválido."
+  },
+  {
+   "n": 6,
+   "speaker": "asimov",
+   "voice": "pf_dora −1.5 st",
+   "start": 23.559,
+   "vo_seconds": 2.496,
+   "cue": [
+    23.46,
+    26.62
+   ],
+   "text": {
+    "en": "Change it to 30, a number. Run it again: valid, true.",
+    "es": "Cámbialo a 30, un número. Vuelve a correrlo: valid, true.",
+    "pt": "Troque por 30, um número. Rode de novo: valid, true."
+   },
+   "tts_input": "Troque por trinta, um número. Rode de novo. Válid, tru."
+  },
+  {
+   "n": 7,
+   "speaker": "waetz",
+   "voice": "pm_alex +2.0 st",
+   "start": 26.704,
+   "vo_seconds": 3.761,
+   "cue": [
+    26.6,
+    31.03
+   ],
+   "text": {
+    "en": "On a phone, the workshop Space agrees: HOLD, then the digests match.",
+    "es": "En el teléfono, el Space del taller coincide: HOLD, y luego los digests coinciden.",
+    "pt": "No celular, o Space da oficina confirma: HOLD, depois os digests conferem."
+   },
+   "tts_input": "No celular, o spêis da oficina confirma. Rôld, depois os dáidjests conferem."
+  },
+  {
+   "n": 8,
+   "speaker": "asimov",
+   "voice": "pf_dora −1.5 st",
+   "start": 31.114,
+   "vo_seconds": 4.41,
+   "cue": [
+    31.01,
+    36.09
+   ],
+   "text": {
+    "en": "The validator's own kit: twenty-six tests pass. Passing grants no authority to publish.",
+    "es": "El kit del validador: pasan veintiséis pruebas. Pasar no da autoridad para publicar.",
+    "pt": "O kit do validador: vinte e seis testes passam. Passar não dá autoridade para publicar."
+   },
+   "tts_input": "O kit do validador. Vinte e seis testes passam. Passar não dá autoridade para publicar."
+  },
+  {
+   "n": 9,
+   "speaker": "waetz",
+   "voice": "pm_alex +2.0 st",
+   "start": 36.172,
+   "vo_seconds": 3.989,
+   "cue": [
+    36.07,
+    40.73
+   ],
+   "text": {
+    "en": "Every class ends with your own copy, a test, and something you can teach.",
+    "es": "Cada clase termina con tu propia copia, una prueba y algo que puedes enseñar.",
+    "pt": "Toda aula termina com a sua própria cópia, um teste e algo que você pode ensinar."
+   },
+   "tts_input": "Toda aula termina com a sua própria cópia, um teste, e algo que você pode ensinar."
+  },
+  {
+   "n": 10,
+   "speaker": "asimov",
+   "voice": "pf_dora −1.5 st",
+   "start": 40.81,
+   "vo_seconds": 4.16,
+   "cue": [
+    40.71,
+    45.54
+   ],
+   "text": {
+    "en": "Teach what you can already do alone. Teach them early what we learned late.",
+    "es": "Enseñá lo que ya podés hacer solo. Enseñar temprano lo que aprendimos tarde.",
+    "pt": "Ensine o que você já consegue fazer sozinho. Ensinar cedo o que aprendemos tarde."
+   },
+   "tts_input": "Ensine o que você já consegue fazer sozinho. Ensinar cedo, o que aprendemos tarde."
+  },
+  {
+   "n": 11,
+   "speaker": "waetz",
+   "voice": "pm_alex +2.0 st",
+   "start": 45.618,
+   "vo_seconds": 4.103,
+   "cue": [
+    45.52,
+    50.29
+   ],
+   "text": {
+    "en": "The door iaamano.com opens Yael's home page today. A site of its own is potential.",
+    "es": "La puerta iaamano.com abre hoy la portada de Yael. Un sitio propio es potencial.",
+    "pt": "A porta iaamano.com abre hoje a página de Yael. Um site próprio é potencial."
+   },
+   "tts_input": "A porta, i a a mano ponto com, abre hoje a página de Yael. Um site próprio é potencial."
+  },
+  {
+   "n": 12,
+   "speaker": "asimov",
+   "voice": "pf_dora −1.5 st",
+   "start": 50.37,
+   "vo_seconds": 3.13,
+   "cue": [
+    50.27,
+    53.8
+   ],
+   "text": {
+    "en": "The work travels, not the permission. Evidence is not authority.",
+    "es": "Viaja el trabajo, no el permiso. Evidencia no es autoridad.",
+    "pt": "Viaja o trabalho, não a permissão. Evidência não é autoridade."
+   },
+   "tts_input": "Viaja o trabalho, não a permissão. Evidência não é autoridade."
+  }
+ ],
+ "cast": [
+  {
+   "name": "wætz",
+   "voice": "pm_alex +2.0 st",
+   "lines": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+   ]
+  },
+  {
+   "name": "Asimov",
+   "voice": "pf_dora −1.5 st",
+   "lines": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12
+   ]
+  }
+ ],
+ "voices": {
+  "pt": {
+   "engine": "Kokoro-82M v1.0 (hexgrad, Apache-2.0) via kokoro-onnx, int8 ONNX, lang pt-br, CPU",
+   "waetz": "pm_alex +2.0 st",
+   "asimov": "pf_dora −1.5 st",
+   "speed": 1.3,
+   "note": "tiny-voca has no pt-BR voice; Kokoro's built-in pt-BR speakers (pm_alex male, pf_dora female) are synthetic voices shipped with the open model, labelled synthetic. Hark cloned no one and recorded no one. Same semitone shifts as the Spanish cast."
+  }
+ },
+ "license": {
+  "film": "CC-BY-4.0",
+  "film_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "iaamano.com · IA a Mano · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+  "code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+  "fonts": "SIL OFL 1.1: EB Garamond, JetBrains Mono; notices in assets/fonts/",
+  "footage": "assets/cap-*.jpg: screenshots of the workshop Space (commandprompt-ae-package.static.hf.space), captured by Hark on 2027-01-01",
+  "pasaje": "pasaje/pasaje-1.æ: osw-package clases/pasaje-1 (MIT, per that repo); pasaje-1-ok.æ = the one-line fix by Hark; bad.json / ok.json = osw_pkg.py inspect reports",
+  "voices": "Kokoro-82M v1.0 (hexgrad, Apache-2.0) via kokoro-onnx, int8 ONNX, lang pt-br, CPU",
+  "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+  "emblem": "L:// · Instituto Luterano Latinoamericano (Biblia del Oso card)"
+ },
+ "credits": {
+  "direction": "Yael Méndez (principal; story and facts from Yael's brief of 2027-01-01, door series approved by Yael; cut not approved)",
+  "build": "Hark (agent), $0: Canvas 2D + WebAudio + CPU TTS, no GPU, no paid or cloud services",
+  "voices": "Kokoro-82M v1.0 (hexgrad, Apache-2.0) via kokoro-onnx, int8 ONNX, lang pt-br, CPU",
+  "translation": "EN and PT by Hark, pending Yael's review",
+  "ae_dude": "æ dude © Yael Méndez · Lutheran Institute (CC BY 4.0)",
+  "emblem": "L:// Instituto Luterano Latinoamericano (Biblia del Oso card)",
+  "fonts": "EB Garamond, JetBrains Mono (SIL OFL 1.1)",
+  "score": "synthesized in film.js (WebAudio)"
+ },
+ "sha256": "6ef213361380da032b84e40e0de3878d5f4f084d9e363a11922e5435299efc11",
+ "approved_by_principal": false,
+ "checks": {
+  "check_film": "PASS 1080x1920 · 30 fps · 60.5 s · 2.93 MB · -16.1 LUFS · not silent · VTT pt+en+es 13 cues each",
+  "contact_sheet": "no overflow; æ « » ≠ → ç ã õ ê á í ó ú render; workshop footage legible at 580 px; motion between frames",
+  "asr": "faster-whisper small (pt) reads the whole script; «IA a Mano» heard as «E há a mano», «103» as «100 e 3», «Space» as «peis», «HOLD» as «rode», «inspecione» as «espressione», «Yael» as «HELL» (also a stray word over the finale). First voicing «Í Á» was read as «E agudo» and re-voiced as «I, a»."
+ },
+ "receipt": {
+  "emoji": "📟",
+  "sources": [
+   {
+    "what": "Yael Méndez's 5-step manifesto «¿Cómo aprender computación en 2027?» (2026-12-28): duplicá un Space en Hugging Face, forkeá en GitHub, conversá con un modelo sobre un cambio pequeño, inspeccioná antes de ejecutar, enseñá lo que ya podés hacer solo; 15-minute practices, one difficulty at a time; ages 3 to 103; ES/EN/PT; workshop = commandprompt-ae-package.static.hf.space. Rule: every class ends with the learner's own copy, a test, and something the learner can teach. Purpose: «Teach them early what we learned late.» Principle: «viaja el trabajo, no el permiso». ES lines 3, 4 and 10 use the steps in Yael's voseo.",
+    "source": "Yael Méndez (principal), brief of 2027-01-01"
+   },
+   {
+    "what": "Passage 1: osw-package clases/pasaje-1 (pasaje-1.æ, root.json files[].bytes \"30\"). Guide: 0–3 observe, 3–10 practice (online / local / paper), 10–15 teach in pairs; «Al terminar, cada alumno tiene: una copia propia, una prueba que pasa y algo que puede enseñar»; «Nadie necesita abrir una cuenta ni publicar para aprender»; «Pasar la prueba no da autoridad para publicar».",
+    "url": "https://github.com/LutheranInstitute/osw-package/tree/b9a3d661fbd07575735d1b3c71c17c5559c8dc8b/clases/pasaje-1",
+    "commit": "b9a3d661fbd07575735d1b3c71c17c5559c8dc8b"
+   },
+   {
+    "what": "Run by Hark on a fresh clone (Python 3.12, stdlib), 2027-01-01 ~03:10 CST: `python3 osw_pkg.py inspect pasaje-1.æ` → exit 1, valid false, errors [«files[].bytes must be a non-negative integer: policy/publication.md», «byte length mismatch: policy/publication.md»], executed false, archive_sha256 d69c3262…ab9401. Unzip, change \"bytes\": \"30\" → 30, zip again → pasaje-1-ok.æ → exit 0, valid true, errors [], executed false, authority_granted none, archive_sha256 9dbf8516…7b5836. `python3 tests/test_acceptance.py` → «Ran 26 tests in 0.121s · OK». Both packages and both reports ship in pasaje/.",
+    "repo": "https://github.com/LutheranInstitute/osw-package",
+    "commit": "b9a3d661fbd07575735d1b3c71c17c5559c8dc8b",
+    "measured": "2027-01-01 (CST)"
+   },
+   {
+    "what": "Workshop Space (Hugging Face, CommandPrompt/ae-package), captured with Playwright Chromium headless, 390×844 @2x, mobile, on 2027-01-01T09:08+00:00 in EN, ES and PT: «Make your own copy / Haz tu propia copia / Faça sua própria cópia» (duplicate a Space, fork the reference repository); pasaje-1.æ → «HOLD · Invalid payload inventory entry», signature UNVERIFIED, human authority NONE · 0; pasaje-1-ok.æ → «Root and payload digests match; full schema/secret scan requires CLI», SHA-256 9dbf8516…7b5836. Status strings stay in English in every UI language. Read-only preview, not the full canonical validator.",
+    "url": "https://commandprompt-ae-package.static.hf.space/"
+   },
+   {
+    "what": "iaamano.com answers HTTP 301 → https://myaelmendez.github.io/?d=iaamano.com (Hostinger forward), Yael's home page «æ:/// · Human Sourceware», which links «IA a Mano ✍️ · Un pasaje a la vez» to the iaamano-es film. No dedicated iaamano.com site is claimed; «a site of its own» is drawn and stamped POTENTIAL.",
+    "checked": "2027-01-01 ~03:07 CST",
+    "url": "https://iaamano.com/"
+   },
+   {
+    "what": "æ dude neon (assets/ae-dude-neon.png), preceded by the æ traced in one line on canvas",
+    "credit": "æ dude · Yael Méndez · Lutheran Institute",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/LutheranInstitute/motion-pictures/tree/main/assets"
+   },
+   {
+    "what": "Biblia del Oso final card (assets/oso-card.jpg = tools/oso_card.py '#IAaMano': oso-marco.png + L:// black emblem)",
+    "credit": "Instituto Luterano Latinoamericano · Lutheran Institute",
+    "url": "https://github.com/LutheranInstitute/motion-pictures/blob/main/tools/oso_card.py"
+   },
+   {
+    "what": "music synthesized in WebAudio in film.js (Em–C–G–D pad, a bell per chapter, neon hum, final chord); the MP4 track is the same code through OfflineAudioContext ×0.8 + assets/voz.m4a",
+    "credit": "Hark for Yael Méndez",
+    "license": "CC BY 4.0 (sound) · GPL-3.0-or-later (code)"
+   }
+  ],
+  "license": {
+   "film": "CC-BY-4.0",
+   "film_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "iaamano.com · IA a Mano · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+   "code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+   "fonts": "SIL OFL 1.1: EB Garamond, JetBrains Mono; notices in assets/fonts/",
+   "footage": "assets/cap-*.jpg: screenshots of the workshop Space (commandprompt-ae-package.static.hf.space), captured by Hark on 2027-01-01",
+   "pasaje": "pasaje/pasaje-1.æ: osw-package clases/pasaje-1 (MIT, per that repo); pasaje-1-ok.æ = the one-line fix by Hark; bad.json / ok.json = osw_pkg.py inspect reports",
+   "voices": "Kokoro-82M v1.0 (hexgrad, Apache-2.0) via kokoro-onnx, int8 ONNX, lang pt-br, CPU",
+   "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+   "emblem": "L:// · Instituto Luterano Latinoamericano (Biblia del Oso card)"
+  },
+  "sha256": "6ef213361380da032b84e40e0de3878d5f4f084d9e363a11922e5435299efc11",
+  "sha256_of": "video.mp4",
+  "approved_by_principal": false,
+  "principal": "Yael Méndez",
+  "rules": [
+   "Evidence ≠ Authority: Yael approves the final cut.",
+   "Lo nuestro funciona con todos los sistemas OSW.",
+   "Potential is labelled potential; what is not live is stamped POTENTIAL."
+  ],
+  "created": "2027-01-01",
+  "built_by": "Hark (agent) for Yael Méndez"
+ },
+ "notes": {
+  "potential": "iaamano.com forwards to myaelmendez.github.io today; the film says so and stamps «a site of its own» POTENTIAL. Only the workshop Space (a read-only browser preview) and the local validator run are shown as real.",
+  "softened": "No student numbers, users or partners. The 26 tests are the osw-package acceptance gate, not a count of learners. «Inspect before you run» is shown with the validator (inspection never executes). «Teach them early what we learned late.» is kept in English on screen in every version (Yael's words); the spoken ES/PT lines are Hark's translations. «viaja el trabajo, no el permiso» stays in Spanish on screen. The Space's «Duplicate æ.store» link is shown as captured. pasaje-1.æ's second error (byte length mismatch) follows from the same one-line difficulty and is not narrated.",
+  "translations": "Script written by Hark from Yael's brief. ES is es-419 (tú), except lines 3, 4 and 10, which use Yael's own five steps in voseo. EN and PT texts are Hark's translations and need Yael's review.",
+  "tts_fixes": "Phonetic inputs (tts_input in script.json): EN «E A, ah mahno», «hugging face», «root dot jason»; ES «I. A. A mano», «espéis en jáguin feis», «Fórkeá, en guít jab», «rut punto yéison», «báits», «Válid, tru», «jold», «dáiyests»; PT «I, a. A mano», «spêis no râguin fêis», «guít râb», «rut ponto djêison», «rôld», «dáidjests».",
+  "languages": "The sala's spec says Spanish es-419; English and Portuguese versions were requested explicitly by the principal. Same cut: every version is 60.5 s with the same scenes and finale times; scene lengths follow each language's voice.",
+  "distinct_from": "iaamano-es (2026-12-28, «IA a Mano ✍️ · un pasaje a la vez») is the class film; this is the door film for iaamano.com, with new scenes, new voices, a fresh capture and a fresh validator run. No footage or narration is reused from iaamano-es.",
+  "signature": "approved_by_principal: false until Yael approves the cut."
+ }
+}
