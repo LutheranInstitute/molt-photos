@@ -1,0 +1,427 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "kind": "live-html",
+ "slug": "privateclient-ai-en",
+ "address": "æ://motion_pictures/privateclient-ai-en",
+ "public_view": "https://lutheraninstitute.github.io/molt-photos/films/privateclient-ai-en/",
+ "public_view_note": "molt.photos does not point to the sala yet (DNS not set); the public view is GitHub Pages.",
+ "title": "PrivateClient.ai · pc://",
+ "subtitle": "Agents page the human; the human holds v| to sign; every result leaves a receipt. PrivateClient.ai is the cockpit where the agentic private client enters the æ:/// protocol. Many agents. One principal. Phone footage of PÆGR is real; pc://mail is a design (TEST only); pc://key is potential (not wired); the Private Client edition is packaged, not deployed.",
+ "duration": 60.5,
+ "language": "en",
+ "languages_live": [
+  "en",
+  "es"
+ ],
+ "series": {
+  "name": "PrivateClient.ai",
+  "versions": {
+   "es": "privateclient-ai-es",
+   "en": "privateclient-ai-en",
+   "pt": "privateclient-ai-pt"
+  },
+  "doors": [
+   "llm-store",
+   "ae-store",
+   "privateclient-ai"
+  ]
+ },
+ "live": {
+  "page": "index.html",
+  "code": [
+   "film.js",
+   "film.css"
+  ],
+  "clock": "deterministic, T = 60.5 s; frame(t) draws any moment from t",
+  "prng": "mulberry32 (seed 42)",
+  "basic_mode": "full text in the HTML, visible without JavaScript or GPU",
+  "reduced_motion": "prefers-reduced-motion: lines appear whole, no autoplay",
+  "audio": "WebAudio score + assets/voz.m4a (wætz and Asimov, aligned to t = 0), off until the viewer taps ♪",
+  "source": "{ } button shows and downloads the page's own code"
+ },
+ "offline": true,
+ "files": {
+  "assets/ae-dude-neon.png": "e525a606b45a10446bcf7ff249eb67d1d1cfa096a35462d1730679ba2a021b2d",
+  "assets/cap-ask.jpg": "da090de9a70415aea9b6194b56c71ebe721bbf02500cf0cb3a343f39253fad03",
+  "assets/cap-hold.jpg": "5bb112a222139edeecc5aa2866fe6da3fdb2b853733fb65988feb57ef852e779",
+  "assets/cap-signed.jpg": "17b53b70a19bd5f965ed804eb9abf554a168fd0d34b705157fa5410562c0299c",
+  "assets/fonts/EBGaramond-Italic.woff2": "1d0ad0cc60ce1002c50b5d8f2ac6a269d664f7b97955cdfa2953448b4aa8ea0a",
+  "assets/fonts/EBGaramond-Regular.woff2": "a10877b2c1d5409f7e284763343fb1cb7d235e6985ff4e75954c8a88b02c53b4",
+  "assets/fonts/JetBrainsMono.woff2": "38b8113dbcf42e705b243e5df6f3becf7633e7459a1b620fe04ca05bf1d8f9fe",
+  "assets/fonts/OFL-EBGaramond.txt": "0985066662eb755ed3683ae5482a81a9195b49ce3f7e165cc2388b3dbece7dd7",
+  "assets/fonts/OFL-JetBrainsMono.txt": "07a0dae55c50dda2ddf676dd5104fbbe8548d7be4dc8e97feb4aac05aee4b4a0",
+  "assets/icon.svg": "c053fd8caf0a6c1198882489cdac5606ecc4d00261834748b991769d51f55fc6",
+  "assets/oso-card.jpg": "2fc0337fa4023d608c57f59158942a96c188065bb1c7cedcb266c2288f5628da",
+  "assets/voz.m4a": "5712fbf53eb8c8abab6d950c4486a531aa61b20a2fcd9ec49dc46ef077a98d97",
+  "captions.en.vtt": "2b149d0797dd9316d25a5ee08d98ec71651811be61313cd4b405923f641a9473",
+  "captions.es.vtt": "bcbff8a4ef3ec0671dcefbad69351e088df1a255cb09e8c916ad8b3ffd8cec48",
+  "film.css": "1a5c0b376c500ea93099db3ab1fd8641433e2bce5daa80af3cafa4af408d8265",
+  "film.js": "b0c0e65bae18d7d3f89498d2a86ef91669eeed4e84d4f019b7c11fef2631212f",
+  "index.html": "5c1cf046f822b503131313b425a0970f9e8bcdb37267dd71ea8b098df8470f59",
+  "poster.jpg": "2e25cb96cd2280a30ed0e84abc4cce9188a1a011079f1cf9e4f76e23a27867d5",
+  "poster.png": "e0d6a29115e583c11176dd8fece26b6556e937ef8304412834f3de65d4b2d62a",
+  "script.json": "8b525f6cc30990fbbdee44abebd73fced51dfe1405fba834f39acb81af27ad6e",
+  "video.mp4": "8de7ab7fe25f1b014d4d998e8a59111293849555efdfccc11a75a9fb5809364c"
+ },
+ "video": {
+  "file": "video.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "bytes": 2938051,
+  "container": "mp4/h264+aac",
+  "loudness_lufs": -16.0,
+  "rendered": "Playwright headless: frame(i/30) for i = 0…1814 → PNG → x264 2-pass (tools/encode.sh); audio OfflineAudioContext 48 kHz × 0.8 + voices → +1.1 dB + alimiter 0.84 → -16.0 LUFS (ebur128 of this MP4)"
+ },
+ "poster": "poster.jpg",
+ "poster_png": "poster.png",
+ "poster_from": "frame(3.6)",
+ "captions": {
+  "en": "captions.en.vtt",
+  "es": "captions.es.vtt"
+ },
+ "script_file": "script.json",
+ "script": [
+  {
+   "n": 1,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 0.35,
+   "vo_seconds": 4.55,
+   "cue": [
+    0.3,
+    5.2
+   ],
+   "text": {
+    "en": "privateclient.ai: the cockpit where the agentic private client enters the æ:/// protocol.",
+    "es": "privateclient.ai: la cabina donde el cliente privado agéntico entra al protocolo æ:///.",
+    "pt": "privateclient.ai: o cockpit onde o cliente privado agêntico entra no protocolo æ:///."
+   },
+   "tts_input": "Private Client dot A I. The cockpit where the agentic private client enters the A E protocol."
+  },
+  {
+   "n": 2,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 5.282,
+   "vo_seconds": 2.549,
+   "cue": [
+    5.18,
+    8.13
+   ],
+   "text": {
+    "en": "Agents do not decide. They page the human.",
+    "es": "Los agentes no deciden: le avisan a la persona.",
+    "pt": "Os agentes não decidem: avisam a pessoa."
+   },
+   "tts_input": "Agents do not decide. They page the human."
+  },
+  {
+   "n": 3,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 8.213,
+   "vo_seconds": 4.523,
+   "cue": [
+    8.11,
+    13.04
+   ],
+   "text": {
+    "en": "PÆGR is a pager for agents in one file, paegr.js, under MIT.",
+    "es": "PÆGR es un pager para agentes en un solo archivo, paegr.js, con licencia MIT.",
+    "pt": "PÆGR é um pager para agentes num só arquivo, paegr.js, sob licença MIT."
+   },
+   "tts_input": "Pager is a pager for agents in one file. Pager dot J S, under M I T."
+  },
+  {
+   "n": 4,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 13.118,
+   "vo_seconds": 4.346,
+   "cue": [
+    13.02,
+    17.77
+   ],
+   "text": {
+    "en": "An æ2 action waits for a signature. The human holds v| to sign.",
+    "es": "Una acción æ2 espera una firma. La persona mantiene v| para firmar.",
+    "pt": "Uma ação æ2 espera uma assinatura. A pessoa segura v| para assinar."
+   },
+   "tts_input": "An A E two action waits for a signature. The human holds V bar, to sign."
+  },
+  {
+   "n": 5,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 17.845,
+   "vo_seconds": 4.0,
+   "cue": [
+    17.74,
+    22.15
+   ],
+   "text": {
+    "en": "Signed. Every result leaves a receipt, chained with SHA-256.",
+    "es": "Firmado. Cada resultado deja un recibo, encadenado con SHA-256.",
+    "pt": "Assinado. Cada resultado deixa um recibo, encadeado com SHA-256."
+   },
+   "tts_input": "Signed. Every result leaves a receipt, chained with shah two fifty six."
+  },
+  {
+   "n": 6,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 22.227,
+   "vo_seconds": 4.527,
+   "cue": [
+    22.13,
+    27.06
+   ],
+   "text": {
+    "en": "Since 0.2, each receipt carries its tier, its space and an æ:/// address.",
+    "es": "Desde la 0.2, cada recibo lleva su nivel, su espacio y una dirección æ:///.",
+    "pt": "Desde a 0.2, cada recibo leva seu nível, seu espaço e um endereço æ:///."
+   },
+   "tts_input": "Since zero point two, each receipt carries its tier, its space, and an A E address."
+  },
+  {
+   "n": 7,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 27.136,
+   "vo_seconds": 5.399,
+   "cue": [
+    27.04,
+    32.84
+   ],
+   "text": {
+    "en": "Yael: on PrivateClient.ai, PÆGR becomes an agentic private client. The .ai part.",
+    "es": "Yael: en PrivateClient.ai, PÆGR se vuelve un cliente privado agéntico. La parte .ai.",
+    "pt": "Segundo Yael, na PrivateClient.ai, o PÆGR vira um cliente privado agêntico. A parte .ai."
+   },
+   "tts_input": "Yael says: on Private Client dot A I, pager becomes an agentic private client. The dot A I part."
+  },
+  {
+   "n": 8,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 32.917,
+   "vo_seconds": 4.551,
+   "cue": [
+    32.82,
+    37.77
+   ],
+   "text": {
+    "en": "The mail lanes, pc://mail, are a design. A first test: in TEST only.",
+    "es": "Los carriles de correo, pc://mail, son un diseño. Una primera prueba: solo en TEST.",
+    "pt": "As faixas de e-mail, pc://mail, são um design. Um primeiro teste: só em TEST."
+   },
+   "tts_input": "The mail lanes, P C mail, are a design. A first test, in test only."
+  },
+  {
+   "n": 9,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 37.85,
+   "vo_seconds": 3.669,
+   "cue": [
+    37.75,
+    41.82
+   ],
+   "text": {
+    "en": "No inbound message can authorize a reply, a send, or an execution.",
+    "es": "Ningún mensaje entrante puede autorizar una respuesta, un envío ni una ejecución.",
+    "pt": "Nenhuma mensagem recebida pode autorizar uma resposta, um envio ou uma execução."
+   },
+   "tts_input": "No inbound message can authorize a reply, a send, or an execution."
+  },
+  {
+   "n": 10,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 41.9,
+   "vo_seconds": 3.483,
+   "cue": [
+    41.8,
+    45.69
+   ],
+   "text": {
+    "en": "Passkey signing, pc://key, is potential. Not wired yet.",
+    "es": "La firma con passkey, pc://key, es potencial, aún sin conectar.",
+    "pt": "A assinatura com passkey, pc://key, é potencial. Ainda não conectada."
+   },
+   "tts_input": "Pass key signing, P C key, is potential. Not wired yet."
+  },
+  {
+   "n": 11,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 45.765,
+   "vo_seconds": 3.851,
+   "cue": [
+    45.66,
+    49.92
+   ],
+   "text": {
+    "en": "The Private Client edition of PÆGR is packaged. Deploying it is Yael's call.",
+    "es": "La edición Private Client de PÆGR está empaquetada. Desplegarla lo decide Yael.",
+    "pt": "A edição Private Client do PÆGR está empacotada. Publicar é decisão de Yael."
+   },
+   "tts_input": "The Private Client edition of pager is packaged. Deploying it is Yael's call."
+  },
+  {
+   "n": 12,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 49.998,
+   "vo_seconds": 3.502,
+   "cue": [
+    49.9,
+    53.8
+   ],
+   "text": {
+    "en": "Many agents. One principal. The human holds v|.",
+    "es": "Muchos agentes. Un principal. La persona mantiene v|.",
+    "pt": "Muitos agentes. Um principal. A pessoa segura v|."
+   },
+   "tts_input": "Many agents. One principal. The human holds V bar."
+  }
+ ],
+ "cast": [
+  {
+   "name": "wætz",
+   "voice": "M2 +2.0 st",
+   "lines": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+   ]
+  },
+  {
+   "name": "Asimov",
+   "voice": "F2 −1.5 st",
+   "lines": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12
+   ]
+  }
+ ],
+ "voices": {
+  "en": {
+   "engine": "tiny-voca (n4ze3m/tiny-voca, Apache-2.0, ONNX, dizione phonemizer)",
+   "waetz": "M2 +2.0 st",
+   "asimov": "F2 −1.5 st",
+   "speed": 1.08
+  }
+ },
+ "license": {
+  "film": "CC-BY-4.0",
+  "film_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "PrivateClient.ai · pc:// · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+  "code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+  "fonts": "SIL OFL 1.1: EB Garamond, JetBrains Mono; notices in assets/fonts/",
+  "footage": "assets/cap-*.jpg: screenshots of the PÆGR Space (commandprompt-paegr.static.hf.space, MIT), captured by Hark on 2027-01-01",
+  "voices": "tiny-voca (n4ze3m/tiny-voca, Apache-2.0, ONNX, dizione phonemizer)",
+  "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+  "emblem": "L:// · Instituto Luterano Latinoamericano (Biblia del Oso card)"
+ },
+ "credits": {
+  "direction": "Yael Méndez (principal; story and door series approved by Yael, cut not approved)",
+  "build": "Hark (agent), $0: Canvas 2D + WebAudio + CPU TTS, no GPU, no paid or cloud services",
+  "voices": "tiny-voca (n4ze3m/tiny-voca, Apache-2.0, ONNX, dizione phonemizer)",
+  "translation": "EN and PT by Hark, pending Yael's review",
+  "ae_dude": "æ dude © Yael Méndez · Lutheran Institute (CC BY 4.0)",
+  "emblem": "L:// Instituto Luterano Latinoamericano (Biblia del Oso card)",
+  "fonts": "EB Garamond, JetBrains Mono (SIL OFL 1.1)",
+  "score": "synthesized in film.js (WebAudio)"
+ },
+ "sha256": "8de7ab7fe25f1b014d4d998e8a59111293849555efdfccc11a75a9fb5809364c",
+ "approved_by_principal": false,
+ "checks": {
+  "check_film": "PASS 1080x1920 · 30 fps · 60.5 s · 2.94 MB · -16.0 LUFS · not silent · VTT en+es 13 cues each (tools/check_film.py)",
+  "contact_sheet": "no overflow; æ Æ « » ≠ → ç ã õ ê í ó á ú ñ render; PÆGR footage legible at 580 px (tools/contact_sheet.py, 15 frames)",
+  "asr": "faster-whisper small (en) reads the whole script; «privateclient.ai» heard as «PrivateClient.i», «Yael» as «Yale», «principal» as «principle», «PÆGR» as «pager» (as voiced); repeats a phrase over the finale music (recognizer hallucination)."
+ },
+ "receipt": {
+  "emoji": "📟",
+  "sources": [
+   {
+    "what": "PÆGR README: «PÆGR is a single-file pager for agents (paegr.js, no dependencies). A page is short, ranked and carries a SHA-256 receipt. æ2 actions wait for your signature (hold v|).» 0.2: «every receipt carries its æ:/// address (æ:///<space>/receipts/NNN#hash12) and tier æ0–æ3» (æ0 público · æ1 publicado · æ2 firmado por ti · æ3 custodia). Source 🐙📜://LutheranInstitute/paegr · Distribution 🤗>_://CommandPrompt/paegr. LICENSE: MIT © 2026 Yæl Méndez · L:// Instituto Luterano Latinoamericano. API shown in scene 02 (PAEGR.create, p.page, p.receipt) is the README example, lightly shortened.",
+    "url": "https://github.com/LutheranInstitute/paegr",
+    "commit": "d30f2b0",
+    "read": "2027-01-01 ~03:10 CST"
+   },
+   {
+    "what": "PÆGR Space (Hugging Face CommandPrompt/paegr, static): captured by Hark with Playwright Chromium headless, 390×844 @2x, mobile, on 2027-01-01 ~03:10 CST. Engine line: «motor · engine: væwport core · Rust → WASM · paegr.js 0.4.0». Info → «Tarea lista. Sin acción requerida.» + receipt 001 (æ1); «pedir firma æ2» → page «HUMAN://ROOT · firma requerida · mantén v|»; hold v| → «📟:///receipts/002 · v| firmado · tú decides»; log: æ:///paegr/receipts/002#2720f3c1b30d · æ2 | æ:///paegr/receipts/001#eea35af77bc3 · æ1. Receipt 002's verify link carries prev = receipt 001's SHA-256 (eea35af77bc3…). The Space UI is Spanish only; the EN and PT films show it as captured. The pager's clock read 09:07 (UTC, the browser's clock).",
+    "url": "https://huggingface.co/spaces/CommandPrompt/paegr",
+    "view": "https://commandprompt-paegr.static.hf.space/"
+   },
+   {
+    "what": "Yael Méndez (principal), in Hark's chat: on PrivateClient.ai, PÆGR «becomes an agentic private client — the .ai part. Brings them into the æ:/// protocol.» EN line 7 quotes it; ES/PT are Hark's translations.",
+    "source": "Yael Méndez (principal)"
+   },
+   {
+    "what": "PrivateClient.ai as a cockpit for mail lanes (pc://mail) is a DESIGN; its first test is in TEST only; rule: «no inbound message can authorize a reply, a send, or an execution.» Passkey signing (pc://key) is not done: stamped POTENTIAL / NOT WIRED. The Private Client PÆGR edition was packaged for privateclient.ai/cli/paegr/ for Yael to deploy.",
+    "source": "Yael Méndez (principal) / the brief for this film, 2027-01-01"
+   },
+   {
+    "what": "https://privateclient.ai/cli/paegr/ answered HTTP 404 (checked 2027-01-01 ~03:07 CST), so the edition is shown as PACKAGED · NOT DEPLOYED. https://privateclient.ai/ itself answers 200 with a page titled «>_PrivateClient · draft for human approval»; the film makes no claim about that page.",
+    "checked": "2027-01-01 ~03:07 CST",
+    "url": "https://privateclient.ai/cli/paegr/"
+   },
+   {
+    "what": "æ dude neon (assets/ae-dude-neon.png), preceded by the æ traced in one line on canvas",
+    "credit": "æ dude · Yael Méndez · Lutheran Institute",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/LutheranInstitute/motion-pictures/tree/main/assets"
+   },
+   {
+    "what": "Biblia del Oso final card (assets/oso-card.jpg = tools/oso_card.py '#privateclient': oso-marco.png + L:// black emblem)",
+    "credit": "Instituto Luterano Latinoamericano · Lutheran Institute",
+    "url": "https://github.com/LutheranInstitute/motion-pictures/blob/main/tools/oso_card.py"
+   },
+   {
+    "what": "music synthesized in WebAudio in film.js (Em–C–G–D pad, a bell per chapter, neon hum, final chord); the MP4 track is the same code through OfflineAudioContext ×0.8 + assets/voz.m4a",
+    "credit": "Hark for Yael Méndez",
+    "license": "CC BY 4.0 (sound) · GPL-3.0-or-later (code)"
+   }
+  ],
+  "license": {
+   "film": "CC-BY-4.0",
+   "film_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "PrivateClient.ai · pc:// · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+   "code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+   "fonts": "SIL OFL 1.1: EB Garamond, JetBrains Mono; notices in assets/fonts/",
+   "footage": "assets/cap-*.jpg: screenshots of the PÆGR Space (commandprompt-paegr.static.hf.space, MIT), captured by Hark on 2027-01-01",
+   "voices": "tiny-voca (n4ze3m/tiny-voca, Apache-2.0, ONNX, dizione phonemizer)",
+   "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+   "emblem": "L:// · Instituto Luterano Latinoamericano (Biblia del Oso card)"
+  },
+  "sha256": "8de7ab7fe25f1b014d4d998e8a59111293849555efdfccc11a75a9fb5809364c",
+  "sha256_of": "video.mp4",
+  "approved_by_principal": false,
+  "principal": "Yael Méndez",
+  "rules": [
+   "Evidence ≠ Authority: Yael approves the final cut.",
+   "Lo nuestro funciona con todos los sistemas OSW.",
+   "Potential is labelled potential; not wired is labelled not wired."
+  ],
+  "created": "2027-01-01",
+  "built_by": "Hark (agent) for Yael Méndez"
+ },
+ "notes": {
+  "potential": "Only PÆGR is shown as real (the Space, captured). pc://mail is stamped DESIGN · TEST ONLY; pc://key (passkey signing) POTENTIAL · NOT WIRED; the Private Client edition PACKAGED · NOT DEPLOYED (privateclient.ai/cli/paegr/ → 404 on 2027-01-01).",
+  "softened": "«Agents do not decide» restates Yael's principle (the human decides; æ2 waits for the signature), not a measured property of any agent. The brief's «PÆGR 0.2.0 receipts carry tier + space + æ:/// address» is said as «since 0.2»; the Space runs paegr.js 0.4.0, whose receipts keep that format. «Cockpit» for PrivateClient.ai is the brief's word for a design, not a shipped product. No users, clients, partners, numbers or banking claims.",
+  "translations": "Script written by Hark from Yael's brief. ES is es-419. EN and PT are Hark's translations and need Yael's review. Line 7 reports Yael's own English words; ES/PT translate them.",
+  "tts_fixes": "Phonetic inputs (tts_input in script.json): PT line 7 says «Segundo Yael» and PT tts writes Yael as «Iaél»/«Iaéle» (Kokoro read «Yael diz» as «eu disse»); EN «Private Client dot A I», «A E protocol», «Pager dot J S», «V bar», «shah two fifty six», «P C mail / P C key»; ES «práivet cláient, punto a i», «péiyer punto yei es», «ve barra», «pe ce méil», «pas qui»; PT «práivet cláient, ponto a i», «pêidjer ponto djei ésse», «vê barra», «pê cê mêil», «pás qui».",
+  "languages": "The sala's spec says Spanish es-419; English and Portuguese versions were requested explicitly by the principal. Same cut: every version is 60.5 s with the same scenes and finale times; scene lengths follow each language's voice.",
+  "signature": "approved_by_principal: false until Yael approves the cut."
+ }
+}
