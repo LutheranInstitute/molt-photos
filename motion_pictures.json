@@ -268,6 +268,29 @@
    "offline": true
   },
   {
+   "slug": "osw-04-conversa-es",
+   "series": "OSW",
+   "episode": 4,
+   "address": "æ://motion_pictures/osw-04-conversa-es",
+   "kind": "live-html",
+   "title": "OSW · 04 · Conversá",
+   "subtitle": "Serie OSW · 04. Conversá: con Agent Connect de zacapa.ai, hablá con un agente sobre tu propia copia del campus. El agente explica y propone; vos decidís. Reto de 15 minutos.",
+   "duration": 60.0,
+   "language": "es-419",
+   "cast": [
+    "wætz",
+    "Asimov"
+   ],
+   "manifest": "films/osw-04-conversa-es/manifest.json",
+   "page": "films/osw-04-conversa-es/",
+   "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5) · película en HTML vivo",
+   "poster": "films/osw-04-conversa-es/poster.jpg",
+   "sha256": "9df598002d424da76a61ac6467f6dc5e1bb0e0008748fe45456161e2e3233474",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0",
+   "offline": true
+  },
+  {
    "slug": "osw-03-forkea-en-github-es",
    "series": "OSW",
    "episode": 3,
