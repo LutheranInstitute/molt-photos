@@ -1,0 +1,51 @@
+WEBVTT
+
+NOTE llm.store · the store for .llm · æ://motion_pictures/llm-store-en · ES (es-419) · CC BY 4.0
+
+1
+00:00:00.300 --> 00:00:03.300
+llm.store: la tienda para .llm.
+
+2
+00:00:03.300 --> 00:00:09.020
+Un .llm es un paquete: un ZIP con manifest.json. Inteligencia portátil.
+
+3
+00:00:09.020 --> 00:00:13.470
+Su autoridad no viaja: la raíz queda en un .æ, con la persona.
+
+4
+00:00:13.470 --> 00:00:19.230
+Imagínalo en el estante de llm.store: cada archivo declarado, cada uno con su SHA-256.
+
+5
+00:00:19.230 --> 00:00:22.540
+Viaja a tu propia máquina. Abrirlo nunca ejecuta nada.
+
+6
+00:00:22.540 --> 00:00:28.780
+Hoy el LAB ya corre modelos abiertos pequeños en tu navegador con WebGPU, o en tu nodo Ollama.
+
+7
+00:00:28.780 --> 00:00:34.130
+Cada ejecución escribe un recibo SHA-256, encadenado al anterior. Los prompts se guardan como hash.
+
+8
+00:00:34.130 --> 00:00:38.550
+Sin llaves ni renta de nube. La inferencia en la nube no está conectada, a propósito.
+
+9
+00:00:38.550 --> 00:00:44.470
+El kit de referencia lo comprueba: pasan veintiséis pruebas. Aún es una propuesta, no un estándar desplegado.
+
+10
+00:00:44.470 --> 00:00:51.250
+El potencial: del estante a tu máquina, fijado y verificable. La inteligencia viaja; la autoridad nunca sale de HUMAN://ROOT.
+
+11
+00:00:51.250 --> 00:00:53.800
+Evidencia no es autoridad. Tú decides.
+
+12
+00:00:55.700 --> 00:00:57.900
+#llmstore · #opensourceware · HUMAN://ROOT

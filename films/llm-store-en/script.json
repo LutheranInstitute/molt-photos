@@ -1,0 +1,193 @@
+{
+ "slug": "llm-store-en",
+ "language": "en",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 0.35,
+   "vo_seconds": 2.78,
+   "cue": [
+    0.3,
+    3.32
+   ],
+   "text": {
+    "en": "llm.store: the store for .llm.",
+    "es": "llm.store: la tienda para .llm.",
+    "pt": "llm.store: a loja para .llm."
+   },
+   "tts_input": "L L M dot store. The store for dot L L M."
+  },
+  {
+   "n": 2,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 3.397,
+   "vo_seconds": 5.457,
+   "cue": [
+    3.3,
+    9.04
+   ],
+   "text": {
+    "en": "A .llm is a package: a ZIP with its manifest.json. Portable intelligence.",
+    "es": "Un .llm es un paquete: un ZIP con manifest.json. Inteligencia portátil.",
+    "pt": "Um .llm é um pacote: um ZIP com seu manifest.json. Inteligência portátil."
+   },
+   "tts_input": "A dot L L M is a package: a zip, with its manifest dot jason. Portable intelligence."
+  },
+  {
+   "n": 3,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 9.119,
+   "vo_seconds": 4.189,
+   "cue": [
+    9.02,
+    13.49
+   ],
+   "text": {
+    "en": "Its authority does not travel: the root stays in a .æ, with the human.",
+    "es": "Su autoridad no viaja: la raíz queda en un .æ, con la persona.",
+    "pt": "Sua autoridade não viaja: a raiz fica num .æ, com a pessoa."
+   },
+   "tts_input": "Its authority does not travel. The root stays in a dot A E, with the human."
+  },
+  {
+   "n": 4,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 13.575,
+   "vo_seconds": 5.485,
+   "cue": [
+    13.47,
+    19.25
+   ],
+   "text": {
+    "en": "Picture it on the shelf at llm.store: every file declared, each with its SHA-256.",
+    "es": "Imagínalo en el estante de llm.store: cada archivo declarado, cada uno con su SHA-256.",
+    "pt": "Imagine na prateleira da llm.store: cada arquivo declarado, cada um com seu SHA-256."
+   },
+   "tts_input": "Picture it on the shelf at L L M dot store. Every file declared, each with its shah two fifty six."
+  },
+  {
+   "n": 5,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 19.326,
+   "vo_seconds": 3.047,
+   "cue": [
+    19.23,
+    22.56
+   ],
+   "text": {
+    "en": "It travels to your own machine. Opening it never runs anything.",
+    "es": "Viaja a tu propia máquina. Abrirlo nunca ejecuta nada.",
+    "pt": "Ele viaja até a sua própria máquina. Abrir nunca executa nada."
+   },
+   "tts_input": "It travels to your own machine. Opening it never runs anything."
+  },
+  {
+   "n": 6,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 22.639,
+   "vo_seconds": 5.973,
+   "cue": [
+    22.54,
+    28.8
+   ],
+   "text": {
+    "en": "Today the LAB already runs small open models in your browser with WebGPU, or on your own Ollama node.",
+    "es": "Hoy el LAB ya corre modelos abiertos pequeños en tu navegador con WebGPU, o en tu nodo Ollama.",
+    "pt": "Hoje o LAB já roda modelos abertos pequenos no seu navegador com WebGPU, ou no seu nó Ollama."
+   },
+   "tts_input": "Today the lab already runs small open models in your browser with web G P U, or on your own oh-llama node."
+  },
+  {
+   "n": 7,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 28.878,
+   "vo_seconds": 5.086,
+   "cue": [
+    28.78,
+    34.15
+   ],
+   "text": {
+    "en": "Every run writes a SHA-256 receipt, chained to the one before. Prompts are kept as hashes.",
+    "es": "Cada ejecución escribe un recibo SHA-256, encadenado al anterior. Los prompts se guardan como hash.",
+    "pt": "Toda execução grava um recibo SHA-256, encadeado ao anterior. Os prompts ficam como hash."
+   },
+   "tts_input": "Every run writes a shah two fifty six receipt, chained to the one before. Prompts are kept as hashes."
+  },
+  {
+   "n": 8,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 34.231,
+   "vo_seconds": 4.159,
+   "cue": [
+    34.13,
+    38.58
+   ],
+   "text": {
+    "en": "No keys, no cloud rent. Cloud inference is not wired, on purpose.",
+    "es": "Sin llaves ni renta de nube. La inferencia en la nube no está conectada, a propósito.",
+    "pt": "Nada de chaves, nada de aluguel de nuvem. A inferência na nuvem não está conectada, de propósito."
+   },
+   "tts_input": "No keys, no cloud rent. Cloud inference is not wired, on purpose."
+  },
+  {
+   "n": 9,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 38.655,
+   "vo_seconds": 5.652,
+   "cue": [
+    38.55,
+    44.49
+   ],
+   "text": {
+    "en": "The reference kit checks it: twenty-six acceptance tests pass. Still a proposal, not a deployed standard.",
+    "es": "El kit de referencia lo comprueba: pasan veintiséis pruebas. Aún es una propuesta, no un estándar desplegado.",
+    "pt": "O kit de referência confere: vinte e seis testes passam. Ainda é uma proposta, não um padrão implantado."
+   },
+   "tts_input": "The reference kit checks it. Twenty six acceptance tests pass. Still a proposal, not a deployed standard."
+  },
+  {
+   "n": 10,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 44.573,
+   "vo_seconds": 6.514,
+   "cue": [
+    44.47,
+    51.27
+   ],
+   "text": {
+    "en": "The potential: shelf to machine, pinned and verifiable. Intelligence travels; authority never leaves HUMAN://ROOT.",
+    "es": "El potencial: del estante a tu máquina, fijado y verificable. La inteligencia viaja; la autoridad nunca sale de HUMAN://ROOT.",
+    "pt": "O potencial: da prateleira à sua máquina, fixado e verificável. A inteligência viaja; a autoridade nunca sai de HUMAN://ROOT."
+   },
+   "tts_input": "The potential: shelf to machine, pinned and verifiable. Intelligence travels. Authority never leaves human root."
+  },
+  {
+   "n": 11,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 51.354,
+   "vo_seconds": 2.146,
+   "cue": [
+    51.25,
+    53.8
+   ],
+   "text": {
+    "en": "Evidence is not authority. You decide.",
+    "es": "Evidencia no es autoridad. Tú decides.",
+    "pt": "Evidência não é autoridade. Você decide."
+   },
+   "tts_input": "Evidence is not authority. You decide."
+  }
+ ]
+}
