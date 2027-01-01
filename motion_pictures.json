@@ -142,6 +142,72 @@
    "license_note": "según README del Space CommandPrompt/ae; licencia de los videos pendiente de confirmar con Yael"
   },
   {
+   "slug": "privateclient-ai-es",
+   "address": "æ://motion_pictures/privateclient-ai-es",
+   "kind": "live-html",
+   "title": "PrivateClient.ai · pc://",
+   "subtitle": "Los agentes avisan a la persona; la persona mantiene v| para firmar; cada resultado deja un recibo. PrivateClient.ai es la cabina donde el cliente privado agéntico entra al protocolo æ:///. Muchos agentes. Un principal. La captura de PÆGR es real; pc://mail es un diseño (solo en TEST); pc://key es potencial (sin conectar); la edición Private Client está empaquetada, sin desplegar.",
+   "duration": 60.5,
+   "language": "es-419",
+   "cast": [
+    "wætz",
+    "Asimov"
+   ],
+   "manifest": "films/privateclient-ai-es/manifest.json",
+   "page": "films/privateclient-ai-es/",
+   "cast_note": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca-latam es-419 · HTML vivo",
+   "poster": "films/privateclient-ai-es/poster.jpg",
+   "sha256": "aa82c167eaa4c83cc1f35d46cd22f4204581a83fd7fa2fc2955309b7f318bbd2",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0",
+   "offline": true,
+   "series": "PrivateClient.ai"
+  },
+  {
+   "slug": "privateclient-ai-en",
+   "address": "æ://motion_pictures/privateclient-ai-en",
+   "kind": "live-html",
+   "title": "PrivateClient.ai · pc://",
+   "subtitle": "Agents page the human; the human holds v| to sign; every result leaves a receipt. PrivateClient.ai is the cockpit where the agentic private client enters the æ:/// protocol. Many agents. One principal. Phone footage of PÆGR is real; pc://mail is a design (TEST only); pc://key is potential (not wired); the Private Client edition is packaged, not deployed.",
+   "duration": 60.5,
+   "language": "en",
+   "cast": [
+    "wætz",
+    "Asimov"
+   ],
+   "manifest": "films/privateclient-ai-en/manifest.json",
+   "page": "films/privateclient-ai-en/",
+   "cast_note": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca · HTML vivo",
+   "poster": "films/privateclient-ai-en/poster.jpg",
+   "sha256": "8de7ab7fe25f1b014d4d998e8a59111293849555efdfccc11a75a9fb5809364c",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0",
+   "offline": true,
+   "series": "PrivateClient.ai"
+  },
+  {
+   "slug": "privateclient-ai-pt",
+   "address": "æ://motion_pictures/privateclient-ai-pt",
+   "kind": "live-html",
+   "title": "PrivateClient.ai · pc://",
+   "subtitle": "Os agentes avisam a pessoa; a pessoa segura v| para assinar; cada resultado deixa um recibo. A PrivateClient.ai é o cockpit onde o cliente privado agêntico entra no protocolo æ:///. Muitos agentes. Um principal. A captura do PÆGR é real; pc://mail é um design (só em TEST); pc://key é potencial (não conectada); a edição Private Client está empacotada, não publicada.",
+   "duration": 60.5,
+   "language": "pt-BR",
+   "cast": [
+    "wætz",
+    "Asimov"
+   ],
+   "manifest": "films/privateclient-ai-pt/manifest.json",
+   "page": "films/privateclient-ai-pt/",
+   "cast_note": "wætz (pm_alex +2.0 st) y Asimov (pf_dora −1.5 st) · Kokoro-82M v1.0 · HTML vivo",
+   "poster": "films/privateclient-ai-pt/poster.jpg",
+   "sha256": "cef96aaa8ef27878dfdb045613bed220ac71a2bfb41ae5c5e18b69a6280187f2",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0",
+   "offline": true,
+   "series": "PrivateClient.ai"
+  },
+  {
    "slug": "ael-net-es",
    "address": "æ://motion_pictures/ael-net-es",
    "kind": "live-html",
@@ -985,7 +1051,7 @@
   "Evidence ≠ Authority: Yael aprueba el corte final.",
   "Many agents. One principal. HUMAN://ROOT."
  ],
- "updated": "2026-12-01",
+ "updated": "2027-01-01",
  "cast_current": {
   "waetz": "M2 +2.0 (test pilot)",
   "asimov": "F2 −1.5 (body)",
