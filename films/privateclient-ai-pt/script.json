@@ -1,0 +1,210 @@
+{
+ "slug": "privateclient-ai-pt",
+ "language": "pt-BR",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "waetz",
+   "voice": "pm_alex +2.0 st",
+   "start": 0.35,
+   "vo_seconds": 4.659,
+   "cue": [
+    0.3,
+    5.51
+   ],
+   "text": {
+    "en": "privateclient.ai: the cockpit where the agentic private client enters the æ:/// protocol.",
+    "es": "privateclient.ai: la cabina donde el cliente privado agéntico entra al protocolo æ:///.",
+    "pt": "privateclient.ai: o cockpit onde o cliente privado agêntico entra no protocolo æ:///."
+   },
+   "tts_input": "práivet cláient, ponto a i. O cócpit onde o cliente privado agêntico entra no protocolo a é."
+  },
+  {
+   "n": 2,
+   "speaker": "asimov",
+   "voice": "pf_dora −1.5 st",
+   "start": 5.59,
+   "vo_seconds": 2.155,
+   "cue": [
+    5.49,
+    8.24
+   ],
+   "text": {
+    "en": "Agents do not decide. They page the human.",
+    "es": "Los agentes no deciden: le avisan a la persona.",
+    "pt": "Os agentes não decidem: avisam a pessoa."
+   },
+   "tts_input": "Os agentes não decidem. Avisam a pessoa."
+  },
+  {
+   "n": 3,
+   "speaker": "waetz",
+   "voice": "pm_alex +2.0 st",
+   "start": 8.325,
+   "vo_seconds": 4.573,
+   "cue": [
+    8.22,
+    13.4
+   ],
+   "text": {
+    "en": "PÆGR is a pager for agents in one file, paegr.js, under MIT.",
+    "es": "PÆGR es un pager para agentes en un solo archivo, paegr.js, con licencia MIT.",
+    "pt": "PÆGR é um pager para agentes num só arquivo, paegr.js, sob licença MIT."
+   },
+   "tts_input": "Pêidjer é um pêidjer para agentes num só arquivo. Pêidjer ponto djei ésse, sob licença ême i tê."
+  },
+  {
+   "n": 4,
+   "speaker": "asimov",
+   "voice": "pf_dora −1.5 st",
+   "start": 13.479,
+   "vo_seconds": 3.644,
+   "cue": [
+    13.38,
+    17.62
+   ],
+   "text": {
+    "en": "An æ2 action waits for a signature. The human holds v| to sign.",
+    "es": "Una acción æ2 espera una firma. La persona mantiene v| para firmar.",
+    "pt": "Uma ação æ2 espera uma assinatura. A pessoa segura v| para assinar."
+   },
+   "tts_input": "Uma ação a é dois espera uma assinatura. A pessoa segura vê barra, para assinar."
+  },
+  {
+   "n": 5,
+   "speaker": "waetz",
+   "voice": "pm_alex +2.0 st",
+   "start": 17.703,
+   "vo_seconds": 4.402,
+   "cue": [
+    17.6,
+    22.61
+   ],
+   "text": {
+    "en": "Signed. Every result leaves a receipt, chained with SHA-256.",
+    "es": "Firmado. Cada resultado deja un recibo, encadenado con SHA-256.",
+    "pt": "Assinado. Cada resultado deixa um recibo, encadeado com SHA-256."
+   },
+   "tts_input": "Assinado. Cada resultado deixa um recibo, encadeado com shá duzentos e cinquenta e seis."
+  },
+  {
+   "n": 6,
+   "speaker": "asimov",
+   "voice": "pf_dora −1.5 st",
+   "start": 22.686,
+   "vo_seconds": 3.893,
+   "cue": [
+    22.59,
+    27.08
+   ],
+   "text": {
+    "en": "Since 0.2, each receipt carries its tier, its space and an æ:/// address.",
+    "es": "Desde la 0.2, cada recibo lleva su nivel, su espacio y una dirección æ:///.",
+    "pt": "Desde a 0.2, cada recibo leva seu nível, seu espaço e um endereço æ:///."
+   },
+   "tts_input": "Desde a zero ponto dois, cada recibo leva seu nível, seu espaço, e um endereço a é."
+  },
+  {
+   "n": 7,
+   "speaker": "waetz",
+   "voice": "pm_alex +2.0 st",
+   "start": 27.16,
+   "vo_seconds": 5.21,
+   "cue": [
+    27.06,
+    32.87
+   ],
+   "text": {
+    "en": "Yael: on PrivateClient.ai, PÆGR becomes an agentic private client. The .ai part.",
+    "es": "Yael: en PrivateClient.ai, PÆGR se vuelve un cliente privado agéntico. La parte .ai.",
+    "pt": "Segundo Yael, na PrivateClient.ai, o PÆGR vira um cliente privado agêntico. A parte .ai."
+   },
+   "tts_input": "Segundo Iaél, na práivet cláient ponto a i, o pêidjer vira um cliente privado agêntico. A parte ponto a i."
+  },
+  {
+   "n": 8,
+   "speaker": "asimov",
+   "voice": "pf_dora −1.5 st",
+   "start": 32.951,
+   "vo_seconds": 3.776,
+   "cue": [
+    32.85,
+    37.23
+   ],
+   "text": {
+    "en": "The mail lanes, pc://mail, are a design. A first test: in TEST only.",
+    "es": "Los carriles de correo, pc://mail, son un diseño. Una primera prueba: solo en TEST.",
+    "pt": "As faixas de e-mail, pc://mail, são um design. Um primeiro teste: só em TEST."
+   },
+   "tts_input": "As faixas de imêil, pê cê mêil, são um dizáin. Um primeiro teste, só em tést."
+  },
+  {
+   "n": 9,
+   "speaker": "waetz",
+   "voice": "pm_alex +2.0 st",
+   "start": 37.308,
+   "vo_seconds": 4.117,
+   "cue": [
+    37.21,
+    41.93
+   ],
+   "text": {
+    "en": "No inbound message can authorize a reply, a send, or an execution.",
+    "es": "Ningún mensaje entrante puede autorizar una respuesta, un envío ni una ejecución.",
+    "pt": "Nenhuma mensagem recebida pode autorizar uma resposta, um envio ou uma execução."
+   },
+   "tts_input": "Nenhuma mensagem recebida pode autorizar uma resposta, um envio, ou uma execução."
+  },
+  {
+   "n": 10,
+   "speaker": "asimov",
+   "voice": "pf_dora −1.5 st",
+   "start": 42.006,
+   "vo_seconds": 3.349,
+   "cue": [
+    41.91,
+    45.86
+   ],
+   "text": {
+    "en": "Passkey signing, pc://key, is potential. Not wired yet.",
+    "es": "La firma con passkey, pc://key, es potencial, aún sin conectar.",
+    "pt": "A assinatura com passkey, pc://key, é potencial. Ainda não conectada."
+   },
+   "tts_input": "A assinatura com pás qui, pê cê qui, é potencial. Ainda não conectada."
+  },
+  {
+   "n": 11,
+   "speaker": "waetz",
+   "voice": "pm_alex +2.0 st",
+   "start": 45.936,
+   "vo_seconds": 4.36,
+   "cue": [
+    45.84,
+    50.8
+   ],
+   "text": {
+    "en": "The Private Client edition of PÆGR is packaged. Deploying it is Yael's call.",
+    "es": "La edición Private Client de PÆGR está empaquetada. Desplegarla lo decide Yael.",
+    "pt": "A edição Private Client do PÆGR está empacotada. Publicar é decisão de Yael."
+   },
+   "tts_input": "A edição práivet cláient do pêidjer está empacotada. Publicar, é decisão de Iaéle."
+  },
+  {
+   "n": 12,
+   "speaker": "asimov",
+   "voice": "pf_dora −1.5 st",
+   "start": 50.876,
+   "vo_seconds": 2.624,
+   "cue": [
+    50.78,
+    53.8
+   ],
+   "text": {
+    "en": "Many agents. One principal. The human holds v|.",
+    "es": "Muchos agentes. Un principal. La persona mantiene v|.",
+    "pt": "Muitos agentes. Um principal. A pessoa segura v|."
+   },
+   "tts_input": "Muitos agentes. Um principal. A pessoa segura vê barra."
+  }
+ ]
+}

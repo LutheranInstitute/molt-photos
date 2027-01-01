@@ -1,0 +1,55 @@
+WEBVTT
+
+NOTE PrivateClient.ai · pc:// · æ://motion_pictures/privateclient-ai-pt · ES (es-419) · CC BY 4.0
+
+1
+00:00:00.300 --> 00:00:05.490
+privateclient.ai: la cabina donde el cliente privado agéntico entra al protocolo æ:///.
+
+2
+00:00:05.490 --> 00:00:08.220
+Los agentes no deciden: le avisan a la persona.
+
+3
+00:00:08.220 --> 00:00:13.380
+PÆGR es un pager para agentes en un solo archivo, paegr.js, con licencia MIT.
+
+4
+00:00:13.380 --> 00:00:17.600
+Una acción æ2 espera una firma. La persona mantiene v| para firmar.
+
+5
+00:00:17.600 --> 00:00:22.590
+Firmado. Cada resultado deja un recibo, encadenado con SHA-256.
+
+6
+00:00:22.590 --> 00:00:27.060
+Desde la 0.2, cada recibo lleva su nivel, su espacio y una dirección æ:///.
+
+7
+00:00:27.060 --> 00:00:32.850
+Yael: en PrivateClient.ai, PÆGR se vuelve un cliente privado agéntico. La parte .ai.
+
+8
+00:00:32.850 --> 00:00:37.210
+Los carriles de correo, pc://mail, son un diseño. Una primera prueba: solo en TEST.
+
+9
+00:00:37.210 --> 00:00:41.910
+Ningún mensaje entrante puede autorizar una respuesta, un envío ni una ejecución.
+
+10
+00:00:41.910 --> 00:00:45.840
+La firma con passkey, pc://key, es potencial, aún sin conectar.
+
+11
+00:00:45.840 --> 00:00:50.780
+La edición Private Client de PÆGR está empaquetada. Desplegarla lo decide Yael.
+
+12
+00:00:50.780 --> 00:00:53.800
+Muchos agentes. Un principal. La persona mantiene v|.
+
+13
+00:00:55.700 --> 00:00:57.900
+#privateclient · #opensourceware · pc://
