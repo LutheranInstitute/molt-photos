@@ -142,6 +142,31 @@
    "license_note": "según README del Space CommandPrompt/ae; licencia de los videos pendiente de confirmar con Yael"
   },
   {
+   "slug": "scorae-es",
+   "address": "æ://motion_pictures/scorae-es",
+   "kind": "live-html",
+   "title": "scoræ · partitura hecha de código",
+   "subtitle": "La línea de producción musical de código abierto de Yæl Méndez. De un éxito solo estudiamos la forma (Titanium, 2011: 126 BPM, mi bemol mayor ↔ do menor, un bucle que suma cero); escribimos algo nuevo (Alloy) y lo anotamos en Orbit Score, donde un carácter braille es una semicorchea (no es braille musical para músicos ciegos). La banda sonora está hecha con scoræ.",
+   "duration": 60.5,
+   "language": "es-419",
+   "cast": [
+    "wætz",
+    "Asimov"
+   ],
+   "manifest": "films/scorae-es/manifest.json",
+   "page": "films/scorae-es/",
+   "cast_note": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca-latam · HTML vivo · banda sonora scoræ",
+   "poster": "films/scorae-es/poster.jpg",
+   "sha256": "fd356cf17e6c6d9e31151f58474e1697926e408eebd209e7c5e4949da67155ca",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0",
+   "offline": true,
+   "tags": [
+    "#scoræ",
+    "#opensourceware"
+   ]
+  },
+  {
    "slug": "privateclient-ai-es",
    "address": "æ://motion_pictures/privateclient-ai-es",
    "kind": "live-html",
