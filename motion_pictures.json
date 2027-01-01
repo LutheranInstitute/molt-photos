@@ -202,6 +202,29 @@
    "offline": true
   },
   {
+   "slug": "osw-03-forkea-en-github-es",
+   "series": "OSW",
+   "episode": 3,
+   "address": "æ://motion_pictures/osw-03-forkea-en-github-es",
+   "kind": "live-html",
+   "title": "OSW · 03 · Forkeá en GitHub",
+   "subtitle": "Serie OSW · 03. Forkeá en GitHub: tu propia copia del campus de la clase (LutheranInstitute/zacapa-ai), una línea cambiada en tu copia y la regla de la clase. Reto de 15 minutos.",
+   "duration": 60.0,
+   "language": "es-419",
+   "cast": [
+    "wætz",
+    "Asimov"
+   ],
+   "manifest": "films/osw-03-forkea-en-github-es/manifest.json",
+   "page": "films/osw-03-forkea-en-github-es/",
+   "cast_note": "voces de wætz (M2 +2.0) y Asimov (F2 −1.5) · película en HTML vivo",
+   "poster": "films/osw-03-forkea-en-github-es/poster.jpg",
+   "sha256": "a950a4792f1b80e4a36badc9619c3b6982dc77bfffff031847ed6dd6774a9ffe",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0",
+   "offline": true
+  },
+  {
    "slug": "empieza-sobre-nuestros-hombros-es",
    "series": "OSW",
    "special": "Agent Connect",

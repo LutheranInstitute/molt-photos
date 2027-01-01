@@ -4,7 +4,7 @@
  "manifest_sha256": "sha256 of manifest.json without approved_by_principal/approval/approved_by/approved_at, sorted keys, compact JSON",
  "counts": {
   "paso": 8,
-  "espera": 14,
+  "espera": 15,
   "fallo": 0,
   "exenta": 6
  },
@@ -222,6 +222,22 @@
    "sealed_by_paegr": false,
    "grandfathered": true,
    "manifest_sha256": "c967054b04c65a01c6316907ece4366d0f3f4c4fb4e2ed692bad598f15752005"
+  },
+  {
+   "id": "osw-03-forkea-en-github-es",
+   "title": "OSW · 03 · Forkeá en GitHub",
+   "page": "films/osw-03-forkea-en-github-es/",
+   "state": "espera",
+   "checks": {
+    "passed": 11,
+    "total": 11
+   },
+   "exempt": [],
+   "failures": [],
+   "approved_by_principal": false,
+   "sealed_by_paegr": false,
+   "grandfathered": false,
+   "manifest_sha256": "1ce981031a42e22450b792c1baba0fcf61bcc682776feaae09ec1a6065739a10"
   },
   {
    "id": "empieza-sobre-nuestros-hombros-es",
