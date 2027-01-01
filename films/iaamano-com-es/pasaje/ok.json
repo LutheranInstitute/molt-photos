@@ -1,0 +1,16 @@
+{
+  "file": "pasaje-1-ok.æ",
+  "valid": true,
+  "signature": "absent",
+  "human_approval": "not given (inspection never approves)",
+  "errors": [],
+  "warnings": [],
+  "executed": false,
+  "archive_sha256": "9dbf8516ddae77da84fe17a0e4a221d023bb27b662631c71967d9c0cf67b5836",
+  "detected": "zip",
+  "format": ".æ",
+  "id": "ae://iaamano/pasaje-1",
+  "kind": "project",
+  "version": "0.2.0",
+  "authority_granted": "none"
+}
