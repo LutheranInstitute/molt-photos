@@ -1,6 +1,6 @@
 // æ.store · agency://intention — live HTML film · æ://motion_pictures/ae-store-es · Español version (also ae-store-en / -es / -pt)
 // This file IS the film: one deterministic clock, one scene table, one cue table, one frame(t).
-// Same t → same frame. No network, no CDN, no vendor APIs. Plain Canvas 2D + WebAudio (+ one self-hosted voice track).
+// Same t → same frame. No network, no CDN, no vendor APIs. Plain Canvas 2D + two self-hosted audio tracks (voices assets/voz.m4a + scoræ score assets/score.m4a).
 // Code: GPL-3.0-or-later · Content: CC BY 4.0 · Yael Méndez · Lutheran Institute. Fork it: change the tables, make yours.
 // Story (from Yael's brief): every action starts with a human intention (agency://intention, Yael's phrase). Agents propose and assist;
 // the .æ package preserves the root (root.json); you end with something you can check, keep and teach. Companion to llm-store-*.
@@ -425,64 +425,18 @@
     cue(t);
   }
 
-  // ---- score: synthesized in WebAudio (no audio files). Works in AudioContext and OfflineAudioContext. ----
-  var CH = [[52, 59, 64, 67], [48, 55, 64, 67], [43, 55, 62, 67], [50, 57, 62, 66], [52, 59, 64, 71], [48, 55, 60, 64], [45, 57, 60, 64], [47, 54, 59, 63]]; // Em C G D Em C Am B
-  function hz(m) { return 440 * Math.pow(2, (m - 69) / 12); }
-  function score(ac, out, from) {   // schedule every event at or after `from` (film seconds); ac time 0 ≙ film t=from
-    var now = ac.currentTime, events = [], i;
-    var master = ac.createGain(); master.gain.value = 0.55; master.connect(out);   // under the voices
-    var lp = ac.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 1500; lp.Q.value = 0.4; lp.connect(master);
-    function at(tt) { return now + Math.max(0, tt - from); }
-    // pad: one chord per 3.75 s (64 bpm, 4 beats) up to the finale
-    for (i = 0; i * 3.75 < 55.0; i++) {
-      var t0 = i * 3.75, t1 = Math.min(t0 + 3.75 + 0.6, 55.7); if (t1 < from) continue;
-      CH[i % 8].forEach(function (m, j) {
-        var o = ac.createOscillator(), g = ac.createGain(); o.type = j === 0 ? 'sine' : 'triangle'; o.frequency.value = hz(m); o.detune.value = (j - 1.5) * 3;
-        var peak = (j === 0 ? 0.07 : 0.035) * (t0 < 4 ? 0.7 : 1);
-        g.gain.setValueAtTime(0, at(t0)); g.gain.linearRampToValueAtTime(peak, at(t0 + 0.9)); g.gain.setValueAtTime(peak, at(t1 - 0.8)); g.gain.linearRampToValueAtTime(0, at(t1));
-        o.connect(g); g.connect(lp); o.start(at(t0)); o.stop(at(t1) + 0.05);
-      });
-    }
-    // gold bell at each chapter (and a high pluck when the line finishes)
-    SCENES.slice(1, 12).forEach(function (s, k) { events.push([s[0] + 0.3, 74 + (k % 3) * 3, 0.06]); });   // one bell per chapter
-    events.push([SCENES[6][0] + 2.2, 83, 0.05], [SCENES[7][0] + 1.1, 86, 0.05], [SCENES[11][0] + 0.6, 79, 0.05]);   // same SHA-256, the tests say OK, the seal
-    events.forEach(function (e) {
-      if (e[0] < from) return;
-      [1, 2.01].forEach(function (mult, j) {
-        var o = ac.createOscillator(), g = ac.createGain(); o.type = 'sine'; o.frequency.value = hz(e[1]) * mult;
-        g.gain.setValueAtTime(0, at(e[0])); g.gain.linearRampToValueAtTime(e[2] / (j + 1), at(e[0]) + 0.01); g.gain.exponentialRampToValueAtTime(0.0001, at(e[0]) + 2.4);
-        o.connect(g); g.connect(master); o.start(at(e[0])); o.stop(at(e[0]) + 2.5);
-      });
-    });
-    // neon hum for the æ dude, then a soft final chord under the card
-    if (from < 57.9) {
-      var h = ac.createOscillator(), hg = ac.createGain(), hf = ac.createBiquadFilter(); h.type = 'sawtooth'; h.frequency.value = 120; hf.type = 'lowpass'; hf.frequency.value = 420;
-      var hs = Math.max(56.2, from); hg.gain.setValueAtTime(0, at(hs)); hg.gain.linearRampToValueAtTime(0.06, at(Math.max(56.8, hs + 0.1))); hg.gain.setValueAtTime(0.06, at(57.5)); hg.gain.linearRampToValueAtTime(0, at(57.9));
-      h.connect(hf); hf.connect(hg); hg.connect(master); h.start(at(hs)); h.stop(at(58.0));
-    }
-    if (from < T) [40, 47, 52, 56, 59].forEach(function (m, j) {
-      var o = ac.createOscillator(), g = ac.createGain(), s0 = Math.max(57.9, from); o.type = j ? 'triangle' : 'sine'; o.frequency.value = hz(m);
-      g.gain.setValueAtTime(0, at(s0)); g.gain.linearRampToValueAtTime(j ? 0.03 : 0.06, at(Math.max(58.6, s0 + 0.1))); g.gain.linearRampToValueAtTime(0, at(T));
-      o.connect(g); g.connect(lp); o.start(at(s0)); o.stop(at(T) + 0.05);
-    });
-    return master;
-  }
-  function renderAudio(rate) {     // whole score, offline (used for the MP4 export)
-    rate = rate || 48000;
-    var OAC = window.OfflineAudioContext || window.webkitOfflineAudioContext;
-    var oc = new OAC(2, Math.ceil(rate * T), rate); score(oc, oc.destination, 0);   // score only; the MP4 mixes assets/voz.m4a on top
-    return oc.startRendering();
-  }
-
+  // ---- score: scoræ · Yæl Méndez · #opensourceware (cues/ae_store_es.py: osw_score Rack, numpy + Pedalboard GPLv3 + ffmpeg), one self-hosted
+  //      file assets/score.m4a aligned to t = 0 and played in sync with t, exactly like the voice track. No synthesis in the page (ES since 2027-01-01).
   // ---- player ----
   var t = 0, playing = false, last = 0, ac = null, bus = null, soundOn = false, live = null;
   var params = new URLSearchParams(location.search), EXPORT = params.has('export');
-  var voice = null;               // wætz + Asimov, one self-hosted track aligned to t = 0
-  function stopSound() { if (live) { try { live.disconnect(); } catch (e) {} live = null; } if (voice) voice.pause(); }
-  function startSound() { stopSound(); if (!soundOn || !ac || !playing) return; live = score(ac, bus, t); if (voice) { try { voice.currentTime = t; } catch (e) {} var p = voice.play(); if (p && p.catch) p.catch(function () {}); } }
+  var voice = null, music = null;  // wætz + Asimov (assets/voz.m4a) and the score (assets/score.m4a), both aligned to t = 0
+  function stopSound() { [voice, music].forEach(function (m) { if (m) m.pause(); }); }
+  function startSound() { stopSound(); if (!soundOn || !playing) return; [voice, music].forEach(function (m) { if (!m) return; try { m.currentTime = t; } catch (e) {} var p = m.play(); if (p && p.catch) p.catch(function () {}); }); }
+  function resync() { if (!soundOn || !playing) return; [voice, music].forEach(function (m) { if (m && !m.paused && Math.abs(m.currentTime - t) > 0.12) try { m.currentTime = t; } catch (e) {} }); }
   function tick(now) {
     if (playing) { t += (now - last) / 1000; if (t >= T) { t = T; playing = false; stopSound(); ui(); } }
-    last = now; frame(t); syncLive(); if (bar) bar.style.setProperty('--p', (t / T).toFixed(4));
+    last = now; frame(t); syncLive(); resync(); if (bar) bar.style.setProperty('--p', (t / T).toFixed(4));
     if (!EXPORT) requestAnimationFrame(tick);
   }
   function play() { if (t >= T) t = 0; playing = true; last = performance.now(); startSound(); ui(); }
@@ -518,20 +472,19 @@
     var dest = ac.createMediaStreamDestination(); stream.addTrack(dest.stream.getAudioTracks()[0]);
     var chunks = []; rec = new MediaRecorder(stream, mime ? { mimeType: mime } : undefined);
     rec.ondataavailable = function (e) { if (e.data.size) chunks.push(e.data); };
-    var recSound = null;
-    rec.onstop = function () {
-      if (recSound) try { recSound.disconnect(); } catch (e) {}
+        rec.onstop = function () {
+      srcs.forEach(function (x) { try { x.disconnect(dest); } catch (e) {} });
       var type = rec.mimeType || mime || 'video/webm', ext = /mp4/.test(type) ? 'mp4' : 'webm';
       var url = URL.createObjectURL(new Blob(chunks, { type: type })), a = document.getElementById('dl');
       a.href = url; a.download = SLUG + '.' + ext; a.textContent = U('dlrec') + ext + ')'; a.hidden = false;
       rec = null; btn.rec.textContent = U('rec');
     };
-    t = 0; rec.start(1000); recSound = score(ac, dest, 0); if (vsrc) vsrc.connect(dest); soundOn = true; play(); btn.rec.textContent = U('stop');
+    t = 0; rec.start(1000); srcs.forEach(function (x) { x.connect(dest); }); soundOn = true; play(); btn.rec.textContent = U('stop');
     setTimeout(function () { if (rec) rec.stop(); }, T * 1000 + 400);
   }
-  var vsrc = null;
+  var srcs = [];
   function initAudio() { var A = window.AudioContext || window.webkitAudioContext; ac = new A(); bus = ac.createGain(); bus.connect(ac.destination);
-    if (voice && location.protocol !== 'file:') { try { vsrc = ac.createMediaElementSource(voice); vsrc.connect(ac.destination); } catch (e) { vsrc = null; } } }
+    if (location.protocol !== 'file:') [voice, music].forEach(function (m) { if (!m) return; try { var x = ac.createMediaElementSource(m); x.connect(ac.destination); srcs.push(x); } catch (e) {} }); }
   function note(s) { var n = document.getElementById('note'); n.textContent = s; n.hidden = false; }
   // ---- "{ } fuente": the page carries its own source ----
   function source() {
@@ -555,7 +508,7 @@
     imgs.ae = new Image(); imgs.ae.src = 'assets/ae-dude-neon.png';
     imgs.oso = new Image(); imgs.oso.src = 'assets/oso-card.jpg';
     ['hero', 'demo', 'bad', 'mine'].forEach(function (n) { imgs[n] = new Image(); imgs[n].src = 'assets/cap-' + n + '.jpg'; });
-    if (!EXPORT && window.Audio) { voice = new Audio('assets/voz.m4a'); voice.preload = 'auto'; }
+    if (!EXPORT && window.Audio) { voice = new Audio('assets/voz.m4a'); voice.preload = 'auto'; music = new Audio('assets/score.m4a'); music.preload = 'auto'; }
     liveEl = document.getElementById('cues'); bar = document.getElementById('bar');
     ['play', 'sound', 'l1', 'l2', 'src', 'rec', 'basic'].forEach(function (k) { btn[k] = document.getElementById('b-' + k); });
     window.addEventListener('resize', fit);
@@ -572,7 +525,7 @@
       });
       imgs.aeSoft = o;
     });
-    window.OSW = { T: T, W: W, H: H, SCENES: SCENES, CUES: CUES, ALT: ALT, LANG: PRIMARY, ALT_LANG: ALTL, VO: VO, frame: function (x) { t = x; frame(x); }, setLang: function (l) { lang = l; frame(t); }, renderAudio: renderAudio, ready: Promise.all([fontsReady, imgReady]) };
+    window.OSW = { T: T, W: W, H: H, SCENES: SCENES, CUES: CUES, ALT: ALT, LANG: PRIMARY, ALT_LANG: ALTL, VO: VO, frame: function (x) { t = x; frame(x); }, setLang: function (l) { lang = l; frame(t); }, ready: Promise.all([fontsReady, imgReady]) };
     fit();
     if (EXPORT) { window.OSW.ready.then(function () { fit(); window.OSW.isReady = true; }); return; }
     window.OSW.ready.then(fit);

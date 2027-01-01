@@ -389,12 +389,12 @@
    "page": "films/ae-store-es/",
    "cast_note": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca-latam es-419 · HTML vivo",
    "poster": "films/ae-store-es/poster.jpg",
-   "sha256": "4b5e2d0b3feeaf55c2dab878ddfb4884960252dde83474fc23143c004bec9e42",
-   "approved_by_principal": true,
+   "sha256": "ef7363196445b24711f18cde6e93dddacb3f1da88a73ff5dfcca51c8cd38e9db",
+   "approved_by_principal": false,
    "license": "CC-BY-4.0",
    "offline": true,
    "series": "æ.store",
-   "approval": {
+   "previous_approval": {
     "by": "Yael Méndez",
     "words": "I saw all 6 approved",
     "date": "2027-01-01",
@@ -402,8 +402,11 @@
     "channel": "Hark chat",
     "translations_reviewed": {
      "en": true
-    }
-   }
+    },
+    "covers": "earlier cut (WebAudio score)"
+   },
+   "score": "scoræ · Yæl Méndez · #opensourceware (numpy, Pedalboard GPLv3, ffmpeg)",
+   "changed": "2027-01-01: new scoræ score; waits for Yael's review"
   },
   {
    "slug": "ae-store-en",

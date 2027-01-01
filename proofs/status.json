@@ -4,9 +4,9 @@
  "manifest_sha256": "sha256 of manifest.json without approved_by_principal/approval/approved_by/approved_at, sorted keys, compact JSON",
  "counts": {
   "paso": 8,
-  "espera": 25,
+  "espera": 26,
   "fallo": 0,
-  "exenta": 13
+  "exenta": 12
  },
  "sala": {
   "passed": 9,
@@ -334,22 +334,17 @@
    "id": "ae-store-es",
    "title": "æ.store · agency://intention",
    "page": "films/ae-store-es/",
-   "state": "exenta",
+   "state": "espera",
    "checks": {
-    "passed": 10,
+    "passed": 11,
     "total": 11
    },
-   "exempt": [
-    {
-     "check": "OSW-14 approval sealed by Pægr",
-     "reason": "aprobada por chat, sin sello Pægr · Yael Méndez, «I saw all 6 approved», 2027-01-01 02:47 CST (las seis películas de las tiendas y sus traducciones EN/PT). Registrada por Hark a pedido de Yael; Yael decide si la exención se queda o si la sella en /paegr/ (entonces se agrega approvals/ae-store-es.json y se quita esta línea)."
-    }
-   ],
+   "exempt": [],
    "failures": [],
-   "approved_by_principal": true,
+   "approved_by_principal": false,
    "sealed_by_paegr": false,
    "grandfathered": false,
-   "manifest_sha256": "314595637c5a7c434909e8a9c9c52c5a8f23cabdaa73786bc9d3badc74bf9768"
+   "manifest_sha256": "6986248726b1490f16006011c86d18168e33b9bd6aff5081219e4d0f8530e142"
   },
   {
    "id": "ae-store-en",

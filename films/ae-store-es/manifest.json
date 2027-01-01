@@ -36,7 +36,7 @@
   "prng": "mulberry32 (seed 42)",
   "basic_mode": "full text in the HTML, visible without JavaScript or GPU",
   "reduced_motion": "prefers-reduced-motion: lines appear whole, no autoplay",
-  "audio": "WebAudio score + assets/voz.m4a (wætz and Asimov, aligned to t = 0), off until the viewer taps ♪",
+  "audio": "assets/voz.m4a (wætz and Asimov) + assets/score.m4a (scoræ), both aligned to t = 0 and kept in sync with t (resync if drift > 0.12 s); off until the viewer taps ♪. No WebAudio synthesis since 2027-01-01.",
   "source": "{ } button shows and downloads the page's own code"
  },
  "offline": true,
@@ -53,26 +53,27 @@
   "assets/fonts/OFL-JetBrainsMono.txt": "07a0dae55c50dda2ddf676dd5104fbbe8548d7be4dc8e97feb4aac05aee4b4a0",
   "assets/icon.svg": "c053fd8caf0a6c1198882489cdac5606ecc4d00261834748b991769d51f55fc6",
   "assets/oso-card.jpg": "166e1db22342aef51774af787eff1d158482e25f9dcf3cf19587a408c7f869c0",
+  "assets/score.m4a": "93796a5f3be2d6c0da86ea1b612b80b538f1ed219716b5f6f4554848979f160e",
   "assets/voz.m4a": "c5c566072b8e60c3efe2ee4e15b98228a9d23eed225aff070a81340737b5c597",
   "captions.en.vtt": "4c156339320743d28e275a889e4b0240b2fb1aff09d00033b9d25f4d8fdf56cc",
   "captions.es.vtt": "c3ed1c7ede7aeb6cfd089679708fc5053c2f3b1ef478a75020853cbc31907a5a",
   "film.css": "0e78adb1ba672d5108a2751581193583149cd180a5f16209f99407df85cff8ba",
-  "film.js": "2f3930e7dd15f81bd810c4fb948f36c95a4575aace32b11ebf2a2fb13f671762",
-  "index.html": "b6cfd9e881ebed30ec9210a2039f05f2088b8b83a796c69bb82e068e0e2d0d8b",
+  "film.js": "323ce60ca08b3272754a851f119136350413f08f12ed93c3191f6c935722211c",
+  "index.html": "80801c2ee02f43ff3df2a979268884374ad5f1673ec337b743179fa91a27ba3d",
   "poster.jpg": "bc4582c4d80b8669d8d057cc15a8a625074fed77e8f7915ae13d61d5b4b57e0f",
   "poster.png": "0e5346c16d0b707358ff8b605a993585d34304ef7958a6b6e40b2f183b5cf59e",
   "script.json": "c4261f025cb60000549b89d1abf4098b02880375967784b5702402cf348f315f",
-  "video.mp4": "4b5e2d0b3feeaf55c2dab878ddfb4884960252dde83474fc23143c004bec9e42"
+  "video.mp4": "ef7363196445b24711f18cde6e93dddacb3f1da88a73ff5dfcca51c8cd38e9db"
  },
  "video": {
   "file": "video.mp4",
   "width": 1080,
   "height": 1920,
   "fps": 30,
-  "bytes": 2928995,
+  "bytes": 2949012,
   "container": "mp4/h264+aac",
-  "loudness_lufs": -15.9,
-  "rendered": "Playwright headless: frame(i/30) for i = 0…1814 → PNG → x264 2-pass (tools/encode.sh); audio OfflineAudioContext 48 kHz × 0.8 + voices → +0.2 dB + alimiter 0.84 → -15.9 LUFS (ebur128 of this MP4)"
+  "loudness_lufs": -16.1,
+  "rendered": "Picture unchanged: the same x264 stream as the approved cut (Playwright headless frame(i/30) → x264 2-pass, stream copied). Audio re-mixed 2027-01-01: scoræ score (cues/ae_store_es.py, score RMS 0.042, ducked −4.5 dB under the VO) + voices → +0.5 dB + alimiter 0.84 → -16.1 LUFS (ebur128 of this MP4), AAC 96k."
  },
  "poster": "poster.jpg",
  "poster_png": "poster.png",
@@ -331,42 +332,26 @@
   "footage": "assets/cap-*.jpg: screenshots of the æ.store inspector Space (commandprompt-ae-package.static.hf.space), captured by Hark",
   "voices": "tiny-voca-latam es-419 (tiny-voca-es + LATAM map, CPU)",
   "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
-  "emblem": "L:// · Instituto Luterano Latinoamericano (Biblia del Oso card)"
+  "emblem": "L:// · Instituto Luterano Latinoamericano (Biblia del Oso card)",
+  "score": "scoræ · Yæl Méndez · #opensourceware (numpy, Pedalboard GPLv3, ffmpeg) · CC BY 4.0 (sound)"
  },
  "credits": {
-  "direction": "Yael Méndez (principal; story from Yael's brief, cut approved «I saw all 6 approved», 2027-01-01)",
+  "direction": "Yael Méndez (principal; story from Yael's brief). The earlier cut was approved «I saw all 6 approved» (2027-01-01); this cut with the new score waits for Yael's review.",
   "build": "Hark (agent), $0: Canvas 2D + WebAudio + CPU TTS, no GPU, no paid or cloud services",
   "voices": "tiny-voca-latam es-419 (tiny-voca-es + LATAM map, CPU)",
   "translation": "EN and PT by Hark, reviewed and approved by Yael Méndez (2027-01-01)",
   "ae_dude": "æ dude © Yael Méndez · Lutheran Institute (CC BY 4.0)",
   "emblem": "L:// Instituto Luterano Latinoamericano (Biblia del Oso card)",
   "fonts": "EB Garamond, JetBrains Mono (SIL OFL 1.1)",
-  "score": "synthesized in film.js (WebAudio)"
+  "score": "scoræ · Yæl Méndez · #opensourceware (numpy, Pedalboard GPLv3, ffmpeg)"
  },
- "sha256": "4b5e2d0b3feeaf55c2dab878ddfb4884960252dde83474fc23143c004bec9e42",
- "approved_by_principal": true,
- "approved_by": "Yael Méndez",
- "approved_at": "2027-01-01 02:47 CST (UTC-06:00)",
- "approval": {
-  "by": "Yael Méndez",
-  "role": "principal",
-  "words": "I saw all 6 approved",
-  "date": "2027-01-01",
-  "at": "2027-01-01 02:47 CST (UTC-06:00)",
-  "timestamp": "2027-01-01T02:47:00-06:00",
-  "channel": "Hark chat",
-  "paegr": null,
-  "paegr_note": "No Pægr seal: approved in chat. Yael can seal it in /paegr/ (v| 2 s); then approvals/ae-store-es.json is added and the OSW-14 exemption is removed.",
-  "scope": "final cut of all six store films (llm-store-es/-en/-pt, ae-store-es/-en/-pt): video, live page and captions, including Hark's EN/PT translations.",
-  "translations_reviewed": {
-   "en": true
-  },
-  "translations_note": "EN translations by Hark, reviewed and approved by Yael Méndez (2027-01-01, same message)."
- },
+ "sha256": "ef7363196445b24711f18cde6e93dddacb3f1da88a73ff5dfcca51c8cd38e9db",
+ "approved_by_principal": false,
  "checks": {
   "check_film": "PASS 1080x1920 · 30 fps · 60.5 s · 2.93 MB · -15.9 LUFS · not silent · VTT en+es 13 cues each",
   "contact_sheet": "no overflow; æ « » ≠ → ç ã õ ê í ó á ú ñ render; inspector footage legible at 580 px",
-  "asr": "faster-whisper small (es) reads the whole script; «agency://intention» heard as «Agenci, Intenson», «digests» as «diaries», «estante» once as «estándar»; «.æ» as «punto Ae»; adds a stray «Subtítulos por la comunidad de Amara.org» over the finale (hallucination). First render said «a e estór» and was heard as «ASTOR»; re-voiced as «a e punto estór»."
+  "asr": "faster-whisper small (es) reads the whole script; «agency://intention» heard as «Agenci, Intenson», «digests» as «diaries», «estante» once as «estándar»; «.æ» as «punto Ae»; adds a stray «Subtítulos por la comunidad de Amara.org» over the finale (hallucination). First render said «a e estór» and was heard as «ASTOR»; re-voiced as «a e punto estór».",
+  "score_2027_01_01": "voice over score ≥ 5.1 dB on every line (level.py); MP4 -16.1 LUFS, peak −1.4 dBFS, 2949012 bytes, 60.5 s; picture stream identical to the approved cut"
  },
  "receipt": {
   "emoji": "📟",
@@ -420,6 +405,11 @@
     "what": "music synthesized in WebAudio in film.js (Em–C–G–D pad, a bell per chapter, neon hum, final chord); the MP4 track is the same code through OfflineAudioContext ×0.8 + assets/voz.m4a",
     "credit": "Hark for Yael Méndez",
     "license": "CC BY 4.0 (sound) · GPL-3.0-or-later (code)"
+   },
+   {
+    "what": "Score: scoræ · Yæl Méndez · #opensourceware (numpy, Pedalboard GPLv3, ffmpeg). cues/ae_store_es.py (osw_score Rack) renders cues/out/ae-store-es-score.wav; /workspace/work/film/ae-store-score/level.py sets it to score RMS 0.042 next to the VO (every voiced line ≥ 5 dB over the score), encodes assets/score.m4a and the MP4 mix.",
+    "source": "cues/ae_store_es.py · cues/out/ae-store-es-score.wav",
+    "date": "2027-01-01"
    }
   ],
   "license": {
@@ -433,9 +423,9 @@
    "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
    "emblem": "L:// · Instituto Luterano Latinoamericano (Biblia del Oso card)"
   },
-  "sha256": "4b5e2d0b3feeaf55c2dab878ddfb4884960252dde83474fc23143c004bec9e42",
+  "sha256": "ef7363196445b24711f18cde6e93dddacb3f1da88a73ff5dfcca51c8cd38e9db",
   "sha256_of": "video.mp4",
-  "approved_by_principal": true,
+  "approved_by_principal": false,
   "principal": "Yael Méndez",
   "rules": [
    "Evidence ≠ Authority: Yael approves the final cut.",
@@ -444,12 +434,13 @@
   ],
   "created": "2027-01-01",
   "built_by": "Hark (agent) for Yael Méndez",
-  "approval": {
+  "previous_approval": {
    "by": "Yael Méndez",
    "words": "I saw all 6 approved",
    "date": "2027-01-01",
    "at": "2027-01-01 02:47 CST (UTC-06:00)",
-   "channel": "Hark chat"
+   "channel": "Hark chat",
+   "covers": "the earlier cut with the WebAudio score (video.mp4 sha256 4b5e2d0b3feeaf55c2dab878ddfb4884960252dde83474fc23143c004bec9e42)"
   }
  },
  "notes": {
@@ -458,6 +449,45 @@
   "translations": "Script written by Hark from Yael's brief. ES is es-419 (tú), except line 11, which is Yael's own sentence verbatim (voseo). EN and PT texts are Hark's translations, reviewed and approved by Yael Méndez (2027-01-01, «I saw all 6 approved»).",
   "tts_fixes": "Phonetic inputs (tts_input in script.json): EN «Agency, intention», «dot A E», «root dot jason», «shah two fifty six», «human root»; ES «éiyensi, intenshon», «punto a e», «rut punto yéison», «dáiyests», «jold», «jiúman rut»; PT «êidjensi, intênchon», «ponto a é», «rut ponto djêison», «dáidjests», «rôld», «iúman rut».",
   "languages": "The sala's spec says Spanish es-419; English and Portuguese versions were requested explicitly by the principal. Same cut: every version is 60.5 s with the same scenes and finale times; scene lengths follow each language's voice.",
-  "signature": "approved_by_principal: true · Yael Méndez, «I saw all 6 approved», 2027-01-01 02:47 CST (UTC-06:00), in Hark chat (no Pægr seal). EN/PT translations reviewed."
+  "signature": "approved_by_principal: false since 2027-01-01 (score change). Before it: true · Yael Méndez, «I saw all 6 approved», 2027-01-01 02:47 CST (UTC-06:00), in Hark chat (no Pægr seal), covering the cut with the WebAudio score. EN translation review stands (captions unchanged)."
+ },
+ "score": {
+  "credit": "scoræ · Yæl Méndez · #opensourceware (numpy, Pedalboard GPLv3, ffmpeg)",
+  "cue": "cues/ae_store_es.py (project «Titanium Original Mp3»)",
+  "file": "assets/score.m4a",
+  "bpm": 120.58,
+  "bar_s": 1.99,
+  "grid": "release at 43.79 s on «Dos tiendas.» (bar 22); line 5 on bar 8; Alloy family harmony (F major / D minor), plagal B♭ → F under the æ dude and the L:// card; own neon hum, final F chord and chapter bells",
+  "ducking": "−4.5 dB under the voices",
+  "page_level": "score RMS 0.042 next to voz.m4a at gain 1 (same relation as the MP4 mix)",
+  "voice_over_score_min_db": 5.1,
+  "replaces": "the WebAudio score synthesized in film.js (E minor pad, bells, neon hum) used until 2027-01-01",
+  "changed": "2027-01-01 (CST)"
+ },
+ "changes": [
+  {
+   "date": "2027-01-01",
+   "what": "ES score changed: the WebAudio score in film.js was replaced by the scoræ score (assets/score.m4a, played in step with assets/voz.m4a); video.mp4 re-mixed with the same picture. Voices, captions, scenes and timing unchanged. ae-store-en and ae-store-pt keep the WebAudio score.",
+   "previous_video_sha256": "4b5e2d0b3feeaf55c2dab878ddfb4884960252dde83474fc23143c004bec9e42",
+   "asked_by": "Yael Méndez said yes to wiring the new score into ae-store-es (2027-01-01, Hark chat)"
+  }
+ ],
+ "previous_approval": {
+  "by": "Yael Méndez",
+  "role": "principal",
+  "words": "I saw all 6 approved",
+  "date": "2027-01-01",
+  "at": "2027-01-01 02:47 CST (UTC-06:00)",
+  "timestamp": "2027-01-01T02:47:00-06:00",
+  "channel": "Hark chat",
+  "paegr": null,
+  "paegr_note": "No Pægr seal: approved in chat. Yael can seal it in /paegr/ (v| 2 s); then approvals/ae-store-es.json is added and the OSW-14 exemption is removed.",
+  "scope": "final cut of all six store films (llm-store-es/-en/-pt, ae-store-es/-en/-pt): video, live page and captions, including Hark's EN/PT translations.",
+  "translations_reviewed": {
+   "en": true
+  },
+  "translations_note": "EN translations by Hark, reviewed and approved by Yael Méndez (2027-01-01, same message).",
+  "covers": "the earlier cut with the WebAudio score (video.mp4 sha256 4b5e2d0b3feeaf55c2dab878ddfb4884960252dde83474fc23143c004bec9e42)",
+  "superseded": "2027-01-01: the ES score changed; this approval does not cover the new cut. Yael reviews it (chat or Pægr v| in /paegr/)."
  }
 }
