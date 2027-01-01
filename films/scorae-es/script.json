@@ -1,0 +1,182 @@
+{
+ "slug": "scorae-es",
+ "language": "es-419",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 0.35,
+   "vo_seconds": 6.415,
+   "cue": [
+    0.3,
+    6.82
+   ],
+   "text": {
+    "es": "Un éxito mundial esconde un código: Titanium, de David Guetta con Sia, 2011, a 126 BPM.",
+    "en": "A global hit hides a code: Titanium, by David Guetta featuring Sia, 2011, at 126 BPM."
+   },
+   "tts_input": "Un éxito mundial esconde un código. Taitéiniom, de Deivid Guéta con Sía, dos mil once, a ciento veintiséis be pe eme."
+  },
+  {
+   "n": 2,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 6.904,
+   "vo_seconds": 5.314,
+   "cue": [
+    6.8,
+    12.28
+   ],
+   "text": {
+    "es": "La estrofa, en mi bemol mayor; el estribillo, en su gemela, do menor. Solo estudiamos la forma.",
+    "en": "The verse, in E-flat major; the chorus, in its twin, C minor. We only studied the form."
+   },
+   "tts_input": "La estrofa, en mi bemol mayor. El estribillo, en su gemela, do menor. Solo estudiamos la forma."
+  },
+  {
+   "n": 3,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 12.356,
+   "vo_seconds": 2.105,
+   "cue": [
+    12.26,
+    14.52
+   ],
+   "text": {
+    "es": "Las mismas siete notas, otro centro de gravedad.",
+    "en": "The same seven notes, a different centre of gravity."
+   },
+   "tts_input": "Las mismas siete notas, otro centro de gravedad."
+  },
+  {
+   "n": 4,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 14.6,
+   "vo_seconds": 6.425,
+   "cue": [
+    14.5,
+    21.08
+   ],
+   "text": {
+    "es": "El estribillo es un bucle cerrado: más dos, menos tres, más cinco, menos cuatro. Suma cero: no hay costura.",
+    "en": "The chorus is a closed loop: plus two, minus three, plus five, minus four. It sums to zero: there is no seam."
+   },
+   "tts_input": "El estribillo es un bucle cerrado. Más dos, menos tres, más cinco, menos cuatro. Suma cero: no hay costura."
+  },
+  {
+   "n": 5,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 21.164,
+   "vo_seconds": 4.972,
+   "cue": [
+    21.06,
+    26.2
+   ],
+   "text": {
+    "es": "Lo modelamos como un resorte: sin bombo en el estribillo, la energía se guarda y se suelta en el drop.",
+    "en": "We modelled it as a spring: no kick in the chorus, so the energy is stored and released in the drop."
+   },
+   "tts_input": "Lo modelamos como un resorte. Sin bombo en el estribillo, la energía se guarda, y se suelta en el drop."
+  },
+  {
+   "n": 6,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 26.275,
+   "vo_seconds": 4.902,
+   "cue": [
+    26.17,
+    31.24
+   ],
+   "text": {
+    "es": "Con esa receta escribimos algo nuevo: Alloy, en re menor. Otra órbita que suma cero.",
+    "en": "With that recipe we wrote something new: Alloy, in D minor. Another orbit that sums to zero."
+   },
+   "tts_input": "Con esa receta escribimos algo nuevo. Alói, en re menor. Otra órbita que suma cero."
+  },
+  {
+   "n": 7,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 31.315,
+   "vo_seconds": 4.331,
+   "cue": [
+    31.21,
+    35.7
+   ],
+   "text": {
+    "es": "Todo es código abierto: numpy sintetiza, Pedalboard mezcla, ffmpeg exporta.",
+    "en": "All open source: numpy synthesizes, Pedalboard mixes, ffmpeg exports."
+   },
+   "tts_input": "Todo es código abierto. Nampái sintetiza, pédalbord mezcla, éfe éfe empég exporta."
+  },
+  {
+   "n": 8,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 35.785,
+   "vo_seconds": 6.584,
+   "cue": [
+    35.68,
+    42.43
+   ],
+   "text": {
+    "es": "Orbit Score: un carácter braille, una semicorchea; cada punto, una voz. No es braille musical para músicos ciegos.",
+    "en": "Orbit Score: one braille character, one sixteenth note; each dot, one voice. It is not braille music for blind musicians."
+   },
+   "tts_input": "Órbit escór. Un carácter braille, una semicorchea. Cada punto, una voz. No es braille musical para músicos ciegos."
+  },
+  {
+   "n": 9,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 42.507,
+   "vo_seconds": 4.507,
+   "cue": [
+    42.41,
+    47.07
+   ],
+   "text": {
+    "es": "Las personas lo leen, los agentes lo escriben, y el mismo texto mueve el sonido y la animación.",
+    "en": "People read it, agents write it, and the same text drives the sound and the animation."
+   },
+   "tts_input": "Las personas lo leen, los agentes lo escriben, y el mismo texto mueve el sonido y la animación."
+  },
+  {
+   "n": 10,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 47.152,
+   "vo_seconds": 4.555,
+   "cue": [
+    47.05,
+    51.77
+   ],
+   "text": {
+    "es": "Primera banda sonora: la película de æ.store. El golpe cae en «Dos tiendas».",
+    "en": "First soundtrack: the æ.store film. The hit lands on «Two stores»."
+   },
+   "tts_input": "Primera banda sonora: la película de a e punto estór. El golpe cae en: dos tiendas."
+  },
+  {
+   "n": 11,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 51.845,
+   "vo_seconds": 3.555,
+   "cue": [
+    51.74,
+    55.6
+   ],
+   "text": {
+    "es": "scoræ: código original hecho partitura. El corte final lo decides tú.",
+    "en": "scoræ: original code turned into a score. You decide the final cut."
+   },
+   "tts_input": "Escór e. Código original hecho partitura. El corte final lo decides tú."
+  }
+ ]
+}

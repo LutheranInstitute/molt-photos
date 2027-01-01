@@ -1,0 +1,55 @@
+WEBVTT
+
+NOTE scoræ · partitura hecha de código · æ://motion_pictures/scorae-es · EN · translation by Hark, pending Yael’s review · CC BY 4.0
+
+1
+00:00:00.300 --> 00:00:06.800
+A global hit hides a code: Titanium, by David Guetta featuring Sia, 2011, at 126 BPM.
+
+2
+00:00:06.800 --> 00:00:12.260
+The verse, in E-flat major; the chorus, in its twin, C minor. We only studied the form.
+
+3
+00:00:12.260 --> 00:00:14.500
+The same seven notes, a different centre of gravity.
+
+4
+00:00:14.500 --> 00:00:21.060
+The chorus is a closed loop: plus two, minus three, plus five, minus four. It sums to zero: there is no seam.
+
+5
+00:00:21.060 --> 00:00:26.170
+We modelled it as a spring: no kick in the chorus, so the energy is stored and released in the drop.
+
+6
+00:00:26.170 --> 00:00:31.210
+With that recipe we wrote something new: Alloy, in D minor. Another orbit that sums to zero.
+
+7
+00:00:31.210 --> 00:00:35.680
+All open source: numpy synthesizes, Pedalboard mixes, ffmpeg exports.
+
+8
+00:00:35.680 --> 00:00:42.410
+Orbit Score: one braille character, one sixteenth note; each dot, one voice. It is not braille music for blind musicians.
+
+9
+00:00:42.410 --> 00:00:47.050
+People read it, agents write it, and the same text drives the sound and the animation.
+
+10
+00:00:47.050 --> 00:00:51.740
+First soundtrack: the æ.store film. The hit lands on «Two stores».
+
+11
+00:00:51.740 --> 00:00:55.600
+scoræ: original code turned into a score. You decide the final cut.
+
+12
+00:00:55.700 --> 00:00:58.000
+scoræ · Yæl Méndez · #opensourceware (numpy, Pedalboard GPLv3, ffmpeg)
+
+13
+00:00:58.000 --> 00:01:00.400
+#scoræ · #opensourceware · Lutheran Institute · æ://motion_pictures

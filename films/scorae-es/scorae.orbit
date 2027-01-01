@@ -1,0 +1,17 @@
+orbit 0.1
+// scoræ · film cue for «scoræ · partitura hecha de código» (scorae-es) · Yæl Méndez · #opensourceware
+// grooves copied from alloy.orbit (Alloy, Orbit Score demo); «build» here has its kick dots removed (the spring holds)
+tempo 124.2148
+offset 34.7785
+groove build = ⡌⠌⠌⠌⡌⠌⠌⠌⡎⠎⠎⠎⡎⠎⠎⠎
+groove drop  = ⡕⠀⠤⡀⠇⠀⠤⠀⡅⠀⠴⡀⠇⠀⡤⠀
+groove dropx = ⡑⠀⠤⡀⠇⠀⠤⠀⡁⠀⢤⡀⠇⠀⡤⢀
+
+Gm build
+Bb build
+F  build
+Dm build
+Gm drop
+Bb drop
+F  drop
+Dm dropx

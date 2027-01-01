@@ -1,0 +1,430 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "kind": "live-html",
+ "slug": "scorae-es",
+ "address": "æ://motion_pictures/scorae-es",
+ "public_view": "https://lutheraninstitute.github.io/molt-photos/films/scorae-es/",
+ "public_view_note": "molt.photos does not point to the sala yet (DNS not set); the public view is GitHub Pages.",
+ "title": "scoræ · partitura hecha de código",
+ "subtitle": "La línea de producción musical de código abierto de Yæl Méndez. De un éxito solo estudiamos la forma (Titanium, 2011: 126 BPM, mi bemol mayor ↔ do menor, un bucle que suma cero); escribimos algo nuevo (Alloy) y lo anotamos en Orbit Score, donde un carácter braille es una semicorchea (no es braille musical para músicos ciegos). La banda sonora está hecha con scoræ.",
+ "duration": 60.5,
+ "language": "es-419",
+ "languages_live": [
+  "es",
+  "en"
+ ],
+ "tags": [
+  "#scoræ",
+  "#opensourceware"
+ ],
+ "live": {
+  "page": "index.html",
+  "code": [
+   "film.js",
+   "film.css"
+  ],
+  "clock": "deterministic, T = 60.5 s; frame(t) draws any moment from t",
+  "prng": "mulberry32 (seed 42)",
+  "basic_mode": "full text in the HTML, visible without JavaScript or GPU",
+  "reduced_motion": "prefers-reduced-motion: lines appear whole, no autoplay; the Orbit bar shows as a line of text with a moving highlight",
+  "audio": "assets/voz.m4a (wætz and Asimov) + assets/score.m4a (scoræ), both aligned to t = 0 and kept in sync with t; off until the viewer taps ♪",
+  "orbit": "scorae.orbit parsed in film.js with Orbit Score 0.1's §7 reference parser; the same text rendered bars 18–25 of score.m4a",
+  "source": "{ } button shows and downloads the page's own code"
+ },
+ "offline": true,
+ "files": {
+  "assets/ae-dude-neon.png": "e525a606b45a10446bcf7ff249eb67d1d1cfa096a35462d1730679ba2a021b2d",
+  "assets/cap-aest.jpg": "e312d59260a02e9ab079518324e80f8f917da42079d790009c20371b9f1780d2",
+  "assets/cap-c0.jpg": "c2893e43c7ded85aeb5a9240389f8f4fa1449b8e911704c2a8e816bcf70672b6",
+  "assets/cap-c1.jpg": "b29e75198f0edfa64c3148f2904683e7e93f10f6a4087ccdfedeb0387cd27780",
+  "assets/cap-c2.jpg": "26680f0587fcb94ce6fc9946966e6249d1ad5f2c13c6f2f129ea20873e45ec7a",
+  "assets/cap-c3.jpg": "1254c13585d2090053d3e2fc0ab03dff591783c2898fd4576d367331958de841",
+  "assets/cap-v0.jpg": "7c86af363ee807c15d49a562c8a63a6296e702313fca54674ae8a603a37bae99",
+  "assets/cap-z0.jpg": "0c0c73bf3753dca10489f7d85290c41f9022fee717429d309e7a0122634e65b4",
+  "assets/cap-z1.jpg": "f3b8dd7eb9cff3716cbf54aebd0a82d4276959ffba81ba7b9176ffca89819bea",
+  "assets/cap-z2.jpg": "7701b345790468dc2c803fbfbcd4ec49fca507dacb2fa81ca5259b896efd8311",
+  "assets/cap-z3.jpg": "569f493c2ae6244ae69c1752974d78d54424b0cf850a4f5a6061a97622fbcedf",
+  "assets/fonts/EBGaramond-Italic.woff2": "1d0ad0cc60ce1002c50b5d8f2ac6a269d664f7b97955cdfa2953448b4aa8ea0a",
+  "assets/fonts/EBGaramond-Regular.woff2": "a10877b2c1d5409f7e284763343fb1cb7d235e6985ff4e75954c8a88b02c53b4",
+  "assets/fonts/JetBrainsMono.woff2": "38b8113dbcf42e705b243e5df6f3becf7633e7459a1b620fe04ca05bf1d8f9fe",
+  "assets/fonts/OFL-EBGaramond.txt": "0985066662eb755ed3683ae5482a81a9195b49ce3f7e165cc2388b3dbece7dd7",
+  "assets/fonts/OFL-JetBrainsMono.txt": "07a0dae55c50dda2ddf676dd5104fbbe8548d7be4dc8e97feb4aac05aee4b4a0",
+  "assets/icon.svg": "c053fd8caf0a6c1198882489cdac5606ecc4d00261834748b991769d51f55fc6",
+  "assets/oso-card.jpg": "77d1915143d1d9f91ce033c7156ebdd1d125e5d78bbfda2938616b92aefb29e5",
+  "assets/score.m4a": "b6b5a230dd0c3af6c26174c72b5c39c36ce6ffac770e2b3943064ff5f117178e",
+  "assets/voz.m4a": "f9baef971f538bce42dd68d51b4e8557f627577928f5e39555f4526ac2761e90",
+  "captions.en.vtt": "cc1e56a1b8111442cc450a10c18c01c1b7afc9f93ecbb3dbd722dcf48a6c343e",
+  "captions.es.vtt": "83e4ea5618db462d8a28c2224d6aebc270dd5dec7a8d75d477b9bb42cffbb0bd",
+  "film.css": "da60ea379bea1de0d5fb24812af7e40c349c33844a94ad60b466e836d138fedf",
+  "film.js": "c70046a14dec122aac3c9d0d69eceb6cdffe148e5407be14316766ca1b1ca8b7",
+  "index.html": "79f7a46ca3c8b0ecb4373d5594d0e4ea4cf87ce5576ecb443cc3df37bfc3c710",
+  "poster.jpg": "8bd94cedb1bd61ab9ef2986d3c1058eebfa800acab641780169a2dcf1a35024b",
+  "poster.png": "4905d6473f66597f15c2a51571717c3b71dd879b54e865dc5d0562e223f4ebd1",
+  "scorae.orbit": "9675df0f3a3228bcaea180dc8fbf7208c8eb16bca47bc7caf7bbe3f1bd58ebdf",
+  "script.json": "a4878226051669a584e963fdf085fddb509621477fea51e88b96c73830b6b324",
+  "video.mp4": "fd356cf17e6c6d9e31151f58474e1697926e408eebd209e7c5e4949da67155ca"
+ },
+ "video": {
+  "file": "video.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "bytes": 2932103,
+  "container": "mp4/h264+aac",
+  "loudness_lufs": -16.0,
+  "rendered": "Playwright headless: frame(i/30) for i = 0…1814 → JPEG → x264 2-pass 280k; audio = cues/scorae_es.py score (RMS 0.038, ducked −4.5 dB under the VO) + voices → +0.6 dB + alimiter 0.84 → -16.0 LUFS (ebur128 of this MP4)"
+ },
+ "poster": "poster.jpg",
+ "poster_png": "poster.png",
+ "poster_from": "frame(2.55)",
+ "captions": {
+  "es": "captions.es.vtt",
+  "en": "captions.en.vtt"
+ },
+ "script_file": "script.json",
+ "script": [
+  {
+   "n": 1,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 0.35,
+   "vo_seconds": 6.415,
+   "cue": [
+    0.3,
+    6.82
+   ],
+   "text": {
+    "es": "Un éxito mundial esconde un código: Titanium, de David Guetta con Sia, 2011, a 126 BPM.",
+    "en": "A global hit hides a code: Titanium, by David Guetta featuring Sia, 2011, at 126 BPM."
+   },
+   "tts_input": "Un éxito mundial esconde un código. Taitéiniom, de Deivid Guéta con Sía, dos mil once, a ciento veintiséis be pe eme."
+  },
+  {
+   "n": 2,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 6.904,
+   "vo_seconds": 5.314,
+   "cue": [
+    6.8,
+    12.28
+   ],
+   "text": {
+    "es": "La estrofa, en mi bemol mayor; el estribillo, en su gemela, do menor. Solo estudiamos la forma.",
+    "en": "The verse, in E-flat major; the chorus, in its twin, C minor. We only studied the form."
+   },
+   "tts_input": "La estrofa, en mi bemol mayor. El estribillo, en su gemela, do menor. Solo estudiamos la forma."
+  },
+  {
+   "n": 3,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 12.356,
+   "vo_seconds": 2.105,
+   "cue": [
+    12.26,
+    14.52
+   ],
+   "text": {
+    "es": "Las mismas siete notas, otro centro de gravedad.",
+    "en": "The same seven notes, a different centre of gravity."
+   },
+   "tts_input": "Las mismas siete notas, otro centro de gravedad."
+  },
+  {
+   "n": 4,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 14.6,
+   "vo_seconds": 6.425,
+   "cue": [
+    14.5,
+    21.08
+   ],
+   "text": {
+    "es": "El estribillo es un bucle cerrado: más dos, menos tres, más cinco, menos cuatro. Suma cero: no hay costura.",
+    "en": "The chorus is a closed loop: plus two, minus three, plus five, minus four. It sums to zero: there is no seam."
+   },
+   "tts_input": "El estribillo es un bucle cerrado. Más dos, menos tres, más cinco, menos cuatro. Suma cero: no hay costura."
+  },
+  {
+   "n": 5,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 21.164,
+   "vo_seconds": 4.972,
+   "cue": [
+    21.06,
+    26.2
+   ],
+   "text": {
+    "es": "Lo modelamos como un resorte: sin bombo en el estribillo, la energía se guarda y se suelta en el drop.",
+    "en": "We modelled it as a spring: no kick in the chorus, so the energy is stored and released in the drop."
+   },
+   "tts_input": "Lo modelamos como un resorte. Sin bombo en el estribillo, la energía se guarda, y se suelta en el drop."
+  },
+  {
+   "n": 6,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 26.275,
+   "vo_seconds": 4.902,
+   "cue": [
+    26.17,
+    31.24
+   ],
+   "text": {
+    "es": "Con esa receta escribimos algo nuevo: Alloy, en re menor. Otra órbita que suma cero.",
+    "en": "With that recipe we wrote something new: Alloy, in D minor. Another orbit that sums to zero."
+   },
+   "tts_input": "Con esa receta escribimos algo nuevo. Alói, en re menor. Otra órbita que suma cero."
+  },
+  {
+   "n": 7,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 31.315,
+   "vo_seconds": 4.331,
+   "cue": [
+    31.21,
+    35.7
+   ],
+   "text": {
+    "es": "Todo es código abierto: numpy sintetiza, Pedalboard mezcla, ffmpeg exporta.",
+    "en": "All open source: numpy synthesizes, Pedalboard mixes, ffmpeg exports."
+   },
+   "tts_input": "Todo es código abierto. Nampái sintetiza, pédalbord mezcla, éfe éfe empég exporta."
+  },
+  {
+   "n": 8,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 35.785,
+   "vo_seconds": 6.584,
+   "cue": [
+    35.68,
+    42.43
+   ],
+   "text": {
+    "es": "Orbit Score: un carácter braille, una semicorchea; cada punto, una voz. No es braille musical para músicos ciegos.",
+    "en": "Orbit Score: one braille character, one sixteenth note; each dot, one voice. It is not braille music for blind musicians."
+   },
+   "tts_input": "Órbit escór. Un carácter braille, una semicorchea. Cada punto, una voz. No es braille musical para músicos ciegos."
+  },
+  {
+   "n": 9,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 42.507,
+   "vo_seconds": 4.507,
+   "cue": [
+    42.41,
+    47.07
+   ],
+   "text": {
+    "es": "Las personas lo leen, los agentes lo escriben, y el mismo texto mueve el sonido y la animación.",
+    "en": "People read it, agents write it, and the same text drives the sound and the animation."
+   },
+   "tts_input": "Las personas lo leen, los agentes lo escriben, y el mismo texto mueve el sonido y la animación."
+  },
+  {
+   "n": 10,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 47.152,
+   "vo_seconds": 4.555,
+   "cue": [
+    47.05,
+    51.77
+   ],
+   "text": {
+    "es": "Primera banda sonora: la película de æ.store. El golpe cae en «Dos tiendas».",
+    "en": "First soundtrack: the æ.store film. The hit lands on «Two stores»."
+   },
+   "tts_input": "Primera banda sonora: la película de a e punto estór. El golpe cae en: dos tiendas."
+  },
+  {
+   "n": 11,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 51.845,
+   "vo_seconds": 3.555,
+   "cue": [
+    51.74,
+    55.6
+   ],
+   "text": {
+    "es": "scoræ: código original hecho partitura. El corte final lo decides tú.",
+    "en": "scoræ: original code turned into a score. You decide the final cut."
+   },
+   "tts_input": "Escór e. Código original hecho partitura. El corte final lo decides tú."
+  }
+ ],
+ "cast": [
+  {
+   "name": "wætz",
+   "voice": "M2 +2.0 st",
+   "lines": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+   ]
+  },
+  {
+   "name": "Asimov",
+   "voice": "F2 −1.5 st",
+   "lines": [
+    2,
+    4,
+    6,
+    8,
+    10
+   ]
+  }
+ ],
+ "voices": {
+  "es": {
+   "engine": "tiny-voca-latam es-419 (tiny-voca-es + LATAM map, CPU)",
+   "waetz": "M2 +2.0 st",
+   "asimov": "F2 −1.5 st",
+   "speed": 1.33
+  }
+ },
+ "license": {
+  "film": "CC-BY-4.0",
+  "film_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "scoræ · partitura hecha de código · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+  "code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+  "fonts": "SIL OFL 1.1: EB Garamond, JetBrains Mono; notices in assets/fonts/",
+  "footage": "assets/cap-*.jpg: screenshots of titanium-engine.js and Yael's «Titanium Engine · Alloy» page (captured by Hark), and one still of ae-store-es",
+  "score": "scoræ · Yæl Méndez · #opensourceware (numpy, Pedalboard GPLv3, ffmpeg)",
+  "voices": "tiny-voca-latam es-419 (tiny-voca-es + LATAM map, CPU)",
+  "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+  "emblem": "L:// · Instituto Luterano Latinoamericano (Biblia del Oso card)"
+ },
+ "score": {
+  "credit": "scoræ · Yæl Méndez · #opensourceware (numpy, Pedalboard GPLv3, ffmpeg)",
+  "cue": "cues/scorae_es.py (project «Titanium Original Mp3»)",
+  "file": "assets/score.m4a",
+  "bpm": 124.2148,
+  "bar_s": 1.9321,
+  "form": "bars 0–7 Alloy verse F–C/E–Dm–B♭ (no kick, no bass) · 8–17 Gm–B♭–F–Dm orbit, sub heartbeat, hats from bar 11, reese from 16 · 18–21 build from scorae.orbit (no kick) · 22–25 drop from scorae.orbit (kick released on line 9) · 26 Dm · 27 B♭ → 28+ F add9 (plagal) under the æ dude neon hum and the L:// card",
+  "ducking": "−4.5 dB under the voices",
+  "voice_over_score_min_db": 5.3
+ },
+ "credits": {
+  "direction": "Yael Méndez (principal; story from Yael's brief, cut not approved)",
+  "build": "Hark (agent), $0: Canvas 2D + CPU TTS + numpy/Pedalboard/ffmpeg, no GPU, no paid or cloud services",
+  "voices": "tiny-voca-latam es-419 (tiny-voca-es + LATAM map, CPU)",
+  "translation": "EN by Hark, pending Yael's review",
+  "ae_dude": "æ dude © Yael Méndez · Lutheran Institute (CC BY 4.0)",
+  "emblem": "L:// Instituto Luterano Latinoamericano (Biblia del Oso card)",
+  "fonts": "EB Garamond, JetBrains Mono (SIL OFL 1.1)",
+  "score": "scoræ · Yæl Méndez · #opensourceware (numpy, Pedalboard GPLv3, ffmpeg)"
+ },
+ "sha256": "fd356cf17e6c6d9e31151f58474e1697926e408eebd209e7c5e4949da67155ca",
+ "approved_by_principal": false,
+ "checks": {
+  "check_film": "PASS 1080x1920 · 30 fps · 60.5 s · 2.93 MB · -16.0 LUFS · max -1.4 dB · VTT es+en 13 cues each (motion-pictures tools/check_film.py)",
+  "contact_sheet": "13 frames from the MP4 + 14 from the live page: no overflow; æ « » ≠ → ♭ (drawn as a path) í ó á ú ñ render; braille cells drawn as dots from their bits; real captures legible at 556 px",
+  "asr": "faster-whisper small (es) on the MP4 reads the whole script; «Sia» heard as «CIA», «a e punto estór» as «a punto store», «Alói» as «Aloy», «Nampái» as «Nampai», «éfe éfe empég» as «FF en peg», «Escór e» as «Score e»; no words over the finale.",
+  "voice_over_score": "per-line voice RMS over score RMS: min 5.3 dB (line 9, drop), max 21.9 dB (line 1) — cues/scorae_es.py",
+  "score_sections": "score RMS by section (dBFS, after ducking): verse -38.4, orbit -27.2, build -29.6, drop -25.6 (loudest), close -28.4, finale -26.8"
+ },
+ "receipt": {
+  "emoji": "🎵",
+  "sources": [
+   {
+    "what": "Titanium (David Guetta featuring Sia), single from Nothing but the Beat, 2011: «set in common time with a tempo of 126 beats per minute. It is written in the key of E♭ major, with a chord progression of E♭–B♭–Cm, however the chorus and breakdown are in C minor, with a chord progression of A♭–B♭–Gm–Cm.»",
+    "url": "https://en.wikipedia.org/wiki/Titanium_(David_Guetta_song)",
+    "read": "2027-01-01 (CST)"
+   },
+   {
+    "what": "Hooktheory TheoryTab «Titanium feat Sia»: verse key of E♭ major, 126 BPM, 4/4; chorus key of C minor, [Ab – Bb – Gm – Cm] 4 times.",
+    "url": "https://www.hooktheory.com/theorytab/view/david-guetta/titanium-feat-sia",
+    "read": "2027-01-01 (CST)"
+   },
+   {
+    "what": "Structure study only (Yael's Titanium study, project «Titanium Original Mp3», 2027-01-01). The film never plays, hums or copies Titanium's melody, lyrics or audio; no cover art. Relative keys: E♭ major and C minor share the same seven notes (3 flats). Chorus loop in minimal signed root steps: A♭→B♭ +2, B♭→G −3, G→C +5, C→A♭ −4, sum 0 (computed by Hark; also printed by titanium-engine.js).",
+    "source": "computed; titanium-engine.js"
+   },
+   {
+    "what": "«Energy spring» = the study's model, not a claim about the record: titanium-engine.js sets the kick in halfway through the verse, OUT in the chorus (energy 0.35) and ON in the drop (energy 1.00); the film says «Lo modelamos como un resorte».",
+    "source": "titanium-engine.js (Yæl Méndez / Hark, 2027-01-01)"
+   },
+   {
+    "what": "Alloy (Yæl Méndez, 2027-01-01): D minor loop Gm–B♭–F–Dm, +3 −5 −3 +5 = 0, verse F–C/E–Dm–B♭, 124 BPM (alloy.orbit tempo 124; Yael's «Titanium Engine · Alloy» page BPM=124). «Alloy Sub Mix» = alloy_v2.mp3: mono sub under the root + 2nd/3rd harmonics, Reese mid-bass (detuned saws → LadderFilter → Distortion).",
+    "source": "project files alloy_v2_render.py, orbit/alloy.orbit, Titanium Engine · Alloy (zip)"
+   },
+   {
+    "what": "Open-source chain: numpy/scipy synthesis (osw_score.py Rack), Spotify Pedalboard (GPL-3.0) effects and mix, ffmpeg export.",
+    "url": "https://github.com/spotify/pedalboard"
+   },
+   {
+    "what": "Orbit Score 0.1 · Specification (⚜️ draft, 1 January 2027, Yæl Méndez): «one braille character is one 16th note. People read it, agents write it, and the same text drives sound and animation. It is not braille music, the existing notation for blind musicians.» Bits 0x01 kick … 0x80 anvil; §7 reference parser (used verbatim in film.js); §9 animation (centre æ still, green inner ring on hat steps, gold middle ring of 16 cells lit at the playing step, cyan outer ring one sweep per bar).",
+    "source": "Yael Méndez (principal), Orbit Score 0.1 _ Specification.md"
+   },
+   {
+    "what": "scorae.orbit (in this folder): bars 18–25 of the film score, rendered FROM this text by cues/scorae_es.py via orbit.py events(); grooves copied from alloy.orbit, the «build» groove with its kick dots removed; tempo 124.2148 = 240·22/42.507 so line 9 lands on bar 22, where the drop releases. The same text drives scene 08's animation.",
+    "file": "scorae.orbit"
+   },
+   {
+    "what": "First soundtrack: cues/ae_store_es.py (2027-01-01), the first film cue made with scoræ, scores the æ.store film (ae-store-es) at 120.6 BPM so the release at 43.79 s lands on «Dos tiendas.» (bar 22). It was rendered as a separate scored MP4 in the project; the sala's published ae-store-es keeps its own WebAudio music.",
+    "source": "cues/ae_store_es.py, cues/out/ae-store-es-score.wav"
+   },
+   {
+    "what": "Real footage: titanium-engine.js (p5.js) with a fake AudioContext whose clock is a virtual time (no sound), and Yael's «Titanium Engine · Alloy» page (index.html + alloy.mp3; p5 served locally instead of its CDN, <audio> clock stubbed), captured by Playwright headless at 390×693 @2x on 2027-01-01. Still frame from ae-store-es (44.0 s). Band energy measured from alloy_v2.mp3; level of the æ.store cue measured from ae-store-es-score.wav.",
+    "captured": "2027-01-01 (CST)"
+   },
+   {
+    "what": "æ dude neon (assets/ae-dude-neon.png), preceded by the æ traced in one line on canvas",
+    "credit": "æ dude · Yael Méndez · Lutheran Institute",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/LutheranInstitute/motion-pictures/tree/main/assets"
+   },
+   {
+    "what": "Biblia del Oso final card (assets/oso-card.jpg = oso_card.py '#scoræ': oso-marco.png + L:// black emblem)",
+    "credit": "Instituto Luterano Latinoamericano · Lutheran Institute",
+    "url": "https://github.com/LutheranInstitute/motion-pictures/blob/main/tools/oso_card.py"
+   },
+   {
+    "what": "score: scoræ · Yæl Méndez · #opensourceware (numpy, Pedalboard GPLv3, ffmpeg). cues/scorae_es.py (osw_score Rack + scorae.orbit) → assets/score.m4a, played by the page in sync with t; the MP4 mixes the same score under the voices, ducked −4.5 dB.",
+    "credit": "Yæl Méndez · #opensourceware (built by Hark)",
+    "license": "CC BY 4.0 (sound) · code under the project's licence"
+   }
+  ],
+  "license": {
+   "film": "CC-BY-4.0",
+   "film_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "scoræ · partitura hecha de código · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+   "code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+   "fonts": "SIL OFL 1.1: EB Garamond, JetBrains Mono; notices in assets/fonts/",
+   "footage": "assets/cap-*.jpg: screenshots of titanium-engine.js and Yael's «Titanium Engine · Alloy» page (captured by Hark), and one still of ae-store-es",
+   "score": "scoræ · Yæl Méndez · #opensourceware (numpy, Pedalboard GPLv3, ffmpeg)",
+   "voices": "tiny-voca-latam es-419 (tiny-voca-es + LATAM map, CPU)",
+   "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+   "emblem": "L:// · Instituto Luterano Latinoamericano (Biblia del Oso card)"
+  },
+  "sha256": "fd356cf17e6c6d9e31151f58474e1697926e408eebd209e7c5e4949da67155ca",
+  "sha256_of": "video.mp4",
+  "approved_by_principal": false,
+  "principal": "Yael Méndez",
+  "rules": [
+   "Evidence ≠ Authority: Yael approves the final cut.",
+   "Lo nuestro funciona con todos los sistemas OSW.",
+   "Study a hit's structure; never reproduce its melody, lyrics or audio."
+  ],
+  "created": "2027-01-01",
+  "built_by": "Hark (agent) for Yael Méndez"
+ },
+ "notes": {
+  "truth": "Titanium appears only as data (title, artists, year, tempo, keys, chord roots, interval sums) from Wikipedia and Hooktheory; no melody, lyrics, audio or cover art. The score uses Alloy's material only (F major / D minor), never Titanium's chords.",
+  "softened": "«The kick drops out in the chorus» is presented as the study's model («Lo modelamos como un resorte»), because the sources confirm tempo, keys and chords but not the drum arrangement. «First soundtrack» = the first film cue made with scoræ (ae_store_es.py); the published ae-store-es page still uses its WebAudio music. Line 1's «Un éxito mundial» rests on Wikipedia (UK number one, top 10 in many markets). «Mono sub and a Reese bass that a phone can hear» is shown on screen, not spoken (cut for time). Orbit Score is labelled a draft (0.1) and «NO ES BRAILLE MUSICAL PARA MÚSICOS CIEGOS» is stamped on screen and spoken.",
+  "translations": "Script written by Hark from Yael's brief, es-419 (tú). The EN subtitles are Hark's translation and need Yael's review.",
+  "tts_fixes": "tts_input: «Taitéiniom», «Deivid Guéta con Sía», «ciento veintiséis be pe eme», «Alói», «Nampái», «pédalbord», «éfe éfe empég», «Órbit escór», «a e punto estór», «Escór e».",
+  "signature": "approved_by_principal: false until Yael approves the cut."
+ }
+}

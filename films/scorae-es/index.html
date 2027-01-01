@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es-419">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob:; media-src 'self' blob:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>scoræ · partitura hecha de código · æ://motion_pictures</title>
+<meta name="description" content="scoræ · partitura hecha de código: la línea de producción musical de código abierto de Yæl Méndez. Estudiamos solo la forma de un éxito (Titanium, 2011: 126 BPM, estrofa en mi bemol mayor, estribillo en do menor, bucle cerrado que suma cero), escribimos algo nuevo (Alloy, re menor) y lo anotamos en Orbit Score 0.1, donde un carácter braille es una semicorchea; no es braille musical para músicos ciegos. La banda sonora de esta película está hecha con scoræ.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="film.css">
+<script src="film.js" defer></script>
+</head>
+<body>
+<header class="top">
+<a class="back" href="../../index.html">← sala</a>
+<span class="addr">&gt;_ æ://motion_pictures/<wbr>scorae-es</span>
+</header>
+
+<main>
+<div class="player">
+<div id="stage" class="stage" role="img" aria-label="scoræ · partitura hecha de código · película en vivo; toca para pausar">
+<canvas id="cv" width="1080" height="1920"></canvas>
+<div id="bar" class="bar" aria-hidden="true"></div>
+</div>
+<p id="cues" class="sr" aria-live="polite"></p>
+<div class="ctl" role="toolbar" aria-label="controles">
+<button type="button" id="b-play" aria-label="play">▶</button>
+<button type="button" id="b-sound">♪</button>
+<span class="seg"><button type="button" id="b-l1" aria-pressed="true">ES</button><button type="button" id="b-l2" aria-pressed="false">EN</button></span>
+<button type="button" id="b-src">{ } fuente</button>
+<button type="button" id="b-rec">● grabar</button>
+<button type="button" id="b-basic">modo básico</button>
+</div>
+<p class="dl"><a id="dl" hidden>⬇</a> <span id="note" hidden></span></p>
+<p class="dl"><a href="video.mp4" download>⬇ video.mp4</a> · <a href="captions.es.vtt">es.vtt</a> · <a href="captions.en.vtt">en.vtt</a> · <a href="assets/score.m4a" download>⬇ score.m4a</a> · <a href="scorae.orbit">scorae.orbit</a> · <a href="manifest.json">manifest.json</a></p>
+<section id="src" class="src" hidden>
+<h2>{ } fuente</h2>
+<p>Esta página es la película. Descarga los archivos, cambia las tablas <code>SCENES</code> y <code>CUES</code> en <code>film.js</code> (o el texto de <code>scorae.orbit</code>) y tienes tu propia película. · <a href="index.html" download>index.html</a> · <a href="film.js" download>film.js</a> · <a href="film.css" download>film.css</a> · <a href="https://github.com/LutheranInstitute/molt-photos/tree/main/films/scorae-es">haz fork en GitHub</a></p>
+<pre id="srctext"></pre>
+</section>
+</div>
+
+<article id="basic" class="basic">
+<p class="kick">Modo básico · la película completa en texto (sin JavaScript, sin GPU)</p>
+<h1>scoræ · partitura hecha de código</h1>
+<p class="lede">60,5 s · 9:16 · es-419 (subtítulos EN con el botón). Voces: wætz y Asimov. Banda sonora: scoræ, reproducida desde <code>assets/score.m4a</code> al compás de la imagen.</p>
+<ol class="chapters">
+<li><p><b>wætz:</b> Un éxito mundial esconde un código: Titanium, de David Guetta con Sia, 2011, a 126 BPM.</p><p class="pic">scoræ en serif; «partitura hecha de código». Desde un &gt;_ sale una sola línea que dibuja las cinco líneas del pentagrama. Una ficha en línea dorada: TITANIUM · David Guetta ft. Sia · 2011 · 126 BPM · 4/4 (estructura de Wikipedia y Hooktheory; sin melodía, letra ni audio).</p></li>
+<li><p><b>Asimov:</b> La estrofa, en mi bemol mayor; el estribillo, en su gemela, do menor. Solo estudiamos la forma.</p><p class="pic">Captura real de titanium-engine.js (p5.js, reloj virtual, sin sonido): VERSE · E♭ major, luego CHORUS · C minor. ESTROFA · MI BEMOL MAYOR · ESTRIBILLO · DO MENOR. Sello: SOLO LA FORMA · SIN MELODÍA, LETRA NI AUDIO.</p></li>
+<li><p><b>wætz:</b> Las mismas siete notas, otro centro de gravedad.</p><p class="pic">Un reloj de doce notas dibujado en línea; las siete notas de mi bemol mayor y do menor en dorado (las mismas). El centro de gravedad se mueve de E♭ a C.</p></li>
+<li><p><b>Asimov:</b> El estribillo es un bucle cerrado: más dos, menos tres, más cinco, menos cuatro. Suma cero: no hay costura.</p><p class="pic">Captura real del motor en el estribillo, acorde por acorde: A♭ – B♭ – Gm – Cm, camino cerrado. +2 −3 +5 −4 = 0. SE REPITE SIN COSTURA.</p></li>
+<li><p><b>wætz:</b> Lo modelamos como un resorte: sin bombo en el estribillo, la energía se guarda y se suelta en el drop.</p><p class="pic">Un resorte en línea: se comprime en el estribillo (sin bombo, energía guardada) y se suelta en el drop. El modelo del estudio (titanium-engine.js): energía 0.20 → 0.35, bombo OUT → 1.00, bombo ON.</p></li>
+<li><p><b>Asimov:</b> Con esa receta escribimos algo nuevo: Alloy, en re menor. Otra órbita que suma cero.</p><p class="pic">Captura real de la página de Yæl «Titanium Engine · Alloy»: el reloj sigue Gm – B♭ – F – Dm en el drop. ALLOY · RE MENOR · 124 BPM. +3 −5 −3 +5 = 0.</p></li>
+<li><p><b>wætz:</b> Todo es código abierto: numpy sintetiza, Pedalboard mezcla, ffmpeg exporta.</p><p class="pic">Tres cajas: numpy (sintetiza) → Pedalboard (Spotify · GPLv3, mezcla) → ffmpeg (exporta). Debajo, la energía por banda medida de «Alloy Sub Mix»: sub mono 20–60 Hz y bajo Reese 60–250 Hz, la banda que el teléfono oye.</p></li>
+<li><p><b>Asimov:</b> Orbit Score: un carácter braille, una semicorchea; cada punto, una voz. No es braille musical para músicos ciegos.</p><p class="pic">Orbit Score 0.1 (borrador de Yæl, 1 ene 2027). La línea real «groove drop» de alloy.orbit, celda por celda: 1 carácter = 1 semicorchea. Una celda ampliada: 1 bombo · 2 caja · 3 hat · 4 guitarra · 5 campana · 6 stab · 7 bajo · 8 yunque. Sello: NO ES BRAILLE MUSICAL PARA MÚSICOS CIEGOS.</p></li>
+<li><p><b>wætz:</b> Las personas lo leen, los agentes lo escriben, y el mismo texto mueve el sonido y la animación.</p><p class="pic">La animación del §9, movida por scorae.orbit (el mismo texto que generó la banda sonora): æ quieta al centro, anillo verde que parpadea con el hat, anillo dorado con las 16 celdas del compás encendidas en el paso que suena, anillo cian que barre una vez por compás. Debajo, el compás como línea de texto.</p></li>
+<li><p><b>Asimov:</b> Primera banda sonora: la película de æ.store. El golpe cae en «Dos tiendas».</p><p class="pic">Un fotograma de la película æ.store y el nivel de su cue (ae_store_es.py, 120,6 BPM): el golpe a los 43,79 s cae en «Dos tiendas.».</p></li>
+<li><p><b>wætz:</b> scoræ: código original hecho partitura. El corte final lo decides tú.</p><p class="pic">Fondo negro: scoræ · código original → partitura · Evidencia ≠ Autoridad · #scoræ · #opensourceware.</p></li>
+<li><p class="pic">æ dude: la æ trazada en una línea, después el neón con su zumbido, sobre un final plagal si bemol → fa. Luego la tarjeta Biblia del Oso con el emblema L:// del Instituto Luterano Latinoamericano, como marcas separadas.</p><p><b>#scoræ</b> · LUTHERAN INSTITUTE · <i>æ://motion_pictures</i></p></li>
+</ol>
+<h2>scorae.orbit</h2>
+<pre class="orbit">orbit 0.1
+// scoræ · film cue for «scoræ · partitura hecha de código» (scorae-es) · Yæl Méndez · #opensourceware
+// grooves copied from alloy.orbit (Alloy, Orbit Score demo); «build» here has its kick dots removed (the spring holds)
+tempo 124.2148
+offset 34.7785
+groove build = ⡌⠌⠌⠌⡌⠌⠌⠌⡎⠎⠎⠎⡎⠎⠎⠎
+groove drop  = ⡕⠀⠤⡀⠇⠀⠤⠀⡅⠀⠴⡀⠇⠀⡤⠀
+groove dropx = ⡑⠀⠤⡀⠇⠀⠤⠀⡁⠀⢤⡀⠇⠀⡤⢀
+
+Gm build
+Bb build
+F  build
+Dm build
+Gm drop
+Bb drop
+F  drop
+Dm dropx
+</pre>
+<details>
+<summary>English</summary>
+<p>A global hit hides a code: Titanium, by David Guetta featuring Sia, 2011, at 126 BPM. The verse, in E-flat major; the chorus, in its twin, C minor. We only studied the form. The same seven notes, a different centre of gravity. The chorus is a closed loop: plus two, minus three, plus five, minus four. It sums to zero: there is no seam. We modelled it as a spring: no kick in the chorus, so the energy is stored and released in the drop. With that recipe we wrote something new: Alloy, in D minor. Another orbit that sums to zero. All open source: numpy synthesizes, Pedalboard mixes, ffmpeg exports. Orbit Score: one braille character, one sixteenth note; each dot, one voice. It is not braille music for blind musicians. People read it, agents write it, and the same text drives the sound and the animation. First soundtrack: the æ.store film. The hit lands on «Two stores». scoræ: original code turned into a score. You decide the final cut. (Subtítulos en inglés de Hark, pendientes de revisión de Yael.)</p>
+</details>
+<h2>Fuentes</h2>
+<ul class="credits">
+<li><a href="https://en.wikipedia.org/wiki/Titanium_(David_Guetta_song)">Wikipedia · Titanium (David Guetta song)</a>: «set in common time with a tempo of 126 beats per minute. It is written in the key of E♭ major … however the chorus and breakdown are in C minor, with a chord progression of A♭–B♭–Gm–Cm.» Single by David Guetta featuring Sia, 2011.</li>
+<li><a href="https://www.hooktheory.com/theorytab/view/david-guetta/titanium-feat-sia">Hooktheory · TheoryTab · Titanium feat Sia</a>: Verse: key of E♭ major, 126 BPM, 4/4. Chorus: key of C minor, [Ab – Bb – Gm – Cm] 4 times.</li>
+<li><a href="https://github.com/LutheranInstitute/molt-photos/blob/main/films/scorae-es/scorae.orbit">scorae.orbit (esta carpeta)</a>: La partitura en texto de los compases 18–25 de la banda sonora; grooves copiados de alloy.orbit (el «build» sin puntos de bombo). La misma que mueve la animación.</li>
+<li><a href="https://spotify.github.io/pedalboard/">Spotify · Pedalboard</a>: Biblioteca de efectos de audio para Python, licencia GPLv3.</li>
+<li>Orbit Score 0.1 · Specification (borrador de Yæl Méndez, 1 ene 2027): «one braille character is one 16th note … It is not braille music, the existing notation for blind musicians.» §9 Animation.</li>
+<li>titanium-engine.js y la página «Titanium Engine · Alloy» (Yæl Méndez, proyecto Titanium Original Mp3, 1 ene 2027), capturadas por Hark con Playwright a 390 px, reloj virtual, sin sonido.</li>
+</ul>
+<h2>Créditos y licencias</h2>
+<ul class="credits">
+<li>Yael Méndez (principal): historia del brief de Yael; corte no aprobado · <code>approved_by_principal: false</code> — Evidencia ≠ Autoridad: la persona decide.</li>
+<li>Banda sonora: scoræ · Yæl Méndez · #opensourceware (numpy, Pedalboard GPLv3, ffmpeg). Material de Alloy, original; de Titanium solo se estudió la forma, nunca su melodía, letra ni audio.</li>
+<li>Voces: tiny-voca-latam es-419 M2 +2 st (wætz) / F2 −1.5 st (Asimov) · sintéticas, CPU, sin clonación.</li>
+<li>Construcción: Hark (agente) para Yael Méndez · Canvas 2D · $0. Subtítulos en inglés de Hark, pendientes de revisión de Yael.</li>
+<li>Contenido CC BY 4.0 · Código (film.js, film.css, index.html) GPL-3.0-or-later.</li>
+<li>æ dude (neón) © Yael Méndez · Lutheran Institute (CC BY 4.0). Tarjeta Biblia del Oso con L:// · Instituto Luterano Latinoamericano.</li>
+<li>Fuentes tipográficas (SIL OFL 1.1): EB Garamond, JetBrains Mono · <a href="assets/fonts/OFL-EBGaramond.txt">OFL EB Garamond</a> · <a href="assets/fonts/OFL-JetBrainsMono.txt">OFL JetBrains Mono</a>.</li>
+<li>Funciona sin conexión: cada archivo está en esta carpeta, sin CDN.</li>
+</ul>
+</article>
+</main>
+</body>
+</html>
