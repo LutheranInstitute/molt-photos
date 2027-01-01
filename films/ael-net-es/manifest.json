@@ -1,0 +1,434 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "kind": "live-html",
+ "slug": "ael-net-es",
+ "address": "æ://motion_pictures/ael-net-es",
+ "public_view": "https://lutheraninstitute.github.io/molt-photos/films/ael-net-es/",
+ "public_view_note": "molt.photos does not point to the sala yet (DNS not set); the public view is GitHub Pages.",
+ "title": "æl.net · la puerta de entrada común",
+ "subtitle": "Llegas con una intención. Hoy la puerta se abre a ORÆGN (captura real del sitio en vivo): cada puerta enciende un nodo y escribe un recibo; en la puerta del candado la autoridad sigue siendo tuya. Centro educativo y puerta del correo: pc://mail es un diseño, potencial, sin conectar. Nada que llega puede autorizar nada; decide el ser humano.",
+ "duration": 60.5,
+ "language": "es-419",
+ "languages_live": [
+  "es",
+  "en"
+ ],
+ "series": {
+  "name": "door series · æl.net",
+  "versions": {
+   "es": "ael-net-es",
+   "en": "ael-net-en",
+   "pt": "ael-net-pt"
+  },
+  "after": [
+   "llm-store",
+   "ae-store"
+  ]
+ },
+ "live": {
+  "page": "index.html",
+  "code": [
+   "film.js",
+   "film.css"
+  ],
+  "clock": "deterministic, T = 60.5 s; frame(t) draws any moment from t",
+  "prng": "mulberry32 (seed 42)",
+  "basic_mode": "full text in the HTML, visible without JavaScript or GPU",
+  "reduced_motion": "prefers-reduced-motion: lines appear whole, no autoplay",
+  "audio": "WebAudio score + assets/voz.m4a (wætz and Asimov, aligned to t = 0), off until the viewer taps ♪",
+  "source": "{ } button shows and downloads the page's own code"
+ },
+ "offline": true,
+ "files": {
+  "assets/ae-dude-neon.png": "e525a606b45a10446bcf7ff249eb67d1d1cfa096a35462d1730679ba2a021b2d",
+  "assets/cap-bad.jpg": "669e78fe5b122287b8dd5d09bddb0c7442b8bc06bef7176f2e4e69677a51b597",
+  "assets/cap-demo.jpg": "0e59fadad4a88a688a6d3c47f1ef3689c91d57edfe6e011229060b15f33c2377",
+  "assets/cap-hero.jpg": "1fade8e47b4dc83f70c405915aca7976145b156e680aead55e809e65c57c32eb",
+  "assets/cap-mine.jpg": "10bb4b2fb346c7349846844425da574b4a26fbd1bda59337497ab45c2ce8ba73",
+  "assets/fonts/EBGaramond-Italic.woff2": "1d0ad0cc60ce1002c50b5d8f2ac6a269d664f7b97955cdfa2953448b4aa8ea0a",
+  "assets/fonts/EBGaramond-Regular.woff2": "a10877b2c1d5409f7e284763343fb1cb7d235e6985ff4e75954c8a88b02c53b4",
+  "assets/fonts/JetBrainsMono.woff2": "38b8113dbcf42e705b243e5df6f3becf7633e7459a1b620fe04ca05bf1d8f9fe",
+  "assets/fonts/OFL-EBGaramond.txt": "0985066662eb755ed3683ae5482a81a9195b49ce3f7e165cc2388b3dbece7dd7",
+  "assets/fonts/OFL-JetBrainsMono.txt": "07a0dae55c50dda2ddf676dd5104fbbe8548d7be4dc8e97feb4aac05aee4b4a0",
+  "assets/icon.svg": "c053fd8caf0a6c1198882489cdac5606ecc4d00261834748b991769d51f55fc6",
+  "assets/oso-card.jpg": "ab080fecc2e2976df27bfd9da770a1f47cfd5a1fb20eaae51e2703da73443199",
+  "assets/voz.m4a": "80cb20ce20145884a2e4be7835626e04a8acd6c1b96a47211458770a9668ecbe",
+  "captions.en.vtt": "fed9d9a6bdc1e954b5667a64161efaca3842f8e9f4d5933684336879b122ab4b",
+  "captions.es.vtt": "3a9ad13283eeda189bc996c4a197bc8d6b4afe9759081a610d314b1b25221192",
+  "film.css": "e5def22826092dbd51235c78beae141536bfb4c333691a4ad743dda45fbaa29d",
+  "film.js": "cadbd7800c8da3ca197c4a143c68c7da172fbc614a67d8b9ad5ebe380625a161",
+  "index.html": "40f497116bbf66ed32dbe0606594cff2efa2f119033e6bd4cf00d87eceb247e4",
+  "poster.jpg": "7e6bb27f4c139c830fc8693eef16347c36bdc08ff0375ead2b48ed82b73d636d",
+  "poster.png": "88a1ee9935b6649a82bf51e76deb373a27e70e51795c96fe7155c6ff7764651d",
+  "script.json": "b8627b16b8180fcaadffa8a9552b5043ed57626d53f350bb577b5efabc1b0c3b",
+  "video.mp4": "010c5f62088708142a0600a5cf214e8b3df88eccfa524604870a153f9cce831a"
+ },
+ "video": {
+  "file": "video.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "bytes": 2934006,
+  "container": "mp4/h264+aac",
+  "loudness_lufs": -16.0,
+  "rendered": "Playwright headless: frame(i/30) for i = 0…1814 → PNG → x264 2-pass (tools/encode.sh); audio OfflineAudioContext 48 kHz × 0.8 + voices → +0.7 dB + alimiter 0.84 → -16.0 LUFS (ebur128 of this MP4)"
+ },
+ "poster": "poster.jpg",
+ "poster_png": "poster.png",
+ "poster_from": "frame(2.9)",
+ "captions": {
+  "en": "captions.en.vtt",
+  "es": "captions.es.vtt"
+ },
+ "script_file": "script.json",
+ "script": [
+  {
+   "n": 1,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 0.35,
+   "vo_seconds": 3.962,
+   "cue": [
+    0.3,
+    4.99
+   ],
+   "text": {
+    "en": "æl.net is the common front door. You arrive with an intention.",
+    "es": "æl.net es la puerta de entrada común. Llegas con una intención.",
+    "pt": "æl.net é a porta de entrada comum. Você chega com uma intenção."
+   },
+   "tts_input": "a e ele punto net, es la puerta de entrada común. Llegas con una intención."
+  },
+  {
+   "n": 2,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 5.068,
+   "vo_seconds": 3.104,
+   "cue": [
+    4.97,
+    8.85
+   ],
+   "text": {
+    "en": "For Yael, æl means Agentic Environment Language.",
+    "es": "Para Yael, æl significa Agentic Environment Language.",
+    "pt": "Para Yael, æl significa Agentic Environment Language."
+   },
+   "tts_input": "Para Yael, a e ele significa, ayéntic environment lánguach."
+  },
+  {
+   "n": 3,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 8.927,
+   "vo_seconds": 2.678,
+   "cue": [
+    8.83,
+    12.28
+   ],
+   "text": {
+    "en": "Today the door opens onto three games. One door.",
+    "es": "Hoy la puerta se abre a tres juegos. Una sola puerta.",
+    "pt": "Hoje a porta se abre para três jogos. Uma só porta."
+   },
+   "tts_input": "Hoy la puerta se abre a tres juegos. Una sola puerta."
+  },
+  {
+   "n": 4,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 12.36,
+   "vo_seconds": 3.333,
+   "cue": [
+    12.26,
+    16.37
+   ],
+   "text": {
+    "en": "Fly through each gate to light a node: each one writes a receipt.",
+    "es": "Cruza cada puerta para encender un nodo: cada una escribe un recibo.",
+    "pt": "Atravesse cada portal para acender um nó: cada um escreve um recibo."
+   },
+   "tts_input": "Cruza cada puerta para encender un nodo. Cada una escribe un recibo."
+  },
+  {
+   "n": 5,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 16.449,
+   "vo_seconds": 4.605,
+   "cue": [
+    16.35,
+    21.73
+   ],
+   "text": {
+    "en": "At the lock gate you hold: agents fly with you, authority stays yours.",
+    "es": "En la puerta del candado, mantienes: los agentes vuelan contigo, la autoridad sigue siendo tuya.",
+    "pt": "No portal do cadeado, você segura: os agentes voam com você, a autoridade continua sua."
+   },
+   "tts_input": "En la puerta del candado, mantienes. Los agentes vuelan contigo, la autoridad sigue siendo tuya."
+  },
+  {
+   "n": 6,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 21.81,
+   "vo_seconds": 3.404,
+   "cue": [
+    21.71,
+    25.89
+   ],
+   "text": {
+    "en": "It is the education hub: every class exercise can become a gate.",
+    "es": "Es el centro educativo: cada ejercicio de clase puede ser una puerta.",
+    "pt": "É o centro educativo: cada exercício de aula pode virar um portal."
+   },
+   "tts_input": "Es el centro educativo. Cada ejercicio de clase puede ser una puerta."
+  },
+  {
+   "n": 7,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 25.97,
+   "vo_seconds": 4.464,
+   "cue": [
+    25.87,
+    31.11
+   ],
+   "text": {
+    "en": "And the mail front door: the lanes land in one mailbox, y@æl.net.",
+    "es": "Y la puerta del correo: los carriles llegan a un buzón, y@æl.net.",
+    "pt": "E a porta do correio: as faixas chegam a uma caixa, y@æl.net."
+   },
+   "tts_input": "Y la puerta del correo. Los carriles llegan a un buzón, i griega arroba, a e ele punto net."
+  },
+  {
+   "n": 8,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 31.19,
+   "vo_seconds": 4.503,
+   "cue": [
+    31.09,
+    36.37
+   ],
+   "text": {
+    "en": "The design: an authenticated arrival event, a classification, then pc://mail.",
+    "es": "El diseño: un evento de llegada autenticado, una clasificación, luego pc://mail.",
+    "pt": "O desenho: um evento de chegada autenticado, uma classificação, depois pc://mail."
+   },
+   "tts_input": "El diseño. Un evento de llegada autenticado, una clasificación, luego pe ce méil."
+  },
+  {
+   "n": 9,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 36.448,
+   "vo_seconds": 3.428,
+   "cue": [
+    36.35,
+    40.55
+   ],
+   "text": {
+    "en": "It is potential. Not wired yet: the first test runs only in TEST.",
+    "es": "Es potencial, aún sin conectar: la primera prueba va solo en TEST.",
+    "pt": "É potencial. Ainda não conectado: o primeiro teste roda só em TEST."
+   },
+   "tts_input": "Es potencial, aún sin conectar. La primera prueba va solo en test."
+  },
+  {
+   "n": 10,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 40.632,
+   "vo_seconds": 5.08,
+   "cue": [
+    40.53,
+    46.39
+   ],
+   "text": {
+    "en": "The door routes, but no inbound message can authorize a reply, a send or an execution.",
+    "es": "La puerta enruta, pero ningún mensaje entrante puede autorizar una respuesta, un envío ni una ejecución.",
+    "pt": "A porta encaminha, mas nenhuma mensagem recebida pode autorizar uma resposta, um envio ou uma execução."
+   },
+   "tts_input": "La puerta enruta, pero ningún mensaje entrante puede autorizar una respuesta, un envío, ni una ejecución."
+  },
+  {
+   "n": 11,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 46.468,
+   "vo_seconds": 2.656,
+   "cue": [
+    46.37,
+    49.8
+   ],
+   "text": {
+    "en": "The human decides. Evidence is not authority.",
+    "es": "Decide el ser humano. Evidencia no es autoridad.",
+    "pt": "Quem decide é o ser humano. Evidência não é autoridade."
+   },
+   "tts_input": "Decide el ser humano. Evidencia, no es autoridad."
+  },
+  {
+   "n": 12,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 49.88,
+   "vo_seconds": 3.62,
+   "cue": [
+    49.78,
+    53.8
+   ],
+   "text": {
+    "en": "Create the conditions to discover and teach people early what we learn late.",
+    "es": "Crear las condiciones para descubrir y enseñar temprano lo que aprendemos tarde.",
+    "pt": "Criar as condições para descobrir e ensinar cedo o que aprendemos tarde."
+   },
+   "tts_input": "Crear las condiciones para descubrir y enseñar temprano, lo que aprendemos tarde."
+  }
+ ],
+ "cast": [
+  {
+   "name": "wætz",
+   "voice": "M2 +2.0 st",
+   "lines": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+   ]
+  },
+  {
+   "name": "Asimov",
+   "voice": "F2 −1.5 st",
+   "lines": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12
+   ]
+  }
+ ],
+ "voices": {
+  "es": {
+   "engine": "tiny-voca-latam es-419 (tiny-voca-es + LATAM map, CPU)",
+   "waetz": "M2 +2.0 st",
+   "asimov": "F2 −1.5 st",
+   "speed": 1.33
+  }
+ },
+ "license": {
+  "film": "CC-BY-4.0",
+  "film_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "æl.net · la puerta de entrada común · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+  "code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+  "fonts": "SIL OFL 1.1: EB Garamond, JetBrains Mono; notices in assets/fonts/",
+  "footage": "assets/cap-*.jpg: screenshots of the live æl.net (xn--l-3fa.net, ORÆGN) captured by Hark on 2027-01-01; the flight credits LOWLIGHT · Kevin Ngo (MIT), USGS NHD, AWS Terrain Tiles as stated on the site",
+  "voices": "tiny-voca-latam es-419 (tiny-voca-es + LATAM map, CPU)",
+  "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+  "emblem": "L:// · Instituto Luterano Latinoamericano (Biblia del Oso card)"
+ },
+ "credits": {
+  "direction": "Yael Méndez (principal; story from Yael's brief, cut not approved)",
+  "build": "Hark (agent), $0: Canvas 2D + WebAudio + CPU TTS, no GPU, no paid or cloud services",
+  "voices": "tiny-voca-latam es-419 (tiny-voca-es + LATAM map, CPU)",
+  "translation": "EN and PT by Hark, pending Yael's review",
+  "ae_dude": "æ dude © Yael Méndez · Lutheran Institute (CC BY 4.0)",
+  "emblem": "L:// Instituto Luterano Latinoamericano (Biblia del Oso card)",
+  "fonts": "EB Garamond, JetBrains Mono (SIL OFL 1.1)",
+  "score": "synthesized in film.js (WebAudio)"
+ },
+ "sha256": "010c5f62088708142a0600a5cf214e8b3df88eccfa524604870a153f9cce831a",
+ "approved_by_principal": false,
+ "checks": {
+  "check_film": "PASS 1080x1920 · 30 fps · 60.5 s · 2.93 MB · -16.0 LUFS (ebur128 of the MP4) · not silent (mean -19.7 dB) · VTT es+en 13 cues each",
+  "contact_sheet": "no overflow; æ Æ « » ≠ → ç ã õ ê í ó á ú ñ render; live æl.net footage (ES UI) legible at 580 px",
+  "asr": "faster-whisper small (es), per line: whole script read back; «æl.net» heard as «AL.NET»/«a el.net», «Para Yael, æl» as «Para ya él, a él le», «Agentic» as «Allentic», «pc://mail» as «PCMI»."
+ },
+ "receipt": {
+  "emoji": "📟",
+  "sources": [
+   {
+    "what": "Live æl.net (IDN xn--l-3fa.net) at 390×844 @2x, Playwright Chromium headless (SwiftShader), HTTP 200, no horizontal scroll: title «ORÆGN · æ://🛩️🛸🏎️ Private Client»; «Three games, one door: the flight through the æ network, the saucer from Atitlán to Zacapa, or Highway 83 at night.» «Tap, drag or use the arrow keys. Fly through each gate to light a node; each one writes a receipt. At the 🔐 gate hold v| (or Space): agents fly with you, authority stays yours. Run out of light and night falls.» A real flight (Take off) showed the NODES/STREAK counters, the EVIDENCE BUS · SHA-256 receipt list, and at the 🔐 AUTHORIZE gate «ESCALATED · NO SIGNATURE, NO PASS» (ES «ESCALADO · SIN TU FIRMA NO PASA») with the v| HOLD button. UI in EN and ES; no PT UI (the PT film shows the EN captures).",
+    "url": "https://xn--l-3fa.net/",
+    "captured": "2027-01-01 ~09:05–09:20 CST",
+    "files": "assets/cap-hero.jpg, cap-demo.jpg, cap-bad.jpg, cap-mine.jpg"
+   },
+   {
+    "what": "æl = «Agentic_environment_language»: Yael Méndez's definition (2026-10-16), said alongside æl.net / æl.app. The film presents it as Yael's definition, not as a standard, and claims no coinage.",
+    "source": "Yael Méndez (principal)"
+   },
+   {
+    "what": "æl.net is the common front door (education hub and mail front door): Yael's brief for this film (2027-01-01) and the pc://mail design (2025-12-25, restated 2026-12-26): PrivateClient.ai is the cockpit for the mail lanes; æl.net is the common front door. Flow: y@æl.net → arrival event (authenticated webhook) → classification → pc://mail → Yael decides. Rule: «no inbound message can authorize a reply, a send, or an execution.» First test: ONE lane in TEST without touching production mail. DESIGN: not wired; the film stamps it POTENTIAL / NOT WIRED.",
+    "source": "Yael Méndez (principal)",
+    "date": "2026-12-25"
+   },
+   {
+    "what": "The mail lanes are aliases on æl.net (privateclient, commandprompt, llmstore, aestore, aelapp, waetz, iaamano, molt, cli, zacapa) that land in the one mailbox y@æl.net (Hostinger Business Email). Created via the Hostinger API on 2026-12-25 at Yael's yes; no live routing (webhook) exists.",
+    "source": "Hark's record of the Hostinger setup (2026-12-25)"
+   },
+   {
+    "what": "Education hub: ORÆGN is a gaming platform where the jet is the lobby and every stage, student game or p5 exercise is a gate (Yael, 2026-12-30). A Diplomado pasaje «Tu primera puerta en ORÆGN · con un modelo de lenguaje» was published to the Diplomado's Google Classroom on 2026-12-30. The film says «every class exercise can become a gate», not that every class already is one.",
+    "source": "Yael Méndez (principal); Classroom material published 2026-12-30"
+   },
+   {
+    "what": "Mission line: «Create the conditions to discover and teach people early what we learn late.» (Yael Méndez, 2026-12-29). Original in English; ES and PT are Hark's translations.",
+    "source": "Yael Méndez (principal)"
+   },
+   {
+    "what": "«Evidence ≠ Authority: supervision informs, the human decides» — Yael's stated principle.",
+    "source": "Yael Méndez (principal)"
+   },
+   {
+    "what": "æ dude neon (assets/ae-dude-neon.png), preceded by the æ traced in one line on canvas",
+    "credit": "æ dude · Yael Méndez · Lutheran Institute",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/LutheranInstitute/motion-pictures/tree/main/assets"
+   },
+   {
+    "what": "Biblia del Oso final card (assets/oso-card.jpg = tools/oso_card.py '#aelnet': oso-marco.png + L:// black emblem)",
+    "credit": "Instituto Luterano Latinoamericano · Lutheran Institute",
+    "url": "https://github.com/LutheranInstitute/motion-pictures/blob/main/tools/oso_card.py"
+   },
+   {
+    "what": "music synthesized in WebAudio in film.js (Em–C–G–D pad, a bell per chapter, neon hum, final chord); the MP4 track is the same code through OfflineAudioContext ×0.8 + assets/voz.m4a",
+    "credit": "Hark for Yael Méndez",
+    "license": "CC BY 4.0 (sound) · GPL-3.0-or-later (code)"
+   }
+  ],
+  "license": {
+   "film": "CC-BY-4.0",
+   "film_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "æl.net · la puerta de entrada común · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+   "code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+   "fonts": "SIL OFL 1.1: EB Garamond, JetBrains Mono; notices in assets/fonts/",
+   "footage": "assets/cap-*.jpg: screenshots of the live æl.net (xn--l-3fa.net, ORÆGN) captured by Hark on 2027-01-01; the flight credits LOWLIGHT · Kevin Ngo (MIT), USGS NHD, AWS Terrain Tiles as stated on the site",
+   "voices": "tiny-voca-latam es-419 (tiny-voca-es + LATAM map, CPU)",
+   "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+   "emblem": "L:// · Instituto Luterano Latinoamericano (Biblia del Oso card)"
+  },
+  "sha256": "010c5f62088708142a0600a5cf214e8b3df88eccfa524604870a153f9cce831a",
+  "sha256_of": "video.mp4",
+  "approved_by_principal": false,
+  "principal": "Yael Méndez",
+  "rules": [
+   "Evidence ≠ Authority: Yael approves the final cut.",
+   "Lo nuestro funciona con todos los sistemas OSW.",
+   "Potential is labelled potential; not wired is labelled not wired."
+  ],
+  "created": "2027-01-01",
+  "built_by": "Hark (agent) for Yael Méndez"
+ },
+ "notes": {
+  "potential": "Only the live site (ORÆGN lobby and a real flight) is shown as real. The pc://mail routing (arrival event → classification → pc://mail) is a design: drawn and stamped DESIGN, then POTENTIAL / NOT WIRED, FIRST TEST: ONE LANE · TEST ONLY. Nothing in the film claims mail is routed, classified or answered today.",
+  "softened": "The brief listed the Hostinger site «AGENTIC ELECTRONIC LANGUAGE NETQORKS» (tagline «Global Education UX», lanes #MOLTSCHOOL, #TECH, Teología ai, IA a Mano, CommandPrompt, Mobility Foundation, Private Client AI; ES/EN/IT/PT). On 2027-01-01 the live æl.net serves ORÆGN instead, so all of that was left out; «education hub» is said only as the principal's framing plus the real Diplomado pasaje. The lock gate line paraphrases the site («hold v|: agents fly with you, authority stays yours»). No users, partners, traffic or mail volumes. ORÆGN is shown, not pronounced.",
+  "translations": "Script written by Hark from Yael's brief. ES is es-419 (tú). EN and PT texts are Hark's translations and need Yael's review; the mission line is Yael's English, translated by Hark into ES and PT.",
+  "tts_fixes": "Phonetic inputs (tts_input in script.json): EN «A E L dot net», «Y at A E L dot net», «P C mail»; ES «a e ele punto net», «ayéntic environment lánguach», «i griega arroba», «pe ce méil»; PT «a é éle ponto nét», «éidjentic environment lénguatch», «ípsilon arroba», «pê cê mêil».",
+  "languages": "The sala's spec says Spanish es-419; English and Portuguese versions were requested explicitly by the principal. Same cut: every version is 60.5 s with the same scenes and finale times; scene lengths follow each language's voice.",
+  "signature": "approved_by_principal: false until Yael approves the cut."
+ }
+}
