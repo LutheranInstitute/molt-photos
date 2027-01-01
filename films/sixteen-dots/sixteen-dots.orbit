@@ -1,0 +1,59 @@
+orbit 0.1
+// Sixteen Dots · Yæl Méndez · #opensourceware · original, A minor / C major, 128 BPM
+// chorus loop Am F Dm Em: root steps -4 -3 +2 +5 = 0 · shared tones 2-2-0-1
+tempo 128
+offset 0
+groove intro  = ⠘⠀⠈⠀⠈⠀⠈⠀⠈⠀⠈⠀⠈⠀⠈⠀
+groove verse  = ⡈⠀⠌⠀⠈⠀⠌⠀⠈⠀⡌⠀⠈⠀⠌⠀
+groove versek = ⡉⠀⠌⡄⠉⠀⠌⠀⠉⠀⡌⠄⠋⠀⠌⠀
+groove pre    = ⡉⠄⡈⠄⡋⠄⡈⠄⡉⠄⡈⠄⡋⠄⡈⠄
+groove prer   = ⡉⠄⡈⠄⡉⠄⡈⠄⡋⠆⡊⠆⡋⠆⡊⠆
+groove chorus = ⡘⠀⠌⠀⠈⠀⠌⠀⡘⠀⠌⠀⠈⠀⠌⠀
+groove roll   = ⡊⠂⠊⠂⠊⠂⠊⠂⠊⠂⠊⠂⠊⠂⠊⠂
+groove drop   = ⢅⠄⡤⡄⠇⡄⡤⠄⠅⠄⡤⡄⠇⡄⡤⡄
+groove dropx  = ⢅⠄⡤⡄⠇⡄⡤⠄⠍⠄⣤⡄⠏⡄⡤⡤
+groove outrok = ⡉⠀⠌⠀⠉⠀⠌⠀⠉⠀⠌⠀⠉⠀⠌⠀
+groove outro  = ⠘⠀⠀⠀⠈⠀⠀⠀⠈⠀⠀⠀⠀⠀⠀⠀
+
+// INTRO
+C  intro
+Em intro
+Am intro
+F  intro
+// VERSO
+C  verse
+Em verse
+Am verse
+F  verse
+C  versek
+Em versek
+Am versek
+F  versek
+// PRE
+Dm pre
+Em pre
+F  pre
+G  prer
+// CORO
+Am chorus
+F  chorus
+Dm chorus
+Em chorus
+Am chorus
+F  chorus
+Dm chorus
+Em roll
+// DROP
+Am drop
+F  drop
+Dm drop
+Em drop
+Am dropx
+F  dropx
+Dm dropx
+Em dropx
+// OUTRO
+Am outrok
+F  outrok
+Dm outro
+Am outro

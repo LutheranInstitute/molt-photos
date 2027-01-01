@@ -1,0 +1,137 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "slug": "sixteen-dots",
+ "address": "æ://motion_pictures/sixteen-dots",
+ "public_view": "https://molt.photos/sixteen-dots",
+ "title": "Sixteen Dots",
+ "subtitle": "Tema original de scoræ, sin voces: 36 compases a 128 BPM escritos en Orbit Score, donde una celda braille es una semicorchea. Verso en do mayor, coro y drop en la menor; el bucle Am–F–Dm–Em suma cero (−4 −3 +2 +5) y comparte notas 2-2-0-1.",
+ "subtitle_en": "An original scoræ track, no vocals: 36 bars at 128 BPM written in Orbit Score, where one braille cell is one 16th note. C major verse, A minor chorus and drop; the Am–F–Dm–Em loop sums to zero (−4 −3 +2 +5) with shared tones 2-2-0-1.",
+ "kind": "music-reel",
+ "duration": 70.0,
+ "video": {
+  "file": "video.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": 2100,
+  "bytes": 3110991,
+  "container": "mp4/h264+aac",
+  "encode": "2-pass x264 250 kbps (re-encode of the reel frames, no content change; 330 kbps gave 3.81 MB, over the connector upload limit) + AAC 96 kbps 48 kHz",
+  "loudness": "−16.0 LUFS integrated (from the 24-bit WAV at −14 LUFS, −2 dB), sample peak −4.1 dBFS"
+ },
+ "poster": "poster.jpg",
+ "poster_png": "poster.png",
+ "poster_frame": "frame 1380 (46.0 s), DROP · Am, kick halo",
+ "derived_from": {
+  "what": "sixteen-dots-reel.mp4 (the reel rendered with the track, −14 LUFS, 6.3 MB) re-mastered for the sala",
+  "source": "https://github.com/LutheranInstitute/scorae/tree/main/tracks/sixteen-dots"
+ },
+ "language": "zxx",
+ "language_note": "sin voces (instrumental); cues ES y EN con sección y acorde",
+ "cast": [],
+ "cast_note": "sin voces · instrumental",
+ "voices": [],
+ "captions": {
+  "es": "captions.es.vtt",
+  "en": "captions.en.vtt"
+ },
+ "captions_note": "No hay habla: los VTT llevan la sección y el acorde de cada compás como cues [música]/[music]. EN de Hark, pendiente de revisión de Yæl.",
+ "music": {
+  "title": "Sixteen Dots",
+  "artist": "Yæl Méndez · #opensourceware",
+  "bpm": 128,
+  "bars": 36,
+  "keys": "C major verse / A minor chorus and drop",
+  "loop": "Am–F–Dm–Em",
+  "root_steps": [
+   -4,
+   -3,
+   2,
+   5
+  ],
+  "root_steps_sum": 0,
+  "shared_tones": [
+   2,
+   2,
+   0,
+   1
+  ],
+  "form": {
+   "INTRO": "1–4",
+   "VERSO": "5–12 (kick enters at 9)",
+   "PRE": "13–16",
+   "CORO": "17–24 (kick out)",
+   "DROP": "25–32",
+   "OUTRO": "33–36"
+  },
+  "hook": "original 8-bar melody",
+  "vocals": false,
+  "score_file": "sixteen-dots.orbit",
+  "source": "https://github.com/LutheranInstitute/scorae/tree/main/tracks/sixteen-dots"
+ },
+ "molt": [
+  "🛬 brief: Yæl, «Si 👏» a publicar «Sixteen Dots» y su reel braille en la sala y en scoræ (2027-01-01)",
+  "🎵 partitura: sixteen-dots.orbit (Orbit Score 0.1) → orbit.events() en el rack de scoræ + pads, gancho, sub, reese",
+  "🦞 muda: reel braille 1080×1920 30 fps; cada cuadro = f(t) del reloj del audio; tarjeta de título y tarjeta final propias",
+  "🧶 tejido: master −16 LUFS desde el WAV de 24 bits; video re-codificado a 250 kbps sin cambiar los cuadros",
+  "📟 recibo: este manifiesto; la firma del principal queda pendiente"
+ ],
+ "festival": {
+  "intended_for": null,
+  "submitted": false,
+  "note": "No se envió a ningún lado; enviar es decisión de Yæl."
+ },
+ "license": {
+  "film": "CC-BY-4.0",
+  "film_url": "https://creativecommons.org/licenses/by/4.0/",
+  "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+  "attribution": "Sixteen Dots · Yæl Méndez · #opensourceware · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+  "code": "GPL-3.0 (scoræ)"
+ },
+ "credits": {
+  "direction": "Yæl Méndez (principal; publicación aprobada con «Si 👏», 2027-01-01; corte sin aprobar)",
+  "score": "Sixteen Dots · Yæl Méndez · #opensourceware · tema original hecho con scoræ (rack en Python: numpy/scipy + Spotify Pedalboard + ffmpeg/LAME), escrito y producido por Hark para Yæl",
+  "notation": "Orbit Score 0.1 · notación de Yæl Méndez (una celda braille U+2800–28FF = una semicorchea; 8 puntos = kick, snare, hat, guitar, bell, stab, bass, anvil) · no es braille musical para personas ciegas",
+  "picture": "reel braille: cada cuadro es función pura del reloj del audio (tracks/sixteen-dots/reel.py, PIL + ffmpeg en CPU)",
+  "fonts": [
+   "JetBrains Mono · JetBrains · OFL-1.1",
+   "EB Garamond Italic · Georg Duffner y Octavio Pardo · OFL-1.1"
+  ],
+  "code": "GPL-3.0 (scoræ) · https://github.com/LutheranInstitute/scorae",
+  "voices": "ninguna (instrumental)"
+ },
+ "sources": [
+  {
+   "what": "Tonalidades (do mayor / la menor relativa), bucle Am–F–Dm–Em con pasos de raíz −4 −3 +2 +5 = 0, notas comunes 2-2-0-1, 128 BPM, 36 compases y forma: nuestra propia matemática, calculada desde sixteen-dots.orbit",
+   "who": "Hark para Yæl Méndez · scoræ",
+   "license": "CC BY 4.0",
+   "url": "https://github.com/LutheranInstitute/scorae/tree/main/tracks/sixteen-dots"
+  },
+  {
+   "what": "Receta estructural de scoræ (pivote a la relativa, bucle de suma cero, resorte de energía, rejilla 2ⁿ); de un éxito solo se estudió la estructura, nunca su melodía, letra ni audio. El gancho es original.",
+   "who": "scoræ · README",
+   "license": "CC BY 4.0",
+   "url": "https://github.com/LutheranInstitute/scorae#la-receta"
+  }
+ ],
+ "files": {
+  "poster.png": "95f03a6836c225eb860deefb2824f4a57bc766c6dd695a0473b39afec5d2d21e",
+  "poster.jpg": "7c0f9a5d4840499926130045c58d95e29b3454c13f33ed43ab938c1b78fced75",
+  "captions.es.vtt": "f4f1b27292a74acdba86d7f7c4769417925065124058859d232186308c28299b",
+  "captions.en.vtt": "a9515f3a899448da3ab2d07b88f7babbf8c62271e175cb412f62afcc393ec9a6",
+  "sixteen-dots.orbit": "9a8281e6f19ee0ff3129134a5f329a19a2e177c58bb78e3002165adc460735bf"
+ },
+ "sha256": "1f11dea909e4bc0de182b2a36b15640b7e2b07d2c7dfd7141694bbb2f5bc2b85",
+ "approved_by_principal": false,
+ "approval_note": "Yæl aprobó publicar («Si 👏», 2027-01-01), no el corte final. Evidence ≠ Authority.",
+ "receipt": {
+  "emoji": "📟",
+  "checks": {
+   "contact_sheet": "12 cuadros revisados (título, secciones, acordes, tarjeta final)",
+   "audio": "no silencioso, RMS −14.3 dBFS mono, −16.0 LUFS",
+   "sync": "audio vs WAV por correlación: +5 ms constante (0,15 cuadro, priming AAC); el reel original midió el bombo ↔ pulso en ±0,2 cuadros",
+   "asr": "no aplica (sin voces)"
+  },
+  "approved_by_principal": false
+ }
+}
