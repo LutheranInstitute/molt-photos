@@ -4,7 +4,7 @@
  "manifest_sha256": "sha256 of manifest.json without approved_by_principal/approval/approved_by/approved_at, sorted keys, compact JSON",
  "counts": {
   "paso": 8,
-  "espera": 25,
+  "espera": 26,
   "fallo": 0,
   "exenta": 14
  },
@@ -169,6 +169,22 @@
    "sealed_by_paegr": false,
    "grandfathered": true,
    "manifest_sha256": "2cf6043533c05e0240e88a6d7590b34548ae9b7fce27c2e08d69b022f4324c80"
+  },
+  {
+   "id": "danubio-azul-orbit",
+   "title": "El Danubio azul · Orbit",
+   "page": "films/danubio-azul-orbit/",
+   "state": "espera",
+   "checks": {
+    "passed": 9,
+    "total": 9
+   },
+   "exempt": [],
+   "failures": [],
+   "approved_by_principal": false,
+   "sealed_by_paegr": false,
+   "grandfathered": false,
+   "manifest_sha256": "1e0f3e626df622524dfca04d25906283ade560eca596ba5590e58b9bef090a81"
   },
   {
    "id": "sixteen-dots",
