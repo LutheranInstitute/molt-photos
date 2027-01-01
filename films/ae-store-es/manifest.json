@@ -59,7 +59,7 @@
   "captions.es.vtt": "c3ed1c7ede7aeb6cfd089679708fc5053c2f3b1ef478a75020853cbc31907a5a",
   "film.css": "0e78adb1ba672d5108a2751581193583149cd180a5f16209f99407df85cff8ba",
   "film.js": "323ce60ca08b3272754a851f119136350413f08f12ed93c3191f6c935722211c",
-  "index.html": "80801c2ee02f43ff3df2a979268884374ad5f1673ec337b743179fa91a27ba3d",
+  "index.html": "a6c41659fbbe5cffc0f397e449dc2bf318ca368ae214fb0c0c09c7b68bcbab89",
   "poster.jpg": "bc4582c4d80b8669d8d057cc15a8a625074fed77e8f7915ae13d61d5b4b57e0f",
   "poster.png": "0e5346c16d0b707358ff8b605a993585d34304ef7958a6b6e40b2f183b5cf59e",
   "script.json": "c4261f025cb60000549b89d1abf4098b02880375967784b5702402cf348f315f",
@@ -336,7 +336,7 @@
   "score": "scoræ · Yæl Méndez · #opensourceware (numpy, Pedalboard GPLv3, ffmpeg) · CC BY 4.0 (sound)"
  },
  "credits": {
-  "direction": "Yael Méndez (principal; story from Yael's brief). The earlier cut was approved «I saw all 6 approved» (2027-01-01); this cut with the new score waits for Yael's review.",
+  "direction": "Yael Méndez (principal; story from Yael's brief). The earlier cut was approved «I saw all 6 approved» (2027-01-01); this cut with the new score was approved «Todo» (2027-01-01 13:54 CST).",
   "build": "Hark (agent), $0: Canvas 2D + WebAudio + CPU TTS, no GPU, no paid or cloud services",
   "voices": "tiny-voca-latam es-419 (tiny-voca-es + LATAM map, CPU)",
   "translation": "EN and PT by Hark, reviewed and approved by Yael Méndez (2027-01-01)",
@@ -346,7 +346,27 @@
   "score": "scoræ · Yæl Méndez · #opensourceware (numpy, Pedalboard GPLv3, ffmpeg)"
  },
  "sha256": "ef7363196445b24711f18cde6e93dddacb3f1da88a73ff5dfcca51c8cd38e9db",
- "approved_by_principal": false,
+ "approved_by_principal": true,
+ "approved_by": "Yael Méndez",
+ "approved_at": "2027-01-01T13:54:00-06:00",
+ "approval": {
+  "by": "Yael Méndez",
+  "role": "principal",
+  "words": "Todo",
+  "context": "answer in Hark chat to «the new license for the three labs, the new ae-store-es cut with the scoræ score, the scorae-es film, or all of it?»: all of it",
+  "date": "2027-01-01",
+  "at": "2027-01-01T13:54:00-06:00",
+  "at_local": "2027-01-01 13:54 CST (UTC-06:00)",
+  "timestamp": "Fri 2027-01-01 1:54 PM CST (UTC-06:00)",
+  "channel": "Hark chat (via chat)",
+  "paegr": null,
+  "paegr_note": "No Pægr seal: approved in chat. Yael can seal it in /paegr/ (v| 2 s); then approvals/ae-store-es.json is added and the OSW-14 exemption is removed.",
+  "scope": "the new ae-store-es cut with the scoræ score (assets/score.m4a; video.mp4 sha256 ef7363196445b24711f18cde6e93dddacb3f1da88a73ff5dfcca51c8cd38e9db): video, live page and captions.",
+  "translations_reviewed": {
+   "en": true
+  },
+  "translations_note": "EN translation review of 2027-01-01 02:47 stands (captions unchanged); reaffirmed by «Todo»."
+ },
  "checks": {
   "check_film": "PASS 1080x1920 · 30 fps · 60.5 s · 2.93 MB · -15.9 LUFS · not silent · VTT en+es 13 cues each",
   "contact_sheet": "no overflow; æ « » ≠ → ç ã õ ê í ó á ú ñ render; inspector footage legible at 580 px",
@@ -425,7 +445,7 @@
   },
   "sha256": "ef7363196445b24711f18cde6e93dddacb3f1da88a73ff5dfcca51c8cd38e9db",
   "sha256_of": "video.mp4",
-  "approved_by_principal": false,
+  "approved_by_principal": true,
   "principal": "Yael Méndez",
   "rules": [
    "Evidence ≠ Authority: Yael approves the final cut.",
@@ -441,6 +461,13 @@
    "at": "2027-01-01 02:47 CST (UTC-06:00)",
    "channel": "Hark chat",
    "covers": "the earlier cut with the WebAudio score (video.mp4 sha256 4b5e2d0b3feeaf55c2dab878ddfb4884960252dde83474fc23143c004bec9e42)"
+  },
+  "approval": {
+   "by": "Yael Méndez",
+   "words": "Todo",
+   "date": "2027-01-01",
+   "at": "2027-01-01T13:54:00-06:00",
+   "channel": "Hark chat (via chat)"
   }
  },
  "notes": {
@@ -449,7 +476,7 @@
   "translations": "Script written by Hark from Yael's brief. ES is es-419 (tú), except line 11, which is Yael's own sentence verbatim (voseo). EN and PT texts are Hark's translations, reviewed and approved by Yael Méndez (2027-01-01, «I saw all 6 approved»).",
   "tts_fixes": "Phonetic inputs (tts_input in script.json): EN «Agency, intention», «dot A E», «root dot jason», «shah two fifty six», «human root»; ES «éiyensi, intenshon», «punto a e», «rut punto yéison», «dáiyests», «jold», «jiúman rut»; PT «êidjensi, intênchon», «ponto a é», «rut ponto djêison», «dáidjests», «rôld», «iúman rut».",
   "languages": "The sala's spec says Spanish es-419; English and Portuguese versions were requested explicitly by the principal. Same cut: every version is 60.5 s with the same scenes and finale times; scene lengths follow each language's voice.",
-  "signature": "approved_by_principal: false since 2027-01-01 (score change). Before it: true · Yael Méndez, «I saw all 6 approved», 2027-01-01 02:47 CST (UTC-06:00), in Hark chat (no Pægr seal), covering the cut with the WebAudio score. EN translation review stands (captions unchanged)."
+  "signature": "approved_by_principal: true · Yael Méndez, «Todo», 2027-01-01 13:54 CST (UTC-06:00), in Hark chat (no Pægr seal), covering the new cut with the scoræ score. Before it: «I saw all 6 approved», 2027-01-01 02:47 CST, covering the cut with the WebAudio score (kept as previous_approval). EN translation review stands (captions unchanged)."
  },
  "score": {
   "credit": "scoræ · Yæl Méndez · #opensourceware (numpy, Pedalboard GPLv3, ffmpeg)",
@@ -488,6 +515,6 @@
   },
   "translations_note": "EN translations by Hark, reviewed and approved by Yael Méndez (2027-01-01, same message).",
   "covers": "the earlier cut with the WebAudio score (video.mp4 sha256 4b5e2d0b3feeaf55c2dab878ddfb4884960252dde83474fc23143c004bec9e42)",
-  "superseded": "2027-01-01: the ES score changed; this approval does not cover the new cut. Yael reviews it (chat or Pægr v| in /paegr/)."
+  "superseded": "2027-01-01: the ES score changed; the new cut was approved separately («Todo», 2027-01-01 13:54 CST (UTC-06:00)), see approval."
  }
 }

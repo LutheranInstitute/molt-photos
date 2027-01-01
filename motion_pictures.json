@@ -158,13 +158,23 @@
    "cast_note": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca-latam · HTML vivo · banda sonora scoræ",
    "poster": "films/scorae-es/poster.jpg",
    "sha256": "fd356cf17e6c6d9e31151f58474e1697926e408eebd209e7c5e4949da67155ca",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "license": "CC-BY-4.0",
    "offline": true,
    "tags": [
     "#scoræ",
     "#opensourceware"
-   ]
+   ],
+   "approval": {
+    "by": "Yael Méndez",
+    "words": "Todo",
+    "date": "2027-01-01",
+    "at": "2027-01-01T13:54:00-06:00",
+    "channel": "Hark chat (via chat)",
+    "translations_reviewed": {
+     "en": true
+    }
+   }
   },
   {
    "slug": "privateclient-ai-es",
@@ -390,7 +400,7 @@
    "cast_note": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca-latam es-419 · HTML vivo",
    "poster": "films/ae-store-es/poster.jpg",
    "sha256": "ef7363196445b24711f18cde6e93dddacb3f1da88a73ff5dfcca51c8cd38e9db",
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "license": "CC-BY-4.0",
    "offline": true,
    "series": "æ.store",
@@ -406,7 +416,17 @@
     "covers": "earlier cut (WebAudio score)"
    },
    "score": "scoræ · Yæl Méndez · #opensourceware (numpy, Pedalboard GPLv3, ffmpeg)",
-   "changed": "2027-01-01: new scoræ score; waits for Yael's review"
+   "changed": "2027-01-01: new scoræ score; approved «Todo» 2027-01-01 13:54 CST",
+   "approval": {
+    "by": "Yael Méndez",
+    "words": "Todo",
+    "date": "2027-01-01",
+    "at": "2027-01-01T13:54:00-06:00",
+    "channel": "Hark chat (via chat)",
+    "translations_reviewed": {
+     "en": true
+    }
+   }
   },
   {
    "slug": "ae-store-en",

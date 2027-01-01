@@ -4,9 +4,9 @@
  "manifest_sha256": "sha256 of manifest.json without approved_by_principal/approval/approved_by/approved_at, sorted keys, compact JSON",
  "counts": {
   "paso": 8,
-  "espera": 26,
+  "espera": 24,
   "fallo": 0,
-  "exenta": 12
+  "exenta": 14
  },
  "sala": {
   "passed": 9,
@@ -174,17 +174,22 @@
    "id": "scorae-es",
    "title": "scoræ · partitura hecha de código",
    "page": "films/scorae-es/",
-   "state": "espera",
+   "state": "exenta",
    "checks": {
-    "passed": 11,
+    "passed": 10,
     "total": 11
    },
-   "exempt": [],
+   "exempt": [
+    {
+     "check": "OSW-14 approval sealed by Pægr",
+     "reason": "aprobada por chat, sin sello Pægr · Yael Méndez, «Todo», 2027-01-01 13:54 CST (scoræ · partitura hecha de código y su traducción EN). Registrada por Hark a pedido de Yael; Yael decide si la exención se queda o si la sella en /paegr/ (entonces se agrega approvals/scorae-es.json y se quita esta línea)."
+    }
+   ],
    "failures": [],
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "sealed_by_paegr": false,
    "grandfathered": false,
-   "manifest_sha256": "5489928cb714bde9ff192d54d89d5ea4dbcb2cc8c3e9dcf5abfe89f513010f3e"
+   "manifest_sha256": "7803e897225b26ecd8381a450b69e99311f93968c8e18420b0fe02f8ec78e334"
   },
   {
    "id": "privateclient-ai-es",
@@ -334,17 +339,22 @@
    "id": "ae-store-es",
    "title": "æ.store · agency://intention",
    "page": "films/ae-store-es/",
-   "state": "espera",
+   "state": "exenta",
    "checks": {
-    "passed": 11,
+    "passed": 10,
     "total": 11
    },
-   "exempt": [],
+   "exempt": [
+    {
+     "check": "OSW-14 approval sealed by Pægr",
+     "reason": "aprobada por chat, sin sello Pægr · Yael Méndez, «Todo», 2027-01-01 13:54 CST (el corte nuevo de æ.store con la banda sonora scoræ). Registrada por Hark a pedido de Yael; Yael decide si la exención se queda o si la sella en /paegr/ (entonces se agrega approvals/ae-store-es.json y se quita esta línea)."
+    }
+   ],
    "failures": [],
-   "approved_by_principal": false,
+   "approved_by_principal": true,
    "sealed_by_paegr": false,
    "grandfathered": false,
-   "manifest_sha256": "6986248726b1490f16006011c86d18168e33b9bd6aff5081219e4d0f8530e142"
+   "manifest_sha256": "aa97b7f89b3018491ffd5d717c8901046eb8530b02468263cf60cd22a545af17"
   },
   {
    "id": "ae-store-en",
