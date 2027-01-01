@@ -142,6 +142,81 @@
    "license_note": "según README del Space CommandPrompt/ae; licencia de los videos pendiente de confirmar con Yael"
   },
   {
+   "slug": "iaamano-com-es",
+   "address": "æ://motion_pictures/iaamano-com-es",
+   "kind": "live-html",
+   "title": "iaamano.com · IA a Mano",
+   "subtitle": "La película de la puerta iaamano.com: aprender computación a mano, una dificultad a la vez. Prácticas de 15 minutos, nunca de cero, y cada clase termina con tu propia copia, una prueba y algo que puedes enseñar. Pasaje 1 real (\"30\" → 30) y captura real del Space del taller; un sitio propio en iaamano.com es potencial.",
+   "duration": 60.5,
+   "language": "es-419",
+   "cast": [
+    "wætz",
+    "Asimov"
+   ],
+   "manifest": "films/iaamano-com-es/manifest.json",
+   "page": "films/iaamano-com-es/",
+   "cast_note": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca-latam es-419 · HTML vivo",
+   "poster": "films/iaamano-com-es/poster.jpg",
+   "sha256": "ad21f9324d36ca41bf205fcba3a498b32648952f2bfb132d06039f2fb56c1b71",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0",
+   "offline": true,
+   "series": "puertas · iaamano.com",
+   "tags": [
+    "#IAaMano"
+   ]
+  },
+  {
+   "slug": "iaamano-com-en",
+   "address": "æ://motion_pictures/iaamano-com-en",
+   "kind": "live-html",
+   "title": "iaamano.com · IA a Mano",
+   "subtitle": "The door film for iaamano.com: learning computing by hand, one difficulty at a time. 15-minute practices, never from zero, and every class ends with your own copy, a test and something you can teach. Real passage 1 (\"30\" → 30) and a real phone capture of the workshop Space; a site of its own at iaamano.com is potential.",
+   "duration": 60.5,
+   "language": "en",
+   "cast": [
+    "wætz",
+    "Asimov"
+   ],
+   "manifest": "films/iaamano-com-en/manifest.json",
+   "page": "films/iaamano-com-en/",
+   "cast_note": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca · HTML vivo",
+   "poster": "films/iaamano-com-en/poster.jpg",
+   "sha256": "d3f452bec05a25843f40cc4e7b484bc5f8a72f729ff7d58bf1931a8944cabbaf",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0",
+   "offline": true,
+   "series": "puertas · iaamano.com",
+   "tags": [
+    "#IAaMano"
+   ]
+  },
+  {
+   "slug": "iaamano-com-pt",
+   "address": "æ://motion_pictures/iaamano-com-pt",
+   "kind": "live-html",
+   "title": "iaamano.com · IA a Mano",
+   "subtitle": "O filme da porta iaamano.com: aprender computação à mão, uma dificuldade de cada vez. Práticas de 15 minutos, nunca do zero, e toda aula termina com a sua própria cópia, um teste e algo que você pode ensinar. Passagem 1 real (\"30\" → 30) e captura real do Space da oficina; um site próprio em iaamano.com é potencial.",
+   "duration": 60.5,
+   "language": "pt-BR",
+   "cast": [
+    "wætz",
+    "Asimov"
+   ],
+   "manifest": "films/iaamano-com-pt/manifest.json",
+   "page": "films/iaamano-com-pt/",
+   "cast_note": "wætz (pm_alex +2.0 st) y Asimov (pf_dora −1.5 st) · Kokoro-82M v1.0 · HTML vivo",
+   "poster": "films/iaamano-com-pt/poster.jpg",
+   "sha256": "6ef213361380da032b84e40e0de3878d5f4f084d9e363a11922e5435299efc11",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0",
+   "offline": true,
+   "series": "puertas · iaamano.com",
+   "tags": [
+    "#IAaMano"
+   ]
+  },
+  {
    "slug": "ae-store-es",
    "address": "æ://motion_pictures/ae-store-es",
    "kind": "live-html",
