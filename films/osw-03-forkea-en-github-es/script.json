@@ -1,0 +1,110 @@
+[
+ {
+  "n": 1,
+  "who": "waetz",
+  "spk": "M2",
+  "es": "OSW, episodio tres: forkeá en GitHub.",
+  "say": "O, ese, doble u. Episodio tres: forkeá en guít jab.",
+  "tts_input": "O, ese, doble u. Episodio tres: forkeá en guít jab.",
+  "en": "OSW, episode three: fork on GitHub."
+ },
+ {
+  "n": 2,
+  "who": "asimov",
+  "spk": "F2",
+  "es": "Un fork es tu propia copia de un repositorio. Cambiás lo tuyo sin tocar el original.",
+  "say": "Un fork es tu propia copia de un repositorio. Cambiás lo tuyo, sin tocar el original.",
+  "tts_input": "Un fork es tu propia copia de un repositorio. Cambiás lo tuyo, sin tocar el original.",
+  "en": "A fork is your own copy of a repository. You change yours without touching the original."
+ },
+ {
+  "n": 3,
+  "who": "waetz",
+  "spk": "M2",
+  "es": "Practicamos con el campus de la clase: zacapa-ai, público y libre.",
+  "say": "Practicamos con el campus de la clase: zacapa a i. Público, y libre.",
+  "tts_input": "Practicamos con el campus de la clase: zacapa a i. Público, y libre.",
+  "en": "We practice with the class campus: zacapa-ai, public and free."
+ },
+ {
+  "n": 4,
+  "who": "asimov",
+  "spk": "F2",
+  "es": "Arriba a la derecha, tocá Fork.",
+  "say": "Arriba a la derecha, tocá fórk.",
+  "tts_input": "Arriba a la derecha, tocá fórk.",
+  "en": "Top right, tap Fork."
+ },
+ {
+  "n": 5,
+  "who": "waetz",
+  "spk": "M2",
+  "es": "Dueño: tu cuenta. El nombre queda igual. Tocá Create fork.",
+  "say": "Dueño: tu cuenta. El nombre queda igual. Tocá: crí éit fórk.",
+  "tts_input": "Dueño: tu cuenta. El nombre queda igual. Tocá: crí éit fórk.",
+  "en": "Owner: your account. The name stays the same. Tap Create fork."
+ },
+ {
+  "n": 6,
+  "who": "asimov",
+  "spk": "F2",
+  "es": "Listo: tu-usuario/zacapa-ai existe, y dice de dónde viene.",
+  "say": "Listo: tu usuario, barra, zacapa a i, existe. Y dice de dónde viene.",
+  "tts_input": "Listo: tu usuario, barra, zacapa a i, existe. Y dice de dónde viene.",
+  "en": "Done: your-username/zacapa-ai exists, and it says where it came from."
+ },
+ {
+  "n": 7,
+  "who": "waetz",
+  "spk": "M2",
+  "es": "Abrí el README, tocá el lápiz y cambiá una línea.",
+  "say": "Abrí el rid mi, tocá el lápiz, y cambiá una línea.",
+  "tts_input": "Abrí el rid mi, tocá el lápiz, y cambiá una línea.",
+  "en": "Open the README, tap the pencil and change one line."
+ },
+ {
+  "n": 8,
+  "who": "asimov",
+  "spk": "F2",
+  "es": "Commit changes, con un mensaje claro. El cambio queda en tu copia.",
+  "say": "Cómmit chéinyes, con un mensaje claro. El cambio queda en tu copia.",
+  "tts_input": "Cómmit chéinyes, con un mensaje claro. El cambio queda en tu copia.",
+  "en": "Commit changes, with a clear message. The change stays in your copy."
+ },
+ {
+  "n": 9,
+  "who": "waetz",
+  "spk": "M2",
+  "es": "Regla de la clase: publicar en el Classroom, hacer merge y calificar son del docente.",
+  "say": "Regla de la clase: publicar en el clásrum, hacer mérch, y calificar, son del docente.",
+  "tts_input": "Regla de la clase: publicar en el clásrum, hacer mérch, y calificar, son del docente.",
+  "en": "Class rule: publishing to the Classroom, merging and grading belong to the teacher."
+ },
+ {
+  "n": 10,
+  "who": "asimov",
+  "spk": "F2",
+  "es": "Reto de quince minutos: forkeá, cambiá una línea y mirá tu copia.",
+  "say": "Reto de quince minutos: forkeá, cambiá una línea, y mirá tu copia.",
+  "tts_input": "Reto de quince minutos: forkeá, cambiá una línea, y mirá tu copia.",
+  "en": "Fifteen-minute challenge: fork, change one line and look at your copy."
+ },
+ {
+  "n": 11,
+  "who": "waetz",
+  "spk": "M2",
+  "es": "Próximo episodio: cuatro, conversá.",
+  "say": "Próximo episodio: cuatro. Conversá.",
+  "tts_input": "Próximo episodio: cuatro. Conversá.",
+  "en": "Next episode: four, talk."
+ },
+ {
+  "n": 12,
+  "who": "asimov",
+  "spk": "F2",
+  "es": "En 2026 construimos el puente. En 2027 queremos ver a otros cruzarlo.",
+  "say": "En dos mil veintiséis construimos el puente. En dos mil veintisiete queremos ver a otros cruzarlo.",
+  "tts_input": "En dos mil veintiséis construimos el puente. En dos mil veintisiete queremos ver a otros cruzarlo.",
+  "en": "In 2026 we built the bridge. In 2027 we want to see others cross it."
+ }
+]

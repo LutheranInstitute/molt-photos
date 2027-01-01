@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob:; media-src 'self' blob:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>OSW · 03 · Forkeá en GitHub · æ://motion_pictures</title>
+<meta name="description" content="Serie OSW · 03. Forkeá en GitHub: tu propia copia del campus de la clase (LutheranInstitute/zacapa-ai), una línea cambiada y un reto de 15 minutos.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="film.css">
+<script src="film.js" defer></script>
+</head>
+<body>
+<header class="top">
+<a class="back" href="../../index.html">← sala</a>
+<span class="addr">&gt;_ æ://motion_pictures/<wbr>osw-03-forkea-<wbr>en-github-es</span>
+</header>
+
+<main>
+<div class="player">
+<div id="stage" class="stage" role="img" aria-label="OSW · 03 · Forkeá en GitHub · película en vivo; tocá para pausar">
+<canvas id="cv" width="1080" height="1920"></canvas>
+<div id="bar" class="bar" aria-hidden="true"></div>
+</div>
+<p id="cues" class="sr" aria-live="polite"></p>
+<div class="ctl" role="toolbar" aria-label="controles">
+<button type="button" id="b-play" aria-label="reproducir">▶</button>
+<button type="button" id="b-sound">♪ sonido: no</button>
+<span class="seg"><button type="button" id="b-es" aria-pressed="true">ES</button><button type="button" id="b-en" aria-pressed="false">EN</button></span>
+<button type="button" id="b-src">{ } fuente</button>
+<button type="button" id="b-rec">● grabar</button>
+<button type="button" id="b-basic">modo básico</button>
+</div>
+<p class="dl"><a id="dl" hidden>⬇</a> <span id="note" hidden></span></p>
+<p class="dl"><a href="video.mp4" download>⬇ video.mp4</a> · <a href="captions.es.vtt">es.vtt</a> · <a href="captions.en.vtt">en.vtt</a> · <a href="manifest.json">manifest.json</a></p>
+<section id="src" class="src" hidden>
+<h2>{ } fuente</h2>
+<p>Esta página es la película. Descargá los archivos, cambiá las tablas <code>SCENES</code> y <code>CUES</code> en <code>film.js</code> y tenés tu propio episodio. · <a href="index.html" download>index.html</a> · <a href="film.js" download>film.js</a> · <a href="film.css" download>film.css</a> · <a href="https://github.com/LutheranInstitute/molt-photos/tree/main/films/osw-03-forkea-en-github-es">hacé fork en GitHub</a></p>
+<pre id="srctext"></pre>
+</section>
+</div>
+
+<article id="basic" class="basic">
+<p class="kick">Modo básico · la película completa en texto (sin JavaScript, sin GPU)</p>
+<h1>OSW · 03 · Forkeá en GitHub</h1>
+<p class="lede">Serie · OSW, paso 2 de 5: duplicá, <b>forkeá</b>, conversá, inspeccioná, enseñá. Practicamos con el campus de la clase, <a href="https://github.com/LutheranInstitute/zacapa-ai">LutheranInstitute/<wbr>zacapa-ai</a> (público; código MIT, contenido CC BY 4.0). 60 s · 9:16 · es-419 (EN con el botón). Voces: wætz y Asimov. La interfaz de GitHub está dibujada: los formularios son ilustrativos, no capturas.</p>
+<ol class="chapters">
+<li><h2>Inicio</h2><p><b>wætz:</b> OSW, episodio tres: forkeá en GitHub.</p><p class="pic">Una línea crema sube y se abre en una rama dorada: el dibujo de un fork.</p></li>
+<li><h2>01 / QUÉ ES UN FORK</h2><p><b>Asimov:</b> Un fork es tu propia copia de un repositorio. Cambiás lo tuyo sin tocar el original.</p><p class="pic">El original sigue derecho, sin tocar; tu copia se abre a un costado y el cambio vive en ella. Según docs.github.com, un fork te deja proponer cambios sin afectar el repositorio original.</p></li>
+<li><h2>02 / EL CAMPUS DE LA CLASE</h2><p><b>wætz:</b> Practicamos con el campus de la clase: zacapa-ai, público y libre.</p><p class="pic">La página de <code>LutheranInstitute/zacapa-ai</code>, con sus archivos (AGENTS.md, CURRICULUM.md, HANDOFF.md, LICENSE, README.md…). Código MIT, contenido CC BY 4.0. HANDOFF.md, paso 4: «…que haga fork de https://github.com/LutheranInstitute/zacapa-ai».</p></li>
+<li><h2>03 / FORK → CREATE FORK</h2><p><b>Asimov:</b> Arriba a la derecha, tocá Fork.</p><p><b>wætz:</b> Dueño: tu cuenta. El nombre queda igual. Tocá Create fork.</p><p class="pic">Botones Watch · Fork · Star; un toque dorado en Fork. Después el formulario «Create a new fork» (GitHub lo muestra en inglés): Owner = tu cuenta, Repository name = zacapa-ai, «Copy the main branch only» marcado, botón Create fork. Pasos según <a href="https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo">docs.github.com · Fork a repository</a>.</p></li>
+<li><h2>04 / TU COPIA</h2><p><b>Asimov:</b> Listo: tu-usuario/zacapa-ai existe, y dice de dónde viene.</p><p class="pic"><code>tu-usuario / zacapa-ai</code>, con «forked from LutheranInstitute/zacapa-ai» debajo. El original sigue; tu copia se abre al costado. CURRICULUM.md, módulo 1 · Copiar: «tu-usuario/zacapa-ai existe».</p></li>
+<li><h2>05 / UNA LÍNEA</h2><p><b>wætz:</b> Abrí el README, tocá el lápiz y cambiá una línea.</p><p><b>Asimov:</b> Commit changes, con un mensaje claro. El cambio queda en tu copia.</p><p class="pic">README.md en tu copia; un toque en el lápiz; aparece una línea nueva: «Esta es mi copia. La hice yo.» Luego el cuadro «Commit changes»: mensaje «Cambio una línea del README», «Commit directly to the main branch», botón Commit changes. Tu copia: +1 commit; el original: igual. Pasos según <a href="https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files">docs.github.com · Editing files</a>.</p></li>
+<li><h2>06 / REGLA DE LA CLASE</h2><p><b>wætz:</b> Regla de la clase: publicar en el Classroom, hacer merge y calificar son del docente.</p><p class="pic">De <a href="https://github.com/LutheranInstitute/zacapa-ai/blob/main/HANDOFF.md">HANDOFF.md</a>, «Espera a una persona»: «Publicar, hacer merge, o escribir en el Classroom: solo el docente.» «Calificar: nadie más que el docente.» Y de <a href="https://github.com/LutheranInstitute/zacapa-ai/blob/main/CURRICULUM.md">CURRICULUM.md</a> (Reglas): cada alumno decide cuándo publicar su propia copia.</p></li>
+<li><h2>07 / RETO · 15 MIN</h2><p><b>Asimov:</b> Reto de quince minutos: forkeá, cambiá una línea y mirá tu copia.</p>
+<ol>
+<li><b>0–3 · observar:</b> leé el README y la LICENSE de zacapa-ai.</li>
+<li><b>3–10 · practicar:</b> forkeá <code>LutheranInstitute/zacapa-ai</code>, cambiá una línea del README y hacé commit con un mensaje claro.</li>
+<li><b>10–15 · enseñar:</b> mirá tu copia, <code>tu-usuario/zacapa-ai</code>, y mostrásela a alguien.</li>
+</ol><p class="pic">A solas, desde el celular, sin costo. (Crear la cuenta y forkear requieren conexión.)</p></li>
+<li><h2>PRÓXIMO · 04</h2><p><b>wætz:</b> Próximo episodio: cuatro, conversá.</p><p class="pic">La serie: 02 duplicá ✓ · 03 forkeá ✓ · 04 conversá · 05 inspeccioná · 06 enseñá. Dos globos de diálogo: wætz y Asimov. Próximamente.</p></li>
+<li><h2>Cierre</h2><p><b>Asimov:</b> En 2026 construimos el puente. En 2027 queremos ver a otros cruzarlo.</p><p class="pic">Un puente en una sola línea; otros lo cruzan, cada uno con su fork. #FORKEA · #opensourceware · Evidence ≠ Authority.</p></li>
+<li><h2>Final</h2><p>æ dude: la æ trazada en una línea, después el neón. Luego la tarjeta Biblia del Oso con el emblema L:// del Instituto Luterano Latinoamericano, como marcas separadas.</p><p><b>#FORKEA</b> · LUTHERAN INSTITUTE · <i>æ://motion_pictures</i></p></li>
+</ol>
+<details>
+<summary>English</summary>
+<p>OSW, episode three: fork on GitHub. A fork is your own copy of a repository; you change yours without touching the original. We practice with the class campus, LutheranInstitute/zacapa-ai, public and free (code MIT, content CC BY 4.0). Top right, tap Fork. Owner: your account; the name stays the same; tap Create fork. Done: your-username/zacapa-ai exists, and it says where it came from («forked from LutheranInstitute/zacapa-ai»). Open the README, tap the pencil and change one line. Commit changes, with a clear message; the change stays in your copy. Class rule (HANDOFF.md): publishing to the Classroom, merging and grading belong to the teacher; each student decides when to publish their own copy (CURRICULUM.md). Fifteen-minute challenge: fork, change one line and look at your copy (0–3 observe · 3–10 practice · 10–15 teach). Next episode: four, talk. In 2026 we built the bridge. In 2027 we want to see others cross it. (English translation by Hark, pending Yael's review. The GitHub UI is drawn: forms are illustrative.)</p>
+</details>
+<h2>Fuentes</h2>
+<ul class="credits">
+<li>Pasos de GitHub: <a href="https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo">Fork a repository</a> y <a href="https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files">Editing files</a> (docs.github.com, leídos el 2026-12-31).</li>
+<li>Repositorio de práctica: <a href="https://github.com/LutheranInstitute/zacapa-ai">github.com/<wbr>LutheranInstitute/<wbr>zacapa-ai</a> (público, commit 130ec72): <a href="https://github.com/LutheranInstitute/zacapa-ai/blob/main/LICENSE">LICENSE</a> (MIT + CC BY 4.0), <a href="https://github.com/LutheranInstitute/zacapa-ai/blob/main/HANDOFF.md">HANDOFF.md</a>, <a href="https://github.com/LutheranInstitute/zacapa-ai/blob/main/CURRICULUM.md">CURRICULUM.md</a>.</li>
+<li>Serie · OSW: <a href="../osw-01-hombros-de-gigantes-es/">01</a> · <a href="../osw-02-duplica-un-space-es/">02 · Duplicá un Space</a> (termina con el teaser de este episodio).</li>
+<li>Detalle por escena en <a href="manifest.json">manifest.json</a> (receipt.sources).</li>
+</ul>
+<h2>Créditos y licencias</h2>
+<ul class="credits">
+<li>Dirección: Yael Méndez (principal). Corte sin aprobar: <code>approved_by_principal: false</code> — Evidence ≠ Authority.</li>
+<li>Voces: wætz (tiny-voca-latam M2, +2 semitonos) y Asimov (F2, −1,5 semitonos), voces sintéticas, generadas en CPU. Sin clonar voces.</li>
+<li>Construcción: Hark (agente) para Yael Méndez · Canvas 2D + WebAudio · $0, sin GPU ni servicios pagos.</li>
+<li>Contenido: CC BY 4.0 · Código (film.js, film.css, index.html): GPL-3.0-or-later, como el repositorio.</li>
+<li>GitHub y Fork son nombres de GitHub, Inc.; la interfaz está dibujada a mano para enseñar, no es una captura.</li>
+<li>æ dude (neón) © Yael Méndez · Lutheran Institute (CC BY 4.0). Tarjeta final estilo Biblia del Oso con el emblema L:// · Instituto Luterano Latinoamericano.</li>
+<li>Tipografías incluidas (SIL OFL 1.1): EB Garamond (The EB Garamond Project Authors), JetBrains Mono (The JetBrains Mono Project Authors) · <a href="assets/fonts/OFL-EBGaramond.txt">OFL EB Garamond</a> · <a href="assets/fonts/OFL-JetBrainsMono.txt">OFL JetBrains Mono</a>.</li>
+<li>Música: sintetizada en el navegador (WebAudio). La voz es un archivo de esta carpeta (assets/voz.m4a).</li>
+<li>Funciona sin conexión: todos los archivos están en esta carpeta; ningún CDN.</li>
+</ul>
+</article>
+</main>
+</body>
+</html>

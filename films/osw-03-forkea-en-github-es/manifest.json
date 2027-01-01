@@ -1,0 +1,580 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "kind": "live-html",
+ "slug": "osw-03-forkea-en-github-es",
+ "address": "æ://motion_pictures/osw-03-forkea-en-github-es",
+ "public_view": "https://lutheraninstitute.github.io/molt-photos/films/osw-03-forkea-en-github-es/",
+ "public_view_note": "molt.photos todavía no apunta a la sala (DNS sin configurar); la vista pública es GitHub Pages.",
+ "series": "OSW",
+ "episode": 3,
+ "title": "OSW · 03 · Forkeá en GitHub",
+ "subtitle": "Serie OSW · 03. Forkeá en GitHub: tu propia copia del campus de la clase (LutheranInstitute/zacapa-ai), una línea cambiada en tu copia y la regla de la clase. Reto de 15 minutos.",
+ "duration": 60.0,
+ "language": "es-419",
+ "languages_live": [
+  "es",
+  "en"
+ ],
+ "live": {
+  "page": "index.html",
+  "code": [
+   "film.js",
+   "film.css"
+  ],
+  "clock": "determinista, T = 60 s, frame(t) dibuja cualquier instante desde t",
+  "prng": "mulberry32 (semilla 42)",
+  "stage": "9:16, unidad --u = ancho/100, devicePixelRatio ≤ 2",
+  "basic_mode": "texto completo en el HTML, visible sin JavaScript ni GPU",
+  "reduced_motion": "prefers-reduced-motion: las líneas aparecen enteras, sin parpadeo ni reproducción automática",
+  "audio": "WebAudio sintetizado + assets/voz.m4a (wætz y Asimov, alineado a t = 0), apagado hasta que la persona toca ♪",
+  "record": "● grabar: MediaRecorder sobre el canvas, MP4 si se puede, si no WebM",
+  "source": "{ } fuente: la página muestra y descarga su propio código"
+ },
+ "offline": true,
+ "osw_rule": "Lo nuestro funciona con todos los sistemas OSW: todos los archivos en esta carpeta, sin CDN, sin APIs de un solo proveedor, CSP solo 'self'.",
+ "files": {
+  "assets/ae-dude-neon.png": "e525a606b45a10446bcf7ff249eb67d1d1cfa096a35462d1730679ba2a021b2d",
+  "assets/fonts/EBGaramond-Italic.woff2": "1d0ad0cc60ce1002c50b5d8f2ac6a269d664f7b97955cdfa2953448b4aa8ea0a",
+  "assets/fonts/EBGaramond-Regular.woff2": "a10877b2c1d5409f7e284763343fb1cb7d235e6985ff4e75954c8a88b02c53b4",
+  "assets/fonts/JetBrainsMono.woff2": "38b8113dbcf42e705b243e5df6f3becf7633e7459a1b620fe04ca05bf1d8f9fe",
+  "assets/fonts/OFL-EBGaramond.txt": "0985066662eb755ed3683ae5482a81a9195b49ce3f7e165cc2388b3dbece7dd7",
+  "assets/fonts/OFL-JetBrainsMono.txt": "07a0dae55c50dda2ddf676dd5104fbbe8548d7be4dc8e97feb4aac05aee4b4a0",
+  "assets/icon.svg": "c053fd8caf0a6c1198882489cdac5606ecc4d00261834748b991769d51f55fc6",
+  "assets/oso-card.jpg": "d6223e8abf51455eb3ba30c41fc9c7ade4f54dfbd566a117776196777b8bae7a",
+  "assets/voz.m4a": "3be5cfcd2cb2bc8795af123e3776069919dcecec34e4f356c96a3008f5b14bb4",
+  "captions.en.vtt": "c4daab04b608f58862b453f6ac4edfeb55edc07ffeef559aff5edeb82be72ace",
+  "captions.es.vtt": "94ee109b5586cbde01fec7219a4354c2acf59f7c1be76a0bd26a2eab11f2e05a",
+  "film.css": "b48053cc07668a07dd0e3213e48099be7e4bbcbe0f7080b7f12fefde92090af1",
+  "film.js": "4fb4c096e843fef8d85466bab01c52f0bc1f395c48d59e1279131b5ab7240ab0",
+  "index.html": "5c68f2e0b720507cec9e1acb4c5f7cfe76652ac7ca1fba736a28326ea216c72a",
+  "poster.jpg": "0b278eb8abe0466c8ba26dd5ab06ca9775bd4cd15d97c453af0d8a147ada4195",
+  "poster.png": "c07466e06279ada452fa974e393c151f32932f21d87fd7684ca17db3d850d0a4",
+  "script.json": "7430d99300ea8d9e19e7aab1750d888ec9df8b81b05ea3fdd52eb23bf38d24c4",
+  "video.mp4": "a950a4792f1b80e4a36badc9619c3b6982dc77bfffff031847ed6dd6774a9ffe"
+ },
+ "video": {
+  "file": "video.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "bytes": 2764877,
+  "container": "mp4/h264+aac",
+  "loudness_lufs": -16.1,
+  "rendered": "Playwright headless: frame(i/30) para i = 0…1799 → PNG → x264 crf 28 -tune animation; audio OfflineAudioContext 48 kHz × 0.8 + voces → +0.5 dB + alimiter 0.84 (tools/loudness.sh)"
+ },
+ "poster": "poster.jpg",
+ "poster_png": "poster.png",
+ "poster_from": "frame(3.6)",
+ "captions": {
+  "es": "captions.es.vtt",
+  "en": "captions.en.vtt"
+ },
+ "scenes": [
+  {
+   "start": 0,
+   "end": 4.3,
+   "id": "title",
+   "chapter": {
+    "es": "",
+    "en": ""
+   }
+  },
+  {
+   "start": 4.15,
+   "end": 9.2,
+   "id": "what",
+   "chapter": {
+    "es": "01 / QUÉ ES UN FORK",
+    "en": "01 / WHAT A FORK IS"
+   }
+  },
+  {
+   "start": 9.05,
+   "end": 13.8,
+   "id": "repo",
+   "chapter": {
+    "es": "02 / EL CAMPUS DE LA CLASE",
+    "en": "02 / THE CLASS CAMPUS"
+   }
+  },
+  {
+   "start": 13.65,
+   "end": 21.1,
+   "id": "fork",
+   "chapter": {
+    "es": "03 / FORK → CREATE FORK",
+    "en": "03 / FORK → CREATE FORK"
+   }
+  },
+  {
+   "start": 20.95,
+   "end": 26.5,
+   "id": "done",
+   "chapter": {
+    "es": "04 / TU COPIA",
+    "en": "04 / YOUR COPY"
+   }
+  },
+  {
+   "start": 26.35,
+   "end": 34.05,
+   "id": "edit",
+   "chapter": {
+    "es": "05 / UNA LÍNEA",
+    "en": "05 / ONE LINE"
+   }
+  },
+  {
+   "start": 33.9,
+   "end": 39.9,
+   "id": "rule",
+   "chapter": {
+    "es": "06 / REGLA DE LA CLASE",
+    "en": "06 / CLASS RULE"
+   }
+  },
+  {
+   "start": 39.75,
+   "end": 44.65,
+   "id": "reto",
+   "chapter": {
+    "es": "07 / RETO · 15 MIN",
+    "en": "07 / CHALLENGE · 15 MIN"
+   }
+  },
+  {
+   "start": 44.5,
+   "end": 47.6,
+   "id": "next",
+   "chapter": {
+    "es": "PRÓXIMO · 04",
+    "en": "NEXT · 04"
+   }
+  },
+  {
+   "start": 47.45,
+   "end": 53.6,
+   "id": "close",
+   "chapter": {
+    "es": "",
+    "en": ""
+   }
+  },
+  {
+   "start": 53.45,
+   "end": 56.7,
+   "id": "aedude",
+   "chapter": {
+    "es": "",
+    "en": ""
+   }
+  },
+  {
+   "start": 56.55,
+   "end": 60.0,
+   "id": "card",
+   "chapter": {
+    "es": "",
+    "en": ""
+   }
+  }
+ ],
+ "script": [
+  {
+   "n": 1,
+   "speaker": "waetz",
+   "voice": "M2",
+   "start": 0.35,
+   "vo_seconds": 3.7,
+   "cue": [
+    0.3,
+    4.27
+   ],
+   "text": {
+    "es": "OSW, episodio tres: forkeá en GitHub.",
+    "en": "OSW, episode three: fork on GitHub."
+   },
+   "tts_input": "O, ese, doble u. Episodio tres: forkeá en guít jab."
+  },
+  {
+   "n": 2,
+   "speaker": "asimov",
+   "voice": "F2",
+   "start": 4.35,
+   "vo_seconds": 4.62,
+   "cue": [
+    4.25,
+    9.19
+   ],
+   "text": {
+    "es": "Un fork es tu propia copia de un repositorio. Cambiás lo tuyo sin tocar el original.",
+    "en": "A fork is your own copy of a repository. You change yours without touching the original."
+   },
+   "tts_input": "Un fork es tu propia copia de un repositorio. Cambiás lo tuyo, sin tocar el original."
+  },
+  {
+   "n": 3,
+   "speaker": "waetz",
+   "voice": "M2",
+   "start": 9.27,
+   "vo_seconds": 4.3,
+   "cue": [
+    9.17,
+    13.79
+   ],
+   "text": {
+    "es": "Practicamos con el campus de la clase: zacapa-ai, público y libre.",
+    "en": "We practice with the class campus: zacapa-ai, public and free."
+   },
+   "tts_input": "Practicamos con el campus de la clase: zacapa a i. Público, y libre."
+  },
+  {
+   "n": 4,
+   "speaker": "asimov",
+   "voice": "F2",
+   "start": 13.87,
+   "vo_seconds": 1.7,
+   "cue": [
+    13.77,
+    15.78
+   ],
+   "text": {
+    "es": "Arriba a la derecha, tocá Fork.",
+    "en": "Top right, tap Fork."
+   },
+   "tts_input": "Arriba a la derecha, tocá fórk."
+  },
+  {
+   "n": 5,
+   "speaker": "waetz",
+   "voice": "M2",
+   "start": 15.86,
+   "vo_seconds": 5.0,
+   "cue": [
+    15.76,
+    21.09
+   ],
+   "text": {
+    "es": "Dueño: tu cuenta. El nombre queda igual. Tocá Create fork.",
+    "en": "Owner: your account. The name stays the same. Tap Create fork."
+   },
+   "tts_input": "Dueño: tu cuenta. El nombre queda igual. Tocá: crí éit fórk."
+  },
+  {
+   "n": 6,
+   "speaker": "asimov",
+   "voice": "F2",
+   "start": 21.17,
+   "vo_seconds": 5.08,
+   "cue": [
+    21.07,
+    26.47
+   ],
+   "text": {
+    "es": "Listo: tu-usuario/zacapa-ai existe, y dice de dónde viene.",
+    "en": "Done: your-username/zacapa-ai exists, and it says where it came from."
+   },
+   "tts_input": "Listo: tu usuario, barra, zacapa a i, existe. Y dice de dónde viene."
+  },
+  {
+   "n": 7,
+   "speaker": "waetz",
+   "voice": "M2",
+   "start": 26.55,
+   "vo_seconds": 3.0,
+   "cue": [
+    26.45,
+    29.77
+   ],
+   "text": {
+    "es": "Abrí el README, tocá el lápiz y cambiá una línea.",
+    "en": "Open the README, tap the pencil and change one line."
+   },
+   "tts_input": "Abrí el rid mi, tocá el lápiz, y cambiá una línea."
+  },
+  {
+   "n": 8,
+   "speaker": "asimov",
+   "voice": "F2",
+   "start": 29.85,
+   "vo_seconds": 3.99,
+   "cue": [
+    29.75,
+    34.06
+   ],
+   "text": {
+    "es": "Commit changes, con un mensaje claro. El cambio queda en tu copia.",
+    "en": "Commit changes, with a clear message. The change stays in your copy."
+   },
+   "tts_input": "Cómmit chéinyes, con un mensaje claro. El cambio queda en tu copia."
+  },
+  {
+   "n": 9,
+   "speaker": "waetz",
+   "voice": "M2",
+   "start": 34.14,
+   "vo_seconds": 5.54,
+   "cue": [
+    34.04,
+    39.89
+   ],
+   "text": {
+    "es": "Regla de la clase: publicar en el Classroom, hacer merge y calificar son del docente.",
+    "en": "Class rule: publishing to the Classroom, merging and grading belong to the teacher."
+   },
+   "tts_input": "Regla de la clase: publicar en el clásrum, hacer mérch, y calificar, son del docente."
+  },
+  {
+   "n": 10,
+   "speaker": "asimov",
+   "voice": "F2",
+   "start": 39.97,
+   "vo_seconds": 4.44,
+   "cue": [
+    39.87,
+    44.63
+   ],
+   "text": {
+    "es": "Reto de quince minutos: forkeá, cambiá una línea y mirá tu copia.",
+    "en": "Fifteen-minute challenge: fork, change one line and look at your copy."
+   },
+   "tts_input": "Reto de quince minutos: forkeá, cambiá una línea, y mirá tu copia."
+  },
+  {
+   "n": 11,
+   "speaker": "waetz",
+   "voice": "M2",
+   "start": 44.71,
+   "vo_seconds": 2.62,
+   "cue": [
+    44.61,
+    47.56
+   ],
+   "text": {
+    "es": "Próximo episodio: cuatro, conversá.",
+    "en": "Next episode: four, talk."
+   },
+   "tts_input": "Próximo episodio: cuatro. Conversá."
+  },
+  {
+   "n": 12,
+   "speaker": "asimov",
+   "voice": "F2",
+   "start": 47.64,
+   "vo_seconds": 5.17,
+   "cue": [
+    47.54,
+    53.11
+   ],
+   "text": {
+    "es": "En 2026 construimos el puente. En 2027 queremos ver a otros cruzarlo.",
+    "en": "In 2026 we built the bridge. In 2027 we want to see others cross it."
+   },
+   "tts_input": "En dos mil veintiséis construimos el puente. En dos mil veintisiete queremos ver a otros cruzarlo."
+  }
+ ],
+ "script_file": "script.json",
+ "script_note": "Guion en español (voseo, es-419). Pasos de GitHub verificados en docs.github.com; la UI de GitHub está dibujada y los formularios son ilustrativos. La traducción EN es de Hark, pendiente de revisión de Yael.",
+ "practice_repo": {
+  "repo": "LutheranInstitute/zacapa-ai",
+  "url": "https://github.com/LutheranInstitute/zacapa-ai",
+  "commit": "130ec72a9c7f87cf82273625a46edc00fd4d5452",
+  "visibility": "public",
+  "allow_forking": true,
+  "license": "código MIT · contenido CC BY 4.0",
+  "why": "Es el campus de la clase; HANDOFF.md (paso 4) y CURRICULUM.md (módulo 1) ya piden hacer fork de él. LutheranInstitute/osw-package también es público (MIT), pero es la especificación del paquete .æ, el repo del módulo 3 (Romper)."
+ },
+ "cast": [
+  {
+   "name": "wætz",
+   "voice": "tiny-voca-latam M2",
+   "pitch_semitones": 2.0,
+   "lines": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+   ]
+  },
+  {
+   "name": "Asimov",
+   "voice": "tiny-voca-latam F2",
+   "pitch_semitones": -1.5,
+   "lines": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12
+   ]
+  }
+ ],
+ "license": {
+  "film": "CC-BY-4.0",
+  "film_url": "https://creativecommons.org/licenses/by/4.0/",
+  "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+  "attribution": "OSW · 03 · Forkeá en GitHub · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+  "code": "GPL-3.0-or-later (film.js, film.css, index.html de esta carpeta), como el repositorio",
+  "fonts": "SIL OFL 1.1: EB Garamond (The EB Garamond Project Authors), JetBrains Mono (The JetBrains Mono Project Authors); avisos en assets/fonts/",
+  "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+  "emblem": "L:// · Instituto Luterano Latinoamericano (tarjeta Biblia del Oso)",
+  "trademarks": "GitHub y Fork son nombres de GitHub, Inc.; la interfaz está dibujada para enseñar, no es una captura."
+ },
+ "credits": {
+  "direction": "Yael Méndez (principal; corte sin aprobar)",
+  "build": "Hark (agente), $0: Canvas 2D + WebAudio + tiny-voca-latam en CPU, sin GPU ni servicios pagos",
+  "voices": "wætz = M2 +2.0 · Asimov = F2 −1.5 (tiny-voca-latam es-419)",
+  "ae_dude": "æ dude © Yael Méndez · Lutheran Institute (CC BY 4.0)",
+  "emblem": "L:// Instituto Luterano Latinoamericano (tarjeta Biblia del Oso)",
+  "fonts": "EB Garamond, JetBrains Mono (SIL OFL 1.1)",
+  "score": "sintetizada en film.js (WebAudio)"
+ },
+ "sha256": "a950a4792f1b80e4a36badc9619c3b6982dc77bfffff031847ed6dd6774a9ffe",
+ "approved_by_principal": false,
+ "checks": {
+  "check_film": "PASS 1080x1920 · 30 fps · 60.0 s · 2.76 MB · −16.1 LUFS · not silent (peak −1.4 dB) · 13+13 cues",
+  "contact_sheet": "20 cuadros del MP4: sin desbordes; acentos á é í ó ú Ñ Æ «» ≠ bien; UI marcada ILUSTRATIVO en cada pantalla de GitHub",
+  "asr": "faster-whisper small lee las 12 líneas; frase final textual (ver notes.asr)",
+  "reduced_motion": "prefers-reduced-motion: sin autoplay; líneas enteras"
+ },
+ "receipt": {
+  "emoji": "📟",
+  "sources": [
+   {
+    "beat": 1,
+    "what": "Serie · OSW, un episodio por paso: duplicá, forkeá, conversá, inspeccioná, enseñá. El episodio 02 «Duplicá un Space» terminó con el teaser «03 · Forkeá en GitHub».",
+    "credit": "Yael Méndez (pedido del episodio, 2026-12-31); cues de osw-02-duplica-un-space-es",
+    "urls": [
+     "https://lutheraninstitute.github.io/molt-photos/films/osw-02-duplica-un-space-es/"
+    ]
+   },
+   {
+    "beat": 2,
+    "what": "Un fork permite proponer cambios a un proyecto sin afectar el repositorio original (upstream).",
+    "credit": "GitHub Docs · Fork a repository (leído 2026-12-31)",
+    "urls": [
+     "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo"
+    ]
+   },
+   {
+    "beat": 3,
+    "what": "LutheranInstitute/zacapa-ai es público (visibility public, allow_forking true). LICENSE: código MIT; contenido (texto, dibujo, marca æ dude) CC BY 4.0. HANDOFF.md, paso 4: «Su primer repositorio con un README. Luego, si quiere, que haga fork de https://github.com/LutheranInstitute/zacapa-ai.» Lista de archivos dibujada de la raíz del repo (commit 130ec72).",
+    "date": "2026-12-31",
+    "credit": "api.github.com/repos/LutheranInstitute/zacapa-ai; LICENSE; HANDOFF.md",
+    "urls": [
+     "https://github.com/LutheranInstitute/zacapa-ai",
+     "https://github.com/LutheranInstitute/zacapa-ai/blob/130ec72a9c7f87cf82273625a46edc00fd4d5452/LICENSE",
+     "https://github.com/LutheranInstitute/zacapa-ai/blob/130ec72a9c7f87cf82273625a46edc00fd4d5452/HANDOFF.md"
+    ]
+   },
+   {
+    "beat": "4–5",
+    "what": "Pasos: en la página del repositorio, arriba a la derecha, Fork; en «Owner», elegir el dueño; por defecto el fork se llama igual que el original (Repository name); opcional: Description y «Copy the DEFAULT branch only» (en zacapa-ai, la rama por defecto es main); Create fork. Formulario dibujado, ilustrativo.",
+    "credit": "GitHub Docs · Fork a repository (leído 2026-12-31)",
+    "urls": [
+     "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo"
+    ]
+   },
+   {
+    "beat": 6,
+    "what": "El fork queda como tu-usuario/zacapa-ai con la línea «forked from LutheranInstitute/zacapa-ai» (así lo muestra GitHub; dibujo ilustrativo). CURRICULUM.md, módulo 1 · Copiar: «Muestra: `tu-usuario/zacapa-ai` existe.»",
+    "credit": "zacapa-ai CURRICULUM.md",
+    "urls": [
+     "https://github.com/LutheranInstitute/zacapa-ai/blob/130ec72a9c7f87cf82273625a46edc00fd4d5452/CURRICULUM.md"
+    ]
+   },
+   {
+    "beat": "7–8",
+    "what": "Editar en el navegador: en tu repositorio, abrir el archivo, el lápiz abre el editor, cambiar, «Commit changes…», escribir un mensaje de commit corto y claro, elegir la rama y «Commit changes». Las primeras líneas del README dibujadas son las reales de zacapa-ai (commit 130ec72); la línea «Esta es mi copia. La hice yo.» es un ejemplo.",
+    "credit": "GitHub Docs · Editing files (leído 2026-12-31); README.md de zacapa-ai",
+    "urls": [
+     "https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files",
+     "https://github.com/LutheranInstitute/zacapa-ai/blob/130ec72a9c7f87cf82273625a46edc00fd4d5452/README.md"
+    ]
+   },
+   {
+    "beat": 9,
+    "what": "Regla de la clase, HANDOFF.md («Espera a una persona»): «Publicar, hacer merge, o escribir en el Classroom: solo el docente.» «Calificar: nadie más que el docente.» CURRICULUM.md (Reglas): «Cada alumno decide cuándo publicar su propia copia. El docente autoriza únicamente las publicaciones institucionales y las de Classroom.»",
+    "credit": "zacapa-ai HANDOFF.md y CURRICULUM.md (commit 130ec72)",
+    "urls": [
+     "https://github.com/LutheranInstitute/zacapa-ai/blob/130ec72a9c7f87cf82273625a46edc00fd4d5452/HANDOFF.md",
+     "https://github.com/LutheranInstitute/zacapa-ai/blob/130ec72a9c7f87cf82273625a46edc00fd4d5452/CURRICULUM.md"
+    ]
+   },
+   {
+    "beat": 10,
+    "what": "Reto de 15 minutos con la forma de la clase: 0–3 observar · 3–10 practicar · 10–15 enseñar. Pasos del reto = módulo 1 (Copiar) del currículo: fork de zacapa-ai, una línea, mirar tu copia.",
+    "credit": "zacapa-ai CURRICULUM.md (Cómo; módulo 1)",
+    "urls": [
+     "https://github.com/LutheranInstitute/zacapa-ai/blob/130ec72a9c7f87cf82273625a46edc00fd4d5452/CURRICULUM.md"
+    ]
+   },
+   {
+    "beat": 11,
+    "what": "Próximo episodio: 04 «Conversá» (pedido de Yael, 2026-12-31). Los números de 05 y 06 no se muestran (no están fijados).",
+    "credit": "Yael Méndez"
+   },
+   {
+    "beat": 12,
+    "what": "Frase final, textual: «En 2026 construimos el puente. En 2027 queremos ver a otros cruzarlo.» Aquí: quien cruza lleva su fork.",
+    "date": "2026-12-31 11:21 CST",
+    "credit": "Yael Méndez (principal), mensaje a Hark del 2026-12-31 11:21 CST"
+   },
+   {
+    "what": "patrón de película en HTML vivo (reloj determinista, frame(t), tablas de escenas y cues, modo básico, fuente, grabación)",
+    "credit": "aprendido de #attentionisallyouneed de Yael Méndez; estructura de nuestro-2026-es y osw-02"
+   },
+   {
+    "what": "voces wætz (tiny-voca-latam M2, +2.0 st) y Asimov (F2, −1.5 st), es-419, velocidad 1.15, CPU; tts_input con ortografía fonética (guít jab, zacapa a i, fórk, crí éit fórk, rid mi, cómmit chéinyes, clásrum, mérch) en script.json",
+    "credit": "tiny-voca-latam (voces sintéticas integradas, sin clonar)"
+   },
+   {
+    "what": "æ dude neón (assets/ae-dude-neon.png), precedido por la æ trazada en una línea en canvas",
+    "credit": "æ dude · Yael Méndez · Lutheran Institute",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/LutheranInstitute/motion-pictures/tree/main/assets"
+   },
+   {
+    "what": "tarjeta final Biblia del Oso (assets/oso-card.jpg = tools/oso_card.py '#FORKEA': oso-marco.png + emblema L:// negro)",
+    "credit": "Instituto Luterano Latinoamericano · Lutheran Institute",
+    "url": "https://github.com/LutheranInstitute/motion-pictures/blob/main/tools/oso_card.py"
+   },
+   {
+    "what": "música: acordes Em–C–G–D–Em–C–Am–B a 64 bpm bajo las voces, una campana por capítulo, toques en Fork, Create fork, la copia, el lápiz, el commit, +1 y el puente, zumbido neón; WebAudio en film.js; el MP4 usa OfflineAudioContext del mismo código mezclado con assets/voz.m4a",
+    "credit": "Hark para Yael Méndez"
+   }
+  ],
+  "license": {
+   "film": "CC-BY-4.0",
+   "film_url": "https://creativecommons.org/licenses/by/4.0/",
+   "decision": "CC BY 4.0 para películas nuevas, elegida por Yael Méndez (principal): «más libre».",
+   "attribution": "OSW · 03 · Forkeá en GitHub · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+   "code": "GPL-3.0-or-later (film.js, film.css, index.html de esta carpeta), como el repositorio",
+   "fonts": "SIL OFL 1.1: EB Garamond (The EB Garamond Project Authors), JetBrains Mono (The JetBrains Mono Project Authors); avisos en assets/fonts/",
+   "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+   "emblem": "L:// · Instituto Luterano Latinoamericano (tarjeta Biblia del Oso)",
+   "trademarks": "GitHub y Fork son nombres de GitHub, Inc.; la interfaz está dibujada para enseñar, no es una captura."
+  },
+  "sha256": "a950a4792f1b80e4a36badc9619c3b6982dc77bfffff031847ed6dd6774a9ffe",
+  "sha256_of": "video.mp4",
+  "approved_by_principal": false,
+  "principal": "Yael Méndez",
+  "rules": [
+   "Evidence ≠ Authority: Yael aprueba el corte final.",
+   "Lo nuestro funciona con todos los sistemas OSW.",
+   "Many agents. One principal. HUMAN://ROOT."
+  ],
+  "created": "2026-12-31",
+  "built_by": "Hark (agent) for Yael Méndez"
+ },
+ "notes": {
+  "softened": "La regla de HANDOFF.md está escrita para agentes («Espera a una persona»); la voz dice «publicar en el Classroom, hacer merge y calificar son del docente» y la pantalla cita el texto y agrega, de CURRICULUM.md, que cada alumno decide cuándo publicar su propia copia. GitHub Pages («Deploy from a branch») no se muestra: zacapa-ai trae un archivo CNAME (zacapa.ai), así que publicar un fork con Pages pide quitarlo primero; eso queda para el episodio de la sala propia (módulo 5). El botón «Commit changes» se muestra con «Commit directly to the main branch»: en tu propio fork se puede; la doc recomienda rama + pull request cuando el cambio va al proyecto de otro.",
+  "illustrative": "Toda la interfaz de GitHub (página del repo, Watch/Fork/Star, «Create a new fork», editor, «Commit changes», «forked from…») está dibujada en línea, no es captura; cada pantalla lo dice («ILUSTRATIVO · dibujo, no captura»).",
+  "asr": "faster-whisper small lee el guion completo y la frase final textual. Errores esperados: «forkeá» → «Forky…/porque A» (palabra nueva), «zacapa-ai» → «sacapa ahí», «Commit changes» → «Cometchains», «merge» → «merch» (se pronuncia mérch a propósito), «OSW» → «OOS, Double U». Sobre el final sin voz agrega una frase de subtítulos que no existe (alucinación del reconocedor).",
+  "finale": "puente en una línea; quienes cruzan llevan un fork → æ trazada en una línea crema → æ dude neón → tarjeta Biblia del Oso con L:// y #FORKEA; marcas separadas.",
+  "signature": "approved_by_principal: false hasta que Yael apruebe el corte."
+ }
+}
