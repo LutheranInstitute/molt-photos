@@ -1,0 +1,210 @@
+{
+ "slug": "ael-net-pt",
+ "language": "pt-BR",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "waetz",
+   "voice": "pm_alex +2.0 st",
+   "start": 0.35,
+   "vo_seconds": 3.675,
+   "cue": [
+    0.3,
+    4.81
+   ],
+   "text": {
+    "en": "æl.net is the common front door. You arrive with an intention.",
+    "es": "æl.net es la puerta de entrada común. Llegas con una intención.",
+    "pt": "æl.net é a porta de entrada comum. Você chega com uma intenção."
+   },
+   "tts_input": "a é éle ponto nét, é a porta de entrada comum. Você chega com uma intenção."
+  },
+  {
+   "n": 2,
+   "speaker": "asimov",
+   "voice": "pf_dora −1.5 st",
+   "start": 4.893,
+   "vo_seconds": 3.136,
+   "cue": [
+    4.79,
+    8.82
+   ],
+   "text": {
+    "en": "For Yael, æl means Agentic Environment Language.",
+    "es": "Para Yael, æl significa Agentic Environment Language.",
+    "pt": "Para Yael, æl significa Agentic Environment Language."
+   },
+   "tts_input": "Para Yael, a é éle significa, éidjentic environment lénguatch."
+  },
+  {
+   "n": 3,
+   "speaker": "waetz",
+   "voice": "pm_alex +2.0 st",
+   "start": 8.896,
+   "vo_seconds": 2.398,
+   "cue": [
+    8.8,
+    12.08
+   ],
+   "text": {
+    "en": "Today the door opens onto three games. One door.",
+    "es": "Hoy la puerta se abre a tres juegos. Una sola puerta.",
+    "pt": "Hoje a porta se abre para três jogos. Uma só porta."
+   },
+   "tts_input": "Hoje a porta se abre para três jogos. Uma só porta."
+  },
+  {
+   "n": 4,
+   "speaker": "asimov",
+   "voice": "pf_dora −1.5 st",
+   "start": 12.161,
+   "vo_seconds": 3.299,
+   "cue": [
+    12.06,
+    16.25
+   ],
+   "text": {
+    "en": "Fly through each gate to light a node: each one writes a receipt.",
+    "es": "Cruza cada puerta para encender un nodo: cada una escribe un recibo.",
+    "pt": "Atravesse cada portal para acender um nó: cada um escreve um recibo."
+   },
+   "tts_input": "Atravesse cada portal para acender um nó. Cada um escreve um recibo."
+  },
+  {
+   "n": 5,
+   "speaker": "waetz",
+   "voice": "pm_alex +2.0 st",
+   "start": 16.328,
+   "vo_seconds": 4.587,
+   "cue": [
+    16.23,
+    21.7
+   ],
+   "text": {
+    "en": "At the lock gate you hold: agents fly with you, authority stays yours.",
+    "es": "En la puerta del candado, mantienes: los agentes vuelan contigo, la autoridad sigue siendo tuya.",
+    "pt": "No portal do cadeado, você segura: os agentes voam com você, a autoridade continua sua."
+   },
+   "tts_input": "No portal do cadeado, você segura. Os agentes voam com você, a autoridade continua sua."
+  },
+  {
+   "n": 6,
+   "speaker": "asimov",
+   "voice": "pf_dora −1.5 st",
+   "start": 21.782,
+   "vo_seconds": 3.345,
+   "cue": [
+    21.68,
+    25.92
+   ],
+   "text": {
+    "en": "It is the education hub: every class exercise can become a gate.",
+    "es": "Es el centro educativo: cada ejercicio de clase puede ser una puerta.",
+    "pt": "É o centro educativo: cada exercício de aula pode virar um portal."
+   },
+   "tts_input": "É o centro educativo. Cada exercício de aula pode virar um portal."
+  },
+  {
+   "n": 7,
+   "speaker": "waetz",
+   "voice": "pm_alex +2.0 st",
+   "start": 25.995,
+   "vo_seconds": 3.975,
+   "cue": [
+    25.89,
+    30.76
+   ],
+   "text": {
+    "en": "And the mail front door: the lanes land in one mailbox, y@æl.net.",
+    "es": "Y la puerta del correo: los carriles llegan a un buzón, y@æl.net.",
+    "pt": "E a porta do correio: as faixas chegam a uma caixa, y@æl.net."
+   },
+   "tts_input": "E a porta do correio. As faixas chegam a uma caixa, ípsilon arroba, a é éle ponto nét."
+  },
+  {
+   "n": 8,
+   "speaker": "asimov",
+   "voice": "pf_dora −1.5 st",
+   "start": 30.837,
+   "vo_seconds": 3.897,
+   "cue": [
+    30.74,
+    35.52
+   ],
+   "text": {
+    "en": "The design: an authenticated arrival event, a classification, then pc://mail.",
+    "es": "El diseño: un evento de llegada autenticado, una clasificación, luego pc://mail.",
+    "pt": "O desenho: um evento de chegada autenticado, uma classificação, depois pc://mail."
+   },
+   "tts_input": "O desenho. Um evento de chegada autenticado, uma classificação, depois pê cê mêil."
+  },
+  {
+   "n": 9,
+   "speaker": "waetz",
+   "voice": "pm_alex +2.0 st",
+   "start": 35.601,
+   "vo_seconds": 3.52,
+   "cue": [
+    35.5,
+    39.91
+   ],
+   "text": {
+    "en": "It is potential. Not wired yet: the first test runs only in TEST.",
+    "es": "Es potencial, aún sin conectar: la primera prueba va solo en TEST.",
+    "pt": "É potencial. Ainda não conectado: o primeiro teste roda só em TEST."
+   },
+   "tts_input": "É potencial. Ainda não conectado. O primeiro teste roda só em test."
+  },
+  {
+   "n": 10,
+   "speaker": "asimov",
+   "voice": "pf_dora −1.5 st",
+   "start": 39.989,
+   "vo_seconds": 5.269,
+   "cue": [
+    39.89,
+    46.05
+   ],
+   "text": {
+    "en": "The door routes, but no inbound message can authorize a reply, a send or an execution.",
+    "es": "La puerta enruta, pero ningún mensaje entrante puede autorizar una respuesta, un envío ni una ejecución.",
+    "pt": "A porta encaminha, mas nenhuma mensagem recebida pode autorizar uma resposta, um envio ou uma execução."
+   },
+   "tts_input": "A porta encaminha, mas nenhuma mensagem recebida pode autorizar uma resposta, um envio, ou uma execução."
+  },
+  {
+   "n": 11,
+   "speaker": "waetz",
+   "voice": "pm_alex +2.0 st",
+   "start": 46.125,
+   "vo_seconds": 2.863,
+   "cue": [
+    46.02,
+    49.78
+   ],
+   "text": {
+    "en": "The human decides. Evidence is not authority.",
+    "es": "Decide el ser humano. Evidencia no es autoridad.",
+    "pt": "Quem decide é o ser humano. Evidência não é autoridade."
+   },
+   "tts_input": "Quem decide é o ser humano. Evidência não é autoridade."
+  },
+  {
+   "n": 12,
+   "speaker": "asimov",
+   "voice": "pf_dora −1.5 st",
+   "start": 49.856,
+   "vo_seconds": 3.644,
+   "cue": [
+    49.76,
+    53.8
+   ],
+   "text": {
+    "en": "Create the conditions to discover and teach people early what we learn late.",
+    "es": "Crear las condiciones para descubrir y enseñar temprano lo que aprendemos tarde.",
+    "pt": "Criar as condições para descobrir e ensinar cedo o que aprendemos tarde."
+   },
+   "tts_input": "Criar as condições para descobrir e ensinar cedo, o que aprendemos tarde."
+  }
+ ]
+}
