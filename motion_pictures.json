@@ -142,6 +142,30 @@
    "license_note": "según README del Space CommandPrompt/ae; licencia de los videos pendiente de confirmar con Yael"
   },
   {
+   "slug": "todo-lo-que-puedo-es",
+   "address": "æ://motion_pictures/todo-lo-que-puedo-es",
+   "kind": "live-html",
+   "title": "Todo lo que yo puedo, tú puedes · OSW para empezar",
+   "subtitle": "Un film maestro para quien casi no ha usado una computadora: OSW (opensourceware) es obra de código abierto, una receta a la vista que puedes usar, leer, copiar, cambiar y compartir. Lo que guardas es tuyo, los agentes ayudan y la persona decide. Sobre la frase de Yæl: «Todo lo que yo puedo hacer, quiero que tú puedas.»",
+   "duration": 61.0,
+   "language": "es-419",
+   "cast": [
+    "wætz",
+    "Asimov"
+   ],
+   "manifest": "films/todo-lo-que-puedo-es/manifest.json",
+   "page": "films/todo-lo-que-puedo-es/",
+   "cast_note": "wætz (M2 +2.0 st) y Asimov (F2 −1.5 st) · tiny-voca-latam · HTML vivo · música Tristán · Orbit",
+   "poster": "films/todo-lo-que-puedo-es/poster.jpg",
+   "sha256": "d447c7eddc71b21b796363fd3b103b93471cde9d756a5bef6687708ff42995c8",
+   "approved_by_principal": false,
+   "license": "CC-BY-4.0",
+   "offline": true,
+   "tags": [
+    "#opensourceware"
+   ]
+  },
+  {
    "slug": "danubio-azul-orbit",
    "address": "æ://motion_pictures/danubio-azul-orbit",
    "title": "El Danubio azul · Orbit",
