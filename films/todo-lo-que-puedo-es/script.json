@@ -1,0 +1,182 @@
+{
+ "slug": "todo-lo-que-puedo-es",
+ "language": "es-419",
+ "lines": [
+  {
+   "n": 1,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 0.45,
+   "vo_seconds": 3.927,
+   "cue": [
+    0.3,
+    4.54
+   ],
+   "text": {
+    "es": "No necesitas saberlo todo para empezar. Nadie nace sabiendo usar una computadora.",
+    "en": "You don't need to know everything to start. Nobody is born knowing how to use a computer."
+   },
+   "tts_input": "No necesitas saberlo todo para empezar. Nadie nace sabiendo usar una computadora."
+  },
+  {
+   "n": 2,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 4.619,
+   "vo_seconds": 5.698,
+   "cue": [
+    4.52,
+    10.48
+   ],
+   "text": {
+    "es": "OSW es opensourceware: obra de código abierto. El código es la receta de la computadora.",
+    "en": "OSW is opensourceware: open-source work. Code is the computer's recipe."
+   },
+   "tts_input": "O, ese, doble u, es óupen sórs uér: obra de código abierto. El código es la receta de la computadora."
+  },
+  {
+   "n": 3,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 10.559,
+   "vo_seconds": 5.405,
+   "cue": [
+    10.46,
+    16.13
+   ],
+   "text": {
+    "es": "Como una receta a la vista: la puedes usar, leer, copiar, cambiar y compartir.",
+    "en": "Like a recipe in plain sight: you can use it, read it, copy it, change it and share it."
+   },
+   "tts_input": "Como una receta a la vista: la puedes usar, leer, copiar, cambiar, y compartir."
+  },
+  {
+   "n": 4,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 16.206,
+   "vo_seconds": 4.073,
+   "cue": [
+    16.11,
+    20.44
+   ],
+   "text": {
+    "es": "No lo inventamos nosotros: mucha gente comparte así desde hace más de cuarenta años.",
+    "en": "We didn't invent it: many people have shared this way for more than forty years."
+   },
+   "tts_input": "No lo inventamos nosotros. Mucha gente comparte así desde hace más de cuarenta años."
+  },
+  {
+   "n": 5,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 20.52,
+   "vo_seconds": 4.247,
+   "cue": [
+    20.42,
+    24.93
+   ],
+   "text": {
+    "es": "Lo que guardas es tuyo: tus archivos, una carta, una foto, una clase.",
+    "en": "What you save is yours: your files, a letter, a photo, a lesson."
+   },
+   "tts_input": "Lo que guardas es tuyo: tus archivos, una carta, una foto, una clase."
+  },
+  {
+   "n": 6,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 25.009,
+   "vo_seconds": 5.873,
+   "cue": [
+    24.91,
+    31.04
+   ],
+   "text": {
+    "es": "Usamos formatos abiertos, de reglas públicas: tu trabajo se abre en casi cualquier computadora, incluso sin internet.",
+    "en": "We use open formats, with public rules: your work opens on almost any computer, even without the internet."
+   },
+   "tts_input": "Usamos formatos abiertos, de reglas públicas. Tu trabajo se abre en casi cualquier computadora, incluso sin internet."
+  },
+  {
+   "n": 7,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 31.124,
+   "vo_seconds": 5.182,
+   "cue": [
+    31.02,
+    36.47
+   ],
+   "text": {
+    "es": "Los agentes, como esta voz, son programas que te ayudan: buscan, explican y proponen.",
+    "en": "Agents, like this voice, are programs that help you: they search, explain and suggest."
+   },
+   "tts_input": "Los agentes, como esta voz, son programas que te ayudan: buscan, explican, y proponen."
+  },
+  {
+   "n": 8,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 36.548,
+   "vo_seconds": 4.26,
+   "cue": [
+    36.45,
+    40.97
+   ],
+   "text": {
+    "es": "Pero la última palabra es tuya. La evidencia informa; la persona decide.",
+    "en": "But the last word is yours. Evidence informs; the person decides."
+   },
+   "tts_input": "Pero la última palabra es tuya. La evidencia informa. La persona decide."
+  },
+  {
+   "n": 9,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 41.05,
+   "vo_seconds": 4.014,
+   "cue": [
+    40.95,
+    45.23
+   ],
+   "text": {
+    "es": "Tu primer paso puede ser pequeño: abre, prueba, guarda y comparte.",
+    "en": "Your first step can be small: open, try, save and share."
+   },
+   "tts_input": "Tu primer paso puede ser pequeño: abre, prueba, guarda, y comparte."
+  },
+  {
+   "n": 10,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 45.306,
+   "vo_seconds": 4.836,
+   "cue": [
+    45.21,
+    50.7
+   ],
+   "text": {
+    "es": "Si algo sale mal, no pasa nada: con una copia guardada, siempre puedes volver atrás.",
+    "en": "If something goes wrong, that's okay: with a saved copy, you can always go back."
+   },
+   "tts_input": "Si algo sale mal, no pasa nada. Con una copia guardada, siempre puedes volver atrás."
+  },
+  {
+   "n": 11,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 50.783,
+   "vo_seconds": 3.567,
+   "cue": [
+    50.68,
+    54.6
+   ],
+   "text": {
+    "es": "Como dice Yael: «Todo lo que yo puedo hacer, quiero que tú puedas.»",
+    "en": "As Yael says: «Everything I can do, I want you to be able to do.»"
+   },
+   "tts_input": "Como dice Yaél: Todo lo que yo puedo hacer, quiero que tú puedas."
+  }
+ ]
+}

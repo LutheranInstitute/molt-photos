@@ -1,0 +1,449 @@
+{
+ "format": "ae.motion_picture/0.1",
+ "kind": "live-html",
+ "slug": "todo-lo-que-puedo-es",
+ "address": "æ://motion_pictures/todo-lo-que-puedo-es",
+ "public_view": "https://lutheraninstitute.github.io/molt-photos/films/todo-lo-que-puedo-es/",
+ "public_view_note": "molt.photos does not point to the sala yet (DNS not set); the public view is GitHub Pages.",
+ "title": "Todo lo que yo puedo, tú puedes · OSW para empezar",
+ "title_en": "Everything I can do, you can · OSW to begin",
+ "subtitle": "Un film maestro para quien casi no ha usado una computadora: OSW (opensourceware) es obra de código abierto, una receta a la vista que puedes usar, leer, copiar, cambiar y compartir. Lo que guardas es tuyo, los agentes ayudan y la persona decide. Sobre la frase de Yæl: «Todo lo que yo puedo hacer, quiero que tú puedas.»",
+ "subtitle_en": "A flagship film for people who have barely used a computer: OSW (opensourceware) is open-source work, a recipe in plain sight you can use, read, copy, change and share. What you save is yours, agents help and the person decides. Built on Yæl's line «Everything I can do, I want you to be able to do.»",
+ "duration": 61.0,
+ "language": "es-419",
+ "languages_live": [
+  "es",
+  "en"
+ ],
+ "tags": [
+  "#opensourceware"
+ ],
+ "audience": "personas que recién empiezan con la computadora",
+ "live": {
+  "page": "index.html",
+  "code": [
+   "film.js",
+   "film.css"
+  ],
+  "clock": "deterministic, T = 61.0 s; frame(t) draws any moment from t",
+  "prng": "mulberry32 (seed 42)",
+  "basic_mode": "full text in the HTML, visible without JavaScript or GPU",
+  "reduced_motion": "prefers-reduced-motion: lines appear whole, no autoplay, no flicker, no rays",
+  "audio": "assets/voz.m4a (wætz and Asimov) + assets/score.m4a (Tristán · Orbit cut to picture), both aligned to t = 0; the voice is the master clock while sound plays; off until the viewer taps ♪",
+  "timing": "pictures follow the words: KEY in film.js = faster-whisper word timestamps on the voice track",
+  "source": "{ } button shows and downloads the page's own code",
+  "ae_dude_line": "the real ink line drawn in the order it was drawn: per-pixel first-ink frame map (assets/ae-draw-time.png) over the last frame (assets/ae-draw-final.jpg); a top-down wipe where the browser forbids reading pixels (file://)"
+ },
+ "offline": true,
+ "files": {
+  "assets/ae-draw-final.jpg": "afbd2b6241bdbf835f897b0c7e7f2c1e5481d0aa8b6798c1481deb83e621efde",
+  "assets/ae-draw-time.png": "796ac32813d639d1478b4d158b20bea28c82631cb2656fbde1ca0a0a7daf7164",
+  "assets/ae-dude-neon.jpg": "fd123a94cf9a9e4b23f496d21018da7fd8186d3092a6eea8f6fadb89a08efa32",
+  "assets/fonts/EBGaramond-Italic.woff2": "1d0ad0cc60ce1002c50b5d8f2ac6a269d664f7b97955cdfa2953448b4aa8ea0a",
+  "assets/fonts/EBGaramond-Regular.woff2": "a10877b2c1d5409f7e284763343fb1cb7d235e6985ff4e75954c8a88b02c53b4",
+  "assets/fonts/JetBrainsMono.woff2": "38b8113dbcf42e705b243e5df6f3becf7633e7459a1b620fe04ca05bf1d8f9fe",
+  "assets/fonts/OFL-EBGaramond.txt": "0985066662eb755ed3683ae5482a81a9195b49ce3f7e165cc2388b3dbece7dd7",
+  "assets/fonts/OFL-JetBrainsMono.txt": "07a0dae55c50dda2ddf676dd5104fbbe8548d7be4dc8e97feb4aac05aee4b4a0",
+  "assets/icon.svg": "c053fd8caf0a6c1198882489cdac5606ecc4d00261834748b991769d51f55fc6",
+  "assets/oso-card.jpg": "311ba3044c9b6e2c127788afbb1332a3f508d131f1e1bea5c2279c5cec6a57a7",
+  "assets/score.m4a": "2ba95d4805c345d43f8a3bb9b7dd207f1e6dc4213494a71595ae7febc0d53658",
+  "assets/voz.m4a": "484957b87ce0bed2f78ca880ef0b74c6b71086cdbe092cc111550b4843c5bf8b",
+  "captions.en.vtt": "64bc4a55391229685d69f4907119e32a0e6e39fda2275dcccabb9009d6fbd147",
+  "captions.es.vtt": "401b5436d4d85c783aa4144c66803d9b003a744d3b93f8f8ce2486dbbea48fd7",
+  "film.css": "b5a2c0e8d4fae9eedcd14e4ad5ab1d95003ac7b163dabd91c54bbb3b2314807a",
+  "film.js": "d43705e1b6875b399edefe2f67e6c9df8a5feac7d5afa38d410c877c336f1d98",
+  "index.html": "2b704b201c45742129fb566867af5ebdb8efca24523957bfeecc69c8fff46fe8",
+  "poster.jpg": "d9d651d2f095ab33fb50ea5acf775adf0d6208805ff2bb8d55de12801d86feda",
+  "poster.png": "d67f1d2ecad0b3aa3396e833876a2133508da8c16c1f92d98f9e8007996f7156",
+  "script.json": "f1d94b27f594911a795b09544dca6a71070672d05a7c3bb876555ccf787f0e5f",
+  "video.mp4": "d447c7eddc71b21b796363fd3b103b93471cde9d756a5bef6687708ff42995c8"
+ },
+ "video": {
+  "file": "video.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "bytes": 3023342,
+  "container": "mp4/h264+aac",
+  "loudness_lufs": -16.0,
+  "rendered": "Playwright headless: frame(i/30) for i = 0…1829 → JPEG → x264 2-pass; audio = voices + score (ducked per line) → +0.4 dB + alimiter 0.84 → -16.0 LUFS (ebur128 of this MP4)"
+ },
+ "poster": "poster.jpg",
+ "poster_png": "poster.png",
+ "poster_from": "frame(54.2)",
+ "captions": {
+  "es": "captions.es.vtt",
+  "en": "captions.en.vtt"
+ },
+ "script_file": "script.json",
+ "script": [
+  {
+   "n": 1,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 0.45,
+   "vo_seconds": 3.927,
+   "cue": [
+    0.3,
+    4.54
+   ],
+   "text": {
+    "es": "No necesitas saberlo todo para empezar. Nadie nace sabiendo usar una computadora.",
+    "en": "You don't need to know everything to start. Nobody is born knowing how to use a computer."
+   },
+   "tts_input": "No necesitas saberlo todo para empezar. Nadie nace sabiendo usar una computadora."
+  },
+  {
+   "n": 2,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 4.619,
+   "vo_seconds": 5.698,
+   "cue": [
+    4.52,
+    10.48
+   ],
+   "text": {
+    "es": "OSW es opensourceware: obra de código abierto. El código es la receta de la computadora.",
+    "en": "OSW is opensourceware: open-source work. Code is the computer's recipe."
+   },
+   "tts_input": "O, ese, doble u, es óupen sórs uér: obra de código abierto. El código es la receta de la computadora."
+  },
+  {
+   "n": 3,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 10.559,
+   "vo_seconds": 5.405,
+   "cue": [
+    10.46,
+    16.13
+   ],
+   "text": {
+    "es": "Como una receta a la vista: la puedes usar, leer, copiar, cambiar y compartir.",
+    "en": "Like a recipe in plain sight: you can use it, read it, copy it, change it and share it."
+   },
+   "tts_input": "Como una receta a la vista: la puedes usar, leer, copiar, cambiar, y compartir."
+  },
+  {
+   "n": 4,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 16.206,
+   "vo_seconds": 4.073,
+   "cue": [
+    16.11,
+    20.44
+   ],
+   "text": {
+    "es": "No lo inventamos nosotros: mucha gente comparte así desde hace más de cuarenta años.",
+    "en": "We didn't invent it: many people have shared this way for more than forty years."
+   },
+   "tts_input": "No lo inventamos nosotros. Mucha gente comparte así desde hace más de cuarenta años."
+  },
+  {
+   "n": 5,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 20.52,
+   "vo_seconds": 4.247,
+   "cue": [
+    20.42,
+    24.93
+   ],
+   "text": {
+    "es": "Lo que guardas es tuyo: tus archivos, una carta, una foto, una clase.",
+    "en": "What you save is yours: your files, a letter, a photo, a lesson."
+   },
+   "tts_input": "Lo que guardas es tuyo: tus archivos, una carta, una foto, una clase."
+  },
+  {
+   "n": 6,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 25.009,
+   "vo_seconds": 5.873,
+   "cue": [
+    24.91,
+    31.04
+   ],
+   "text": {
+    "es": "Usamos formatos abiertos, de reglas públicas: tu trabajo se abre en casi cualquier computadora, incluso sin internet.",
+    "en": "We use open formats, with public rules: your work opens on almost any computer, even without the internet."
+   },
+   "tts_input": "Usamos formatos abiertos, de reglas públicas. Tu trabajo se abre en casi cualquier computadora, incluso sin internet."
+  },
+  {
+   "n": 7,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 31.124,
+   "vo_seconds": 5.182,
+   "cue": [
+    31.02,
+    36.47
+   ],
+   "text": {
+    "es": "Los agentes, como esta voz, son programas que te ayudan: buscan, explican y proponen.",
+    "en": "Agents, like this voice, are programs that help you: they search, explain and suggest."
+   },
+   "tts_input": "Los agentes, como esta voz, son programas que te ayudan: buscan, explican, y proponen."
+  },
+  {
+   "n": 8,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 36.548,
+   "vo_seconds": 4.26,
+   "cue": [
+    36.45,
+    40.97
+   ],
+   "text": {
+    "es": "Pero la última palabra es tuya. La evidencia informa; la persona decide.",
+    "en": "But the last word is yours. Evidence informs; the person decides."
+   },
+   "tts_input": "Pero la última palabra es tuya. La evidencia informa. La persona decide."
+  },
+  {
+   "n": 9,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 41.05,
+   "vo_seconds": 4.014,
+   "cue": [
+    40.95,
+    45.23
+   ],
+   "text": {
+    "es": "Tu primer paso puede ser pequeño: abre, prueba, guarda y comparte.",
+    "en": "Your first step can be small: open, try, save and share."
+   },
+   "tts_input": "Tu primer paso puede ser pequeño: abre, prueba, guarda, y comparte."
+  },
+  {
+   "n": 10,
+   "speaker": "asimov",
+   "voice": "F2 −1.5 st",
+   "start": 45.306,
+   "vo_seconds": 4.836,
+   "cue": [
+    45.21,
+    50.7
+   ],
+   "text": {
+    "es": "Si algo sale mal, no pasa nada: con una copia guardada, siempre puedes volver atrás.",
+    "en": "If something goes wrong, that's okay: with a saved copy, you can always go back."
+   },
+   "tts_input": "Si algo sale mal, no pasa nada. Con una copia guardada, siempre puedes volver atrás."
+  },
+  {
+   "n": 11,
+   "speaker": "waetz",
+   "voice": "M2 +2.0 st",
+   "start": 50.783,
+   "vo_seconds": 3.567,
+   "cue": [
+    50.68,
+    54.6
+   ],
+   "text": {
+    "es": "Como dice Yael: «Todo lo que yo puedo hacer, quiero que tú puedas.»",
+    "en": "As Yael says: «Everything I can do, I want you to be able to do.»"
+   },
+   "tts_input": "Como dice Yaél: Todo lo que yo puedo hacer, quiero que tú puedas."
+  }
+ ],
+ "cast": [
+  {
+   "name": "wætz",
+   "voice": "M2 +2.0 st",
+   "lines": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+   ]
+  },
+  {
+   "name": "Asimov",
+   "voice": "F2 −1.5 st",
+   "lines": [
+    2,
+    4,
+    6,
+    8,
+    10
+   ]
+  }
+ ],
+ "voices": {
+  "es": {
+   "engine": "tiny-voca-latam es-419 (tiny-voca-es + LATAM map, CPU)",
+   "waetz": "M2 +2.0 st",
+   "asimov": "F2 −1.5 st",
+   "speed": 1.3
+  }
+ },
+ "license": {
+  "film": "CC-BY-4.0",
+  "film_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Todo lo que yo puedo, tú puedes · OSW para empezar · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+  "code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+  "fonts": "SIL OFL 1.1: EB Garamond, JetBrains Mono; notices in assets/fonts/",
+  "music": "Richard Wagner, Tristan und Isolde, Prelude (Einleitung), WWV 90 (public domain) · arrangement «Tristán · Orbit» Yæl Méndez · #opensourceware · VS Chamber Orchestra 2: Community Edition, Versilian Studios (Sam Gossner, Simon Dalzell), CC0 1.0",
+  "voices": "tiny-voca-latam es-419 (tiny-voca-es + LATAM map, CPU)",
+  "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+  "emblem": "L:// · Instituto Luterano Latinoamericano (Biblia del Oso card)"
+ },
+ "score": {
+  "credit": "Richard Wagner, Tristan und Isolde, Prelude (Einleitung), WWV 90 (public domain) · arrangement «Tristán · Orbit» Yæl Méndez · #opensourceware · VS Chamber Orchestra 2: Community Edition, Versilian Studios (Sam Gossner, Simon Dalzell), CC0 1.0",
+  "cut": "score.py (Hark, project «Titanium Original Mp3»)",
+  "file": "assets/score.m4a",
+  "source_files": "tristan-orbit/tristan-vsco.wav + SOURCES.md",
+  "form": "ANHELO + ASCENSO (mm. 0–17, ×1.145) 0–44.91 s · CLÍMAX (mm. 80–84) 44.91–54.70 s, m. 83 fff at 50.78 s = closing line · CIERRE (m. 110 G, m. 111 pizz. G at 58.60 s = L:// card) 54.93–61.0 s · æ dude neon hum 56.5–60.6 s",
+  "voice_over_score_db": [
+   8.85,
+   9.82,
+   10.36,
+   10.23,
+   8.66,
+   6.5,
+   10.26,
+   8.93,
+   6.39,
+   6.46,
+   6.45
+  ],
+  "voice_over_score_min_db": 6.39
+ },
+ "credits": {
+  "direction": "Yael Méndez (principal; idea, brief and closing line; cut not approved)",
+  "build": "Hark (agent), $0: Canvas 2D + CPU TTS + numpy/rubberband/ffmpeg, no GPU, no paid or cloud services",
+  "voices": "tiny-voca-latam es-419 (tiny-voca-es + LATAM map, CPU)",
+  "translation": "EN by Hark, pending Yael's review",
+  "ae_dude": "æ dude © Yael Méndez · Lutheran Institute (CC BY 4.0)",
+  "emblem": "L:// Instituto Luterano Latinoamericano (Biblia del Oso card)",
+  "fonts": "EB Garamond, JetBrains Mono (SIL OFL 1.1)",
+  "music": "Richard Wagner, Tristan und Isolde, Prelude (Einleitung), WWV 90 (public domain) · arrangement «Tristán · Orbit» Yæl Méndez · #opensourceware · VS Chamber Orchestra 2: Community Edition, Versilian Studios (Sam Gossner, Simon Dalzell), CC0 1.0"
+ },
+ "sha256": "d447c7eddc71b21b796363fd3b103b93471cde9d756a5bef6687708ff42995c8",
+ "approved_by_principal": false,
+ "checks": {
+  "checked_at": "2027-01-01 (CST), locally before upload",
+  "check_film.py": "PASS size 1080x1920 · fps 30 · duration 61.0 · bytes ≤ 3.3 MB · audio · loudness −16.0 LUFS · not silent · captions ES/EN 13 cues each",
+  "loudness": "−16.0 LUFS integrated (gain +0.4 dB + alimiter 0.84), true peak -1.5 dBFS",
+  "voice_over_score_db_per_line": [
+   8.85,
+   9.82,
+   10.36,
+   10.23,
+   8.66,
+   6.5,
+   10.26,
+   8.93,
+   6.39,
+   6.46,
+   6.45
+  ],
+  "voice_over_score_rule": "≥ 5 dB RMS in every voiced line: PASS (min 6.39 dB)",
+  "contact_sheet": "PASS: tools/contact_sheet.py (15 frames) + an accent sheet of 12 MP4 frames: á é í ó ú ñ « » É Ú Æ (chapter «11 / LA FRASE DE YÆL») render; no overflow or typos seen",
+  "asr_readback": "PASS: faster-whisper small (CPU int8) on the MP4 audio reads all 11 lines as scripted (OSW → «OSW, es OpenSourceware», Yael → «Yael»)",
+  "layout_390": "PASS locally: 390×844 @2x, scrollWidth 390 = clientWidth 390, no page errors, also with prefers-reduced-motion",
+  "offline": "self-hosted files only; no CDN; CSP self"
+ },
+ "receipt": {
+  "emoji": "🎬",
+  "sources": [
+   {
+    "what": "The four freedoms behind «usar, leer, copiar, cambiar y compartir»: «the users have the freedom to run, copy, distribute, study, change and improve the software» (Free Software Definition). The film's five verbs are a plain-language paraphrase, not the FSF's wording.",
+    "url": "https://www.gnu.org/philosophy/free-sw.en.html",
+    "read": "2027-01-01 (CST)"
+   },
+   {
+    "what": "«más de cuarenta años»: Richard Stallman posted the GNU announcement on 27 September 1983 (43 years before 2027). Sharing source code is older still («a history essentially as long as software development itself», OSI); the film says «más de», a lower bound.",
+    "url": "https://www.gnu.org/gnu/initial-announcement.en.html",
+    "read": "2027-01-01 (CST)"
+   },
+   {
+    "what": "«open source» label created at a strategy session on 3 February 1998 in Palo Alto (OSI history). Other accounts give 5 February 1998; the film shows only the year.",
+    "url": "https://opensource.org/history",
+    "read": "2027-01-01 (CST)"
+   },
+   {
+    "what": "Prior use of the word «opensourceware»: the site «OpensourceWare.Net» was captured by the Wayback Machine on 23 May 2002. The film does not say Yael coined the term; it says «No lo inventamos nosotros» and shows 2002 · opensourceware.net · «ya existía».",
+    "url": "https://web.archive.org/web/20020523075243/http://www.opensourceware.net/",
+    "read": "2027-01-01 (CST)"
+   },
+   {
+    "what": "Open formats: «a file format … defined by an openly published specification … which can be used and implemented by anyone» → «formatos abiertos, de reglas públicas». «Casi cualquier computadora» is deliberately softened (not «cualquier»); «incluso sin internet» = files saved on your own computer open offline, and this film itself works offline.",
+    "url": "https://en.wikipedia.org/wiki/Open_file_format",
+    "read": "2027-01-01 (CST)"
+   },
+   {
+    "what": "OSW = opensourceware; «obra de código abierto» is Yael's plain-Spanish gloss for this film (brief, 2027-01-01).",
+    "source": "Yael Méndez (principal), brief"
+   },
+   {
+    "what": "«La evidencia informa; la persona decide» = Yael's principle «Evidence ≠ Authority: supervision informs, the human decides».",
+    "source": "Yael Méndez (principal)"
+   },
+   {
+    "what": "Closing line «Todo lo que yo puedo hacer, quiero que tú puedas.» = Yael's own words (brief, 2027-01-01), quoted with attribution.",
+    "source": "Yael Méndez (principal), brief"
+   },
+   {
+    "what": "«Los agentes, como esta voz»: wætz and Asimov are synthetic tiny-voca-latam voices (M2/F2) rendered on CPU; no cloning.",
+    "source": "cast.json (LutheranInstitute/motion-pictures)"
+   },
+   {
+    "what": "Score: Richard Wagner, Tristan und Isolde, Prelude (Einleitung), WWV 90 (public domain) · arrangement «Tristán · Orbit» Yæl Méndez · #opensourceware · VS Chamber Orchestra 2: Community Edition, Versilian Studios (Sam Gossner, Simon Dalzell), CC0 1.0. Cut to picture by score.py: ANHELO + ASCENSO (mm. 0–17) stretched ×1.145 (rubberband, pitch kept) under lines 1–9; CLÍMAX (mm. 80–84) so that m. 83 (fff, the Tristan chord at its own pitch) lands at 50.78 s = the first word of the closing line; CIERRE m. 110 G → m. 111 pizz. G (58.60 s = the L:// card) + the æ dude neon hum. Editions and measures: SOURCES.md of «Tristán · Orbit» (PDMX / MuseScore 5951220, CC0; Breitkopf & Härtel ca. 1860, IMSLP #20351, public domain).",
+    "credit": "Richard Wagner (PD) · arr. Yæl Méndez · #opensourceware",
+    "license": "arrangement CC BY 4.0 · samples CC0 1.0"
+   },
+   {
+    "what": "æ dude ink line (assets/ae-draw-final.jpg + assets/ae-draw-time.png, derived frame by frame from picasso/ae-logo-picasso-draw.mp4) and neon (assets/ae-dude-neon.jpg, a frame of neon/ae-logo-neon-live.mp4; its hum is mixed into score.m4a)",
+    "credit": "æ dude · Yael Méndez · Lutheran Institute",
+    "license": "CC BY 4.0",
+    "url": "https://github.com/LutheranInstitute/ae-dude"
+   },
+   {
+    "what": "Biblia del Oso final card (assets/oso-card.jpg = tools/oso_card.py '#opensourceware': oso-marco.png + L:// black emblem)",
+    "credit": "Instituto Luterano Latinoamericano · Lutheran Institute",
+    "url": "https://github.com/LutheranInstitute/motion-pictures/blob/main/tools/oso_card.py"
+   }
+  ],
+  "license": {
+   "film": "CC-BY-4.0",
+   "film_url": "https://creativecommons.org/licenses/by/4.0/",
+   "attribution": "Todo lo que yo puedo, tú puedes · OSW para empezar · Yael Méndez · Lutheran Institute · æ://motion_pictures (CC BY 4.0)",
+   "code": "GPL-3.0-or-later (film.js, film.css, index.html)",
+   "fonts": "SIL OFL 1.1: EB Garamond, JetBrains Mono; notices in assets/fonts/",
+   "music": "Richard Wagner, Tristan und Isolde, Prelude (Einleitung), WWV 90 (public domain) · arrangement «Tristán · Orbit» Yæl Méndez · #opensourceware · VS Chamber Orchestra 2: Community Edition, Versilian Studios (Sam Gossner, Simon Dalzell), CC0 1.0",
+   "voices": "tiny-voca-latam es-419 (tiny-voca-es + LATAM map, CPU)",
+   "ae_dude_assets": "CC BY 4.0 · æ dude · Yael Méndez · Lutheran Institute",
+   "emblem": "L:// · Instituto Luterano Latinoamericano (Biblia del Oso card)"
+  },
+  "sha256": "d447c7eddc71b21b796363fd3b103b93471cde9d756a5bef6687708ff42995c8",
+  "sha256_of": "video.mp4",
+  "approved_by_principal": false,
+  "principal": "Yael Méndez",
+  "rules": [
+   "Evidence ≠ Authority: Yael approves the final cut.",
+   "Lo nuestro funciona con todos los sistemas OSW.",
+   "Never claim Yael coined a term first without evidence."
+  ],
+  "created": "2027-01-01",
+  "built_by": "Hark (agent) for Yael Méndez"
+ },
+ "notes": {
+  "audience": "Written for someone who has barely used a computer (a grandmother, a student, a church volunteer): tú, no jargon, every term explained in the same sentence (OSW, código, archivo, formato abierto, agente).",
+  "truth": "No claim that Yael coined «opensourceware» (prior use: opensourceware.net, 2002, shown on screen). Dates on screen: 1983 (GNU), 1998 («open source»), 2002 (opensourceware.net), each sourced.",
+  "softened": "«más de cuarenta años» (lower bound from GNU 1983) instead of a precise origin; «casi cualquier computadora» instead of «cualquier»; the five verbs are a paraphrase of the four freedoms; «Como dice Yael» attributes the closing line.",
+  "translations": "Script by Hark from Yael's brief, es-419 (tú). The EN subtitles are Hark's translation and need Yael's review.",
+  "tts_fixes": "tts_input: «O, ese, doble u, es óupen sórs uér» for «OSW es opensourceware», «Yaél» for Yael; commas added before «y» so lists breathe.",
+  "signature": "approved_by_principal: false until Yael approves the cut."
+ }
+}

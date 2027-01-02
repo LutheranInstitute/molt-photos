@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es-419">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob:; media-src 'self' blob:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Todo lo que yo puedo, tú puedes · OSW para empezar · æ://motion_pictures</title>
+<meta name="description" content="Todo lo que yo puedo, tú puedes · OSW para empezar: una película de un minuto para quien casi no ha usado una computadora. OSW (opensourceware) es obra de código abierto: una receta a la vista que puedes usar, leer, copiar, cambiar y compartir. Lo que guardas es tuyo, los agentes ayudan y la persona decide. Sobre la frase de Yæl Méndez «Todo lo que yo puedo hacer, quiero que tú puedas».">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="film.css">
+<script src="film.js" defer></script>
+</head>
+<body>
+<header class="top">
+<a class="back" href="../../index.html">← sala</a>
+<span class="addr">&gt;_ æ://motion_pictures/<wbr>todo-lo-que-puedo-es</span>
+</header>
+
+<main>
+<div class="player">
+<div id="stage" class="stage" role="img" aria-label="Todo lo que yo puedo, tú puedes · OSW para empezar · película en vivo; toca para pausar">
+<canvas id="cv" width="1080" height="1920"></canvas>
+<div id="bar" class="bar" aria-hidden="true"></div>
+</div>
+<p id="cues" class="sr" aria-live="polite"></p>
+<div class="ctl" role="toolbar" aria-label="controles">
+<button type="button" id="b-play" aria-label="play">▶</button>
+<button type="button" id="b-sound">♪</button>
+<span class="seg"><button type="button" id="b-l1" aria-pressed="true">ES</button><button type="button" id="b-l2" aria-pressed="false">EN</button></span>
+<button type="button" id="b-src">{ } fuente</button>
+<button type="button" id="b-rec">● grabar</button>
+<button type="button" id="b-basic">modo básico</button>
+</div>
+<p class="dl"><a id="dl" hidden>⬇</a> <span id="note" hidden></span></p>
+<p class="dl"><a href="video.mp4" download>⬇ video.mp4</a> · <a href="captions.es.vtt">es.vtt</a> · <a href="captions.en.vtt">en.vtt</a> · <a href="assets/score.m4a" download>⬇ score.m4a</a> · <a href="manifest.json">manifest.json</a></p>
+<section id="src" class="src" hidden>
+<h2>{ } fuente</h2>
+<p>Esta página es la película. Descarga los archivos, cambia las tablas <code>SCENES</code> y <code>CUES</code> en <code>film.js</code> y tienes tu propia película. · <a href="index.html" download>index.html</a> · <a href="film.js" download>film.js</a> · <a href="film.css" download>film.css</a> · <a href="https://github.com/LutheranInstitute/molt-photos/tree/main/films/todo-lo-que-puedo-es">haz fork en GitHub</a></p>
+<pre id="srctext"></pre>
+</section>
+</div>
+
+<article id="basic" class="basic">
+<p class="kick">Modo básico · la película completa en texto (sin JavaScript, sin GPU)</p>
+<h1>Todo lo que yo puedo, tú puedes · OSW para empezar</h1>
+<p class="lede">61,0 s · 9:16 · es-419 (subtítulos EN con el botón). Voces: wætz y Asimov. Música: «Tristán · Orbit» (Wagner, arreglo de Yæl Méndez), reproducida desde <code>assets/score.m4a</code> al compás de la imagen.</p>
+<ol class="chapters">
+<li><p><b>wætz:</b> No necesitas saberlo todo para empezar. Nadie nace sabiendo usar una computadora.</p><p class="pic">«Todo lo que yo puedo, tú puedes» en serif, «tú puedes» en dorado; OSW · PARA EMPEZAR. Una sola línea crema entra desde el borde y dibuja una mano abierta, la que da.</p></li>
+<li><p><b>Asimov:</b> OSW es opensourceware: obra de código abierto. El código es la receta de la computadora.</p><p class="pic">OSW trazado en una línea; «= opensourceware»; «obra de código abierto». Sobre la mano aparece una ficha de receta: código = la receta de la computadora.</p></li>
+<li><p><b>wætz:</b> Como una receta a la vista: la puedes usar, leer, copiar, cambiar y compartir.</p><p class="pic">Cinco verbos con íconos de línea, uno por palabra dicha: USAR, LEER, COPIAR, CAMBIAR, COMPARTIR. Entra otra mano desde la derecha y, en «compartir», la ficha pasa de una mano a la otra.</p></li>
+<li><p><b>Asimov:</b> No lo inventamos nosotros: mucha gente comparte así desde hace más de cuarenta años.</p><p class="pic">No lo inventamos nosotros · más de 40 años compartiendo. Una línea de tiempo: 1983 GNU (software libre) · 1998 «open source» (la palabra) · 2002 opensourceware.net (ya existía). Fuentes: gnu.org, opensource.org, web.archive.org.</p></li>
+<li><p><b>wætz:</b> Lo que guardas es tuyo: tus archivos, una carta, una foto, una clase.</p><p class="pic">La ficha sube y se convierte en una carpeta: tus archivos. Salen una carta, una foto y una clase. Sello: ES TUYO.</p></li>
+<li><p><b>Asimov:</b> Usamos formatos abiertos, de reglas públicas: tu trabajo se abre en casi cualquier computadora, incluso sin internet.</p><p class="pic">La carpeta se vuelve una computadora portátil con un documento abierto; a los lados, un monitor viejo y un teléfono. «formato abierto = reglas públicas». Un wifi tachado: sin internet ✓.</p></li>
+<li><p><b>wætz:</b> Los agentes, como esta voz, son programas que te ayudan: buscan, explican y proponen.</p><p class="pic">Dos voces como una sola línea (wætz y Asimov), «como esta voz». BUSCAN · EXPLICAN · PROPONEN apuntan a una persona: tú.</p></li>
+<li><p><b>Asimov:</b> Pero la última palabra es tuya. La evidencia informa; la persona decide.</p><p class="pic">La persona y una casilla que se marca en dorado: la última palabra es tuya. La evidencia informa, la persona decide. EVIDENCIA ≠ AUTORIDAD.</p></li>
+<li><p><b>wætz:</b> Tu primer paso puede ser pequeño: abre, prueba, guarda y comparte.</p><p class="pic">Cuatro pasos unidos por una línea: ABRE (carpeta), PRUEBA (ficha), GUARDA (carpeta), COMPARTE (flecha).</p></li>
+<li><p><b>Asimov:</b> Si algo sale mal, no pasa nada: con una copia guardada, siempre puedes volver atrás.</p><p class="pic">Una flecha que vuelve atrás y dos hojas apiladas: COPIA GUARDADA. No pasa nada: siempre puedes volver atrás.</p></li>
+<li><p><b>wætz:</b> Como dice Yael: «Todo lo que yo puedo hacer, quiero que tú puedas.»</p><p class="pic">Las dos manos se acercan y la ficha pasa otra vez de una a otra; rayos dorados donde se encuentran (el clímax de la música cae en esta frase). «Todo lo que yo puedo hacer, quiero que tú puedas.» — Yæl Méndez · #opensourceware.</p></li>
+<li><p class="pic">æ dude: la línea de tinta del retrato de Yæl aparece en el orden en que fue dibujada (ae-dude, picasso), luego el neón con su zumbido, sobre el pizzicato en sol del final del Preludio. Después, la tarjeta Biblia del Oso con el emblema L:// del Instituto Luterano Latinoamericano y la rúbrica #opensourceware; marcas separadas.</p><p><b>#opensourceware</b> · LUTHERAN INSTITUTE · <i>æ://motion_pictures</i></p></li>
+</ol>
+<details>
+<summary>English</summary>
+<p>You don&#x27;t need to know everything to start. Nobody is born knowing how to use a computer. OSW is opensourceware: open-source work. Code is the computer&#x27;s recipe. Like a recipe in plain sight: you can use it, read it, copy it, change it and share it. We didn&#x27;t invent it: many people have shared this way for more than forty years. What you save is yours: your files, a letter, a photo, a lesson. We use open formats, with public rules: your work opens on almost any computer, even without the internet. Agents, like this voice, are programs that help you: they search, explain and suggest. But the last word is yours. Evidence informs; the person decides. Your first step can be small: open, try, save and share. If something goes wrong, that&#x27;s okay: with a saved copy, you can always go back. As Yael says: «Everything I can do, I want you to be able to do.» (Subtítulos en inglés de Hark, pendientes de revisión de Yael.)</p>
+</details>
+<h2>Fuentes</h2>
+<ul class="credits">
+<li><a href="https://www.gnu.org/philosophy/free-sw.en.html">GNU · What is Free Software?</a>: «the users have the freedom to run, copy, distribute, study, change and improve the software»: las libertades detrás de «usar, leer, copiar, cambiar y compartir».</li>
+<li><a href="https://www.gnu.org/gnu/initial-announcement.en.html">GNU · Initial Announcement (27 sep 1983)</a>: Richard Stallman anuncia GNU el 27 de septiembre de 1983: más de cuarenta años compartiendo así.</li>
+<li><a href="https://opensource.org/history">Open Source Initiative · History</a>: La etiqueta «open source» se creó en una reunión el 3 de febrero de 1998 en Palo Alto.</li>
+<li><a href="https://web.archive.org/web/20020523075243/http://www.opensourceware.net/">Wayback Machine · OpensourceWare.Net (23 may 2002)</a>: La palabra «opensourceware» ya se usaba en 2002; esta película no dice que Yael la haya inventado.</li>
+<li><a href="https://en.wikipedia.org/wiki/Open_file_format">Wikipedia · Open file format</a>: «a file format … defined by an openly published specification … which can be used and implemented by anyone»: formatos abiertos, de reglas públicas.</li>
+<li>«La evidencia informa, la persona decide» (Evidence ≠ Authority) y «Todo lo que yo puedo hacer, quiero que tú puedas»: palabras de Yæl Méndez.</li>
+</ul>
+<h2>Créditos y licencias</h2>
+<ul class="credits">
+<li>Yael Méndez (principal): idea y frase de Yael; corte no aprobado · <code>approved_by_principal: false</code> — Evidencia ≠ Autoridad: la persona decide.</li>
+<li>Música: Richard Wagner, <i>Tristan und Isolde</i>, Preludio, WWV 90 (dominio público) · arreglo «Tristán · Orbit» de Yæl Méndez · #opensourceware · muestras VS Chamber Orchestra 2: Community Edition, Versilian Studios (Sam Gossner, Simon Dalzell), CC0 1.0 · ediciones: PDMX / MuseScore 5951220 (CC0) y Breitkopf &amp; Härtel ca. 1860, IMSLP #20351 (dominio público).</li>
+<li>Voces: tiny-voca-latam es-419 M2 +2 st (wætz) / F2 −1.5 st (Asimov) · sintéticas, CPU, sin clonación.</li>
+<li>Construcción: Hark (agente) para Yael Méndez · Canvas 2D · $0. Subtítulos en inglés de Hark, pendientes de revisión de Yael.</li>
+<li>Contenido CC BY 4.0 · Código (film.js, film.css, index.html) GPL-3.0-or-later.</li>
+<li>æ dude (línea y neón, LutheranInstitute/ae-dude) © Yael Méndez · Lutheran Institute (CC BY 4.0). Tarjeta Biblia del Oso con L:// · Instituto Luterano Latinoamericano.</li>
+<li>Fuentes tipográficas (SIL OFL 1.1): EB Garamond, JetBrains Mono · <a href="assets/fonts/OFL-EBGaramond.txt">OFL EB Garamond</a> · <a href="assets/fonts/OFL-JetBrainsMono.txt">OFL JetBrains Mono</a>.</li>
+<li>Funciona sin conexión: cada archivo está en esta carpeta, sin CDN.</li>
+</ul>
+</article>
+</main>
+</body>
+</html>
