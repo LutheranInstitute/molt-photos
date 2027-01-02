@@ -1,0 +1,2 @@
+pillow>=10
+# Además (no son de pip): ffmpeg (con rubberband si se puede), Node 18+ y tiny-voca-latam (ver README).
