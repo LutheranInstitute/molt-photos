@@ -566,7 +566,8 @@
     last = now; frame(t); syncLive(); resync(now); if (bar) bar.style.setProperty('--p', (t / T).toFixed(4));
     if (!EXPORT) requestAnimationFrame(tick);
   }
-  function play() { if (t >= T) t = 0; playing = true; last = performance.now(); startSound(); ui(); }
+  var rmStill = false;           // reduced motion: no autoplay; the page rests on the title frame (t = 3 s) until the viewer presses play
+  function play() { if (t >= T || rmStill) { t = 0; rmStill = false; } playing = true; last = performance.now(); startSound(); ui(); }
   function pause() { playing = false; stopSound(); ui(); }
   var liveEl, bar, btn = {}, curCue = '';
   function syncLive() {           // accessible mirror of the cues (screen readers), not drawn twice
@@ -655,7 +656,7 @@
     btn.basic.addEventListener('click', function () { pause(); document.documentElement.classList.toggle('live'); });
     document.addEventListener('keydown', function (e) { if (e.key === ' ' && e.target === document.body) { e.preventDefault(); playing ? pause() : play(); } });
     ui();
-    if (!RM) play();               // sound stays off until the viewer taps ♪
+    if (!RM) play(); else { t = 3.0; rmStill = true; }   // sound stays off until the viewer taps ♪
     requestAnimationFrame(function (n) { last = n; tick(n); });
     if ('serviceWorker' in navigator && location.protocol === 'https:' && /\/molt-photos\//.test(location.pathname)) {
       var root = new URL('../../', location.href); navigator.serviceWorker.register(new URL('sw.js', root).href, { scope: root.pathname }).catch(function () {});
